@@ -7,7 +7,7 @@ export async function onRequest(context) {
     return json({
       ok: false,
       error: "Method not allowed"
-    }, { status: 405 });
+    }, { status: 405, headers: { Allow: "GET" } });
   }
 
   if (!env?.DB) {

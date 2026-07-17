@@ -5,7 +5,7 @@ export async function onRequest({ request }) {
     return json({
       ok: false,
       error: "Method not allowed"
-    }, { status: 405 });
+    }, { status: 405, headers: { Allow: "GET" } });
   }
 
   return json({

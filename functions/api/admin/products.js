@@ -2,6 +2,7 @@ import { validateAdminRequest } from "../../shared/admin-auth.js";
 import { json } from "../../shared/api-response.js";
 
 const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+const maxRequestBodyBytes = 32768;
 
 const parseJsonArray = (value) => {
   if (!value) {
@@ -154,10 +155,46 @@ const mapProduct = (row) => ({
 });
 
 const readRequestBody = async (request) => {
+  const reader = request.body?.getReader();
+
+  if (!reader) {
+    return { error: "invalid", data: null };
+  }
+
+  const decoder = new TextDecoder();
+  let source = "";
+  let totalBytes = 0;
+
   try {
-    return await request.json();
+    while (true) {
+      const { done, value } = await reader.read();
+
+      if (done) {
+        break;
+      }
+
+      totalBytes += value.byteLength;
+
+      if (totalBytes > maxRequestBodyBytes) {
+        try {
+          await reader.cancel("Request body is too large");
+        } catch {
+          // The 413 response remains valid even if the stream is already closed.
+        }
+
+        return { error: "too_large", data: null };
+      }
+
+      source += decoder.decode(value, { stream: true });
+    }
+
+    source += decoder.decode();
+
+    return { error: "", data: JSON.parse(source) };
   } catch {
-    return null;
+    return { error: "invalid", data: null };
+  } finally {
+    reader.releaseLock();
   }
 };
 
@@ -225,23 +262,32 @@ export async function onRequest(context) {
     } catch {
       return json({
         ok: false,
-        message: "Unable to read admin products. Please check the database binding and product table."
+        message: "Unable to read admin products. Please try again later."
       }, { status: 500 });
     }
   }
 
   const contentLength = Number(request.headers.get("content-length") || 0);
 
-  if (Number.isFinite(contentLength) && contentLength > 32768) {
+  if (Number.isFinite(contentLength) && contentLength > maxRequestBodyBytes) {
     return json({
       ok: false,
       message: "Request body is too large"
     }, { status: 413 });
   }
 
-  const body = await readRequestBody(request);
+  const bodyResult = await readRequestBody(request);
 
-  if (!body) {
+  if (bodyResult.error === "too_large") {
+    return json({
+      ok: false,
+      message: "Request body is too large"
+    }, { status: 413 });
+  }
+
+  const body = bodyResult.data;
+
+  if (bodyResult.error || !body || Array.isArray(body) || typeof body !== "object") {
     return json({
       ok: false,
       message: "Invalid JSON request body"
@@ -428,7 +474,7 @@ export async function onRequest(context) {
   } catch {
     return json({
       ok: false,
-      message: "Unable to save product draft. Please check the database binding and product table."
+      message: "Unable to save product draft. Please try again later."
     }, { status: 500 });
   }
 }

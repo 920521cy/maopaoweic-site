@@ -24,7 +24,7 @@ export async function onRequest(context) {
     return json({
       ok: false,
       error: "Method not allowed"
-    }, { status: 405 });
+    }, { status: 405, headers: { Allow: "GET" } });
   }
 
   const authResponse = validateAdminRequest(context);
@@ -78,7 +78,7 @@ export async function onRequest(context) {
       ok: false,
       service: "maopaoweic-site-admin",
       version: "v0.3.2",
-      message: "Unable to read D1 database statistics. Please check the database binding and table schema."
+      message: "Unable to read D1 database statistics. Please try again later."
     }, { status: 500 });
   }
 }

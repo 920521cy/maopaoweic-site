@@ -94,7 +94,7 @@ export async function onRequest(context) {
   } catch {
     return json({
       ok: false,
-      message: "Unable to read product detail. Please check the database binding and product table."
+      message: "Unable to read product detail. Please try again later."
     }, { status: 500 });
   }
 }

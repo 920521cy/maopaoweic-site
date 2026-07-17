@@ -16,7 +16,6 @@ const mapOrder = (row) => ({
   amount: Number(row.amount ?? 0),
   status: row.status,
   paymentProvider: row.payment_provider || "",
-  paymentMethod: row.payment_id || "",
   createdAt: row.created_at,
   paidAt: row.paid_at || null,
   deliveryStatus: deliveryStatusByOrderStatus[row.status] || "订单状态待确认"
@@ -56,7 +55,6 @@ export async function onRequest(context) {
         orders.amount,
         orders.status,
         orders.payment_provider,
-        orders.payment_id,
         orders.created_at,
         orders.paid_at
       FROM orders

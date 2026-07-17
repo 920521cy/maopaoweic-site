@@ -8,9 +8,7 @@ const mapOrder = (row) => ({
   status: row.status,
   paymentProvider: row.payment_provider || "",
   createdAt: row.created_at,
-  paidAt: row.paid_at || null,
-  cardStatus: row.card_status || null,
-  reservedCardKeyId: row.reserved_card_key_id || null
+  paidAt: row.paid_at || null
 });
 
 export async function onRequest(context) {
@@ -20,7 +18,7 @@ export async function onRequest(context) {
     return json({
       ok: false,
       error: "Method not allowed"
-    }, { status: 405 });
+    }, { status: 405, headers: { Allow: "GET" } });
   }
 
   const authResponse = validateAdminRequest(context);
@@ -45,12 +43,9 @@ export async function onRequest(context) {
         orders.status,
         orders.payment_provider,
         orders.created_at,
-        orders.paid_at,
-        card_keys.status AS card_status,
-        card_keys.id AS reserved_card_key_id
+        orders.paid_at
       FROM orders
       LEFT JOIN products ON products.id = orders.product_id
-      LEFT JOIN card_keys ON card_keys.order_id = orders.id
       ORDER BY orders.created_at DESC
       LIMIT 20
     `).all();
@@ -63,7 +58,7 @@ export async function onRequest(context) {
   } catch {
     return json({
       ok: false,
-      message: "Unable to read orders. Please check the database binding and order table."
+      message: "Unable to read historical orders. Please try again later."
     }, { status: 500 });
   }
 }

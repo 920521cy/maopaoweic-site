@@ -1,4 +1,5 @@
 import { spawnSync } from "node:child_process";
+import { createHash } from "node:crypto";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { dirname, extname, join, relative, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -46,6 +47,10 @@ const resolveLocalReference = (htmlFile, reference) => {
     return join(target, "index.html");
   }
 
+  if (!existsSync(target) && !extname(target) && existsSync(`${target}.html`)) {
+    return `${target}.html`;
+  }
+
   return target;
 };
 
@@ -64,6 +69,28 @@ for (const file of htmlFiles) {
 
     if (target && !existsSync(target)) {
       fail(`${fileLabel}: 缺失本地资源 ${match[1]}`);
+    }
+  }
+
+  const hasExternalScript = [...source.matchAll(/<script\b[^>]*>/gi)]
+    .some((match) => /\bsrc\s*=\s*["']https?:/i.test(match[0]));
+  const hasExternalStylesheet = [...source.matchAll(/<link\b[^>]*>/gi)]
+    .some((match) => /\brel\s*=\s*["'][^"']*stylesheet/i.test(match[0])
+      && /\bhref\s*=\s*["']https?:/i.test(match[0]));
+
+  if (hasExternalScript || hasExternalStylesheet) {
+    fail(`${fileLabel}: 不应依赖外部脚本或样式 CDN`);
+  }
+
+  for (const match of source.matchAll(/<a\b[^>]*?\bhref\s*=\s*["'](#[^"']+|\/#(?:[^"']+))["'][^>]*>/gi)) {
+    const reference = match[1];
+    const hash = reference.slice(reference.indexOf("#") + 1);
+    const targetSource = reference.startsWith("/#")
+      ? readFileSync(join(root, "index.html"), "utf8")
+      : source;
+
+    if (hash && !new RegExp(`\\bid\\s*=\\s*["']${hash.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}["']`, "i").test(targetSource)) {
+      fail(`${fileLabel}: 锚点目标不存在 ${reference}`);
     }
   }
 
@@ -105,6 +132,16 @@ for (const file of jsFiles) {
 }
 pass(`JavaScript 语法检查完成（${jsFiles.length} 个）`);
 
+const functionsTest = spawnSync(process.execPath, [join(root, "tools", "test-functions.mjs")], {
+  encoding: "utf8"
+});
+
+if (functionsTest.status !== 0) {
+  fail(`Pages Functions 运行测试失败\n${functionsTest.stderr.trim() || functionsTest.stdout.trim()}`);
+} else {
+  pass("Pages Functions 运行测试通过");
+}
+
 const homepage = readFileSync(join(root, "index.html"), "utf8");
 const expectedPayUrl = "https://pay.ldxp.cn/shop/TYZ9LG9R";
 
@@ -115,6 +152,29 @@ if (/href=["']\/(?:admin|payment|order|login)(?:\.html)?(?:[?"'])/i.test(homepag
 if (!homepage.includes('rel="canonical"')) fail("index.html: 缺少 canonical");
 if (!homepage.includes('property="og:image"')) fail("index.html: 缺少 Open Graph 图片");
 if (!existsSync(join(root, "sitemap.xml"))) fail("缺少 sitemap.xml");
+
+const termsPage = readFileSync(join(root, "terms.html"), "utf8");
+const privacyPage = readFileSync(join(root, "privacy.html"), "utf8");
+const sitemap = readFileSync(join(root, "sitemap.xml"), "utf8");
+const robots = readFileSync(join(root, "robots.txt"), "utf8");
+const headersConfig = readFileSync(join(root, "_headers"), "utf8");
+const jsonLd = homepage.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1] || "";
+const jsonLdHash = createHash("sha256").update(jsonLd).digest("base64");
+
+if (!termsPage.includes('href="https://maopaoweic.top/terms"')) fail("terms.html: canonical 应使用无扩展名 URL");
+if (!privacyPage.includes('href="https://maopaoweic.top/privacy"')) fail("privacy.html: canonical 应使用无扩展名 URL");
+if (/maopaoweic\.top\/(?:terms|privacy)\.html/.test(sitemap)) fail("sitemap.xml: 不应收录会 308 的 .html URL");
+for (const path of ["admin", "login", "register", "dashboard", "payment", "order"]) {
+  const extensionlessRule = new RegExp(`^/${path}\\r?$`, "m");
+  const htmlRule = new RegExp(`^/${path}\\.html\\r?$`, "m");
+  if (!extensionlessRule.test(headersConfig) || !htmlRule.test(headersConfig)) {
+    fail(`_headers: 缺少 ${path} 的无扩展名或 .html 兼容规则`);
+  }
+}
+for (const path of ["/admin", "/login", "/register", "/dashboard", "/payment", "/order"]) {
+  if (!robots.includes(`Disallow: ${path}`)) fail(`robots.txt: 缺少 ${path} 禁止收录规则`);
+}
+if (!jsonLd || !headersConfig.includes(`sha256-${jsonLdHash}`)) fail("_headers: JSON-LD CSP hash 缺失或已过期");
 pass("首页定位、联系方式与 SEO 基线已检查");
 
 const scriptSource = readFileSync(join(root, "script.js"), "utf8");
@@ -122,6 +182,11 @@ const styleSource = readFileSync(join(root, "style.css"), "utf8");
 
 if (/\blocalStorage\b/.test(scriptSource)) fail("script.js: 管理员口令不得使用 localStorage");
 if (!/sessionStorage/.test(scriptSource)) fail("script.js: 缺少 sessionStorage 管理员口令逻辑");
+if (/apiProducts\?\.length\s*\?/.test(scriptSource)) fail("script.js: API 成功返回空商品时不得回退到静态商品");
+if (!scriptSource.includes("apiDetail?.notFound")) fail("script.js: 商品详情必须区分 API 404 与网络不可用");
+for (const deadMarker of ["renderDemoOrderCard", "renderFeaturedProducts", "data-copy-order-id", "clothLabRoot"]) {
+  if (scriptSource.includes(deadMarker)) fail(`script.js: 仍包含已废弃代码 ${deadMarker}`);
+}
 if (!/#cosmic-bg[\s\S]*?pointer-events:\s*none/.test(styleSource)) fail("style.css: cosmic canvas 缺少 pointer-events:none");
 if (!/prefers-reduced-motion/.test(styleSource) || !/prefers-reduced-motion/.test(scriptSource)) fail("动态背景缺少 prefers-reduced-motion 支持");
 pass("Canvas 交互隔离与减少动态支持已检查");

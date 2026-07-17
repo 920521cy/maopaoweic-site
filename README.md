@@ -45,12 +45,13 @@ python -m http.server 5173
 
 ```bash
 node tools/audit-site.mjs
+node tools/test-functions.mjs
 node --check script.js
 node --check site-data.js
 git diff --check
 ```
 
-检查脚本会验证 HTML 本地资源、重复 ID、图片 alt、新窗口外链安全属性、关键业务链接、后台鉴权和 JavaScript 语法。
+审计脚本会验证 HTML 本地资源、锚点、重复 ID、图片 alt、新窗口外链安全属性、关键业务链接、后台鉴权、JavaScript 语法和 Pages Functions 运行时行为。Functions 测试使用内存 D1 mock，不连接或修改真实数据库。
 
 ## Cloudflare Pages
 
@@ -59,6 +60,8 @@ git diff --check
 - Build output directory：`/`
 - D1 binding：`DB`
 - Production secret：`ADMIN_API_KEY`
+
+Cloudflare Pages 的 Preview 环境不会自动继承 Production 的 D1 binding 和密钥。需要在分支预览中验证 `/api/products` 或后台 API 时，应为 Preview 单独配置 `DB` 和 `ADMIN_API_KEY`；未配置时 API 返回 `503` 属于预期行为，静态页面仍可使用本地展示数据。
 
 推送前先完成本地检查。推送到 `main` 后 Cloudflare Pages 自动部署；功能分支只用于审查和预览，不应擅自改动正式域名或远端 Git 历史。
 

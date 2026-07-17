@@ -3,11 +3,12 @@ const menuButton = document.querySelector(".menu-button");
 const navLinks = document.querySelector(".nav-links");
 const navItems = document.querySelectorAll(".nav-links a");
 const sections = document.querySelectorAll("main section[id]");
-const clothLabRoot = document.querySelector("[data-cloth-lab]");
 const siteData = window.SITE_DATA || {};
 const products = Array.isArray(siteData.products) ? siteData.products : [];
 const WECHAT_ID = "Lg101369";
 const PAY_PLATFORM_URL = "https://pay.ldxp.cn/shop/TYZ9LG9R";
+const PRODUCT_SLUG_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+const ORDER_ID_PATTERN = /^LAB-[A-Za-z0-9-]{6,60}$/;
 const ADMIN_KEY_STORAGE_KEY = "maopaoweic.adminKey";
 const ADMIN_AUTH_REQUIRED_MESSAGE = "需要管理员访问口令后才能读取真实后台数据。";
 const ADMIN_PRODUCT_AUTH_REQUIRED_MESSAGE = "需要管理员访问口令后才能读取后台商品管理数据。";
@@ -61,6 +62,7 @@ const clearStoredAdminKey = () => {
 };
 
 const hasStoredAdminKey = () => Boolean(getStoredAdminKey());
+const prefersReducedMotion = () => Boolean(window.matchMedia?.("(prefers-reduced-motion: reduce)").matches);
 
 const initCosmicBackground = () => {
   const existingCanvas = document.querySelector("#cosmic-bg");
@@ -680,8 +682,8 @@ const loadProductsFromApi = async () => {
 };
 
 const loadProductDetailFromApi = async (slug) => {
-  if (!slug || !window.fetch) {
-    return null;
+  if (!slug || slug.length > 80 || !PRODUCT_SLUG_PATTERN.test(slug) || !window.fetch) {
+    return { notFound: true, product: null };
   }
 
   try {
@@ -690,13 +692,23 @@ const loadProductDetailFromApi = async (slug) => {
         Accept: "application/json"
       }
     });
-    const data = await response.json();
+    let data = null;
+
+    try {
+      data = await response.json();
+    } catch {
+      return null;
+    }
+
+    if (response.status === 404) {
+      return { notFound: true, product: null };
+    }
 
     if (!response.ok || data?.ok !== true || !data.product) {
       return null;
     }
 
-    return normalizeProductFromApi(data.product);
+    return { notFound: false, product: normalizeProductFromApi(data.product) };
   } catch {
     return null;
   }
@@ -708,11 +720,8 @@ const normalizeOrderFromApi = (order = {}) => ({
   amount: formatProductPrice(order.amount),
   status: order.status || "demo",
   paymentProvider: order.paymentProvider || "demo",
-  paymentMethod: order.paymentMethod || "",
   createdAt: order.createdAt || "",
-  paidAt: order.paidAt || null,
-  cardStatus: order.cardStatus || null,
-  reservedCardKeyId: order.reservedCardKeyId || null
+  paidAt: order.paidAt || null
 });
 
 const fetchAdminJson = async (url, options = {}) => {
@@ -867,7 +876,7 @@ const loadAdminCardKeysFromApi = async () => {
 const fetchOrderDetail = async (orderId) => {
   const normalizedOrderId = String(orderId || "").trim();
 
-  if (!normalizedOrderId || !window.fetch) {
+  if (!normalizedOrderId || !ORDER_ID_PATTERN.test(normalizedOrderId) || !window.fetch) {
     return null;
   }
 
@@ -913,21 +922,6 @@ const renderProductCard = (product) => `
   </article>
 `;
 
-const renderDemoOrderCard = (order) => `
-  <article class="demo-order-card">
-    <span class="status-pill order-status-pill">${escapeHtml(order.status || "demo")}</span>
-    <h2>历史订单状态</h2>
-    <p>订单号：<strong>${escapeHtml(order.id)}</strong></p>
-    <p>商品名：${escapeHtml(order.productTitle)}</p>
-    <p>金额：${escapeHtml(order.amount || "¥0")}</p>
-    <p>新订单请前往自动发货平台处理；本站不会显示或发放真实卡密。</p>
-    <div class="demo-order-actions">
-      <button class="button secondary compact-button" type="button" data-copy-order-id="${escapeHtml(order.id)}">复制订单号</button>
-      <a class="button secondary compact-button" href="/order.html?id=${encodeURIComponent(order.id)}">查看订单</a>
-    </div>
-  </article>
-`;
-
 const statusClassName = (value) => String(value || "")
   .toLowerCase()
   .replace(/[^a-z0-9]+/g, "-")
@@ -938,7 +932,7 @@ const renderAdminStatus = (value) => {
   return `<span class="status-pill${statusClass ? ` admin-status-${statusClass}` : ""}">${escapeHtml(value || "演示数据")}</span>`;
 };
 
-const renderAdminProductRows = (items = products, sourceLabel = "本地演示数据") => {
+const renderAdminProductRows = (items = [], sourceLabel = "后台商品数据") => {
   if (!items.length) {
     return `<tr><td colspan="8">暂无商品数据。</td></tr>`;
   }
@@ -1104,7 +1098,7 @@ const fillAdminProductDraftForm = (product) => {
     message.textContent = "正在编辑草稿，保存后仍不会发布到前台。";
   }
 
-  form.scrollIntoView({ behavior: "smooth", block: "start" });
+  form.scrollIntoView({ behavior: prefersReducedMotion() ? "auto" : "smooth", block: "start" });
 };
 
 const collectAdminProductDraftPayload = (form) => ({
@@ -1519,19 +1513,6 @@ const checkDbHealth = async () => {
   }
 };
 
-const renderFeaturedProducts = async () => {
-  const container = document.querySelector("[data-featured-products]");
-
-  if (!container) {
-    return;
-  }
-
-  const apiProducts = await loadProductsFromApi();
-  const sourceProducts = apiProducts?.length ? apiProducts : products;
-  const featuredProducts = sourceProducts.filter((product) => product.featured).slice(0, 3);
-  container.innerHTML = featuredProducts.map(renderProductCard).join("");
-};
-
 const renderProductList = async () => {
   const container = document.querySelector("[data-product-list]");
 
@@ -1540,7 +1521,19 @@ const renderProductList = async () => {
   }
 
   const apiProducts = await loadProductsFromApi();
-  const sourceProducts = apiProducts?.length ? apiProducts : products;
+  const sourceProducts = Array.isArray(apiProducts) ? apiProducts : products;
+
+  if (!sourceProducts.length) {
+    container.innerHTML = `
+      <article class="info-card product-empty-state">
+        <h2>暂无可展示的商品</h2>
+        <p>当前站内目录暂无已发布商品，具体服务、库存与价格请前往自动发货平台查看。</p>
+        <a class="button primary compact-button" href="${PAY_PLATFORM_URL}" target="_blank" rel="noopener noreferrer">前往自动发货平台</a>
+      </article>
+    `;
+    return;
+  }
+
   container.innerHTML = sourceProducts.map(renderProductCard).join("");
 };
 
@@ -1556,13 +1549,17 @@ const renderProductDetail = async () => {
   let product = null;
 
   if (slug) {
-    product = await loadProductDetailFromApi(slug) || products.find((item) => item.slug === slug);
+    const apiDetail = await loadProductDetailFromApi(slug);
+    product = apiDetail?.product || (apiDetail?.notFound ? null : products.find((item) => item.slug === slug));
   } else {
     const apiProducts = await loadProductsFromApi();
-    const apiDefaultProduct = apiProducts?.find((item) => item.featured) || apiProducts?.[0];
-    product = apiDefaultProduct
-      ? await loadProductDetailFromApi(apiDefaultProduct.slug) || apiDefaultProduct
-      : products.find((item) => item.featured) || products[0];
+    const sourceProducts = Array.isArray(apiProducts) ? apiProducts : products;
+    const defaultProduct = sourceProducts.find((item) => item.featured) || sourceProducts[0];
+
+    if (defaultProduct) {
+      const apiDetail = await loadProductDetailFromApi(defaultProduct.slug);
+      product = apiDetail?.product || (apiDetail?.notFound ? null : defaultProduct);
+    }
   }
 
   if (!product) {
@@ -1570,9 +1567,10 @@ const renderProductDetail = async () => {
       <section class="section page-hero">
         <p class="eyebrow">Product Offline</p>
         <h1>商品不存在或已下架</h1>
-        <p>当前商品暂时不可查看。你可以返回商品列表，继续浏览其他演示资源。</p>
+        <p>当前商品暂时不可查看。具体服务、库存与价格请以前往自动发货平台后的页面信息为准。</p>
         <div class="section-actions">
-          <a class="button primary" href="/products.html">返回商品列表</a>
+          <a class="button primary" href="${PAY_PLATFORM_URL}" target="_blank" rel="noopener noreferrer">前往自动发货平台</a>
+          <a class="button secondary" href="/">返回首页</a>
         </div>
       </section>
     `;
@@ -1679,6 +1677,11 @@ const renderOrderLookup = () => {
     if (!normalizedOrderId) {
       showToast("请输入订单号");
       setResultMessage("请输入订单号。", "offline");
+      return;
+    }
+
+    if (!ORDER_ID_PATTERN.test(normalizedOrderId)) {
+      setResultMessage("订单号格式不正确，请检查后重试。", "offline");
       return;
     }
 
@@ -2057,7 +2060,7 @@ document.querySelectorAll('a[href^="#"], a[href^="/#"]').forEach((link) => {
     }
 
     event.preventDefault();
-    target.scrollIntoView({ behavior: "smooth", block: "start" });
+    target.scrollIntoView({ behavior: prefersReducedMotion() ? "auto" : "smooth", block: "start" });
     navLinks?.classList.remove("is-open");
     menuButton?.setAttribute("aria-expanded", "false");
   });
@@ -2070,11 +2073,10 @@ document.addEventListener("click", async (event) => {
     return;
   }
 
-  await copyTextWithFallback(WECHAT_ID);
-  showToast(`微信号已复制：${WECHAT_ID}`);
+  const copied = await copyTextWithFallback(WECHAT_ID);
+  showToast(copied ? `微信号已复制：${WECHAT_ID}` : `复制失败，请手动复制微信号：${WECHAT_ID}`);
 });
 
-renderFeaturedProducts();
 renderProductList();
 renderProductDetail();
 renderOrderLookup();
@@ -2083,28 +2085,6 @@ renderAdminDemo();
 refreshAdminProtectedData();
 checkApiHealth();
 checkDbHealth();
-
-document.addEventListener("click", async (event) => {
-  const copyButton = event.target.closest("[data-copy-order-id]");
-
-  if (!copyButton) {
-    return;
-  }
-
-  const orderId = copyButton.getAttribute("data-copy-order-id") || "";
-
-  if (!navigator.clipboard?.writeText) {
-    showToast("当前浏览器不支持自动复制，请手动复制订单号");
-    return;
-  }
-
-  try {
-    await navigator.clipboard.writeText(orderId);
-    showToast("订单号已复制");
-  } catch {
-    showToast("复制失败，请手动复制订单号");
-  }
-});
 
 document.addEventListener("submit", async (event) => {
   const form = event.target.closest("[data-admin-product-form]");
@@ -2194,20 +2174,6 @@ document.addEventListener("click", (event) => {
   resetAdminProductDraftForm();
 });
 
-document.querySelectorAll(".faq-list details").forEach((item) => {
-  item.addEventListener("toggle", () => {
-    if (!item.open) {
-      return;
-    }
-
-    document.querySelectorAll(".faq-list details").forEach((otherItem) => {
-      if (otherItem !== item) {
-        otherItem.open = false;
-      }
-    });
-  });
-});
-
 const updateActiveNav = () => {
   let currentId = "";
   const currentPath = window.location.pathname.replace(/\/$/, "") || "/";
@@ -2231,15 +2197,17 @@ const updateActiveNav = () => {
   });
 };
 
-window.addEventListener("scroll", updateActiveNav, { passive: true });
-updateActiveNav();
-
-// Start the Hero cloth canvas after the normal page controls are wired.
-// A failed canvas initialization should not break navigation or page content.
-if (clothLabRoot && window.ClothLabEffect) {
-  try {
-    new window.ClothLabEffect(clothLabRoot);
-  } catch (error) {
-    console.error("Hero cloth lab failed to initialize:", error);
+let activeNavFrame = 0;
+const scheduleActiveNavUpdate = () => {
+  if (activeNavFrame) {
+    return;
   }
-}
+
+  activeNavFrame = window.requestAnimationFrame(() => {
+    activeNavFrame = 0;
+    updateActiveNav();
+  });
+};
+
+window.addEventListener("scroll", scheduleActiveNavUpdate, { passive: true });
+updateActiveNav();
