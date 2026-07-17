@@ -14,8 +14,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./style.css">
 </head>
-<body class="landing-page">
-  <header class="site-header landing-header">
+<body class="landing-page commercial-home">
+  <header class="site-header landing-header command-header">
     <a class="brand" href="/#home" aria-label="冒泡维C AI Lab 首页">
       <span class="brand-mark">C</span>
       <span>冒泡维C AI Lab</span>
@@ -27,9 +27,9 @@
     </button>
 
     <nav class="nav-links" aria-label="主导航">
-      <a href="#services">服务项目</a>
-      <a href="#guide">怎么选择</a>
-      <a href="#about">服务说明</a>
+      <a href="#services">服务中枢</a>
+      <a href="#guide">选择路径</a>
+      <a href="#about">服务边界</a>
       <a href="#order">下单入口</a>
       <a href="#contact">联系我</a>
     </nav>
@@ -41,153 +41,159 @@
   </header>
 
   <main>
-    <section class="section landing-hero" id="home">
-      <div class="landing-hero-copy">
-        <p class="eyebrow">AI Service Navigator</p>
-        <h1>AI 工具服务与自动化项目导航站</h1>
-        <p class="hero-subtitle">整理常用 AI 工具、会员服务、自动化项目与数字服务入口。</p>
-        <p class="hero-text">下单与发货由自动发货平台完成，本站负责介绍服务内容、整理选择建议，并引导你进入对应平台页面。下单前请以平台商品详情、库存和售后说明为准。</p>
+    <section class="section command-hero" id="home">
+      <div class="command-hero-copy">
+        <p class="eyebrow">AI Service Command Center</p>
+        <h1>把 AI 服务入口变成一张清晰的任务地图</h1>
+        <p class="hero-subtitle">面向中国用户整理 AI 会员、自动化项目、数字服务与轻量工具项目。本站负责说明和引导，下单、付款与发货以自动发货平台为准。</p>
         <div class="hero-actions">
           <a class="button primary" href="https://pay.ldxp.cn/shop/TYZ9LG9R" target="_blank" rel="noopener noreferrer">进入自动发货平台</a>
           <button class="button secondary" type="button" data-copy-wechat>复制微信 Lg101369</button>
         </div>
-        <div class="landing-trust-row" aria-label="服务边界">
-          <span>外部平台下单</span>
-          <span>微信咨询</span>
-          <span>非官方站点</span>
-          <span>规则以平台为准</span>
+        <div class="hero-badges" aria-label="服务特点">
+          <span>先看说明</span>
+          <span>按场景选择</span>
+          <span>平台规则为准</span>
+          <span>微信咨询辅助决策</span>
         </div>
       </div>
 
-      <aside class="service-matrix-card" aria-label="AI 服务矩阵">
-        <div class="matrix-orbit" aria-hidden="true"></div>
-        <div class="matrix-header">
-          <p class="eyebrow">Service Matrix</p>
-          <h2>常用入口整理</h2>
+      <aside class="command-deck" aria-label="AI 服务指挥面板">
+        <div class="deck-top">
+          <span>Live Service Map</span>
+          <strong>6 个方向</strong>
         </div>
-        <div class="matrix-grid">
-          <span>GPT</span>
-          <span>Claude</span>
-          <span>Gemini</span>
-          <span>Grok</span>
-          <span>AI 自动化</span>
-          <span>独立项目</span>
+        <div class="deck-orbit" aria-hidden="true">
+          <span class="deck-core">AI Lab</span>
+          <span class="deck-node node-gpt">GPT</span>
+          <span class="deck-node node-claude">Claude</span>
+          <span class="deck-node node-gemini">Gemini</span>
+          <span class="deck-node node-auto">n8n</span>
         </div>
-        <p>具体套餐、价格、库存、交付规则和售后说明，请进入自动发货平台查看。</p>
+        <div class="signal-stack">
+          <p><span>01</span><strong>先判断需求</strong><small>体验 AI、长文写作、效率流程或项目页面。</small></p>
+          <p><span>02</span><strong>再进入平台</strong><small>价格、库存、开通规则以平台商品详情为准。</small></p>
+          <p><span>03</span><strong>不确定先咨询</strong><small>复制微信 Lg101369，说明你的使用场景。</small></p>
+        </div>
       </aside>
     </section>
 
-    <section class="section landing-section" id="services">
+    <section class="section service-exchange-section" id="services">
       <div class="section-heading compact">
-        <p class="eyebrow">Services</p>
-        <h2>服务项目一览</h2>
-        <p>这里负责分类说明和选择引导，具体商品以自动发货平台展示为准。</p>
+        <p class="eyebrow">Service Exchange</p>
+        <h2>服务中枢</h2>
+        <p>把常见需求拆成几个清晰入口。这里不堆价格，不制造误导，具体商品以自动发货平台展示为准。</p>
       </div>
 
-      <div class="service-card-grid">
-        <article class="landing-service-card">
+      <div class="service-exchange-grid">
+        <article class="service-exchange-card featured">
           <span>AI 会员服务</span>
-          <h3>ChatGPT / Claude / Gemini / Grok 等</h3>
-          <p>适合想体验主流 AI 工具、日常提问、写作、学习、资料整理和效率辅助的用户。</p>
-          <small>具体套餐、价格和规则以自动发货平台展示为准。</small>
+          <h3>主流 AI 工具入口</h3>
+          <p>适合日常提问、写作、学习、资料整理、图文创意和效率辅助。</p>
+          <ul>
+            <li>ChatGPT / Claude / Gemini / Grok 等方向</li>
+            <li>适合先体验 AI 工具的人</li>
+            <li>套餐和规则以平台展示为准</li>
+          </ul>
           <a class="button secondary compact-button" href="https://pay.ldxp.cn/shop/TYZ9LG9R" target="_blank" rel="noopener noreferrer">去平台查看</a>
         </article>
 
-        <article class="landing-service-card">
+        <article class="service-exchange-card">
           <span>AI 自动化项目</span>
-          <h3>n8n 自动化流程</h3>
-          <p>围绕内容整理、提醒、归档和重复任务处理，适合个人效率和小项目流程。</p>
-          <small>自动化项目会根据实际场景说明能力边界。</small>
+          <h3>n8n 与效率流程</h3>
+          <p>围绕内容整理、提醒、归档、信息流转和重复任务处理做轻量自动化。</p>
+          <ul>
+            <li>个人效率流程</li>
+            <li>小项目自动化原型</li>
+            <li>按实际场景确认边界</li>
+          </ul>
           <a class="button secondary compact-button" href="https://pay.ldxp.cn/shop/TYZ9LG9R" target="_blank" rel="noopener noreferrer">去平台查看</a>
         </article>
 
-        <article class="landing-service-card">
+        <article class="service-exchange-card">
           <span>网站与工具项目</span>
-          <h3>个人网站 / 项目展示页 / 工具页</h3>
-          <p>适合需要展示个人项目、整理服务入口、搭建轻量页面或做工具原型的用户。</p>
-          <small>页面服务以沟通后的实际需求和平台说明为准。</small>
+          <h3>展示页和轻量工具页</h3>
+          <p>适合做个人网站、项目介绍页、服务入口页、工具原型和小型页面实验。</p>
+          <ul>
+            <li>深色科技视觉</li>
+            <li>AI 项目包装与介绍</li>
+            <li>移动端友好展示</li>
+          </ul>
           <a class="button secondary compact-button" href="https://pay.ldxp.cn/shop/TYZ9LG9R" target="_blank" rel="noopener noreferrer">去平台查看</a>
         </article>
 
-        <article class="landing-service-card">
+        <article class="service-exchange-card">
           <span>数字服务 / 资料服务</span>
-          <h3>资料整理与数字服务入口</h3>
-          <p>适合想快速查看可用服务、资料说明、库存状态和下单规则的用户。</p>
-          <small>价格与库存以自动发货平台页面为准。</small>
+          <h3>资料与数字入口整理</h3>
+          <p>用于快速查看服务说明、可用库存、规则说明和下单入口。</p>
+          <ul>
+            <li>以平台商品详情为准</li>
+            <li>不确定可先微信咨询</li>
+            <li>不承诺全网最低价</li>
+          </ul>
           <a class="button secondary compact-button" href="https://pay.ldxp.cn/shop/TYZ9LG9R" target="_blank" rel="noopener noreferrer">去平台查看</a>
         </article>
       </div>
     </section>
 
-    <section class="section landing-section" id="guide">
+    <section class="section route-section" id="guide">
       <div class="section-heading compact">
-        <p class="eyebrow">Guide</p>
-        <h2>不知道选哪个？看这里</h2>
-        <p>按你的主要目标先缩小范围，不确定时先复制微信咨询。</p>
+        <p class="eyebrow">Decision Route</p>
+        <h2>不知道选哪个？按任务选</h2>
+        <p>成熟下单不是先看名字，而是先判断你要解决什么问题。</p>
       </div>
 
-      <div class="choice-grid">
-        <article><strong>低成本体验 AI</strong><span>先看 Gemini / Grok 类服务。</span></article>
-        <article><strong>稳定使用 ChatGPT</strong><span>优先查看 GPT 类服务说明。</span></article>
-        <article><strong>写作和长文档</strong><span>重点关注 Claude 类服务。</span></article>
-        <article><strong>自动化效率流程</strong><span>查看 n8n / 自动化项目。</span></article>
-        <article><strong>个人网站或项目页</strong><span>查看网站与工具项目。</span></article>
-        <article><strong>需求不确定</strong><span>先加微信 Lg101369 咨询。</span></article>
+      <div class="route-grid">
+        <article class="route-card"><span>低成本体验</span><strong>先看 Gemini / Grok 类服务</strong><p>适合想先试用 AI 能力、预算敏感或轻量使用的用户。</p></article>
+        <article class="route-card"><span>高频问答写作</span><strong>优先看 GPT 类服务</strong><p>适合日常办公、学习、写作、代码辅助和通用任务。</p></article>
+        <article class="route-card"><span>长文档处理</span><strong>重点看 Claude 类服务</strong><p>适合长文阅读、文档整理、内容改写和结构化输出。</p></article>
+        <article class="route-card"><span>流程自动化</span><strong>看 n8n / 自动化项目</strong><p>适合把重复动作、提醒、归档和信息同步变成流程。</p></article>
+        <article class="route-card"><span>项目展示</span><strong>看网站与工具项目</strong><p>适合需要一个清晰页面来展示服务、项目或个人能力。</p></article>
+        <article class="route-card accent"><span>不确定需求</span><strong>复制微信 Lg101369</strong><p>先说明你的场景，再判断更适合哪类入口。</p></article>
       </div>
     </section>
 
-    <section class="section landing-section about-service-section" id="about">
-      <div class="section-heading compact">
-        <p class="eyebrow">Read Before Order</p>
-        <h2>为什么建议先看说明再下单？</h2>
+    <section class="section notice-band" id="about">
+      <div>
+        <p class="eyebrow">Before Order</p>
+        <h2>先明确边界，再去平台下单</h2>
       </div>
-
-      <div class="explain-grid">
-        <article>
-          <h3>规则不同</h3>
-          <p>不同服务的开通方式、使用规则和售后规则不同，下单前请仔细阅读平台商品详情。</p>
-        </article>
-        <article>
-          <h3>平台完成交易</h3>
-          <p>自动发货平台负责下单、付款与发货；本站负责说明服务内容和引导入口。</p>
-        </article>
-        <article>
-          <h3>先咨询再选择</h3>
-          <p>如果不确定适合哪类服务，可以先复制微信 Lg101369 沟通需求。</p>
-        </article>
-        <article>
-          <h3>明确边界</h3>
-          <p>本站不承诺官方身份、不承诺全网最低价，也不承诺 100% 稳定。</p>
-        </article>
+      <div class="notice-list">
+        <p>不同服务的开通方式、使用规则和售后规则不同，下单前请仔细看平台商品详情。</p>
+        <p>自动发货平台负责商品展示、下单、付款与发货。本站负责介绍服务内容、整理选择路径和提供咨询入口。</p>
+        <p>本站不是 OpenAI、Anthropic、Google、xAI 等官方站点，不承诺官方身份、不承诺全网最低价，也不承诺 100% 稳定。</p>
       </div>
     </section>
 
-    <section class="section landing-section order-entry-section" id="order">
+    <section class="section platform-section" id="order">
       <div class="section-heading compact">
-        <p class="eyebrow">Order Entry</p>
-        <h2>选择下单入口</h2>
-        <p>所有交易以外部自动发货平台页面为准，本站不处理站内支付和自动发货。</p>
+        <p class="eyebrow">Conversion Entry</p>
+        <h2>选择你的下一步</h2>
+        <p>如果已经明确要买什么，直接进平台。还不确定，就先复制微信沟通。</p>
       </div>
 
-      <div class="order-entry-grid">
-        <article class="order-entry-card">
-          <span>推荐入口</span>
-          <h3>自动发货平台</h3>
+      <div class="platform-grid">
+        <article class="platform-card primary-card">
+          <span>推荐路径</span>
+          <h3>进入自动发货平台</h3>
           <p>进入平台选择对应商品，按页面提示完成下单。商品名称、价格、库存、发货规则和售后说明以平台页面为准。</p>
           <a class="button primary" href="https://pay.ldxp.cn/shop/TYZ9LG9R" target="_blank" rel="noopener noreferrer">进入自动发货平台</a>
         </article>
 
-        <article class="order-entry-card" id="contact">
-          <span>咨询入口</span>
-          <h3>微信咨询</h3>
-          <p>不确定买哪个，或需要先说明使用场景，可以复制微信号后添加咨询。</p>
-          <strong class="wechat-id">Lg101369</strong>
+        <article class="platform-card" id="contact">
+          <span>咨询路径</span>
+          <h3>先微信确认需求</h3>
+          <p>不确定选哪个服务时，先复制微信号，说明预算、用途和使用频率。</p>
+          <div class="contact-signal">
+            <small>WeChat</small>
+            <strong>Lg101369</strong>
+          </div>
           <button class="button secondary" type="button" data-copy-wechat>复制微信号</button>
         </article>
       </div>
     </section>
 
-    <section class="section disclaimer-section" aria-label="免责声明">
+    <section class="section legal-footnote" aria-label="免责声明">
       <p>本站为个人 AI 服务与项目介绍页，非 OpenAI、Anthropic、Google、xAI、Claude、ChatGPT、Gemini、Grok 等官方站点。商品名称、价格、库存、开通规则、售后说明与发货结果以自动发货平台页面为准。</p>
     </section>
   </main>
