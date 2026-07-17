@@ -1,10 +1,6 @@
-const json = (data, init = {}) => new Response(JSON.stringify(data), {
-  ...init,
-  headers: {
-    "Content-Type": "application/json; charset=utf-8",
-    ...(init.headers || {})
-  }
-});
+import { json } from "../../shared/api-response.js";
+
+const orderIdPattern = /^LAB-[A-Za-z0-9-]{6,60}$/;
 
 const deliveryStatusByOrderStatus = {
   pending: "等待人工付款确认",
@@ -33,7 +29,7 @@ export async function onRequest(context) {
     return json({
       ok: false,
       error: "Method not allowed"
-    }, { status: 405 });
+    }, { status: 405, headers: { Allow: "GET" } });
   }
 
   if (!env?.DB) {
@@ -45,7 +41,7 @@ export async function onRequest(context) {
 
   const orderId = String(params?.id || "").trim();
 
-  if (!orderId) {
+  if (!orderIdPattern.test(orderId) || orderId.length > 64) {
     return json({
       ok: false,
       message: "Order not found"

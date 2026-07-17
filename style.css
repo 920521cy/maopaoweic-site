@@ -28,7 +28,7 @@ body {
   margin: 0;
   min-height: 100vh;
   overflow-x: hidden;
-  font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
   color: var(--text);
   background:
     radial-gradient(circle at 16% 10%, rgba(54, 226, 255, 0.18), transparent 30%),
@@ -68,6 +68,26 @@ a {
 
 button {
   font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+summary:focus-visible {
+  outline: 3px solid rgba(54, 226, 255, 0.72);
+  outline-offset: 3px;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.58;
 }
 
 h1,
@@ -1195,98 +1215,6 @@ h1 {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-}
-
-.payment-qr-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-}
-
-.payment-qr-placeholder {
-  display: grid;
-  place-items: center;
-  gap: 12px;
-  min-height: 190px;
-  padding: 18px;
-  border: 1px dashed rgba(54, 226, 255, 0.35);
-  border-radius: 8px;
-  background:
-    linear-gradient(135deg, rgba(54, 226, 255, 0.08), transparent 42%),
-    rgba(255, 255, 255, 0.035);
-  text-align: center;
-}
-
-.payment-qr-placeholder span {
-  display: inline-grid;
-  place-items: center;
-  width: 84px;
-  aspect-ratio: 1;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: 8px;
-  color: var(--cyan);
-  font-size: 13px;
-  font-weight: 900;
-}
-
-.payment-qr-placeholder p {
-  font-size: 13px;
-}
-
-.payment-qr-card {
-  position: relative;
-  display: grid;
-  place-items: center;
-  min-height: 214px;
-  padding: 16px;
-  border: 1px dashed rgba(54, 226, 255, 0.35);
-  border-radius: 8px;
-  background:
-    linear-gradient(135deg, rgba(54, 226, 255, 0.08), transparent 42%),
-    rgba(255, 255, 255, 0.035);
-}
-
-.payment-qr-image {
-  display: block;
-  width: min(100%, 220px);
-  aspect-ratio: 1;
-  border-radius: 8px;
-  object-fit: contain;
-  background: #fff;
-}
-
-.payment-qr-card.is-missing .payment-qr-image {
-  display: none;
-}
-
-.payment-qr-fallback {
-  display: none;
-  place-items: center;
-  gap: 12px;
-  text-align: center;
-}
-
-.payment-qr-card.is-missing .payment-qr-fallback {
-  display: grid;
-}
-
-.payment-qr-fallback span {
-  display: inline-grid;
-  place-items: center;
-  width: 84px;
-  aspect-ratio: 1;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: 8px;
-  color: var(--cyan);
-  font-size: 13px;
-  font-weight: 900;
-}
-
-.payment-qr-fallback p {
-  margin: 0;
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.7;
 }
 
 .detail-grid,
@@ -2566,7 +2494,6 @@ h1 {
 
   .order-lookup-form,
   .order-result-grid,
-  .payment-qr-grid,
   .admin-manual-payment-steps {
     grid-template-columns: 1fr;
   }
@@ -2635,6 +2562,22 @@ h1 {
   pointer-events: none;
 }
 
+.copy-fallback-input {
+  position: fixed;
+  top: 0;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.legacy-notice-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  padding-bottom: 80px;
+}
+
 main,
 .footer {
   position: relative;
@@ -2655,278 +2598,6 @@ main,
   min-height: 40px;
   padding: 0 15px;
   font-size: 13px;
-}
-
-.landing-hero {
-  position: relative;
-  display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(320px, 0.82fr);
-  gap: 42px;
-  align-items: center;
-  min-height: calc(100vh - 66px);
-  padding: 76px 0 88px;
-}
-
-.landing-hero h1 {
-  max-width: 860px;
-  font-size: clamp(46px, 7vw, 88px);
-}
-
-.landing-hero-copy {
-  position: relative;
-  z-index: 1;
-}
-
-.landing-trust-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 26px;
-}
-
-.landing-trust-row span,
-.landing-service-card span,
-.order-entry-card span {
-  display: inline-flex;
-  width: fit-content;
-  padding: 7px 10px;
-  border: 1px solid rgba(94, 234, 212, 0.24);
-  border-radius: 999px;
-  color: var(--green);
-  background: rgba(94, 234, 212, 0.06);
-  font-size: 12px;
-  font-weight: 900;
-}
-
-.service-matrix-card,
-.landing-service-card,
-.choice-grid article,
-.explain-grid article,
-.order-entry-card,
-.disclaimer-section {
-  border: 1px solid rgba(255, 255, 255, 0.11);
-  border-radius: 8px;
-  background:
-    linear-gradient(145deg, rgba(255, 255, 255, 0.095), rgba(255, 255, 255, 0.025)),
-    rgba(5, 11, 24, 0.68);
-  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.24);
-  backdrop-filter: blur(18px);
-}
-
-.service-matrix-card {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  padding: 28px;
-}
-
-.service-matrix-card::before {
-  position: absolute;
-  inset: -20% -10% auto auto;
-  z-index: -1;
-  width: 260px;
-  height: 260px;
-  content: "";
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(34, 211, 238, 0.3), transparent 65%);
-  filter: blur(8px);
-}
-
-.matrix-orbit {
-  position: absolute;
-  inset: 20px;
-  z-index: -1;
-  border: 1px solid rgba(34, 211, 238, 0.12);
-  border-radius: 50%;
-  transform: rotate(-10deg) scaleX(1.22);
-}
-
-.matrix-header h2,
-.landing-service-card h3,
-.order-entry-card h3,
-.explain-grid h3 {
-  margin-bottom: 12px;
-}
-
-.matrix-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-  margin: 24px 0;
-}
-
-.matrix-grid span {
-  display: grid;
-  min-height: 82px;
-  place-items: center;
-  border: 1px solid rgba(34, 211, 238, 0.18);
-  border-radius: 8px;
-  color: var(--text);
-  background:
-    radial-gradient(circle at 30% 20%, rgba(94, 234, 212, 0.12), transparent 58%),
-    rgba(255, 255, 255, 0.05);
-  font-weight: 900;
-}
-
-.service-matrix-card p,
-.landing-service-card p,
-.landing-service-card small,
-.choice-grid span,
-.explain-grid p,
-.order-entry-card p,
-.disclaimer-section p {
-  color: var(--muted);
-  line-height: 1.72;
-}
-
-.landing-section {
-  padding: 78px 0;
-}
-
-.service-card-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 18px;
-}
-
-.landing-service-card,
-.order-entry-card {
-  display: flex;
-  min-height: 100%;
-  flex-direction: column;
-  align-items: flex-start;
-  padding: 24px;
-}
-
-.landing-service-card small {
-  display: block;
-  margin: 0 0 22px;
-}
-
-.landing-service-card .button,
-.order-entry-card .button {
-  margin-top: auto;
-}
-
-.choice-grid,
-.explain-grid,
-.order-entry-grid {
-  display: grid;
-  gap: 16px;
-}
-
-.choice-grid {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-
-.choice-grid article {
-  display: grid;
-  gap: 10px;
-  padding: 20px;
-}
-
-.choice-grid strong {
-  color: var(--text);
-  font-size: 18px;
-}
-
-.explain-grid,
-.order-entry-grid {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-.explain-grid article {
-  padding: 22px;
-}
-
-.order-entry-card {
-  min-height: 320px;
-}
-
-.wechat-id {
-  display: inline-flex;
-  margin: 8px 0 20px;
-  color: var(--cyan);
-  font-size: clamp(28px, 5vw, 42px);
-  letter-spacing: 0.04em;
-}
-
-.disclaimer-section {
-  margin-top: 40px;
-  margin-bottom: 32px;
-  padding: 22px 24px;
-}
-
-.disclaimer-section p {
-  margin: 0;
-  font-size: 14px;
-}
-
-.landing-section,
-.order-entry-section,
-.disclaimer-section {
-  scroll-margin-top: 86px;
-}
-
-@media (max-width: 1120px) {
-  .landing-page .nav-actions {
-    display: none;
-  }
-}
-
-@media (max-width: 980px) {
-  .landing-hero,
-  .service-card-grid,
-  .choice-grid,
-  .explain-grid,
-  .order-entry-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .landing-hero {
-    min-height: auto;
-    padding: 56px 0 60px;
-  }
-
-  .service-card-grid {
-    gap: 16px;
-  }
-}
-
-@media (max-width: 560px) {
-  .landing-page .brand span:last-child {
-    max-width: 178px;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-  }
-
-  .landing-hero h1 {
-    font-size: clamp(38px, 12vw, 56px);
-  }
-
-  .landing-section {
-    padding: 52px 0;
-  }
-
-  .service-matrix-card,
-  .landing-service-card,
-  .choice-grid article,
-  .explain-grid article,
-  .order-entry-card,
-  .disclaimer-section {
-    padding: 20px;
-  }
-
-  .matrix-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .landing-trust-row span,
-  .landing-service-card span,
-  .order-entry-card span {
-    max-width: 100%;
-  }
 }
 
 /* vNext commercial homepage */
@@ -3379,6 +3050,10 @@ main,
   }
 
   .route-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .legacy-notice-grid {
     grid-template-columns: 1fr;
   }
 

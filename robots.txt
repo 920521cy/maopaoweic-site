@@ -2,3 +2,12 @@ User-agent: *
 Disallow: /admin
 Disallow: /admin.html
 Disallow: /api/admin/
+Disallow: /login.html
+Disallow: /register.html
+Disallow: /dashboard.html
+Disallow: /payment.html
+Disallow: /order.html
+Disallow: /random-canvas.html
+Disallow: /playground/
+
+Sitemap: https://maopaoweic.top/sitemap.xml

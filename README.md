@@ -1,60 +1,74 @@
 # maopaoweic-site
 
-冒泡维C的个人主页 + AI实验展示站。
+冒泡维C AI Lab 的生产站点，面向中国用户介绍 AI 工具服务、自动化项目和数字服务，并引导用户前往外部自动发货平台下单。
 
-域名：`maopaoweic.top`
+- 正式域名：`https://maopaoweic.top`
+- 技术栈：纯 HTML / CSS / JavaScript
+- 部署：GitHub -> Cloudflare Pages
+- 联系微信：`Lg101369`
 
-## 项目结构
+## 当前业务边界
 
-```text
-maopaoweic-site/
-├── index.html
-├── style.css
-├── script.js
-├── README.md
-└── .gitignore
-```
+本站负责服务介绍、选择建议和咨询入口。商品、价格、库存、付款、发货与售后规则以外部自动发货平台页面为准。
+
+当前保留：
+
+- AI 服务引流首页和微信复制功能
+- D1 已发布商品的历史展示接口
+- 受管理员口令保护的商品草稿维护及历史数据只读查看
+- 历史订单状态只读查询
+
+已经停用：
+
+- 本站创建订单
+- 人工收款页和收款码付款
+- 后台标记已支付、预留卡密、演示发货
+- 用户注册、登录和用户中心
+
+兼容页面仍保留原路径，避免历史链接直接 404，但会明确引导用户返回首页或自动发货平台。
+
+## D1 当前用途
+
+D1 继续保存历史商品、订单、脱敏卡密占位和后台日志表。当前生产路径只公开读取 `published` 商品；历史订单按高熵订单号只读查询；后台数据必须通过 `x-admin-key` 授权后读取。
+
+不要在仓库中写入真实卡密、支付密钥、Token 或 `ADMIN_API_KEY`。数据库迁移仅用于保留现有结构，本次定位调整不要求修改表结构。
 
 ## 本地预览
-
-任选一种方式：
 
 ```bash
 python -m http.server 5173
 ```
 
-然后访问：
+然后访问 `http://127.0.0.1:5173/`。
 
-```text
-http://localhost:5173
+## 无依赖检查
+
+```bash
+node tools/audit-site.mjs
+node --check script.js
+node --check site-data.js
+git diff --check
 ```
 
-也可以直接双击 `index.html` 预览。
+检查脚本会验证 HTML 本地资源、重复 ID、图片 alt、新窗口外链安全属性、关键业务链接、后台鉴权和 JavaScript 语法。
 
-## 部署到 Cloudflare Pages
+## Cloudflare Pages
 
-1. 将项目上传到 GitHub，新建仓库名建议使用 `maopaoweic-site`。
-2. 登录 Cloudflare Dashboard，进入 `Workers & Pages`。
-3. 点击 `Create application`，选择 `Pages`。
-4. 连接 GitHub，并选择 `maopaoweic-site` 仓库。
-5. 构建设置：
-   - Framework preset：`None`
-   - Build command：留空
-   - Build output directory：`/`
-6. 点击部署，等待 Cloudflare Pages 生成预览域名。
+- Framework preset：`None`
+- Build command：留空
+- Build output directory：`/`
+- D1 binding：`DB`
+- Production secret：`ADMIN_API_KEY`
 
-## 绑定域名 maopaoweic.top
+推送前先完成本地检查。推送到 `main` 后 Cloudflare Pages 自动部署；功能分支只用于审查和预览，不应擅自改动正式域名或远端 Git 历史。
 
-1. 在 Cloudflare Pages 项目里进入 `Custom domains`。
-2. 点击 `Set up a custom domain`。
-3. 输入 `maopaoweic.top`。
-4. 按 Cloudflare 提示添加或确认 DNS 记录。
-5. 如果域名 DNS 已托管在 Cloudflare，通常会自动创建 CNAME/相关记录。
-6. 等待证书签发和 DNS 生效，之后访问 `https://maopaoweic.top`。
+## 关键文件
 
-## 后续可扩展
-
-- 增加真实项目列表
-- 添加邮箱、GitHub、社交链接
-- 增加 AI 实验详情页
-- 添加访问统计或表单服务
+- `index.html`：AI 服务引流落地页
+- `style.css`：全站设计系统和响应式样式
+- `script.js`：Canvas 背景、页面渲染与交互
+- `functions/api/`：Cloudflare Pages Functions
+- `migrations/`：D1 现有结构和演示种子
+- `_headers`：安全响应头
+- `_redirects`：历史路径重定向
+- `tools/audit-site.mjs`：生产前静态审计

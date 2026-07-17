@@ -1,10 +1,4 @@
-const json = (data, init = {}) => new Response(JSON.stringify(data), {
-  ...init,
-  headers: {
-    "Content-Type": "application/json; charset=utf-8",
-    ...(init.headers || {})
-  }
-});
+import { json } from "../shared/api-response.js";
 
 export async function onRequest(context) {
   const { request, env } = context;
@@ -26,14 +20,13 @@ export async function onRequest(context) {
   }
 
   try {
-    const result = await env.DB.prepare("SELECT 1 AS alive").first();
+    await env.DB.prepare("SELECT 1 AS alive").first();
 
     return json({
       ok: true,
       service: "maopaoweic-site-db",
       version: "v0.3.1",
       message: "D1 is connected",
-      result,
       timestamp: new Date().toISOString()
     });
   } catch {

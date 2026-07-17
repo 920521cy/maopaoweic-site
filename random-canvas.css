@@ -1,0 +1,18 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #17191d;
+}
+
+canvas {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  cursor: crosshair;
+  background:
+    radial-gradient(circle at 18% 18%, rgba(255, 219, 77, 0.12), transparent 28%),
+    radial-gradient(circle at 82% 25%, rgba(98, 210, 255, 0.1), transparent 30%),
+    #17191d;
+}

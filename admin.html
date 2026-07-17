@@ -3,44 +3,39 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="robots" content="noindex">
-  <meta name="description" content="冒泡维C AI Lab 后台管理中心静态演示页。">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="冒泡维C AI Lab 管理后台。仅供授权管理员读取历史数据和维护商品草稿。">
   <meta name="theme-color" content="#05070d">
   <title>后台管理中心 · 冒泡维C AI Lab</title>
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/favicon-32x32.png" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="/#home" aria-label="冒泡维C 首页">
       <span class="brand-mark">C</span>
-      <span>冒泡维C</span>
+      <span>冒泡维C AI Lab</span>
     </a>
     <button class="menu-button" type="button" aria-label="打开导航" aria-expanded="false">
       <span></span>
       <span></span>
     </button>
     <nav class="nav-links" aria-label="主导航">
-      <a href="/#home">首页</a>
-      <a href="/#projects">项目</a>
-      <a href="/products.html">商品</a>
-      <a href="/order.html">订单</a>
-      <a href="/login.html">登录</a>
+      <a href="/">返回首页</a>
+      <a href="/#services">服务项目</a>
+      <a href="/#contact">联系我</a>
     </nav>
   </header>
 
   <main class="page-main">
     <section class="section page-hero">
-      <p class="eyebrow">Admin Demo</p>
+      <p class="eyebrow">Restricted Admin</p>
       <h1>后台管理中心</h1>
-      <p>商品、订单、卡密与系统状态管理演示</p>
+      <p>商品草稿维护与历史业务数据只读查看</p>
       <div class="admin-hero-notice">
-        当前为演示后台，管理 API 需要访问口令；订单、预留和发货均为演示流程，真实卡密不会显示。
+        管理 API 需要访问口令。旧订单、人工收款、卡密预留和演示发货写操作已停用；页面只展示脱敏历史字段。
       </div>
     </section>
 
@@ -48,8 +43,8 @@
       <div>
         <p class="eyebrow">Admin Access</p>
         <h2 id="admin-access-title">管理员访问</h2>
-        <p>当前为演示后台，管理 API 需要访问口令。</p>
-        <p class="admin-access-security">当前只是后台 API 访问保护，不是正式用户登录系统；真实卡密不会在页面中显示。</p>
+        <p>管理 API 需要访问口令，口令仅保存到当前浏览器会话。</p>
+        <p class="admin-access-security">这不是正式用户登录系统；请勿在共享设备保存口令，真实卡密不会在页面中显示。</p>
       </div>
       <form class="admin-access-form" data-admin-access-form>
         <div class="admin-access-state">
@@ -76,7 +71,7 @@
 
   <footer class="footer">
     <p>© <span id="year"></span> maopaoweic.top</p>
-    <p>后台入口当前仅用于静态演示</p>
+    <p>受限后台 · 历史订单与卡密数据只读</p>
   </footer>
   <script src="/site-data.js"></script>
   <script src="/script.js"></script>

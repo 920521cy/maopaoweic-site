@@ -1,12 +1,6 @@
-const PAY_PLATFORM_URL = "https://pay.ldxp.cn/shop/TYZ9LG9R";
+import { json } from "../shared/api-response.js";
 
-const json = (data, init = {}) => new Response(JSON.stringify(data), {
-  ...init,
-  headers: {
-    "Content-Type": "application/json; charset=utf-8",
-    ...(init.headers || {})
-  }
-});
+const PAY_PLATFORM_URL = "https://pay.ldxp.cn/shop/TYZ9LG9R";
 
 export async function onRequest(context) {
   const { request } = context;
@@ -15,7 +9,7 @@ export async function onRequest(context) {
     return json({
       ok: false,
       error: "Method not allowed"
-    }, { status: 405 });
+    }, { status: 405, headers: { Allow: "POST" } });
   }
 
   return json({

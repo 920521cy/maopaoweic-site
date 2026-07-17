@@ -6,8 +6,6 @@ const sections = document.querySelectorAll("main section[id]");
 const clothLabRoot = document.querySelector("[data-cloth-lab]");
 const siteData = window.SITE_DATA || {};
 const products = Array.isArray(siteData.products) ? siteData.products : [];
-const demoOrders = Array.isArray(siteData.demoOrders) ? siteData.demoOrders : [];
-const demoCards = Array.isArray(siteData.demoCards) ? siteData.demoCards : [];
 const WECHAT_ID = "Lg101369";
 const PAY_PLATFORM_URL = "https://pay.ldxp.cn/shop/TYZ9LG9R";
 const ADMIN_KEY_STORAGE_KEY = "maopaoweic.adminKey";
@@ -69,9 +67,11 @@ const initCosmicBackground = () => {
   const canvas = existingCanvas || document.createElement("canvas");
   const context = canvas.getContext("2d", { alpha: true });
 
-  if (!context) {
+  if (!context || canvas.dataset.cosmicReady === "true") {
     return;
   }
+
+  canvas.dataset.cosmicReady = "true";
 
   if (!existingCanvas) {
     canvas.id = "cosmic-bg";
@@ -82,6 +82,9 @@ const initCosmicBackground = () => {
   const reducedMotionQuery = window.matchMedia?.("(prefers-reduced-motion: reduce)");
   const TAU = Math.PI * 2;
   const randomBetween = (min, max) => min + Math.random() * (max - min);
+  const staticCanvas = document.createElement("canvas");
+  const staticContext = staticCanvas.getContext("2d", { alpha: false });
+  const glowSprites = new Map();
 
   let reducedMotion = Boolean(reducedMotionQuery?.matches);
   let width = 0;
@@ -96,12 +99,36 @@ const initCosmicBackground = () => {
   let running = true;
   let pointerX = 0;
   let pointerY = 0;
-  let frameSkip = 0;
   let lastTime = 0;
+  let lastRenderTime = 0;
   let nextMeteorAt = 0;
   let resizeTimeout = 0;
 
   const isMobile = () => window.innerWidth <= 700;
+
+  const getGlowSprite = (color) => {
+    if (glowSprites.has(color)) {
+      return glowSprites.get(color);
+    }
+
+    const sprite = document.createElement("canvas");
+    const size = 48;
+    const spriteContext = sprite.getContext("2d");
+    sprite.width = size;
+    sprite.height = size;
+
+    if (spriteContext) {
+      const gradient = spriteContext.createRadialGradient(size / 2, size / 2, 0, size / 2, size / 2, size / 2);
+      gradient.addColorStop(0, `rgba(${color}, 0.72)`);
+      gradient.addColorStop(0.18, `rgba(${color}, 0.28)`);
+      gradient.addColorStop(1, `rgba(${color}, 0)`);
+      spriteContext.fillStyle = gradient;
+      spriteContext.fillRect(0, 0, size, size);
+    }
+
+    glowSprites.set(color, sprite);
+    return sprite;
+  };
 
   const getGalaxy = () => {
     const mobile = isMobile();
@@ -158,8 +185,7 @@ const initCosmicBackground = () => {
           twinkle: randomBetween(0.5, 0.95),
           phase: Math.random() * TAU,
           alpha: randomBetween(0.5, 0.86),
-          hue: Math.random() > 0.35 ? "224, 242, 254" : "253, 230, 138",
-          glowGradient: context.createRadialGradient(0, 0, 0, 0, 0, r * 5.5)
+          hue: Math.random() > 0.35 ? "224, 242, 254" : "253, 230, 138"
         };
       })
     ];
@@ -174,8 +200,7 @@ const initCosmicBackground = () => {
         speed: randomBetween(0.000012, 0.00004),
         alpha: randomBetween(0.2, 0.72),
         phase: Math.random() * TAU,
-        color: Math.random() > 0.45 ? "250, 204, 21" : Math.random() > 0.5 ? "251, 191, 36" : "253, 230, 138",
-        glowGradient: context.createRadialGradient(0, 0, 0, 0, 0, r * 5.2)
+        color: Math.random() > 0.45 ? "250, 204, 21" : Math.random() > 0.5 ? "251, 191, 36" : "253, 230, 138"
       };
     });
 
@@ -204,48 +229,65 @@ const initCosmicBackground = () => {
     nextMeteorAt = reducedMotion ? Number.POSITIVE_INFINITY : performance.now() + randomBetween(4200, mobile ? 11000 : 8500);
   };
 
+  const applyResize = () => {
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    width = Math.max(1, window.innerWidth);
+    height = Math.max(1, window.innerHeight);
+    canvas.width = Math.floor(width * dpr);
+    canvas.height = Math.floor(height * dpr);
+    context.setTransform(dpr, 0, 0, dpr, 0, 0);
+    pointerX = width * 0.5;
+    pointerY = height * 0.5;
+    buildScene();
+    buildStaticSpace();
+    render(performance.now());
+  };
+
   const resize = () => {
     if (resizeTimeout) {
       window.clearTimeout(resizeTimeout);
     }
     resizeTimeout = window.setTimeout(() => {
-      dpr = Math.min(window.devicePixelRatio || 1, 2);
-      width = Math.max(1, window.innerWidth);
-      height = Math.max(1, window.innerHeight);
-      canvas.width = Math.floor(width * dpr);
-      canvas.height = Math.floor(height * dpr);
-      canvas.style.width = `${width}px`;
-      canvas.style.height = `${height}px`;
-      context.setTransform(dpr, 0, 0, dpr, 0, 0);
-      pointerX = width * 0.5;
-      pointerY = height * 0.5;
-      buildScene();
-    }, 150);
+      resizeTimeout = 0;
+      applyResize();
+    }, 120);
   };
 
-  const drawSpaceBase = (time) => {
-    const base = context.createLinearGradient(0, 0, width, height);
+  function buildStaticSpace() {
+    if (!staticContext) {
+      return;
+    }
+
+    staticCanvas.width = Math.floor(width * dpr);
+    staticCanvas.height = Math.floor(height * dpr);
+    staticContext.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const base = staticContext.createLinearGradient(0, 0, width, height);
     base.addColorStop(0, "#020617");
     base.addColorStop(0.48, "#061225");
     base.addColorStop(1, "#120b2f");
-    context.fillStyle = base;
-    context.fillRect(0, 0, width, height);
+    staticContext.fillStyle = base;
+    staticContext.fillRect(0, 0, width, height);
 
-    const slow = reducedMotion ? 0 : Math.sin(time * 0.00005) * width * 0.03;
-    const halo = context.createRadialGradient(width * 0.58 + slow, height * 0.06, 0, width * 0.58 + slow, height * 0.06, Math.max(width, height) * 0.78);
+    const halo = staticContext.createRadialGradient(width * 0.58, height * 0.06, 0, width * 0.58, height * 0.06, Math.max(width, height) * 0.78);
     halo.addColorStop(0, "rgba(191, 219, 254, 0.18)");
     halo.addColorStop(0.24, "rgba(56, 189, 248, 0.10)");
     halo.addColorStop(0.55, "rgba(124, 58, 237, 0.075)");
     halo.addColorStop(1, "rgba(2, 6, 23, 0)");
-    context.fillStyle = halo;
-    context.fillRect(0, 0, width, height);
+    staticContext.fillStyle = halo;
+    staticContext.fillRect(0, 0, width, height);
 
-    const lower = context.createRadialGradient(width * 0.16, height * 0.86, 0, width * 0.16, height * 0.86, Math.max(width, height) * 0.58);
+    const lower = staticContext.createRadialGradient(width * 0.16, height * 0.86, 0, width * 0.16, height * 0.86, Math.max(width, height) * 0.58);
     lower.addColorStop(0, "rgba(34, 211, 238, 0.075)");
     lower.addColorStop(0.42, "rgba(14, 116, 144, 0.045)");
     lower.addColorStop(1, "rgba(2, 6, 23, 0)");
-    context.fillStyle = lower;
-    context.fillRect(0, 0, width, height);
+    staticContext.fillStyle = lower;
+    staticContext.fillRect(0, 0, width, height);
+  }
+
+  const drawSpaceBase = () => {
+    if (staticCanvas.width && staticCanvas.height) {
+      context.drawImage(staticCanvas, 0, 0, width, height);
+    }
   };
 
   const drawNebulaBands = (time) => {
@@ -347,12 +389,11 @@ const initCosmicBackground = () => {
       const y = star.y;
 
       if (star.layer === "near") {
-        star.glowGradient.addColorStop(0, `rgba(${star.hue}, ${alpha * 0.24})`);
-        star.glowGradient.addColorStop(1, `rgba(${star.hue}, 0)`);
-        context.fillStyle = star.glowGradient;
-        context.beginPath();
-        context.arc(x, y, star.r * 5.5, 0, TAU);
-        context.fill();
+        const glowSize = star.r * 11;
+        context.save();
+        context.globalAlpha = alpha * 0.38;
+        context.drawImage(getGlowSprite(star.hue), x - glowSize / 2, y - glowSize / 2, glowSize, glowSize);
+        context.restore();
       }
 
       context.fillStyle = `rgba(${star.hue}, ${alpha})`;
@@ -389,12 +430,11 @@ const initCosmicBackground = () => {
 
       const shimmer = 0.68 + Math.sin(time * 0.0012 + particle.phase) * 0.32;
       const alpha = Math.max(0.04, particle.alpha * shimmer);
-      particle.glowGradient.addColorStop(0, `rgba(${particle.color}, ${alpha * 0.38})`);
-      particle.glowGradient.addColorStop(1, `rgba(${particle.color}, 0)`);
-      context.fillStyle = particle.glowGradient;
-      context.beginPath();
-      context.arc(x, y, particle.r * 5.2, 0, TAU);
-      context.fill();
+      const glowSize = particle.r * 10.4;
+      context.save();
+      context.globalAlpha = alpha * 0.42;
+      context.drawImage(getGlowSprite(particle.color), x - glowSize / 2, y - glowSize / 2, glowSize, glowSize);
+      context.restore();
 
       context.fillStyle = `rgba(${particle.color}, ${alpha})`;
       context.beginPath();
@@ -466,7 +506,7 @@ const initCosmicBackground = () => {
 
   const render = (time = 0) => {
     context.clearRect(0, 0, width, height);
-    drawSpaceBase(time);
+    drawSpaceBase();
     drawNebulaBands(time);
     drawGalaxyRing(time);
     drawStars(time);
@@ -482,10 +522,9 @@ const initCosmicBackground = () => {
     }
 
     if (!document.hidden) {
-      frameSkip += 1;
-      const skip = reducedMotion ? 24 : isMobile() ? 2 : 1;
-      if (frameSkip >= skip) {
-        frameSkip = 0;
+      const minimumFrameDuration = isMobile() ? 1000 / 30 : 1000 / 45;
+      if (!lastRenderTime || time - lastRenderTime >= minimumFrameDuration) {
+        lastRenderTime = time;
         render(time);
       }
     }
@@ -529,12 +568,12 @@ const initCosmicBackground = () => {
     reducedMotion = Boolean(event.matches);
     stopAnimation();
     buildScene();
+    buildStaticSpace();
     render(performance.now());
     startAnimation();
   });
 
-  resize();
-  render(0);
+  applyResize();
   startAnimation();
 
   window.addEventListener("beforeunload", () => {
@@ -812,17 +851,6 @@ const normalizeCardKeyFromApi = (card = {}) => ({
   soldAt: card.soldAt || null
 });
 
-const normalizeDemoCard = (card = {}) => ({
-  id: card.id || "",
-  productTitle: card.productTitle || "演示商品",
-  productId: "",
-  keyMask: card.maskedCode || "****-****-DEMO",
-  status: card.status || "演示库存",
-  orderId: null,
-  createdAt: card.note || "本地演示数据",
-  soldAt: null
-});
-
 const loadAdminCardKeysFromApi = async () => {
   const result = await fetchAdminJson("/api/admin/card-keys");
 
@@ -833,96 +861,6 @@ const loadAdminCardKeysFromApi = async () => {
   return {
     ok: true,
     cardKeys: result.data.cardKeys.map(normalizeCardKeyFromApi)
-  };
-};
-
-const reserveDemoCardForOrder = async (orderId) => {
-  const normalizedOrderId = String(orderId || "").trim();
-
-  if (!normalizedOrderId || !window.fetch) {
-    return null;
-  }
-
-  const result = await fetchAdminJson("/api/admin/reserve-card", {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json"
-    },
-    body: JSON.stringify({ orderId: normalizedOrderId })
-  });
-
-  if (result?.ok && result.data?.reservation) {
-    return {
-      ok: true,
-      message: result.data.message || "演示卡密库存已为该订单预留，当前不会发放真实卡密",
-      reservation: result.data.reservation
-    };
-  }
-
-  return {
-    ok: false,
-    status: result?.status,
-    message: result?.data?.message || "Unable to reserve demo card key"
-  };
-};
-
-const shipDemoOrder = async (orderId) => {
-  const normalizedOrderId = String(orderId || "").trim();
-
-  if (!normalizedOrderId || !window.fetch) {
-    return null;
-  }
-
-  const result = await fetchAdminJson("/api/admin/ship-order", {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json"
-    },
-    body: JSON.stringify({ orderId: normalizedOrderId })
-  });
-
-  if (result?.ok && result.data?.shipment) {
-    return {
-      ok: true,
-      message: result.data.message || "演示发货已完成，当前不会显示或发送真实卡密",
-      shipment: result.data.shipment
-    };
-  }
-
-  return {
-    ok: false,
-    status: result?.status,
-    message: result?.data?.message || "Unable to complete demo shipment"
-  };
-};
-
-const markOrderAsPaid = async (orderId) => {
-  const normalizedOrderId = String(orderId || "").trim();
-
-  if (!normalizedOrderId || !window.fetch) {
-    return null;
-  }
-
-  const result = await fetchAdminJson("/api/admin/mark-paid", {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json"
-    },
-    body: JSON.stringify({ orderId: normalizedOrderId })
-  });
-
-  if (result?.ok && result.data?.order) {
-    return {
-      ok: true,
-      message: result.data.message || "订单已标记为人工已支付",
-      order: result.data.order
-    };
-  }
-
-  return {
-    ok: false,
-    status: result?.status,
-    message: result?.data?.message || "Unable to mark order as paid"
   };
 };
 
@@ -988,10 +926,6 @@ const renderDemoOrderCard = (order) => `
       <a class="button secondary compact-button" href="/order.html?id=${encodeURIComponent(order.id)}">查看订单</a>
     </div>
   </article>
-`;
-
-const renderDemoButton = (label, message) => `
-  <button class="button secondary compact-button" type="button" data-demo-action="${escapeHtml(message)}">${escapeHtml(label)}</button>
 `;
 
 const statusClassName = (value) => String(value || "")
@@ -1257,7 +1191,7 @@ const getAdminUnavailableMessage = (result) => {
   return "后台数据暂时不可用，请稍后再试";
 };
 
-const renderAdminOrderRows = (items = demoOrders, sourceLabel = "本地演示订单") => {
+const renderAdminOrderRows = (items = [], sourceLabel = "历史订单") => {
   if (!items.length) {
     return `<tr><td colspan="7">暂无订单数据。</td></tr>`;
   }
@@ -1271,16 +1205,6 @@ const renderAdminOrderRows = (items = demoOrders, sourceLabel = "本地演示订
 
   return items.map((order) => {
     const normalizedStatus = String(order.status || "").trim().toLowerCase();
-    const normalizedCardStatus = String(order.cardStatus || "").trim().toLowerCase();
-    const isD1Order = sourceLabel === "D1 订单数据";
-    const canMarkPaid = isD1Order && normalizedStatus === "pending";
-    const canReserveCard = isD1Order
-      && ["demo", "paid"].includes(normalizedStatus)
-      && !["reserved", "sold"].includes(normalizedCardStatus);
-    const canShipOrder = isD1Order
-      && ["demo", "paid"].includes(normalizedStatus)
-      && normalizedCardStatus === "reserved";
-    const isShipped = normalizedStatus === "shipped";
 
     return `
       <tr>
@@ -1295,11 +1219,8 @@ const renderAdminOrderRows = (items = demoOrders, sourceLabel = "本地演示订
         <td><span class="status-pill admin-source-pill">${escapeHtml(sourceLabel)}</span></td>
         <td>
           <div class="admin-actions">
-            <a class="button secondary compact-button" href="/order.html?id=${encodeURIComponent(order.id)}">查看订单</a>
-            ${canMarkPaid ? `<button class="button secondary compact-button" type="button" data-mark-paid-order="${escapeHtml(order.id)}" data-order-id="${escapeHtml(order.id)}">标记已支付</button>` : ""}
-            ${canReserveCard ? `<button class="button secondary compact-button" type="button" data-reserve-card-order="${escapeHtml(order.id)}" data-order-id="${escapeHtml(order.id)}">预留卡密</button>` : ""}
-            ${canShipOrder ? `<button class="button secondary compact-button" type="button" data-ship-order="${escapeHtml(order.id)}" data-order-id="${escapeHtml(order.id)}">演示发货</button>` : ""}
-            ${isShipped ? `<span class="status-pill admin-status-shipped">已演示发货</span>` : ""}
+            <a class="button secondary compact-button" href="/order.html?id=${encodeURIComponent(order.id)}">查看历史状态</a>
+            <span class="status-pill admin-source-pill">只读</span>
           </div>
         </td>
       </tr>
@@ -1349,7 +1270,7 @@ const renderAdminOrderManagement = async () => {
   }
 };
 
-const renderAdminCardRows = (items = demoCards.map(normalizeDemoCard), sourceLabel = "本地演示卡密") => {
+const renderAdminCardRows = (items = [], sourceLabel = "历史卡密库存") => {
   if (!items.length) {
     return `<tr><td colspan="8">暂无卡密库存数据。</td></tr>`;
   }
@@ -1367,10 +1288,7 @@ const renderAdminCardRows = (items = demoCards.map(normalizeDemoCard), sourceLab
       <td>${escapeHtml(card.soldAt || "未售出")}</td>
       <td><span class="status-pill admin-source-pill">${escapeHtml(sourceLabel)}</span></td>
       <td>
-        <div class="admin-actions">
-          ${renderDemoButton("导入卡密", "卡密导入功能将在后台写入接口完成后开放")}
-          ${renderDemoButton("查看库存", "当前卡密库存仅做只读展示")}
-        </div>
+        <span class="status-pill admin-source-pill">只读</span>
       </td>
     </tr>
   `).join("");
@@ -1697,7 +1615,7 @@ const renderProductDetail = async () => {
       </article>
       <article class="info-card">
         <h2>购买须知</h2>
-        <p>当前为人工收款订单流程，不接 Stripe、支付宝官方接口或微信支付官方接口；不会自动发卡，也不会在页面显示真实卡密。</p>
+        <p>当前下单、付款、发货与售后规则统一以自动发货平台页面为准。本站不创建订单、不处理付款，也不会显示真实卡密。</p>
       </article>
     </section>
   `;
@@ -1733,122 +1651,6 @@ const renderOrderResult = (order) => {
       <p class="order-result-note">${escapeHtml(note)}</p>
     </article>
   `;
-};
-
-const paymentMethodLabels = {
-  alipay: "支付宝人工转账",
-  wechat: "微信人工转账",
-  manual: "人工确认"
-};
-
-const renderPaymentQrCard = ({ label, src, missingText }) => `
-  <div class="payment-qr-card" data-payment-qr-card>
-    <img class="payment-qr-image" src="${escapeHtml(src)}" alt="${escapeHtml(label)}收款码" loading="lazy" data-payment-qr-image>
-    <div class="payment-qr-fallback">
-      <span>${escapeHtml(label)}</span>
-      <p>${escapeHtml(missingText)}</p>
-    </div>
-  </div>
-`;
-
-const initPaymentQrCards = (root = document) => {
-  root.querySelectorAll("[data-payment-qr-card]").forEach((card) => {
-    const image = card.querySelector("[data-payment-qr-image]");
-
-    if (!image) {
-      card.classList.add("is-missing");
-      return;
-    }
-
-    const markMissing = () => {
-      card.classList.add("is-missing");
-    };
-    const markLoaded = () => {
-      card.classList.remove("is-missing");
-    };
-
-    image.addEventListener("error", markMissing, { once: true });
-    image.addEventListener("load", markLoaded, { once: true });
-
-    if (image.complete && image.naturalWidth === 0) {
-      markMissing();
-    }
-  });
-};
-
-const renderManualPaymentDetail = () => {
-  const container = document.querySelector("[data-payment-detail]");
-
-  if (!container) {
-    return;
-  }
-
-  const params = new URLSearchParams(window.location.search);
-  const orderId = String(params.get("id") || params.get("orderId") || "").trim();
-
-  const setState = (message, state = "pending") => {
-    container.dataset.state = state;
-    container.innerHTML = `<article class="payment-status-card"><p>${escapeHtml(message)}</p></article>`;
-  };
-
-  if (!orderId) {
-    container.dataset.state = "offline";
-    container.innerHTML = `
-      <article class="payment-status-card">
-        <p class="eyebrow">Payment Deprecated</p>
-        <h1>付款入口已切换</h1>
-        <p>当前已切换为自动发货平台下单，付款与发货请以平台页面为准。本站不再创建自建人工付款订单。</p>
-        <div class="payment-actions">
-          <a class="button primary compact-button" href="${PAY_PLATFORM_URL}" target="_blank" rel="noopener noreferrer">前往自动发货平台</a>
-          <button class="button secondary compact-button" type="button" data-copy-wechat>复制微信 ${escapeHtml(WECHAT_ID)}</button>
-        </div>
-      </article>
-    `;
-    return;
-  }
-
-  setState("正在读取订单信息...");
-
-  fetchOrderDetail(orderId).then((detail) => {
-    if (!detail?.order) {
-      setState(detail?.notFound ? "未找到该订单，请检查订单号。" : "订单系统暂时不可用，请稍后再试。", "offline");
-      return;
-    }
-
-    const order = detail.order;
-    container.dataset.state = "connected";
-    container.innerHTML = `
-      <section class="section payment-detail-grid">
-        <article class="payment-status-card">
-          <p class="eyebrow">Historical Order</p>
-          <h1>历史订单状态</h1>
-          <p>当前已切换为自动发货平台下单，新的付款与发货请以平台页面为准。此页仅保留历史订单状态查看，不再作为新订单付款入口。</p>
-          <div class="order-result-grid payment-order-summary">
-            <p><span>订单号</span><strong>${escapeHtml(order.id)}</strong></p>
-            <p><span>商品名称</span><strong>${escapeHtml(order.productTitle)}</strong></p>
-            <p><span>金额</span><strong>${escapeHtml(order.amount || "¥0")}</strong></p>
-            <p><span>当前状态</span><strong>${escapeHtml(order.status || "pending")}</strong></p>
-            <p><span>发货状态</span><strong>${escapeHtml(order.deliveryStatus || "等待人工确认")}</strong></p>
-          </div>
-          <div class="payment-actions">
-            <button class="button secondary compact-button" type="button" data-copy-order-id="${escapeHtml(order.id)}">复制订单号</button>
-            <a class="button secondary compact-button" href="/order.html?id=${encodeURIComponent(order.id)}">查看历史订单状态</a>
-            <a class="button primary compact-button" href="${PAY_PLATFORM_URL}" target="_blank" rel="noopener noreferrer">前往自动发货平台</a>
-          </div>
-        </article>
-
-        <article class="payment-instructions-card">
-          <p class="eyebrow">New Orders</p>
-          <h2>新订单请使用自动发货平台</h2>
-          <p>本站不再提供自建人工付款入口，也不会在页面显示真实卡密。请进入自动发货平台查看商品规则、付款方式、发货结果和售后说明。</p>
-          <div class="payment-actions">
-            <a class="button primary compact-button" href="${PAY_PLATFORM_URL}" target="_blank" rel="noopener noreferrer">进入自动发货平台</a>
-            <button class="button secondary compact-button" type="button" data-copy-wechat>复制微信 ${escapeHtml(WECHAT_ID)}</button>
-          </div>
-        </article>
-      </section>
-    `;
-  });
 };
 
 const renderOrderLookup = () => {
@@ -1912,34 +1714,6 @@ const renderOrderLookup = () => {
   }
 };
 
-const renderDashboardDemo = () => {
-  const container = document.querySelector("[data-dashboard-demo]");
-
-  if (!container) {
-    return;
-  }
-
-  const order = demoOrders[0];
-  const card = demoCards[0];
-
-  container.innerHTML = `
-    <article class="info-card">
-      <span class="status-pill">${escapeHtml(order?.label || "演示数据")}</span>
-      <h2>我的订单</h2>
-      <p>订单号：${escapeHtml(order?.id || "暂无演示订单")}</p>
-      <p>商品：${escapeHtml(order?.productTitle || "暂无商品")}</p>
-      <p>状态：${escapeHtml(order?.status || "待接入订单系统")}</p>
-    </article>
-    <article class="info-card">
-      <span class="status-pill">演示数据</span>
-      <h2>我的卡密</h2>
-      <p>商品：${escapeHtml(card?.productTitle || "暂无商品")}</p>
-      <p>状态：${escapeHtml(card?.status || "待接入发货系统")}</p>
-      <p>${escapeHtml(card?.note || "当前不展示真实卡密。")}</p>
-    </article>
-  `;
-};
-
 const renderAdminDemo = () => {
   const container = document.querySelector("[data-admin-demo]");
 
@@ -1947,23 +1721,17 @@ const renderAdminDemo = () => {
     return;
   }
 
-  const cardStock = demoCards.reduce((total, card) => {
-    const value = Number(card.stock ?? card.count ?? 0);
-    return total + (Number.isFinite(value) ? value : 0);
-  }, 0);
-  const pendingOrders = demoOrders.filter((order) => /待|未/.test(order.status || "")).length;
   const stats = [
-    { label: "商品数量", value: products.length, note: "来自 site-data.js" },
-    { label: "演示订单数", value: demoOrders.length, note: "静态订单样本" },
-    { label: "卡密库存", value: cardStock, note: "安全占位统计" },
-    { label: "待处理事项", value: pendingOrders, note: "演示订单待处理" }
+    { label: "商品目录", value: "可维护", note: "仅 draft 草稿可编辑" },
+    { label: "历史订单", value: "只读", note: "不再标记支付状态" },
+    { label: "卡密库存", value: "只读", note: "只显示脱敏字段" },
+    { label: "旧写操作", value: "已停用", note: "接口统一返回 410" }
   ];
   const roadmap = [
-    "Cloudflare D1 数据库",
-    "Pages Functions API",
-    "管理员登录",
-    "商品真实增删改查",
-    "订单和卡密自动发货"
+    "保留 D1 历史数据",
+    "商品草稿受控维护",
+    "订单与卡密只读核对",
+    "新交易由外部平台处理"
   ];
 
   container.innerHTML = `
@@ -2000,7 +1768,7 @@ const renderAdminDemo = () => {
         <div>
           <p class="eyebrow">Real D1 Stats</p>
           <h2>真实 D1 统计数据</h2>
-          <p>演示阶段，尚未接入管理员登录。</p>
+          <p>需要管理员访问口令；未授权时不会请求或展示真实统计。</p>
         </div>
         <span class="api-status-pill" data-state="pending">检测中</span>
       </div>
@@ -2047,20 +1815,20 @@ const renderAdminDemo = () => {
         <div>
           <p class="eyebrow">Orders</p>
           <h2>订单管理</h2>
-          <p>预留卡密和演示发货按钮只用于验证后台流程，不会发放真实卡密。</p>
+          <p>历史订单仅供核对状态；标记已支付、预留卡密和演示发货写操作已经停用。</p>
         </div>
         <span class="api-status-pill" data-admin-order-source data-state="pending">读取中</span>
       </div>
       <div class="admin-manual-payment-flow">
         <div>
-          <p class="eyebrow">Manual Payment</p>
-          <h3>人工收款处理流程</h3>
+          <p class="eyebrow">Legacy Guard</p>
+          <h3>历史业务保护</h3>
         </div>
         <div class="admin-manual-payment-steps">
-          <p><strong>pending</strong><span>用户下单后等待人工付款确认。</span></p>
-          <p><strong>备注订单号</strong><span>用户扫码付款时必须备注订单号。</span></p>
-          <p><strong>标记已支付</strong><span>确认到账后再点击“标记已支付”，未到账不要标记 paid。</span></p>
-          <p><strong>后续处理</strong><span>paid 后再预留卡密和演示发货，不自动发卡。</span></p>
+          <p><strong>保留记录</strong><span>D1 历史订单继续保留，不删除已有数据。</span></p>
+          <p><strong>只读查看</strong><span>后台可以核对状态，但不再修改支付或发货状态。</span></p>
+          <p><strong>写入停用</strong><span>旧操作接口鉴权后统一返回 410 Gone。</span></p>
+          <p><strong>新交易</strong><span>商品、付款和发货全部以自动发货平台为准。</span></p>
         </div>
       </div>
       <div class="admin-table-wrap">
@@ -2088,7 +1856,7 @@ const renderAdminDemo = () => {
         <div>
           <p class="eyebrow">Cards</p>
           <h2>卡密管理</h2>
-          <p>这里只展示脱敏卡密字段，真实卡密不会在后台页面显示。</p>
+          <p>历史库存只读展示且仅返回脱敏字段，真实卡密不会在后台页面显示。</p>
         </div>
         <span class="api-status-pill" data-admin-card-source data-state="pending">正在读取卡密库存</span>
       </div>
@@ -2175,20 +1943,30 @@ const copyTextWithFallback = async (text) => {
   }
 
   if (navigator.clipboard?.writeText) {
+    let clipboardTimeout;
+
     try {
-      await navigator.clipboard.writeText(value);
-      return true;
+      const copied = await Promise.race([
+        navigator.clipboard.writeText(value).then(() => true),
+        new Promise((resolve) => {
+          clipboardTimeout = window.setTimeout(() => resolve(false), 600);
+        })
+      ]);
+
+      if (copied) {
+        return true;
+      }
     } catch {
       // Fall through to the textarea-based copy path.
+    } finally {
+      window.clearTimeout(clipboardTimeout);
     }
   }
 
   const textarea = document.createElement("textarea");
   textarea.value = value;
+  textarea.className = "copy-fallback-input";
   textarea.setAttribute("readonly", "");
-  textarea.style.position = "fixed";
-  textarea.style.left = "-9999px";
-  textarea.style.top = "0";
   document.body.appendChild(textarea);
   textarea.select();
 
@@ -2300,8 +2078,6 @@ renderFeaturedProducts();
 renderProductList();
 renderProductDetail();
 renderOrderLookup();
-renderManualPaymentDetail();
-renderDashboardDemo();
 initAdminAccessControls();
 renderAdminDemo();
 refreshAdminProtectedData();
@@ -2327,28 +2103,6 @@ document.addEventListener("click", async (event) => {
     showToast("订单号已复制");
   } catch {
     showToast("复制失败，请手动复制订单号");
-  }
-});
-
-document.addEventListener("click", async (event) => {
-  const copyButton = event.target.closest("[data-copy-payment-note]");
-
-  if (!copyButton) {
-    return;
-  }
-
-  const paymentNote = copyButton.getAttribute("data-copy-payment-note") || "";
-
-  if (!navigator.clipboard?.writeText) {
-    showToast("当前浏览器不支持自动复制，请手动复制付款备注");
-    return;
-  }
-
-  try {
-    await navigator.clipboard.writeText(paymentNote);
-    showToast("付款备注已复制");
-  } catch {
-    showToast("复制失败，请手动复制付款备注");
   }
 });
 
@@ -2438,195 +2192,6 @@ document.addEventListener("click", (event) => {
   }
 
   resetAdminProductDraftForm();
-});
-
-document.addEventListener("click", async (event) => {
-  const button = event.target.closest("[data-mark-paid-order]");
-
-  if (!button) {
-    return;
-  }
-
-  const orderId = button.getAttribute("data-order-id") || button.getAttribute("data-mark-paid-order") || "";
-  const originalText = button.textContent;
-
-  button.disabled = true;
-  button.textContent = "正在标记";
-
-  const result = await markOrderAsPaid(orderId);
-
-  button.disabled = false;
-  button.textContent = originalText;
-
-  if (result?.ok) {
-    showToast("订单已标记为人工已支付");
-    await Promise.all([
-      renderAdminOrderManagement(),
-      renderAdminDbStats()
-    ]);
-    return;
-  }
-
-  if (result?.status === 0) {
-    showToast("请先保存管理员访问口令");
-    await Promise.all([
-      renderAdminOrderManagement(),
-      renderAdminDbStats()
-    ]);
-    return;
-  }
-
-  if (result?.status === 401 || result?.status === 503) {
-    return;
-  }
-
-  if (result?.status === 404) {
-    showToast("订单不存在");
-    return;
-  }
-
-  if (result?.status === 400) {
-    showToast("只有 pending 订单可以标记为已支付");
-    return;
-  }
-
-  showToast("标记已支付失败，请稍后再试");
-});
-
-document.addEventListener("click", async (event) => {
-  const button = event.target.closest("[data-reserve-card-order]");
-
-  if (!button) {
-    return;
-  }
-
-  const orderId = button.getAttribute("data-order-id") || button.getAttribute("data-reserve-card-order") || "";
-  const originalText = button.textContent;
-
-  button.disabled = true;
-  button.textContent = "正在预留";
-
-  const result = await reserveDemoCardForOrder(orderId);
-
-  button.disabled = false;
-  button.textContent = originalText;
-
-  if (result?.ok) {
-    showToast("演示卡密库存已预留");
-    await Promise.all([
-      renderAdminOrderManagement(),
-      renderAdminCardManagement(),
-      renderAdminDbStats()
-    ]);
-    return;
-  }
-
-  if (result?.status === 0) {
-    showToast("请先保存管理员访问口令");
-    await Promise.all([
-      renderAdminOrderManagement(),
-      renderAdminCardManagement(),
-      renderAdminDbStats()
-    ]);
-    return;
-  }
-
-  if (result?.status === 401 || result?.status === 503) {
-    return;
-  }
-
-  if (result?.status === 409) {
-    showToast("该商品暂无可用演示卡密库存");
-    return;
-  }
-
-  if (result?.status === 404) {
-    showToast("订单不存在");
-    return;
-  }
-
-  showToast("预留卡密失败，请稍后再试");
-});
-
-document.addEventListener("click", async (event) => {
-  const button = event.target.closest("[data-ship-order]");
-
-  if (!button) {
-    return;
-  }
-
-  const orderId = button.getAttribute("data-order-id") || button.getAttribute("data-ship-order") || "";
-  const originalText = button.textContent;
-
-  button.disabled = true;
-  button.textContent = "正在发货";
-
-  const result = await shipDemoOrder(orderId);
-
-  button.disabled = false;
-  button.textContent = originalText;
-
-  if (result?.ok) {
-    showToast("演示发货已完成");
-    await Promise.all([
-      renderAdminOrderManagement(),
-      renderAdminCardManagement(),
-      renderAdminDbStats()
-    ]);
-    return;
-  }
-
-  if (result?.status === 0) {
-    showToast("请先保存管理员访问口令");
-    await Promise.all([
-      renderAdminOrderManagement(),
-      renderAdminCardManagement(),
-      renderAdminDbStats()
-    ]);
-    return;
-  }
-
-  if (result?.status === 401 || result?.status === 503) {
-    return;
-  }
-
-  if (result?.status === 409) {
-    showToast("该订单尚未预留演示卡密");
-    return;
-  }
-
-  if (result?.status === 404) {
-    showToast("订单不存在");
-    return;
-  }
-
-  showToast("演示发货失败，请稍后再试");
-});
-
-document.addEventListener("click", (event) => {
-  const button = event.target.closest("[data-demo-action]");
-
-  if (!button) {
-    return;
-  }
-
-  const message = button.getAttribute("data-demo-action") || "功能正在开发中";
-  showToast(message);
-});
-
-document.querySelectorAll("[data-demo-form]").forEach((form) => {
-  form.addEventListener("submit", (event) => {
-    event.preventDefault();
-
-    const message = form.getAttribute("data-demo-message") || "功能正在开发中，当前为演示提交";
-    const notice = form.querySelector(".demo-notice");
-
-    if (notice) {
-      notice.textContent = message;
-    }
-
-    showToast(message);
-  });
 });
 
 document.querySelectorAll(".faq-list details").forEach((item) => {

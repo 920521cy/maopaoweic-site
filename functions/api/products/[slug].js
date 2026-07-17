@@ -1,10 +1,6 @@
-const json = (data, init = {}) => new Response(JSON.stringify(data), {
-  ...init,
-  headers: {
-    "Content-Type": "application/json; charset=utf-8",
-    ...(init.headers || {})
-  }
-});
+import { json } from "../../shared/api-response.js";
+
+const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
 const parseJsonArray = (value) => {
   if (!value) {
@@ -41,7 +37,7 @@ export async function onRequest(context) {
     return json({
       ok: false,
       error: "Method not allowed"
-    }, { status: 405 });
+    }, { status: 405, headers: { Allow: "GET" } });
   }
 
   if (!env?.DB) {
@@ -49,6 +45,15 @@ export async function onRequest(context) {
       ok: false,
       message: "D1 binding DB is not configured"
     }, { status: 503 });
+  }
+
+  const slug = String(params?.slug || "").trim();
+
+  if (!slugPattern.test(slug) || slug.length > 80) {
+    return json({
+      ok: false,
+      message: "Product not found"
+    }, { status: 404 });
   }
 
   try {
@@ -69,7 +74,7 @@ export async function onRequest(context) {
       FROM products
       WHERE slug = ? AND status = 'published'
       LIMIT 1
-    `).bind(params?.slug || "").first();
+    `).bind(slug).first();
 
     if (!product) {
       return json({
@@ -81,6 +86,10 @@ export async function onRequest(context) {
     return json({
       ok: true,
       product: mapProduct(product)
+    }, {
+      headers: {
+        "Cache-Control": "public, max-age=60, s-maxage=300"
+      }
     });
   } catch {
     return json({

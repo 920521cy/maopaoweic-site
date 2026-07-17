@@ -2,26 +2,27 @@
 
 ## 项目概览
 
-- 项目名称：maopaoweic-site
-- 正式域名：https://maopaoweic.top
-- 定位：个人 AI 实验室 / 自动化项目展示 / 独立开发站点
-- 技术栈：纯 HTML / CSS / JavaScript
+- 名称：冒泡维C AI Lab
+- 正式域名：`https://maopaoweic.top`
+- 定位：面向中国用户的 AI 服务展示、自动化项目介绍和外部平台引流落地页
+- 技术栈：纯 HTML / CSS / JavaScript + Cloudflare Pages Functions + D1
 
-## 当前状态
+## 生产业务
 
-- 首页已重构为深色科技风 AI 实验室落地页
-- Cloudflare Pages 部署链路已打通
-- GitHub HTTPS push 已恢复
-- 当前重点从基础设施转向内容、视觉和项目展示
+- 首页展示 AI 会员、自动化项目、网站工具和数字服务方向。
+- 用户通过微信 `Lg101369` 咨询，或前往外部自动发货平台下单。
+- 本站不处理新订单、付款、自动发货或真实卡密。
 
-## 约束
+## 历史兼容
 
-- 不使用 React、Vue、Next.js 或 npm 构建系统
-- 不使用 `git push --force`
-- 修改前先执行 `git status`
-- 保持静态网站结构，避免引入大型依赖
+- `products.html` / `product.html`：保留历史商品目录，CTA 指向外部平台。
+- `order.html`：仅保留历史订单状态查询。
+- `payment.html` / `login.html` / `register.html` / `dashboard.html`：保留路径但功能已停用。
+- D1：保留历史商品、订单、脱敏卡密占位和后台日志，不修改现有表结构。
+- 后台：商品草稿仍可维护；订单和卡密相关能力只读。
 
-## 联系方式
+## 安全约束
 
-- QQ邮箱：1013696604@qq.com
-- 地球账号：Lg101369
+- `/api/admin/*` 必须通过 `x-admin-key` 授权。
+- 管理员口令仅保存在 `sessionStorage`。
+- 仓库不得保存真实卡密、Token、API Key、支付密钥或 `ADMIN_API_KEY`。

@@ -1,10 +1,4 @@
-const json = (data, init = {}) => new Response(JSON.stringify(data), {
-  ...init,
-  headers: {
-    "Content-Type": "application/json; charset=utf-8",
-    ...(init.headers || {})
-  }
-});
+import { json } from "../shared/api-response.js";
 
 const parseJsonArray = (value) => {
   if (!value) {
@@ -40,7 +34,7 @@ export async function onRequest(context) {
     return json({
       ok: false,
       error: "Method not allowed"
-    }, { status: 405 });
+    }, { status: 405, headers: { Allow: "GET" } });
   }
 
   if (!env?.DB) {
@@ -73,6 +67,10 @@ export async function onRequest(context) {
     return json({
       ok: true,
       products: rows.map(mapProduct)
+    }, {
+      headers: {
+        "Cache-Control": "public, max-age=60, s-maxage=300"
+      }
     });
   } catch {
     return json({

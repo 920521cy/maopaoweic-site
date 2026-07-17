@@ -1,12 +1,5 @@
 import { validateAdminRequest } from "../../shared/admin-auth.js";
-
-const json = (data, init = {}) => new Response(JSON.stringify(data), {
-  ...init,
-  headers: {
-    "Content-Type": "application/json; charset=utf-8",
-    ...(init.headers || {})
-  }
-});
+import { json } from "../../shared/api-response.js";
 
 const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
@@ -70,8 +63,16 @@ const validateProductInput = (product, { requireId = false } = {}) => {
     return "id is required";
   }
 
+  if (product.id.length > 100) {
+    return "id is too long";
+  }
+
   if (!product.title) {
     return "title is required";
+  }
+
+  if (product.title.length > 120) {
+    return "title must be 120 characters or fewer";
   }
 
   if (!product.slug) {
@@ -82,12 +83,34 @@ const validateProductInput = (product, { requireId = false } = {}) => {
     return "slug can only contain lowercase letters, numbers, and hyphens";
   }
 
+  if (product.slug.length > 80) {
+    return "slug must be 80 characters or fewer";
+  }
+
   if (!Number.isInteger(product.price) || product.price < 0) {
     return "price must be a non-negative integer";
   }
 
   if (!product.category) {
     return "category is required";
+  }
+
+  if (product.category.length > 80) {
+    return "category must be 80 characters or fewer";
+  }
+
+  if (product.description.length > 500) {
+    return "description must be 500 characters or fewer";
+  }
+
+  if (product.longDescription.length > 5000) {
+    return "longDescription must be 5000 characters or fewer";
+  }
+
+  const listFields = [product.tags, product.delivery, product.audience];
+
+  if (listFields.some((items) => items.length > 20 || items.some((item) => item.length > 200))) {
+    return "list fields can contain at most 20 items of 200 characters each";
   }
 
   return "";
@@ -156,7 +179,7 @@ export async function onRequest(context) {
     return json({
       ok: false,
       error: "Method not allowed"
-    }, { status: 405 });
+    }, { status: 405, headers: { Allow: "GET, POST, PUT" } });
   }
 
   const authResponse = validateAdminRequest(context);
@@ -205,6 +228,15 @@ export async function onRequest(context) {
         message: "Unable to read admin products. Please check the database binding and product table."
       }, { status: 500 });
     }
+  }
+
+  const contentLength = Number(request.headers.get("content-length") || 0);
+
+  if (Number.isFinite(contentLength) && contentLength > 32768) {
+    return json({
+      ok: false,
+      message: "Request body is too large"
+    }, { status: 413 });
   }
 
   const body = await readRequestBody(request);

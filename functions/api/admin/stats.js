@@ -1,12 +1,5 @@
 import { validateAdminRequest } from "../../shared/admin-auth.js";
-
-const json = (data, init = {}) => new Response(JSON.stringify(data), {
-  ...init,
-  headers: {
-    "Content-Type": "application/json; charset=utf-8",
-    ...(init.headers || {})
-  }
-});
+import { json } from "../../shared/api-response.js";
 
 const firstCount = async (db, sql) => {
   const row = await db.prepare(sql).first();

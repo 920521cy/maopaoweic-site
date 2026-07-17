@@ -1,10 +1,4 @@
-const json = (data, init = {}) => new Response(JSON.stringify(data), {
-  ...init,
-  headers: {
-    "Content-Type": "application/json; charset=utf-8",
-    ...(init.headers || {})
-  }
-});
+import { json } from "../shared/api-response.js";
 
 export async function onRequest({ request }) {
   if (request.method !== "GET") {
