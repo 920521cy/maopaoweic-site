@@ -511,6 +511,13 @@
   color: rgba(248, 251, 255, 0.92);
 }
 
+.home-ai-lab .service-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin-top: auto;
+}
+
 .home-ai-lab .lab-project-grid {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
@@ -544,6 +551,10 @@
   background: transparent;
   font-weight: 900;
   cursor: pointer;
+}
+
+.home-ai-lab .service-actions .text-button {
+  margin-top: 0;
 }
 
 .home-ai-lab .project-card a:hover,
@@ -685,6 +696,10 @@
   font-size: 14px;
 }
 
+.home-ai-lab .not-found-contact {
+  margin: 22px 0 0;
+}
+
 @keyframes labOrbitDrift {
   from {
     opacity: 0.62;
@@ -782,6 +797,8 @@
   .home-ai-lab .hero-actions .button,
   .home-ai-lab .order-panel .button,
   .home-ai-lab .order-actions,
+  .home-ai-lab .service-actions,
+  .home-ai-lab .service-actions .text-button,
   .home-ai-lab .contact-lines .button {
     width: 100%;
   }
