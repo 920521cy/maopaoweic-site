@@ -148,10 +148,10 @@ const initCosmicBackground = () => {
   const buildScene = () => {
     const mobile = isMobile();
     const area = Math.max(1, width * height);
-    const farCount = reducedMotion ? 32 : Math.min(mobile ? 72 : 260, Math.floor(area / (mobile ? 3600 : 3200)));
-    const midCount = reducedMotion ? 14 : Math.min(mobile ? 29 : 110, Math.floor(area / (mobile ? 9200 : 7600)));
-    const nearCount = reducedMotion ? 4 : mobile ? 8 : 28;
-    const dustCount = reducedMotion ? 28 : mobile ? 78 : 260;
+    const farCount = reducedMotion ? 24 : Math.min(mobile ? 54 : 210, Math.floor(area / (mobile ? 5200 : 3900)));
+    const midCount = reducedMotion ? 10 : Math.min(mobile ? 20 : 82, Math.floor(area / (mobile ? 14000 : 9600)));
+    const nearCount = reducedMotion ? 3 : mobile ? 6 : 22;
+    const dustCount = reducedMotion ? 20 : mobile ? 48 : 190;
 
     stars = [
       ...Array.from({ length: farCount }, () => ({
@@ -206,7 +206,7 @@ const initCosmicBackground = () => {
       };
     });
 
-    nebulaClouds = Array.from({ length: mobile ? 4 : 7 }, (_, index) => ({
+    nebulaClouds = Array.from({ length: mobile ? 3 : 6 }, (_, index) => ({
       x: randomBetween(width * 0.12, width * 0.88),
       y: randomBetween(height * 0.08, height * 0.72),
       radius: randomBetween(Math.max(width, height) * 0.14, Math.max(width, height) * 0.34),
@@ -216,7 +216,7 @@ const initCosmicBackground = () => {
       drift: randomBetween(10, mobile ? 24 : 46)
     }));
 
-    ringWisps = Array.from({ length: mobile ? 7 : 13 }, (_, index) => ({
+    ringWisps = Array.from({ length: mobile ? 5 : 10 }, (_, index) => ({
       radiusScale: randomBetween(0.72, 1.22),
       yScale: randomBetween(0.92, 1.08),
       start: Math.PI * randomBetween(0.04, 0.45),
@@ -232,7 +232,7 @@ const initCosmicBackground = () => {
   };
 
   const applyResize = () => {
-    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    dpr = Math.min(window.devicePixelRatio || 1, isMobile() ? 1.35 : 1.75);
     width = Math.max(1, window.innerWidth);
     height = Math.max(1, window.innerHeight);
     canvas.width = Math.floor(width * dpr);
@@ -317,7 +317,7 @@ const initCosmicBackground = () => {
     bandGradient.addColorStop(0.78, "rgba(34, 211, 238, 0.06)");
     bandGradient.addColorStop(1, "rgba(56, 189, 248, 0)");
 
-    for (let index = 0; index < (mobile ? 3 : 5); index += 1) {
+    for (let index = 0; index < (mobile ? 2 : 4); index += 1) {
       context.beginPath();
       context.strokeStyle = bandGradient;
       context.lineWidth = (mobile ? 18 : 28) + index * 9;
@@ -524,7 +524,7 @@ const initCosmicBackground = () => {
     }
 
     if (!document.hidden) {
-      const minimumFrameDuration = isMobile() ? 1000 / 30 : 1000 / 45;
+      const minimumFrameDuration = isMobile() ? 1000 / 24 : 1000 / 40;
       if (!lastRenderTime || time - lastRenderTime >= minimumFrameDuration) {
         lastRenderTime = time;
         render(time);
