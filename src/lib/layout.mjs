@@ -89,6 +89,7 @@ const footer = (base, cats) => `<footer class="site-footer">
       <div class="footer-col">
         <h4>找工具</h4>
         <a href="${base}tools/">全部工具</a>
+        <a href="${base}tags/">按标签找</a>
         ${cats
           .slice(0, 4)
           .map((c) => `<a href="${base}categories/${c.slug}/">${esc(c.name)}</a>`)

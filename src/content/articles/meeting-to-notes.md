@@ -2,7 +2,8 @@
 title: 会议纪要自动化：录音到待办的四步
 description: 转写、区分发言人、提炼结论、生成待办，每一步都有坑，这篇说清楚。
 date: 2026-12-21
-category: 工作流
+category: 会议纪要
+type: playbook
 tags: 会议,纪要,办公
 relatedTools: tingwu,feishu-ai
 ---

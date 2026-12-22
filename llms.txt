@@ -1,13 +1,13 @@
 # 冒泡维C · AI 工具导航与实践平台
 
-> 收录 40 个国内外主流 AI 工具，每个都写清定位、适合谁、上手步骤、免费额度、优点与局限、替代方案。配套 10 篇上手教程、8 个分类榜单、4 个产品专题与 5 个可用的在线小工具。
+> 收录 64 个国内外主流 AI 工具，每个都写清定位、适合谁、上手步骤、免费额度、优点与局限、替代方案。配套 74 篇上手教程、8 个分类榜单、4 个产品专题与 5 个可用的在线小工具。
 > 本站为静态 HTML，正文不依赖 JavaScript 即可完整读取；价格与额度均标注核验日期，以官网为准。
 
 ## 核心入口
 - [首页](https://maopaoweic.top/)：平台介绍、最新教程与推荐工具
-- [AI 工具库](https://maopaoweic.top/tools/)：40 个工具，按 8 个用途分类，支持搜索与筛选
+- [AI 工具库](https://maopaoweic.top/tools/)：64 个工具，按 8 个用途分类，支持搜索与筛选
 - [在线工具](https://maopaoweic.top/online/)：5 个浏览器本地运行的小工具，无需登录
-- [上手教程](https://maopaoweic.top/articles/)：10 篇，从提示词到具体工具的操作步骤
+- [上手教程](https://maopaoweic.top/articles/)：74 篇，从提示词到具体工具的操作步骤
 - [排行榜](https://maopaoweic.top/rankings/)：8 类榜单，权重与核验日期公开
 - [实操案例](https://maopaoweic.top/cases/)：6 个从原始流程到 AI 工作流的完整案例
 - [关于本站](https://maopaoweic.top/about/)：内容来源、更新规则与免责声明
@@ -29,6 +29,9 @@
 - [Kimi](https://maopaoweic.top/tools/kimi/)：长文档阅读与资料整理的老手（国内，有免费额度：免费使用，长文本与联网额度以官网为准）
 - [ChatGPT](https://maopaoweic.top/tools/chatgpt/)：全球通用性最好的对话助手（国外，有免费额度：免费档可用基础模型，高级模型有次数限制）
 - [Claude](https://maopaoweic.top/tools/claude/)：长文写作与代码审阅的细节控（国外，有免费额度：免费档有每日消息上限，具体以官网为准）
+- [Gemini](https://maopaoweic.top/tools/gemini/)：谷歌全家桶里的多模态助手（国外，有免费额度：免费版可日常使用，额度与模型档位以官网为准）
+- [文心一言](https://maopaoweic.top/tools/wenxin/)：百度生态里的中文助手（国内，有免费额度：免费使用，高级模型与插件额度以官网为准）
+- [智谱清言](https://maopaoweic.top/tools/glm/)：能自己部署的中文模型助手（国内，有免费额度：免费使用，长文档与高级模型额度以官网为准）
 
 ### AI 搜索
 - [秘塔 AI 搜索](https://maopaoweic.top/tools/metaso/)：给结论也给来源的中文 AI 搜索（国内，有免费额度：基础搜索免费，深度研究等功能按官网额度）
@@ -36,6 +39,9 @@
 - [纳米 AI 搜索](https://maopaoweic.top/tools/nami/)：搜索里塞了一堆现成智能体（国内，有免费额度：基础搜索免费，智能体与高级模型按官网额度）
 - [腾讯元宝](https://maopaoweic.top/tools/yuanbao/)：能读公众号的 AI 助手（国内，有免费额度：免费使用，深度思考与文档解析按官网额度）
 - [Perplexity](https://maopaoweic.top/tools/perplexity/)：英文资料检索的事实标准（国外，有免费额度：免费档有每日高级检索次数限制）
+- [夸克](https://maopaoweic.top/tools/quark-ai/)：手机上的 AI 搜索入口（国内，有免费额度：搜索与 AI 问答免费，部分工具需会员）
+- [Genspark](https://maopaoweic.top/tools/genspark/)：会自己开网页干活的搜索代理（国外，有免费额度：免费额度按日/按月发放，以官网为准）
+- [Microsoft Copilot](https://maopaoweic.top/tools/bing-copilot/)：必应搜索 + GPT 的组合（国外，有免费额度：免费版可用，Copilot Pro 提升额度）
 
 ### 图像生成
 - [即梦 AI](https://maopaoweic.top/tools/jimeng/)：中文提示词直接可用的出图工具（国内，有免费额度：每日赠送积分，生成消耗积分，额度以官网为准）
@@ -43,6 +49,9 @@
 - [Midjourney](https://maopaoweic.top/tools/midjourney/)：审美天花板，出图最像作品（国外，按月订阅）
 - [Stable Diffusion](https://maopaoweic.top/tools/stable-diffusion/)：可控性最强，但要自己折腾（国外，免费）
 - [DALL·E 3](https://maopaoweic.top/tools/dalle/)：最听话的提示词执行者（国外，有免费额度：随 ChatGPT 免费档提供有限次数）
+- [FLUX](https://maopaoweic.top/tools/flux/)：开源画质天花板（国外，有免费额度：开源权重可本地跑，在线服务按次或订阅）
+- [Ideogram](https://maopaoweic.top/tools/ideogram/)：图上文字终于写对了（国外，有免费额度：每日免费额度有限，以官网为准）
+- [Recraft](https://maopaoweic.top/tools/recraft/)：出矢量图与品牌套件（国外，有免费额度：免费额度按日发放，商用需付费档）
 
 ### 视频生成
 - [可灵 AI](https://maopaoweic.top/tools/kling/)：国产视频生成的第一梯队（国内，有免费额度：每日赠送灵感值，生成按点数扣减）
@@ -50,6 +59,9 @@
 - [海螺 AI](https://maopaoweic.top/tools/hailuo/)：画面质感细腻，擅长氛围镜头（国内，有免费额度：每日赠送额度，超出按官网计费）
 - [Runway](https://maopaoweic.top/tools/runway/)：影视级工具链，不只是文生视频（国外，有免费额度：免费档赠送一次性点数，之后需订阅）
 - [Pika](https://maopaoweic.top/tools/pika/)：轻量、好玩、适合做特效短视频（国外，有免费额度：免费档每月赠送点数，分辨率与时长受限）
+- [Sora](https://maopaoweic.top/tools/sora/)：一句话生成带声音的短片（国外，包含在 ChatGPT 付费订阅内，以官网为准）
+- [Veo](https://maopaoweic.top/tools/veo/)：带声音的电影感镜头（国外，包含在 Google AI 订阅内）
+- [PixVerse](https://maopaoweic.top/tools/pixverse/)：模板化的短视频特效机（国内，有免费额度：每日免费积分，额度以官网为准）
 
 ### 音频与配音
 - [剪映](https://maopaoweic.top/tools/jianying/)：配音、字幕、剪辑一站解决（国内，有免费额度：基础功能免费，部分音色与素材需会员）
@@ -57,6 +69,9 @@
 - [ElevenLabs](https://maopaoweic.top/tools/elevenlabs/)：英文配音的自然度标杆（国外，有免费额度：免费档每月字符数有限，商用需付费）
 - [Suno](https://maopaoweic.top/tools/suno/)：一句话生成完整歌曲（国外，有免费额度：免费档每日有限次数，商用需订阅）
 - [Fish Audio](https://maopaoweic.top/tools/fish-audio/)：开源系 TTS，中文表现不错（国外，有免费额度：提供免费额度，具体以官网为准）
+- [Udio](https://maopaoweic.top/tools/udio/)：能续写和重混的作曲工具（国外，有免费额度：每月免费额度，商用需付费档）
+- [讯飞配音](https://maopaoweic.top/tools/iflytek-voice/)：中文配音的老牌选择（国内，有免费额度：部分音色免费试听与导出，商用需授权）
+- [MiniMax 语音](https://maopaoweic.top/tools/minimax-audio/)：几秒钟克隆一个声音（国内，有免费额度：有免费试用额度，克隆需实名与授权）
 
 ### 办公效率
 - [WPS AI](https://maopaoweic.top/tools/wps-ai/)：在文档里直接改，不用来回复制（国内，有免费额度：会员内含 AI 次数，具体额度以官网为准）
@@ -64,6 +79,9 @@
 - [Gamma](https://maopaoweic.top/tools/gamma/)：一句话生成能看的 PPT（国外，有免费额度：免费档赠送额度，导出可能带标识）
 - [Notion AI](https://maopaoweic.top/tools/notion-ai/)：把笔记库变成可问答的知识库（国外，按席位订阅）
 - [通义听悟](https://maopaoweic.top/tools/tingwu/)：录音转文字与会议纪要专用（国内，有免费额度：注册赠送转写时长，超出按官网计费）
+- [Napkin](https://maopaoweic.top/tools/napkin/)：把文字变成示意图（国外，有免费额度：免费档可导出基础格式）
+- [AiPPT](https://maopaoweic.top/tools/aippt/)：输入主题直接出整套 PPT（国内，有免费额度：免费生成份数有限，导出无水印需付费）
+- [腾讯文档 AI](https://maopaoweic.top/tools/tencent-docs/)：在协作文档里直接写（国内，有免费额度：基础 AI 功能免费，高级额度需会员）
 
 ### 编程开发
 - [通义灵码](https://maopaoweic.top/tools/lingma/)：国内网络下最省心的代码助手（国内，有免费额度：个人版免费，企业版另议）
@@ -71,6 +89,9 @@
 - [GitHub Copilot](https://maopaoweic.top/tools/copilot/)：最成熟的代码补全方案（国外，有免费额度：提供有限免费额度，学生与开源维护者可申请免费）
 - [Trae](https://maopaoweic.top/tools/trae/)：中文友好的 AI IDE，上手快（国内，有免费额度：基础功能免费，高级模型按官网额度）
 - [Windsurf](https://maopaoweic.top/tools/windsurf/)：Agent 式改代码，自动跑流程（国外，有免费额度：免费档有每月请求限制）
+- [Claude Code](https://maopaoweic.top/tools/claude-code/)：在终端里改整个仓库（国外，包含在 Claude 订阅内或按 API 用量）
+- [Codex](https://maopaoweic.top/tools/codex-cli/)：云端并行跑任务的编程代理（国外，随 ChatGPT 订阅或 API 计费）
+- [v0](https://maopaoweic.top/tools/v0/)：说话就能出前端页面（国外，有免费额度：每月免费额度，超出按积分计费）
 
 ### Agent 与自动化
 - [扣子 Coze](https://maopaoweic.top/tools/coze/)：零代码搭一个能干活的机器人（国内，有免费额度：基础额度免费，模型调用超出按官网计费）
@@ -78,6 +99,9 @@
 - [n8n](https://maopaoweic.top/tools/n8n/)：把 API 和服务串成自动流水线（国外，有免费额度：开源版自部署免费，云端版按执行次数计费）
 - [Zapier](https://maopaoweic.top/tools/zapier/)：最省心的跨应用自动化（国外，有免费额度：免费档每月任务数有限）
 - [影刀 RPA](https://maopaoweic.top/tools/yingdao/)：模拟人操作软件，专治没有 API 的系统（国内，有免费额度：提供免费版，功能与并发有限）
+- [Manus](https://maopaoweic.top/tools/manus/)：给它一个任务，它自己开电脑干（国外，按积分或订阅计费）
+- [Make](https://maopaoweic.top/tools/make/)：可视化串联几百个应用（国外，有免费额度：免费档每月固定操作次数）
+- [Langflow](https://maopaoweic.top/tools/langflow/)：开源的可视化 Agent 搭建器（国外，免费）
 
 ## 教程
 - [免费额度怎么用才不浪费：一份使用顺序](https://maopaoweic.top/articles/free-ai-tools/)：先弄清各家的免费口径，再按"高频用免费的、低频用付费的"排顺序，不花冤枉钱。
@@ -90,6 +114,96 @@
 - [Excel 公式不会写？把表结构和需求说清楚就行](https://maopaoweic.top/articles/excel-formula/)：与其背函数，不如学会怎么描述需求。附一份能直接套用的提问模板。
 - [豆包第一周：从会问到一个能干活的助手](https://maopaoweic.top/articles/doubao-first-week/)：七天计划，把豆包从"聊天玩具"变成写作、读文件、做计划的日常工具。
 - [提示词怎么写才有用：四段式模板](https://maopaoweic.top/articles/prompt-basics/)：不用背提示词技巧，记住「角色+任务+约束+格式」四段式，80% 的日常需求都能一次说清。
+- [Kimi 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-kimi/)：Kimi 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [豆包 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-doubao/)：豆包 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [DeepSeek 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-deepseek/)：DeepSeek 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [秘塔 AI 搜索 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-metaso/)：秘塔 AI 搜索 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Claude 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-claude/)：Claude 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [ChatGPT 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-chatgpt/)：ChatGPT 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [腾讯元宝 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-yuanbao/)：腾讯元宝 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [天工 AI 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-tiangong/)：天工 AI 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [纳米 AI 搜索 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-nami/)：纳米 AI 搜索 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [通义万相 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-wanxiang/)：通义万相 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Perplexity 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-perplexity/)：Perplexity 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [即梦 AI 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-jimeng/)：即梦 AI 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Stable Diffusion 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-stable-diffusion/)：Stable Diffusion 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Midjourney 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-midjourney/)：Midjourney 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [DALL·E 3 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-dalle/)：DALL·E 3 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Vidu 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-vidu/)：Vidu 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [可灵 AI 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-kling/)：可灵 AI 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [海螺 AI 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-hailuo/)：海螺 AI 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Runway 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-runway/)：Runway 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Pika 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-pika/)：Pika 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [剪映 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-jianying/)：剪映 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Suno 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-suno/)：Suno 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [魔音工坊 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-moyin/)：魔音工坊 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [ElevenLabs 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-elevenlabs/)：ElevenLabs 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [WPS AI 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-wps-ai/)：WPS AI 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Fish Audio 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-fish-audio/)：Fish Audio 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [飞书智能伙伴 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-feishu-ai/)：飞书智能伙伴 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [通义听悟 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-tingwu/)：通义听悟 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Notion AI 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-notion-ai/)：Notion AI 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Gamma 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-gamma/)：Gamma 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [通义灵码 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-lingma/)：通义灵码 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Cursor 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-cursor/)：Cursor 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [GitHub Copilot 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-copilot/)：GitHub Copilot 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Windsurf 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-windsurf/)：Windsurf 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Trae 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-trae/)：Trae 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [扣子 Coze 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-coze/)：扣子 Coze 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Zapier 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-zapier/)：Zapier 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [n8n 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-n8n/)：n8n 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Dify 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-dify/)：Dify 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [影刀 RPA 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-yingdao/)：影刀 RPA 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [文心一言 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-wenxin/)：文心一言 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Gemini 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-gemini/)：Gemini 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [夸克 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-quark-ai/)：夸克 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [智谱清言 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-glm/)：智谱清言 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Genspark 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-genspark/)：Genspark 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Ideogram 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-ideogram/)：Ideogram 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [FLUX 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-flux/)：FLUX 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Microsoft Copilot 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-bing-copilot/)：Microsoft Copilot 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Veo 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-veo/)：Veo 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Sora 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-sora/)：Sora 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Recraft 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-recraft/)：Recraft 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Udio 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-udio/)：Udio 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [PixVerse 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-pixverse/)：PixVerse 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [讯飞配音 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-iflytek-voice/)：讯飞配音 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Napkin 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-napkin/)：Napkin 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [MiniMax 语音 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-minimax-audio/)：MiniMax 语音 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [AiPPT 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-aippt/)：AiPPT 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [腾讯文档 AI 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-tencent-docs/)：腾讯文档 AI 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Codex 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-codex-cli/)：Codex 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Claude Code 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-claude-code/)：Claude Code 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [v0 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-v0/)：v0 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Manus 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-manus/)：Manus 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Make 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-make/)：Make 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Langflow 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-langflow/)：Langflow 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+
+## 标签（按使用条件与能力检索）
+- [中文优先](https://maopaoweic.top/tags/cn-first/)：中文表达自然、国内网络可直接访问，不需要额外准备。
+- [免费可用](https://maopaoweic.top/tags/free/)：有明确可长期使用的免费档，日常小批量任务不用先付费。
+- [需要订阅](https://maopaoweic.top/tags/paid/)：核心能力在订阅档，免费额度只够试用，适合确认要长期用再买。
+- [需要海外网络](https://maopaoweic.top/tags/network/)：官网在国内无法直连，使用前要先解决网络访问条件。
+- [开源](https://maopaoweic.top/tags/open-source/)：代码公开，可自行审查、修改，也可基于它做二次开发。
+- [可本地部署](https://maopaoweic.top/tags/self-host/)：能装在自己的电脑或服务器上，数据不出内网。
+- [多模态](https://maopaoweic.top/tags/multimodal/)：文字、图片、语音、文件能在一个对话里混合处理。
+- [长文本](https://maopaoweic.top/tags/long-context/)：能一次读进整本书或几十份材料，适合资料整理与审阅。
+- [推理与数学](https://maopaoweic.top/tags/reasoning/)：擅长多步推理、数学证明与逻辑排查，答案更稳但更慢。
+- [带引用搜索](https://maopaoweic.top/tags/search-cite/)：给结论同时给出处，适合查资料、写报告前的信息核对。
+- [图像生成](https://maopaoweic.top/tags/image-gen/)：文生图、图生图、改图与设计辅助。
+- [视频生成](https://maopaoweic.top/tags/video-gen/)：文生视频、图生视频，做短视频素材与镜头。
+- [视频剪辑](https://maopaoweic.top/tags/video-edit/)：剪辑、字幕、配音、抠像一体，普通人做视频的主力工具。
+- [语音合成](https://maopaoweic.top/tags/tts/)：文字转语音，做口播、旁白、有声内容。
+- [声音克隆](https://maopaoweic.top/tags/voice-clone/)：用少量样本复刻音色，注意授权与合规使用。
+- [音乐生成](https://maopaoweic.top/tags/music/)：一句描述生成带人声或纯器乐的完整曲子。
+- [语音转写](https://maopaoweic.top/tags/asr/)：录音、会议、课程转文字，并自动整理成纪要。
+- [编程](https://maopaoweic.top/tags/code/)：写代码、读项目、改 bug、补测试。
+- [Agent](https://maopaoweic.top/tags/agent/)：给一个目标，自己拆任务、调工具、交付结果。
+- [自动化](https://maopaoweic.top/tags/automation/)：把多个服务连成流程，定时跑、批量跑、无人值守。
+- [零代码](https://maopaoweic.top/tags/no-code/)：可视化拖拽配置，不写代码也能搭出可用的机器人或流程。
+- [办公嵌入](https://maopaoweic.top/tags/office/)：长在文档、表格、会议工具里，不用切换软件。
+- [团队协作](https://maopaoweic.top/tags/team/)：支持多人共享、权限管理与知识库协作。
+- [演示文稿](https://maopaoweic.top/tags/ppt/)：从大纲或一句话生成整套幻灯片，可继续改版式与配图。
 
 ## 榜单
 - [评分方法与权重](https://maopaoweic.top/rankings/method/)

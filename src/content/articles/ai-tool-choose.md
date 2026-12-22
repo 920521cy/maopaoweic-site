@@ -2,7 +2,8 @@
 title: 怎么选 AI 工具：一张决策清单
 description: 别看榜单看需求。五个问题帮你排除 90% 的工具，剩下的再比价格。
 date: 2026-12-22
-category: 入门
+category: 选型方法
+type: basics
 tags: 选型,入门,方法论
 relatedTools: doubao,deepseek,coze
 ---

@@ -1,6 +1,6 @@
 // 内容页：教程 / 排行榜 / 专题 / 案例 / 在线工具
 import { renderPage } from "./layout.mjs";
-import { SITE, esc, cnDate, totalScore, scoreBar, WEIGHTS, WEIGHT_LABEL, PRICING_LABEL } from "./config.mjs";
+import { SITE, esc, cnDate, totalScore, scoreBar, WEIGHTS, WEIGHT_LABEL, PRICING_LABEL, baseOf, TYPE_LABEL } from "./config.mjs";
 import {
   toolCard,
   articleRow,
@@ -18,56 +18,99 @@ import {
 const page = (ctx, relPath, opts) =>
   renderPage({ ...opts, path: relPath, base: ctx.baseOf(relPath), cats: ctx.cats });
 
-const PAGE_SIZE = 6;
+const PAGE_SIZE = 12;
+
+const TYPE_ORDER = ["basics", "guide", "playbook"];
+const TYPE_META = {
+  basics: {
+    name: "基础入门",
+    sub: "先把方法学会：怎么提问、怎么选工具、哪些坑别踩。零基础从这里开始。",
+    title: "基础入门：提问方法、工具选择与避坑"
+  },
+  guide: {
+    name: "上手教程",
+    sub: "每个工具从注册到出第一份成果的完整步骤，含免费额度与替代方案。",
+    title: "上手教程：每个工具的第一步怎么走"
+  },
+  playbook: {
+    name: "玩法清单",
+    sub: "同一个工具能拿来干什么，5 个可以直接照做的玩法与产出物。",
+    title: "玩法清单：能直接照做的具体玩法"
+  }
+};
 
 /* ------------------------------------------------------------- 教程列表 */
 export const articlesIndex = (ctx) => {
-  const pages = [];
-  const list = [...ctx.articles].sort((a, b) => (a.date < b.date ? 1 : -1));
-  for (let i = 0; i < list.length; i += PAGE_SIZE) pages.push(list.slice(i, i + PAGE_SIZE));
+  const all = [...ctx.articles].sort((a, b) => (a.date < b.date ? 1 : -1));
+  const result = [];
 
-  const cats = [...new Set(list.map((a) => a.category))];
+  const chips = (base, activeType) => `<div class="chips">
+      <a class="chip${activeType ? "" : " is-active"}" href="${base}articles/">全部</a>
+      ${TYPE_ORDER.map(
+        (t) => `<a class="chip${activeType === t ? " is-active" : ""}" href="${base}articles/type/${t}/">${TYPE_META[t].name}</a>`
+      ).join("\n      ")}
+    </div>`;
 
-  const build = (pageNo) => {
-    const b = pageNo === 1 ? "../" : "../../../";
-    const current = pages[pageNo - 1];
-    const body = `
+  const addList = (list, typeKey) => {
+    const pages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
+    for (let p = 1; p <= pages; p += 1) {
+      const rel = typeKey
+        ? p === 1
+          ? `articles/type/${typeKey}/index.html`
+          : `articles/type/${typeKey}/page/${p}/index.html`
+        : p === 1
+          ? "articles/index.html"
+          : `articles/page/${p}/index.html`;
+      const b = baseOf(rel);
+      const items = list.slice((p - 1) * PAGE_SIZE, p * PAGE_SIZE);
+      const meta = typeKey ? TYPE_META[typeKey] : null;
+      const dirHref = typeKey ? `${b}articles/type/${typeKey}/` : `${b}articles/`;
+      const body = `
 <div class="page-head">
   <div class="wrap-wide">
-    ${crumbs([{ label: "首页", href: `${b}` }, { label: "上手教程" }])}
-    <h1>上手教程</h1>
-    <p class="page-head__sub">一篇讲透一件事：怎么提问、怎么选工具、每个工具的第一步怎么走。全部基于实际使用过程，不写空话。</p>
-    ${pageNo > 1 ? `<p class="page-head__pageno">第 ${pageNo} 页 / 共 ${pages.length} 页</p>` : ""}
-    <div class="chips">
-      <a class="chip is-active" href="${b}articles/">全部</a>
-      ${cats.map((c) => `<span class="chip">${esc(c)}</span>`).join("\n      ")}
-    </div>
+    ${crumbs([{ label: "首页", href: b }, { label: "上手教程", href: `${b}articles/` }, ...(meta ? [{ label: meta.name }] : [])])}
+    <h1>${meta ? meta.name : "上手教程"}</h1>
+    <p class="page-head__sub">${meta ? meta.sub : "一篇讲透一件事：怎么提问、怎么选工具、每个工具的第一步怎么走。全部基于实际使用过程，不写空话。"}</p>
+    ${p > 1 ? `<p class="page-head__pageno">第 ${p} 页 / 共 ${pages} 页</p>` : ""}
+    ${chips(b, typeKey || "")}
   </div>
 </div>
 
 <section class="section section--tight">
   <div class="wrap-wide">
     <div class="article-list">
-      ${current.map((a) => articleRow(a, b)).join("\n      ")}
+      ${items.map((a) => articleRow(a, b)).join("\n      ")}
     </div>
-    ${pager(pageNo, pages.length, (n) => (n === 1 ? `${b}articles/` : `${b}articles/page/${n}/`))}
+    ${pager(p, pages, (n) => (n === 1 ? dirHref : `${dirHref}page/${n}/`))}
   </div>
 </section>`;
 
-    const relPath = pageNo === 1 ? "articles/index.html" : `articles/page/${pageNo}/index.html`;
-    return {
-      path: relPath,
-      html: page(ctx, relPath, {
-        title: pageNo === 1 ? "AI 上手教程：从提示词到具体工具" : `AI 上手教程（第 ${pageNo} 页）`,
-        description: "冒泡维C 的 AI 上手教程：提示词写法、工具选择、豆包与 DeepSeek 实操、绘图与视频、Excel 与会议纪要，每篇都给出可直接照做的步骤。",
-        active: "articles",
-        body,
-        noindex: pageNo > 1
-      })
-    };
+      result.push({
+        path: rel,
+        html: page(ctx, rel, {
+          title:
+            p === 1
+              ? meta
+                ? meta.title
+                : "AI 上手教程：从提示词到具体工具"
+              : `${meta ? meta.name : "AI 上手教程"}（第 ${p} 页）`,
+          description: meta
+            ? `${meta.sub} 共 ${list.length} 篇，覆盖国内与海外主流 AI 工具。`
+            : "冒泡维C 的 AI 上手教程：提示词写法、工具选择、豆包与 DeepSeek 实操、绘图与视频、Excel 与会议纪要，每篇都给出可直接照做的步骤。",
+          active: "articles",
+          body,
+          noindex: p > 1
+        })
+      });
+    }
   };
 
-  return Array.from({ length: pages.length }, (_, i) => build(i + 1));
+  addList(all, "");
+  for (const t of TYPE_ORDER) {
+    const list = all.filter((a) => a.type === t);
+    if (list.length) addList(list, t);
+  }
+  return result;
 };
 
 /* ------------------------------------------------------------- 教程详情 */
@@ -88,6 +131,7 @@ export const articleDetail = (ctx, article) => {
     <h1>${esc(article.title)}</h1>
     <p class="page-head__sub">${esc(article.description)}</p>
     <div class="row-article__meta article-meta">
+      <a class="tag-type" href="../../articles/type/${esc(article.type)}/">${esc(TYPE_LABEL[article.type] || "教程")}</a>
       <span>${cnDate(article.date)}</span><span class="sep">·</span><span>${esc(article.category)}</span><span class="sep">·</span><span>${article.minutes} 分钟读完</span>
     </div>
   </div>
@@ -146,6 +190,97 @@ export const articleDetail = (ctx, article) => {
       publisher: { "@type": "Organization", name: "冒泡维C" },
       mainEntityOfPage: `${SITE.domain}/articles/${article.slug}/`
     }
+  });
+};
+
+/* ----------------------------------------------------------- 标签聚合 */
+const tagCount = (ctx, slug) => ctx.tools.filter((t) => (t.tags || []).includes(slug)).length;
+
+export const tagsIndex = (ctx) => {
+  const groups = [...new Set(ctx.tags.map((t) => t.group))];
+  const body = `
+<div class="page-head">
+  <div class="wrap-wide">
+    ${crumbs([{ label: "首页", href: "../" }, { label: "标签" }])}
+    <h1>按标签找工具</h1>
+    <p class="page-head__sub">
+      分类回答「做什么」，标签回答「什么条件、什么形态」。想找国内直连的、能本地部署的、带引用搜索的，从这里进。
+    </p>
+  </div>
+</div>
+
+${groups
+  .map(
+    (g) => `<section class="section section--tight">
+  <div class="wrap-wide">
+    ${sectionHead(g, "", "", "")}
+    <div class="tag-cloud">
+      ${ctx.tags
+        .filter((t) => t.group === g)
+        .map(
+          (t) => `<a class="tag-card" href="../tags/${t.slug}/">
+        <span class="tag-card__t">${esc(t.name)}<b>${tagCount(ctx, t.slug)}</b></span>
+        <span class="tag-card__d">${esc(t.intro)}</span>
+      </a>`
+        )
+        .join("\n      ")}
+    </div>
+  </div>
+</section>`
+  )
+  .join("\n")}`;
+
+  return page(ctx, "tags/index.html", {
+    title: "标签：按使用条件与能力找 AI 工具",
+    description: "冒泡维C 的标签索引：中文优先、免费可用、开源、可本地部署、带引用搜索、多模态、Agent 等，按条件筛出适合你的 AI 工具。",
+    active: "tools",
+    body
+  });
+};
+
+export const tagDetail = (ctx, tag) => {
+  const list = ctx.tools.filter((t) => (t.tags || []).includes(tag.slug));
+  const related = ctx.articles.filter((a) => (a.relatedTools || []).some((s) => list.some((t) => t.slug === s))).slice(0, 4);
+  const siblings = ctx.tags.filter((t) => t.group === tag.group && t.slug !== tag.slug);
+
+  const body = `
+<div class="page-head">
+  <div class="wrap-wide">
+    ${crumbs([{ label: "首页", href: "../../" }, { label: "标签", href: "../../tags/" }, { label: tag.name }])}
+    <h1>${esc(tag.name)}<span class="page-head__count">${list.length} 个工具</span></h1>
+    <p class="page-head__sub">${esc(tag.intro)}</p>
+    <div class="chips">
+      ${siblings.map((t) => `<a class="chip" href="../../tags/${t.slug}/">${esc(t.name)}</a>`).join("\n      ")}
+    </div>
+  </div>
+</div>
+
+<section class="section section--tight">
+  <div class="wrap-wide">
+    <div class="card-grid card-grid--tools">
+      ${list.map((t, i) => toolCard(t, "../../", ctx.catMap[t.category].name, i)).join("\n      ")}
+    </div>
+  </div>
+</section>
+
+${
+  related.length
+    ? `<section class="section section--soft">
+  <div class="wrap-wide">
+    ${sectionHead("相关教程", "这些工具在教程里出现过，跟着做一遍比看介绍快。", "../../articles/", "全部教程")}
+    <div class="article-list">
+      ${related.map((a) => articleRow(a, "../../")).join("\n      ")}
+    </div>
+  </div>
+</section>`
+    : ""
+}`;
+
+  return page(ctx, `tags/${tag.slug}/index.html`, {
+    title: `${tag.name}的 AI 工具（${list.length} 个）`,
+    description: `${tag.intro} 收录 ${list.length} 个符合「${tag.name}」的 AI 工具，含定位、免费额度与上手步骤。`,
+    active: "tools",
+    body
   });
 };
 

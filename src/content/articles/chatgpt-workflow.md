@@ -2,7 +2,8 @@
 title: 把 ChatGPT 变成工作流，而不是搜索框
 description: 三步把零散对话整理成可复用的工作流：固定指令、固定模板、固定验收标准。
 date: 2026-12-20
-category: 工作流
+category: ChatGPT
+type: guide
 tags: ChatGPT,工作流,效率
 relatedTools: chatgpt,claude
 ---

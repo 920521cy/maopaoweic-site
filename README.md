@@ -16,27 +16,31 @@
 | `/tools/<slug>/` | 工具详情（介绍、适合谁、功能、上手步骤、优缺点、替代工具、FAQ、评分明细） | 40 |
 | `/categories/<slug>/` | 分类页 | 8 |
 | `/online/`、`/online/<slug>/` | 在线工具（选择器、绘画提示词、视频提示词、分镜、Excel 提示词） | 6 |
-| `/articles/`、`/articles/<slug>/` | 教程中心（分页 + 详情 + 相关文章） | 12 |
+| `/articles/`、`/articles/type/<type>/`、`/articles/page/<n>/`、`/articles/<slug>/` | 教程中心（全部 / 三种类型 / 分页 + 详情 + 相关文章） | 65 |
 | `/rankings/`、`/rankings/method/`、`/rankings/<slug>/` | 排行榜（8 类）+ 评分方法 | 10 |
 | `/topics/`、`/topics/<slug>/` | AI 专题（豆包 / DeepSeek / ChatGPT / 即梦） | 5 |
 | `/cases/`、`/cases/<slug>/` | 实操案例 | 7 |
-| `/about/` | 关于本站（内容来源、更新规则、评分、免责、隐私） | 1 |
+| `/tags/`、`/tags/<slug>/` | 标签中心（24 个标签：使用条件 / 部署形态 / 能力 / 使用方式） | 25 |
+| `/about/` | 关于本站（内容来源、更新规则、评分、吉祥物、免责、隐私） | 1 |
 | `/search/` | 全站搜索 | 1 |
 | `/service/` | 原 AI 服务落地页（业务入口，保留原路径内容） | 1 |
 | `/404.html` | 404 | 1 |
 
-共 93 个页面。
+共 219 个生成页面（另有 `styleguide/` 组件演示页与根目录历史页面）。
 
 ## 内容与数据
 
 内容全部来自 `src/`，页面是生成产物，**不要手改生成的 HTML**：
 
 - `src/data/categories.json`：8 个分类
-- `src/data/tools.json`：40 个工具（含评分、免费额度、上手步骤、替代工具、核验日期）
+- `src/data/tools.json`：64 个工具（含评分、免费额度、上手步骤、替代工具、核验日期、支持平台、标签）
+- `src/data/tags.json`：24 个标签（`slug` / `name` / `group` / `intro`）
 - `src/data/topics.json`：4 个专题
 - `src/data/cases.json`：6 个案例
 - `src/data/rankings.json`：8 个榜单
-- `src/content/articles/*.md`：教程（front-matter + 受限 Markdown 语法）
+- `src/content/articles/*.md`：74 篇教程（front-matter 含 `category`、`type`、`tags`、`relatedTools`）
+
+新增一个工具：在 `tools.json` 追加对象（`tags` 里的每个值必须已在 `tags.json` 定义，构建会校验）→ 跑构建，工具库、分类页、榜单、标签页、搜索索引、sitemap 会自动更新。新增教程：在 `src/content/articles/` 放一个 `.md`，`type` 取 `basics` / `guide` / `playbook`。
 
 新增一个工具：在 `tools.json` 追加对象 → 跑构建，工具库、分类页、榜单、搜索索引、sitemap 会自动更新。新增教程：在 `src/content/articles/` 放一个 `.md`。
 
@@ -69,6 +73,7 @@ git diff --check
 - `assets/v2/css/components.css`：Header、抽屉、按钮、Hero、搜索、分类卡、工具卡、教程行、排行榜、Footer、面包屑、步骤、FAQ
 - `assets/v2/css/pages.css`：工具详情、筛选条、在线工具、专题、案例、搜索、关于等页面级样式
 - `assets/v2/js/site.js`：抽屉、搜索联想、复制、年份
+- `src/lib/mascot.mjs`：吉祥物「VC 泡」内联 SVG（首页 Hero、404、关于页引用）
 - `styleguide/index.html`：组件与令牌演示页（`noindex`）
 
 品牌橙 `#F97316`、墨黑 `#0B1220`；主按钮用墨黑，橙色只做强调，深色只出现在 Hero 与 Footer。
@@ -101,3 +106,4 @@ git diff --check
 - `_headers` / `_redirects` / `robots.txt` / `sitemap.xml`：部署与 SEO 配置
 - `scripts/audit-site.mjs`：生产前静态审计
 - `src/legacy-home.snapshot`：旧首页快照，用于生成 `/service/`
+

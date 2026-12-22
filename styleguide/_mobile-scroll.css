@@ -1,7 +1,0 @@
-/* 由 scripts/extract-inline-styles.mjs 从 _mobile-scroll.html 抽取，勿手改 */
-html, body { margin: 0; background: #EDEFF3; font: 12px/1.5 ui-monospace, Consolas, monospace; color: #33404F; }
-  .bar { padding: 8px 12px; background: #0B1220; color: #fff; }
-  .row { display: flex; gap: 12px; padding: 12px; align-items: flex-start; }
-  .col { background: #fff; border: 1px solid #D8DEE8; border-radius: 8px; overflow: hidden; }
-  .col .t { padding: 6px 8px; background: #F7F8FA; border-bottom: 1px solid #E5E7EB; font-weight: 700; }
-  iframe { border: 0; display: block; }

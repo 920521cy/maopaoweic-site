@@ -27,6 +27,7 @@ const tools = readJson("src/data/tools.json");
 const topics = readJson("src/data/topics.json");
 const cases = readJson("src/data/cases.json");
 const rankings = readJson("src/data/rankings.json");
+const tags = readJson("src/data/tags.json");
 
 const articleDir = join(root, "src/content/articles");
 const articles = readdirSync(articleDir)
@@ -40,6 +41,7 @@ const articles = readdirSync(articleDir)
       description: meta.description,
       date: meta.date,
       category: meta.category,
+      type: (meta.type || "guide").trim(),
       tags: Array.isArray(meta.tags) ? meta.tags : [meta.tags],
       relatedTools: Array.isArray(meta.relatedTools) ? meta.relatedTools : [meta.relatedTools],
       minutes: readingTime(body),
@@ -57,6 +59,11 @@ const problems = [];
 for (const t of tools) {
   if (!catMap[t.category]) problems.push(`工具 ${t.slug} 的分类不存在：${t.category}`);
   for (const alt of t.alternatives || []) if (!toolMap[alt]) problems.push(`${t.slug} 的替代工具不存在：${alt}`);
+  if (!["cn", "global"].includes(t.region)) problems.push(`工具 ${t.slug} 的 region 只能是 cn 或 global：${t.region}`);
+  if (!["free", "freemium", "paid"].includes(t.pricing)) problems.push(`工具 ${t.slug} 的 pricing 只能是 free / freemium / paid：${t.pricing}`);
+  if (!Array.isArray(t.steps) || t.steps.length < 3) problems.push(`工具 ${t.slug} 缺少上手步骤（至少 3 步）`);
+  if (!Array.isArray(t.faq) || !t.faq.length) problems.push(`工具 ${t.slug} 缺少 FAQ`);
+  if (!Array.isArray(t.platforms) || !t.platforms.length) problems.push(`工具 ${t.slug} 缺少 platforms`);
 }
 for (const t of topics) {
   for (const s of t.toolSlugs) if (!toolMap[s]) problems.push(`专题 ${t.slug} 引用不存在的工具：${s}`);
@@ -64,6 +71,8 @@ for (const t of topics) {
 }
 for (const c of cases) for (const s of c.tools) if (!toolMap[s]) problems.push(`案例 ${c.slug} 引用不存在的工具：${s}`);
 for (const a of articles) for (const s of a.relatedTools || []) if (!toolMap[s]) problems.push(`教程 ${a.slug} 引用不存在的工具：${s}`);
+const tagSlugs = new Set(tags.map((t) => t.slug));
+for (const t of tools) for (const tag of t.tags || []) if (!tagSlugs.has(tag)) problems.push(`工具 ${t.slug} 引用了未定义的标签：${tag}`);
 if (problems.length) {
   console.error("数据校验失败：\n" + problems.map((p) => `  - ${p}`).join("\n"));
   process.exit(1);
@@ -76,8 +85,10 @@ const ctx = {
   cases,
   rankings,
   articles,
+  tags,
   catMap,
   toolMap,
+  tagMap: Object.fromEntries(tags.map((t) => [t.slug, t])),
   byCat,
   onlineTools: ONLINE,
   baseOf
@@ -109,6 +120,9 @@ for (const r of rankings) add(`rankings/${r.slug}/index.html`, more.rankingDetai
 
 for (const item of more.articlesIndex(ctx)) add(item.path, item.html);
 for (const a of articles) add(`articles/${a.slug}/index.html`, more.articleDetail(ctx, a));
+
+add("tags/index.html", more.tagsIndex(ctx));
+for (const t of tags) add(`tags/${t.slug}/index.html`, more.tagDetail(ctx, t));
 
 add("topics/index.html", more.topicsIndex(ctx));
 for (const t of topics) add(`topics/${t.slug}/index.html`, more.topicDetail(ctx, t));
@@ -183,6 +197,8 @@ const urls = [
   ...rankings.map((r) => `rankings/${r.slug}/`),
   "articles/",
   ...articles.map((a) => `articles/${a.slug}/`),
+  "tags/",
+  ...tags.map((t) => `tags/${t.slug}/`),
   "online/",
   ...ONLINE.map((t) => `online/${t.slug}/`),
   "topics/",
@@ -246,6 +262,9 @@ ${cats
 
 ## 教程
 ${articles.map((a) => `- [${a.title}](${SITE.domain}/articles/${a.slug}/)：${a.description}`).join("\n")}
+
+## 标签（按使用条件与能力检索）
+${tags.map((t) => `- [${t.name}](${SITE.domain}/tags/${t.slug}/)：${t.intro}`).join("\n")}
 
 ## 榜单
 - [评分方法与权重](${SITE.domain}/rankings/method/)

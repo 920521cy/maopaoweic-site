@@ -7,8 +7,13 @@ import {
   scoreBar,
   PRICING_LABEL,
   REGION_LABEL,
+  TYPE_LABEL,
+  PLATFORM_LABEL,
   priceBadge
 } from "./config.mjs";
+
+export const typeLabel = (type) => TYPE_LABEL[type] || "教程";
+export const platformText = (list = []) => list.map((p) => PLATFORM_LABEL[p] || p).join(" / ");
 
 const TILE = ["1", "2", "3", "4", "5", "6"];
 
@@ -52,6 +57,7 @@ export const articleRow = (article, base) => `<a class="row-article" href="${bas
   <div class="row-article__t">${esc(article.title)}</div>
   <div class="row-article__d">${esc(article.description)}</div>
   <div class="row-article__meta">
+    <span class="tag-type">${esc(typeLabel(article.type))}</span>
     <span>${cnDate(article.date)}</span><span class="sep">·</span><span>${esc(article.category)}</span><span class="sep">·</span><span>${article.minutes} 分钟读完</span>
   </div>
 </a>`;

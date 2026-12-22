@@ -2,7 +2,8 @@
 title: 豆包第一周：从会问到一个能干活的助手
 description: 七天计划，把豆包从"聊天玩具"变成写作、读文件、做计划的日常工具。
 date: 2026-12-19
-category: 工具教程
+category: 豆包
+type: guide
 tags: 豆包,入门,写作
 relatedTools: doubao,deepseek
 ---

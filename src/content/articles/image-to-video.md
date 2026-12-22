@@ -2,7 +2,8 @@
 title: 图生视频：让一张静图动起来的最小步骤
 description: 首帧选图、单一运动、时长控制、失败重试——四步做出不崩的短视频素材。
 date: 2026-12-21
-category: 工具教程
+category: 视频生成
+type: guide
 tags: 可灵,视频,图生视频
 relatedTools: kling,jimeng
 ---

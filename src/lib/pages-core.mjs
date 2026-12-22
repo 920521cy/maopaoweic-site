@@ -1,5 +1,6 @@
 // 核心页面：首页 / 工具库 / 工具详情 / 分类 / 搜索 / 关于 / 404 / 服务
 import { renderPage } from "./layout.mjs";
+import { mascotSvg, mascotSmall } from "./mascot.mjs";
 import { SITE, esc, cnDate, totalScore, scoreBar, WEIGHTS, WEIGHT_LABEL } from "./config.mjs";
 import {
   toolCard,
@@ -14,7 +15,8 @@ import {
   empty,
   summaryCard,
   regionBadge,
-  priceTag
+  priceTag,
+  platformText
 } from "./ui.mjs";
 
 const page = (ctx, relPath, opts) =>
@@ -34,6 +36,7 @@ export const home = (ctx) => {
   const body = `
 <section class="hero" id="home">
   <div class="wrap-wide hero__inner">
+    <div class="hero__copy">
     <p class="eyebrow">AI 工具导航 · 2026</p>
     <h1>国内外 <span class="nowrap">AI 工具</span>，<em>讲清楚怎么用</em><br>普通人也能上手</h1>
     <p class="hero__sub">
@@ -64,6 +67,11 @@ export const home = (ctx) => {
       <a class="btn btn--on-dark" href="rankings/">查看排行榜</a>
     </div>
     <p class="hero__meta">所有价格与免费额度均标注核验日期，以官网为准。</p>
+    </div>
+    <div class="hero__art">
+      ${mascotSvg()}
+      <p class="hero__art-tip">VC 泡 · 本站吉祥物</p>
+    </div>
   </div>
 </section>
 
@@ -344,6 +352,14 @@ export const toolDetail = (ctx, tool) => {
           <span class="badge badge--brand">${esc(cat.name)}</span>
           <span class="badge">综合 ${score.toFixed(1)} / 5</span>
         </div>
+        <div class="detail-head__tags">
+          ${(tool.tags || [])
+            .map((slug) => ctx.tagMap[slug])
+            .filter(Boolean)
+            .filter((tg) => tg.slug !== "free")
+            .map((tg) => `<a class="chip chip--sm" href="../../tags/${tg.slug}/">${esc(tg.name)}</a>`)
+            .join("")}
+        </div>
       </div>
       <div class="detail-head__cta">
         <a class="btn btn--brand" href="${tool.url}" target="_blank" rel="noopener noreferrer">访问官网</a>
@@ -415,6 +431,7 @@ export const toolDetail = (ctx, tool) => {
         <p class="aside-card__t">关键信息</p>
         <dl class="kv">
           <dt>分类</dt><dd><a href="../../categories/${cat.slug}/">${esc(cat.name)}</a></dd>
+          <dt>平台</dt><dd>${platformText(tool.platforms)}</dd>
           <dt>地区</dt><dd>${tool.region === "cn" ? "国内，直接可用" : "国外，需自备网络条件"}</dd>
           <dt>收费</dt><dd>${esc(tool.price)}</dd>
           <dt>免费额度</dt><dd>${esc(tool.freeQuota)}</dd>
@@ -631,6 +648,15 @@ export const aboutPage = (ctx) => {
         评分细则、打分口径和复核流程写在<a href="../rankings/method/">评分方法</a>页，任何人都可以按同一套规则复算。
       </p>
 
+      <h2 id="mascot">关于吉祥物「VC 泡」</h2>
+      <p>
+        页面右下角那只橙色小机器人叫 VC 泡：圆脑袋、护目镜、头顶不断冒气泡，对应站名里的「冒泡」与「维C」。
+        它的作用是替我做两件事——在你迷路（404）时指路，在你不知道该用哪个工具时提醒一句「先想清楚要做什么」。
+      </p>
+      <p>
+        它没有语音能力，也不会记录你的输入；页面里的所有交互仍然是纯前端完成。如果你喜欢它，截图随便用。
+      </p>
+
       <h2 id="contact">联系方式</h2>
       <p>
         合作、纠错、工具推荐都可以直接找我。微信：<b>${SITE.wechat}</b>
@@ -660,6 +686,7 @@ export const aboutPage = (ctx) => {
           <li><a href="#sources">内容来源</a></li>
           <li><a href="#update">信息更新规则</a></li>
           <li><a href="#ranking">评分与榜单</a></li>
+          <li><a href="#mascot">吉祥物</a></li>
           <li><a href="#contact">联系方式</a></li>
           <li><a href="#disclaimer">免责声明</a></li>
           <li><a href="#privacy">隐私说明</a></li>
@@ -747,6 +774,7 @@ export const notFound = (ctx) => {
 <section class="section">
   <div class="wrap-wide">
     ${crumbs([{ label: "首页", href: "/" }, { label: "页面不存在" }])}
+    <div class="mascot--empty">${mascotSmall()}</div>
     <h1>页面不存在</h1>
     <p class="page-head__sub">链接可能已经调整。可以回到首页，或者直接用搜索找你要的工具和教程。</p>
     <form class="searchbox searchbox--narrow" action="/search/" method="get" role="search">

@@ -2,7 +2,8 @@
 title: 免费额度怎么用才不浪费：一份使用顺序
 description: 先弄清各家的免费口径，再按"高频用免费的、低频用付费的"排顺序，不花冤枉钱。
 date: 2026-12-22
-category: 入门
+category: 免费工具
+type: basics
 tags: 免费,选型,成本
 relatedTools: doubao,deepseek,metaso
 ---

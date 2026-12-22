@@ -3,6 +3,7 @@ title: 提示词怎么写才有用：四段式模板
 description: 不用背提示词技巧，记住「角色+任务+约束+格式」四段式，80% 的日常需求都能一次说清。
 date: 2026-12-18
 category: 提示词
+type: basics
 tags: 提示词,入门,写作
 relatedTools: doubao,deepseek
 ---

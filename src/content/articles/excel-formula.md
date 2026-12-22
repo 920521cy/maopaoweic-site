@@ -2,7 +2,8 @@
 title: Excel 公式不会写？把表结构和需求说清楚就行
 description: 与其背函数，不如学会怎么描述需求。附一份能直接套用的提问模板。
 date: 2026-12-19
-category: 工作流
+category: Excel
+type: playbook
 tags: Excel,办公,公式
 relatedTools: wps-ai,doubao
 ---

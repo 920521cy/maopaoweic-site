@@ -2,7 +2,8 @@
 title: 即梦提示词：中文也能出好图的写法
 description: 主体、场景、风格、光线、构图五段式，中文直接写，附三个常见翻车原因。
 date: 2026-12-21
-category: 提示词
+category: 即梦
+type: playbook
 tags: 即梦,图像,提示词
 relatedTools: jimeng,midjourney
 ---

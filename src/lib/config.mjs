@@ -65,6 +65,23 @@ export const PRICING_LABEL = {
 
 export const REGION_LABEL = { cn: "国内", global: "国外" };
 
+/** 教程类型 */
+export const TYPE_LABEL = {
+  basics: "基础入门",
+  guide: "上手教程",
+  playbook: "玩法清单"
+};
+
+export const PLATFORM_LABEL = {
+  web: "网页",
+  desktop: "桌面客户端",
+  mobile: "手机 App",
+  api: "API",
+  extension: "浏览器插件",
+  ide: "IDE 插件",
+  "self-host": "自部署"
+};
+
 export const priceBadge = (pricing) =>
   pricing === "paid"
     ? { cls: "badge--paid", text: "付费" }
