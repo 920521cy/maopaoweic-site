@@ -34,6 +34,21 @@ D:\Dmaopaoweic-site
 
 ---
 
+## 站点生成方式
+
+页面由 `src/build.mjs`（零依赖 Node ESM）生成，数据在 `src/data/*.json`，教程在 `src/content/articles/*.md`。
+
+- 只允许 `node src/build.mjs` 这类本地生成脚本，不允许引入 npm 依赖、打包器或前端框架
+- **不要手改生成的 HTML**：改模板（`src/lib/*.mjs`）或数据（`src/data/*.json`）后重新构建
+- 生成后必须跑 `node scripts/audit-site.mjs`，通过才算完成
+- 构建会重写 `_headers` 里首页 JSON-LD 的 CSP 哈希，不要手工改那个 sha256
+- 页面里禁止出现 `<style>` 块、`style=` 属性、`on*=` 事件属性（CSP 为 `style-src 'self'`）
+- 新增工具或教程只改数据源，不要复制页面文件
+
+旧版资产 `index.html`（已改为新首页）、`style.css`、`script.js`、`site-data.js` 与 9 个业务页保留用于兼容，改版时不要删除。
+
+---
+
 ## 部署链路
 
 本地 Git
@@ -86,9 +101,9 @@ Cloudflare Pages 会自动部署。
 
 主要文件：
 
-- index.html
-- style.css
-- script.js
+- src/build.mjs（生成器）、src/data/、src/content/
+- assets/v2/css/、assets/v2/js/
+- style.css、script.js（旧服务页资产，勿删）
 
 不要随意删除：
 
@@ -105,14 +120,15 @@ Cloudflare Pages 会自动部署。
 
 ## UI 风格
 
-目标风格：
+新站（`/`、`/tools/`、`/articles/` 等）风格：
 
-- 极简
-- 深色
-- AI 实验室风格
-- 科技感
-- 响应式布局
-- 适配手机
+- 白底为主，深色只出现在 Hero 与 Footer
+- 品牌橙 `#F97316` 只做强调、激活态与重点数字，单屏不超过 3 处
+- 主按钮用墨黑 `#0B1220`，链接用深蓝 `#0B57D0`
+- 卡片式信息密度、克制的描边与阴影、移动端优先
+- 一套令牌在 `assets/v2/css/tokens.css`，不在页面里写死颜色和字号
+
+旧服务页 `/service/` 保留原深色 AI 实验室风格，不要与新站混用。
 
 避免：
 

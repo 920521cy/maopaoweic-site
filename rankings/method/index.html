@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B1220">
+<title>榜单评分方法：权重、打分口径与核验规则 · 冒泡维C</title>
+<meta name="description" content="冒泡维C 榜单的完整评分方法：能力 30%、中文 25%、免费额度 20%、上手 15%、生态 10%，含打分口径、核验更新规则与复算示例。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://maopaoweic.top/rankings/method/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="冒泡维C">
+<meta property="og:title" content="榜单评分方法：权重、打分口径与核验规则 · 冒泡维C">
+<meta property="og:description" content="冒泡维C 榜单的完整评分方法：能力 30%、中文 25%、免费额度 20%、上手 15%、生态 10%，含打分口径、核验更新规则与复算示例。">
+<meta property="og:url" content="https://maopaoweic.top/rankings/method/">
+<meta property="og:image" content="https://maopaoweic.top/assets/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon-32x32.png" type="image/png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/v2/css/tokens.css">
+<link rel="stylesheet" href="../../assets/v2/css/base.css">
+<link rel="stylesheet" href="../../assets/v2/css/components.css">
+<link rel="stylesheet" href="../../assets/v2/css/pages.css">
+
+</head>
+<body id="top">
+
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../../" aria-label="冒泡维C 首页">
+      <span class="brand__mark" aria-hidden="true">VC</span>
+      <span>冒泡维C
+        <span class="brand__sub">AI 工具导航与实践平台</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="主导航">
+      <a href="../../">首页</a>
+      <a href="../../tools/">工具库</a>
+      <a href="../../online/">在线工具</a>
+      <a href="../../articles/">教程</a>
+      <a href="../../rankings/" class="is-active" aria-current="page">排行榜</a>
+      <a href="../../topics/">专题</a>
+      <a href="../../cases/">案例</a>
+      <a href="../../about/">关于</a>
+    </nav>
+
+    <div class="header-tools">
+      <form class="header-search" action="../../search/" method="get" role="search">
+        <svg class="header-search__icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M13.5 13.5 17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <input class="header-search__input" type="search" name="q" placeholder="搜索工具 / 教程" aria-label="站内搜索">
+      </form>
+      <button class="icon-btn menu-btn" type="button" aria-label="打开菜单" aria-expanded="false" data-drawer-open>
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<div class="page-head">
+  <div class="wrap-wide">
+    <nav class="crumbs" aria-label="面包屑"><a href="../../">首页</a><span class="sep">/</span><a href="../../rankings/">排行榜</a><span class="sep">/</span><span>评分方法</span></nav>
+    <h1>榜单评分方法</h1>
+    <p class="page-head__sub">这一页解释分数是怎么来的、谁能复算、以及为什么有的工具明明很火却排在后面。</p>
+  </div>
+</div>
+
+<section class="section section--tight">
+  <div class="wrap-wide wrap-read">
+    <div class="prose">
+      <h2>五个维度与权重</h2>
+      <p>每个工具在五个维度上打 1–5 分，按权重加权后除以 5，得到 1–5 的总分。权重不在单次打分里调整，避免「为了让某个工具进前三而改权重」。</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>维度</th><th>权重</th><th>看什么</th></tr></thead>
+          <tbody>
+            <tr><td>能力上限</td><td>30%</td><td>同类里能做到什么程度：1 只做一件事，3 覆盖主流场景，5 属于第一梯队</td></tr><tr><td>中文可用性</td><td>25%</td><td>1 需要额外网络条件且无中文，3 有中文界面，5 中文原生、表达自然</td></tr><tr><td>免费额度</td><td>20%</td><td>1 没有免费档，3 有额度但很紧，5 长期免费足够日常使用</td></tr><tr><td>上手难度</td><td>15%</td><td>1 需要部署或配置，3 注册即用但有门槛，5 打开就能用</td></tr><tr><td>生态与稳定</td><td>10%</td><td>1 小众易停服，3 有社区，5 大厂或开放 API、插件生态完善</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>打分口径</h2>
+      <ul>
+        <li><b>能力上限</b>：不看功能数量，看它在同类任务里的成品质量。同分档内允许并列。</li>
+        <li><b>中文可用性</b>：直接决定国内用户能不能用。需要额外网络条件的工具，此项最高只能给 2 分。</li>
+        <li><b>免费额度</b>：以「个人日常使用是否要马上付费」为标准，不看企业版。</li>
+        <li><b>上手难度</b>：从打开页面到拿到第一个可用结果需要几步。需要本地部署的直接扣分。</li>
+        <li><b>生态与稳定</b>：是否有开放 API、插件、社区，以及过去一年是否稳定可用。</li>
+      </ul>
+
+      <h2>核验与更新</h2>
+      <ul>
+        <li>每周核对一次价格、免费额度与可用性，核验日期写在榜单头部</li>
+        <li>官方调价或功能下线后，先更新工具详情页，再调整分数</li>
+        <li>连续两次核验无法访问的工具，从榜单移除并在此页记录原因</li>
+      </ul>
+
+      <h2>你不该把榜单当结论</h2>
+      <p>
+        榜单衡量的是「综合体验」，不是「你的具体任务」。做电商图、写代码、做会议纪要，最优解往往不在榜首。
+        更靠谱的做法是：先用<a href="../../online/tool-finder/">工具选择器</a>按任务缩范围，再回榜单看这几个候选的分数与理由。
+      </p>
+
+      <h2>复算示例</h2>
+      <p>以榜首工具为例：能力 5、中文 5、免费 5、上手 5、生态 4，则总分为
+        (5×0.30 + 5×0.25 + 5×0.20 + 5×0.15 + 4×0.10) = 4.9。榜单显示值保留一位小数。</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap-wide">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../../">
+          <span class="brand__mark" aria-hidden="true">VC</span>
+          <span>冒泡维C</span>
+        </a>
+        <p class="footer-desc">AI 工具导航与实践平台。收录国内外主流 AI 工具，每个都写清定位、上手步骤、免费额度与替代方案。</p>
+        <p class="footer-desc footer-desc--last">工具信息每周核验，价格与额度以官网为准。</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>找工具</h4>
+        <a href="../../tools/">全部工具</a>
+        <a href="../../categories/chat/">对话与写作</a>
+        <a href="../../categories/search/">AI 搜索</a>
+        <a href="../../categories/image/">图像生成</a>
+        <a href="../../categories/video/">视频生成</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>学 AI</h4>
+        <a href="../../articles/">上手教程</a>
+        <a href="../../rankings/">排行榜</a>
+        <a href="../../topics/">AI 专题</a>
+        <a href="../../cases/">实操案例</a>
+        <a href="../../online/">在线工具</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>关于</h4>
+        <a href="../../about/">关于本站</a>
+        <a href="../../rankings/method/">评分方法</a>
+        <a href="../../about/#sources">内容来源</a>
+        <a href="../../about/#disclaimer">免责声明</a>
+        <a href="../../about/#contact">联系我</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> maopaoweic.top　·　冒泡维C · AI 工具导航与实践平台</span>
+      <span>本站为个人整理，非任何 AI 产品官方站点　·　<a href="../../service/">服务说明</a>　·　<a href="../../about/#privacy">隐私说明</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="drawer-backdrop" data-drawer-backdrop></div>
+<aside class="drawer" data-drawer aria-hidden="true" aria-label="移动端菜单">
+  <div class="drawer__head">
+    <span class="drawer__title">菜单</span>
+    <button class="icon-btn drawer__close" type="button" aria-label="关闭菜单" data-drawer-close>
+      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+  <form class="drawer__search" action="../../search/" method="get" role="search">
+    <input type="search" name="q" placeholder="搜索工具 / 教程" aria-label="站内搜索">
+  </form>
+  <nav class="drawer__nav">
+      <a href="../../">首页 <span class="arrow">›</span></a>
+      <a href="../../tools/">工具库 <span class="arrow">›</span></a>
+      <a href="../../online/">在线工具 <span class="arrow">›</span></a>
+      <a href="../../articles/">教程 <span class="arrow">›</span></a>
+      <a href="../../rankings/" class="is-active" aria-current="page">排行榜 <span class="arrow">›</span></a>
+      <a href="../../topics/">专题 <span class="arrow">›</span></a>
+      <a href="../../cases/">案例 <span class="arrow">›</span></a>
+      <a href="../../about/">关于 <span class="arrow">›</span></a>
+  </nav>
+  <div class="drawer__cats">
+    <a href="../../categories/chat/">对话与写作</a><a href="../../categories/search/">AI 搜索</a><a href="../../categories/image/">图像生成</a><a href="../../categories/video/">视频生成</a><a href="../../categories/audio/">音频与配音</a><a href="../../categories/office/">办公效率</a><a href="../../categories/code/">编程开发</a><a href="../../categories/agent/">Agent 与自动化</a>
+  </div>
+  <div class="drawer__foot">服务咨询：微信 Lg101369</div>
+</aside>
+
+<script src="../../assets/v2/js/site.js" defer></script>
+</body>
+</html>

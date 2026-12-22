@@ -132,7 +132,7 @@ for (const file of jsFiles) {
 }
 pass(`JavaScript 语法检查完成（${jsFiles.length} 个）`);
 
-const functionsTest = spawnSync(process.execPath, [join(root, "tools", "test-functions.mjs")], {
+const functionsTest = spawnSync(process.execPath, [join(root, "scripts", "test-functions.mjs")], {
   encoding: "utf8"
 });
 

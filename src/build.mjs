@@ -1,0 +1,233 @@
+// 静态站点构建器：node src/build.mjs
+// 只读写仓库内的 HTML/CSS/JS，无第三方依赖，无网络请求。
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+import { createHash } from "node:crypto";
+
+import { SITE, baseOf, readingTime } from "./lib/config.mjs";
+import { parseArticle, renderMarkdown } from "./lib/md.mjs";
+import * as core from "./lib/pages-core.mjs";
+import * as more from "./lib/pages-more.mjs";
+import { ONLINE, finderJs, TOOL_JS } from "./lib/online.mjs";
+
+const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const readJson = (p) => JSON.parse(readFileSync(join(root, p), "utf8"));
+// 模板里缩进产生的行尾空格统一清掉，保证 `git diff --check` 干净
+const tidy = (text) => text.replace(/[ \t]+$/gm, "");
+const write = (relPath, content) => {
+  const target = join(root, relPath);
+  mkdirSync(dirname(target), { recursive: true });
+  writeFileSync(target, typeof content === "string" ? tidy(content) : content, "utf8");
+};
+
+/* ---------------------------------------------------------------- 数据层 */
+const cats = readJson("src/data/categories.json");
+const tools = readJson("src/data/tools.json");
+const topics = readJson("src/data/topics.json");
+const cases = readJson("src/data/cases.json");
+const rankings = readJson("src/data/rankings.json");
+
+const articleDir = join(root, "src/content/articles");
+const articles = readdirSync(articleDir)
+  .filter((f) => f.endsWith(".md"))
+  .map((file) => {
+    const raw = readFileSync(join(articleDir, file), "utf8");
+    const { meta, body } = parseArticle(raw);
+    return {
+      slug: file.replace(/\.md$/, ""),
+      title: meta.title,
+      description: meta.description,
+      date: meta.date,
+      category: meta.category,
+      tags: Array.isArray(meta.tags) ? meta.tags : [meta.tags],
+      relatedTools: Array.isArray(meta.relatedTools) ? meta.relatedTools : [meta.relatedTools],
+      minutes: readingTime(body),
+      html: renderMarkdown(body)
+    };
+  })
+  .sort((a, b) => (a.date < b.date ? 1 : -1));
+
+const catMap = Object.fromEntries(cats.map((c) => [c.slug, c]));
+const toolMap = Object.fromEntries(tools.map((t) => [t.slug, t]));
+const byCat = Object.fromEntries(cats.map((c) => [c.slug, tools.filter((t) => t.category === c.slug)]));
+
+// 数据完整性校验：分类、替代工具、专题引用必须闭合，避免生成死链
+const problems = [];
+for (const t of tools) {
+  if (!catMap[t.category]) problems.push(`工具 ${t.slug} 的分类不存在：${t.category}`);
+  for (const alt of t.alternatives || []) if (!toolMap[alt]) problems.push(`${t.slug} 的替代工具不存在：${alt}`);
+}
+for (const t of topics) {
+  for (const s of t.toolSlugs) if (!toolMap[s]) problems.push(`专题 ${t.slug} 引用不存在的工具：${s}`);
+  for (const s of t.guideSlugs) if (!articles.find((a) => a.slug === s)) problems.push(`专题 ${t.slug} 引用不存在的教程：${s}`);
+}
+for (const c of cases) for (const s of c.tools) if (!toolMap[s]) problems.push(`案例 ${c.slug} 引用不存在的工具：${s}`);
+for (const a of articles) for (const s of a.relatedTools || []) if (!toolMap[s]) problems.push(`教程 ${a.slug} 引用不存在的工具：${s}`);
+if (problems.length) {
+  console.error("数据校验失败：\n" + problems.map((p) => `  - ${p}`).join("\n"));
+  process.exit(1);
+}
+
+const ctx = {
+  cats,
+  tools,
+  topics,
+  cases,
+  rankings,
+  articles,
+  catMap,
+  toolMap,
+  byCat,
+  onlineTools: ONLINE,
+  baseOf
+};
+
+/* ---------------------------------------------- 旧首页快照（必须在写页面之前） */
+const legacyCopy = join(root, "src/legacy-home.snapshot");
+if (!existsSync(legacyCopy)) {
+  const current = readFileSync(join(root, "index.html"), "utf8");
+  if (!/冒泡维C AI Lab/.test(current)) {
+    console.error("未找到旧首页快照，且当前 index.html 已不是旧版，无法生成 /service/。");
+    process.exit(1);
+  }
+  write("src/legacy-home.html", current);
+}
+
+/* ---------------------------------------------------------------- 页面 */
+const outputs = [];
+const add = (path, html) => outputs.push({ path, html });
+
+add("index.html", core.home(ctx));
+add("tools/index.html", core.toolsIndex(ctx));
+for (const tool of tools) add(`tools/${tool.slug}/index.html`, core.toolDetail(ctx, tool));
+for (const cat of cats) add(`categories/${cat.slug}/index.html`, core.categoryPage(ctx, cat));
+
+add("rankings/index.html", more.rankingsIndex(ctx));
+add("rankings/method/index.html", more.rankingMethod(ctx));
+for (const r of rankings) add(`rankings/${r.slug}/index.html`, more.rankingDetail(ctx, r));
+
+for (const item of more.articlesIndex(ctx)) add(item.path, item.html);
+for (const a of articles) add(`articles/${a.slug}/index.html`, more.articleDetail(ctx, a));
+
+add("topics/index.html", more.topicsIndex(ctx));
+for (const t of topics) add(`topics/${t.slug}/index.html`, more.topicDetail(ctx, t));
+
+add("cases/index.html", more.casesIndex(ctx));
+for (const c of cases) add(`cases/${c.slug}/index.html`, more.caseDetail(ctx, c));
+
+add("online/index.html", more.onlineIndex(ctx));
+for (const t of ONLINE) add(`online/${t.slug}/index.html`, more.onlineDetail(ctx, t));
+
+add("about/index.html", core.aboutPage(ctx));
+add("search/index.html", core.searchPage(ctx));
+add("404.html", core.notFound(ctx));
+
+for (const { path, html } of outputs) write(path, html);
+
+/* ------------------------------------------------- 在线工具的脚本文件 */
+write("assets/v2/js/online/tool-finder.js", finderJs(tools));
+for (const [slug, code] of Object.entries(TOOL_JS)) {
+  write(`assets/v2/js/online/${slug}.js`, code);
+}
+
+/* ------------------------------------------------------------ 搜索索引 */
+const searchIndex = [
+  ...tools.map((t) => ({
+    t: "工具",
+    n: t.name,
+    d: `${t.tagline} · ${catMap[t.category].name}`,
+    u: `tools/${t.slug}/`,
+    k: [t.en, t.vendor, catMap[t.category].name, ...(t.fitFor || []), ...(t.features || [])].join(" ")
+  })),
+  ...articles.map((a) => ({
+    t: "教程",
+    n: a.title,
+    d: a.description,
+    u: `articles/${a.slug}/`,
+    k: [a.category, ...(a.tags || [])].join(" ")
+  })),
+  ...topics.map((t) => ({
+    t: "专题",
+    n: t.name,
+    d: t.kicker,
+    u: `topics/${t.slug}/`,
+    k: [t.product, t.vendor, ...(t.why || [])].join(" ")
+  })),
+  ...cases.map((c) => ({
+    t: "案例",
+    n: c.title,
+    d: c.summary,
+    u: `cases/${c.slug}/`,
+    k: [c.scene, ...(c.tips || [])].join(" ")
+  })),
+  ...rankings.map((r) => ({
+    t: "榜单",
+    n: r.name,
+    d: r.intro,
+    u: `rankings/${r.slug}/`,
+    k: catMap[r.category].name
+  }))
+];
+write("assets/v2/data/search-index.json", JSON.stringify(searchIndex));
+
+/* --------------------------------------------------------------- 站点地图 */
+const today = new Date().toISOString().slice(0, 10);
+const urls = [
+  "",
+  "tools/",
+  ...tools.map((t) => `tools/${t.slug}/`),
+  ...cats.map((c) => `categories/${c.slug}/`),
+  "rankings/",
+  "rankings/method/",
+  ...rankings.map((r) => `rankings/${r.slug}/`),
+  "articles/",
+  ...articles.map((a) => `articles/${a.slug}/`),
+  "online/",
+  ...ONLINE.map((t) => `online/${t.slug}/`),
+  "topics/",
+  ...topics.map((t) => `topics/${t.slug}/`),
+  "cases/",
+  ...cases.map((c) => `cases/${c.slug}/`),
+  "about/",
+  "service/"
+];
+const priority = (u) => (u === "" ? "1.0" : u.split("/").length <= 2 ? "0.9" : "0.7");
+write(
+  "sitemap.xml",
+  `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls
+  .map(
+    (u) => `  <url>
+    <loc>${SITE.domain}/${u}</loc>
+    <lastmod>${today}</lastmod>
+    <changefreq>${u === "" ? "daily" : "weekly"}</changefreq>
+    <priority>${priority(u)}</priority>
+  </url>`
+  )
+  .join("\n")}
+</urlset>
+`
+);
+
+/* ------------------------------------------------- 服务页（旧单页迁入） */
+let legacy = readFileSync(legacyCopy, "utf8");
+legacy = legacy.replace(/\b(href|src)="(?![a-z]+:|\/|#|mailto:|tel:|data:)([^"]+)"/gi, '$1="../$2"');
+legacy = legacy.replaceAll('https://maopaoweic.top/"', 'https://maopaoweic.top/service/"');
+write("service/index.html", legacy);
+
+/* --------------------------------------------- 首页 JSON-LD 与 CSP 同步 */
+const homeHtml = readFileSync(join(root, "index.html"), "utf8");
+const jsonLd = homeHtml.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1] || "";
+if (!jsonLd) {
+  console.error("首页缺少 JSON-LD，无法同步 CSP 哈希。");
+  process.exit(1);
+}
+const hash = createHash("sha256").update(jsonLd).digest("base64");
+const headersPath = join(root, "_headers");
+const headers = readFileSync(headersPath, "utf8").replace(/'sha256-[A-Za-z0-9+/=]+'/, `'sha256-${hash}'`);
+writeFileSync(headersPath, headers, "utf8");
+
+console.log(`构建完成：${outputs.length} 个页面 · ${articles.length} 篇教程 · ${tools.length} 个工具`);
+console.log(`CSP JSON-LD 哈希：sha256-${hash}`);

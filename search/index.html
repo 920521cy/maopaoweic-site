@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B1220">
+<title>全站搜索：工具、教程、专题与案例 · 冒泡维C</title>
+<meta name="description" content="在冒泡维C 全站搜索 AI 工具、上手教程、品牌专题与实操案例，输入关键词即时匹配结果。">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://maopaoweic.top/search/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="冒泡维C">
+<meta property="og:title" content="全站搜索：工具、教程、专题与案例 · 冒泡维C">
+<meta property="og:description" content="在冒泡维C 全站搜索 AI 工具、上手教程、品牌专题与实操案例，输入关键词即时匹配结果。">
+<meta property="og:url" content="https://maopaoweic.top/search/">
+<meta property="og:image" content="https://maopaoweic.top/assets/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon-32x32.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/v2/css/tokens.css">
+<link rel="stylesheet" href="../assets/v2/css/base.css">
+<link rel="stylesheet" href="../assets/v2/css/components.css">
+<link rel="stylesheet" href="../assets/v2/css/pages.css">
+
+</head>
+<body id="top">
+
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../" aria-label="冒泡维C 首页">
+      <span class="brand__mark" aria-hidden="true">VC</span>
+      <span>冒泡维C
+        <span class="brand__sub">AI 工具导航与实践平台</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="主导航">
+      <a href="../">首页</a>
+      <a href="../tools/">工具库</a>
+      <a href="../online/">在线工具</a>
+      <a href="../articles/">教程</a>
+      <a href="../rankings/">排行榜</a>
+      <a href="../topics/">专题</a>
+      <a href="../cases/">案例</a>
+      <a href="../about/">关于</a>
+    </nav>
+
+    <div class="header-tools">
+      <form class="header-search" action="../search/" method="get" role="search">
+        <svg class="header-search__icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M13.5 13.5 17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <input class="header-search__input" type="search" name="q" placeholder="搜索工具 / 教程" aria-label="站内搜索">
+      </form>
+      <button class="icon-btn menu-btn" type="button" aria-label="打开菜单" aria-expanded="false" data-drawer-open>
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<div class="page-head">
+  <div class="wrap-wide">
+    <nav class="crumbs" aria-label="面包屑"><a href="../">首页</a><span class="sep">/</span><span>搜索</span></nav>
+    <h1>全站搜索</h1>
+    <p class="page-head__sub">搜工具、教程、专题、案例。输入关键词即时匹配，不需要回车。</p>
+    <form class="searchbox" action="./" method="get" role="search">
+      <div class="searchbox__field">
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.7"/>
+          <path d="M13.5 13.5 17 17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+        <input class="searchbox__input" type="search" name="q" id="q" placeholder="例如：免费、豆包、封面图、Excel" aria-label="站内搜索" autocomplete="off">
+        <button class="searchbox__btn" type="submit">搜索</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<section class="section section--tight">
+  <div class="wrap-wide">
+    <p class="meta" id="searchStatus">输入关键词开始搜索。</p>
+    <div class="search-results" id="searchResults"></div>
+    <div class="chips" id="searchHot">
+      <span class="chips__label">试试：</span>
+      <a class="chip" href="?q=豆包">豆包</a>
+      <a class="chip" href="?q=免费">免费</a>
+      <a class="chip" href="?q=封面">封面图</a>
+      <a class="chip" href="?q=Excel">Excel</a>
+      <a class="chip" href="?q=提示词">提示词</a>
+      <a class="chip" href="?q=Agent">Agent</a>
+    </div>
+
+    <div class="search-browse">
+      <p class="search-browse__t">也可以按分类逛逛</p>
+      <div class="chips">
+        <a class="chip" href="../categories/chat/">对话与写作</a>
+        <a class="chip" href="../categories/search/">AI 搜索</a>
+        <a class="chip" href="../categories/image/">图像生成</a>
+        <a class="chip" href="../categories/video/">视频生成</a>
+        <a class="chip" href="../categories/audio/">音频与配音</a>
+        <a class="chip" href="../categories/office/">办公效率</a>
+        <a class="chip" href="../categories/code/">编程开发</a>
+        <a class="chip" href="../categories/agent/">Agent 与自动化</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap-wide">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../">
+          <span class="brand__mark" aria-hidden="true">VC</span>
+          <span>冒泡维C</span>
+        </a>
+        <p class="footer-desc">AI 工具导航与实践平台。收录国内外主流 AI 工具，每个都写清定位、上手步骤、免费额度与替代方案。</p>
+        <p class="footer-desc footer-desc--last">工具信息每周核验，价格与额度以官网为准。</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>找工具</h4>
+        <a href="../tools/">全部工具</a>
+        <a href="../categories/chat/">对话与写作</a>
+        <a href="../categories/search/">AI 搜索</a>
+        <a href="../categories/image/">图像生成</a>
+        <a href="../categories/video/">视频生成</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>学 AI</h4>
+        <a href="../articles/">上手教程</a>
+        <a href="../rankings/">排行榜</a>
+        <a href="../topics/">AI 专题</a>
+        <a href="../cases/">实操案例</a>
+        <a href="../online/">在线工具</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>关于</h4>
+        <a href="../about/">关于本站</a>
+        <a href="../rankings/method/">评分方法</a>
+        <a href="../about/#sources">内容来源</a>
+        <a href="../about/#disclaimer">免责声明</a>
+        <a href="../about/#contact">联系我</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> maopaoweic.top　·　冒泡维C · AI 工具导航与实践平台</span>
+      <span>本站为个人整理，非任何 AI 产品官方站点　·　<a href="../service/">服务说明</a>　·　<a href="../about/#privacy">隐私说明</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="drawer-backdrop" data-drawer-backdrop></div>
+<aside class="drawer" data-drawer aria-hidden="true" aria-label="移动端菜单">
+  <div class="drawer__head">
+    <span class="drawer__title">菜单</span>
+    <button class="icon-btn drawer__close" type="button" aria-label="关闭菜单" data-drawer-close>
+      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+  <form class="drawer__search" action="../search/" method="get" role="search">
+    <input type="search" name="q" placeholder="搜索工具 / 教程" aria-label="站内搜索">
+  </form>
+  <nav class="drawer__nav">
+      <a href="../">首页 <span class="arrow">›</span></a>
+      <a href="../tools/">工具库 <span class="arrow">›</span></a>
+      <a href="../online/">在线工具 <span class="arrow">›</span></a>
+      <a href="../articles/">教程 <span class="arrow">›</span></a>
+      <a href="../rankings/">排行榜 <span class="arrow">›</span></a>
+      <a href="../topics/">专题 <span class="arrow">›</span></a>
+      <a href="../cases/">案例 <span class="arrow">›</span></a>
+      <a href="../about/">关于 <span class="arrow">›</span></a>
+  </nav>
+  <div class="drawer__cats">
+    <a href="../categories/chat/">对话与写作</a><a href="../categories/search/">AI 搜索</a><a href="../categories/image/">图像生成</a><a href="../categories/video/">视频生成</a><a href="../categories/audio/">音频与配音</a><a href="../categories/office/">办公效率</a><a href="../categories/code/">编程开发</a><a href="../categories/agent/">Agent 与自动化</a>
+  </div>
+  <div class="drawer__foot">服务咨询：微信 Lg101369</div>
+</aside>
+
+<script src="../assets/v2/js/site.js" defer></script>
+<script src="../assets/v2/js/search.js" defer></script>
+</body>
+</html>

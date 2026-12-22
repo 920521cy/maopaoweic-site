@@ -1,0 +1,10 @@
+[
+  { "slug": "chat", "name": "对话助手排行榜", "category": "chat", "intro": "谁最适合当你的日常主力助手。重点看中文表达、免费可用性与上手难度。", "verifiedAt": "2026-12-22" },
+  { "slug": "search", "name": "AI 搜索排行榜", "category": "search", "intro": "谁能给出可信、带来源的答案。资料调研前先看这一榜。", "verifiedAt": "2026-12-22" },
+  { "slug": "image", "name": "图像生成排行榜", "category": "image", "intro": "出图质量、可控性与成本的平衡。做封面、配图、电商图看这里。", "verifiedAt": "2026-12-22" },
+  { "slug": "video", "name": "视频生成排行榜", "category": "video", "intro": "镜头稳定性、时长与价格。短视频与分镜预演选型参考。", "verifiedAt": "2026-12-22" },
+  { "slug": "audio", "name": "音频与配音排行榜", "category": "audio", "intro": "中文自然度、音色数量与商用授权。口播与有声内容选型。", "verifiedAt": "2026-12-22" },
+  { "slug": "office", "name": "办公效率排行榜", "category": "office", "intro": "文档、表格、会议纪要的实际可用度，不只看功能列表。", "verifiedAt": "2026-12-22" },
+  { "slug": "code", "name": "编程开发排行榜", "category": "code", "intro": "补全质量、项目级理解与国内可用性。开发者选型参考。", "verifiedAt": "2026-12-22" },
+  { "slug": "agent", "name": "Agent 自动化排行榜", "category": "agent", "intro": "能不能真的把重复流程跑起来，以及维护成本有多高。", "verifiedAt": "2026-12-22" }
+]

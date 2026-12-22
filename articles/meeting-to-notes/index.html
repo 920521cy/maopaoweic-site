@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B1220">
+<title>会议纪要自动化：录音到待办的四步 · 冒泡维C</title>
+<meta name="description" content="转写、区分发言人、提炼结论、生成待办，每一步都有坑，这篇说清楚。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://maopaoweic.top/articles/meeting-to-notes/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="冒泡维C">
+<meta property="og:title" content="会议纪要自动化：录音到待办的四步 · 冒泡维C">
+<meta property="og:description" content="转写、区分发言人、提炼结论、生成待办，每一步都有坑，这篇说清楚。">
+<meta property="og:url" content="https://maopaoweic.top/articles/meeting-to-notes/">
+<meta property="og:image" content="https://maopaoweic.top/assets/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon-32x32.png" type="image/png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/v2/css/tokens.css">
+<link rel="stylesheet" href="../../assets/v2/css/base.css">
+<link rel="stylesheet" href="../../assets/v2/css/components.css">
+<link rel="stylesheet" href="../../assets/v2/css/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"会议纪要自动化：录音到待办的四步","description":"转写、区分发言人、提炼结论、生成待办，每一步都有坑，这篇说清楚。","datePublished":"2026-12-21","dateModified":"2026-12-21","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/meeting-to-notes/"}</script>
+</head>
+<body id="top">
+
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../../" aria-label="冒泡维C 首页">
+      <span class="brand__mark" aria-hidden="true">VC</span>
+      <span>冒泡维C
+        <span class="brand__sub">AI 工具导航与实践平台</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="主导航">
+      <a href="../../">首页</a>
+      <a href="../../tools/">工具库</a>
+      <a href="../../online/">在线工具</a>
+      <a href="../../articles/" class="is-active" aria-current="page">教程</a>
+      <a href="../../rankings/">排行榜</a>
+      <a href="../../topics/">专题</a>
+      <a href="../../cases/">案例</a>
+      <a href="../../about/">关于</a>
+    </nav>
+
+    <div class="header-tools">
+      <form class="header-search" action="../../search/" method="get" role="search">
+        <svg class="header-search__icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M13.5 13.5 17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <input class="header-search__input" type="search" name="q" placeholder="搜索工具 / 教程" aria-label="站内搜索">
+      </form>
+      <button class="icon-btn menu-btn" type="button" aria-label="打开菜单" aria-expanded="false" data-drawer-open>
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<div class="page-head">
+  <div class="wrap-wide wrap-read">
+    <nav class="crumbs" aria-label="面包屑"><a href="../">首页</a><span class="sep">/</span><a href="../../articles/">上手教程</a><span class="sep">/</span><span>工作流</span></nav>
+    <h1>会议纪要自动化：录音到待办的四步</h1>
+    <p class="page-head__sub">转写、区分发言人、提炼结论、生成待办，每一步都有坑，这篇说清楚。</p>
+    <div class="row-article__meta article-meta">
+      <span>2026 年 12 月 21 日</span><span class="sep">·</span><span>工作流</span><span class="sep">·</span><span>1 分钟读完</span>
+    </div>
+  </div>
+</div>
+
+<section class="section section--tight">
+  <div class="wrap-wide wrap-read">
+    <article class="prose">
+      <p>开完会还要花一小时写纪要，是很多人的日常。这件事现在可以压到十分钟，但前提是流程对。</p>
+<h2>第一步：保证录音质量</h2>
+<p>手机放桌中间，别放口袋。多人会议尽量用会议室麦克风。<strong>录音质量决定后面所有步骤的上限。</strong></p>
+<h2>第二步：转写并区分发言人</h2>
+<p>用转写工具时先设定发言人数量。两个人说成四个，后面全乱。</p>
+<h2>第三步：提炼结论，而不是复述</h2>
+<p>让 AI 按三个固定块输出：</p>
+<ul><li>已达成的结论（3 条以内）</li><li>待确认的分歧（谁负责确认）</li><li>待办事项（做什么、谁做、什么时候）</li></ul>
+<p><strong>千万别让它逐段总结</strong>，那样得到的是一份更长的会议记录。</p>
+<h2>第四步：待办进系统</h2>
+<p>纪要发出去就结束的会议，等于没开。把待办提取成任务，分配负责人，下次会议开头先过一遍。</p>
+<h2>一个提醒</h2>
+<p>涉及金额、合同条款、人事决定的会议，AI 纪要只能作为草稿。<strong>关键结论必须回听原声核对。</strong></p>
+    </article>
+
+    <div class="article-tools">
+      <p class="article-tools__t">这篇提到的工具</p>
+      <div class="card-grid card-grid--tight">
+        <a class="card-tool" href="../../tools/tingwu/" data-tool data-cat="office" data-region="cn" data-price="freemium" data-name="通义听悟 Tingwu 录音转文字与会议纪要专用" data-cat-name="办公效率">
+  <span class="card-tool__top">
+    <span class="tile tile--1" aria-hidden="true">通</span>
+    <span>
+      <span class="card-tool__name">通义听悟</span>
+      <span class="card-tool__en">Tingwu</span>
+    </span>
+  </span>
+  <span class="card-tool__desc">录音转文字与会议纪要专用</span>
+  <span class="card-tool__foot">
+    <span class="badge badge--cn">国内</span>
+    <span class="card-tool__cat">办公效率 · 免费 + 付费</span>
+  </span>
+</a>
+        <a class="card-tool" href="../../tools/feishu-ai/" data-tool data-cat="office" data-region="cn" data-price="freemium" data-name="飞书智能伙伴 Feishu AI 会议、文档、群聊里的 AI 助手" data-cat-name="办公效率">
+  <span class="card-tool__top">
+    <span class="tile tile--2" aria-hidden="true">飞</span>
+    <span>
+      <span class="card-tool__name">飞书智能伙伴</span>
+      <span class="card-tool__en">Feishu AI</span>
+    </span>
+  </span>
+  <span class="card-tool__desc">会议、文档、群聊里的 AI 助手</span>
+  <span class="card-tool__foot">
+    <span class="badge badge--cn">国内</span>
+    <span class="card-tool__cat">办公效率 · 免费 + 付费</span>
+  </span>
+</a>
+      </div>
+    </div>
+
+    <nav class="prev-next" aria-label="上一篇下一篇">
+      <a href="../../articles/chatgpt-workflow/"><span>上一篇</span>把 ChatGPT 变成工作流，而不是搜索框</a>
+      <a href="../../articles/jimeng-prompt/"><span>下一篇</span>即梦提示词：中文也能出好图的写法</a>
+    </nav>
+
+    <div class="article-related">
+      <p class="article-tools__t">相关教程</p>
+      <div class="article-list">
+        <a class="row-article" href="../../articles/chatgpt-workflow/">
+  <div class="row-article__t">把 ChatGPT 变成工作流，而不是搜索框</div>
+  <div class="row-article__d">三步把零散对话整理成可复用的工作流：固定指令、固定模板、固定验收标准。</div>
+  <div class="row-article__meta">
+    <span>2026 年 12 月 20 日</span><span class="sep">·</span><span>工作流</span><span class="sep">·</span><span>1 分钟读完</span>
+  </div>
+</a>
+        <a class="row-article" href="../../articles/excel-formula/">
+  <div class="row-article__t">Excel 公式不会写？把表结构和需求说清楚就行</div>
+  <div class="row-article__d">与其背函数，不如学会怎么描述需求。附一份能直接套用的提问模板。</div>
+  <div class="row-article__meta">
+    <span>2026 年 12 月 19 日</span><span class="sep">·</span><span>工作流</span><span class="sep">·</span><span>1 分钟读完</span>
+  </div>
+</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap-wide">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../../">
+          <span class="brand__mark" aria-hidden="true">VC</span>
+          <span>冒泡维C</span>
+        </a>
+        <p class="footer-desc">AI 工具导航与实践平台。收录国内外主流 AI 工具，每个都写清定位、上手步骤、免费额度与替代方案。</p>
+        <p class="footer-desc footer-desc--last">工具信息每周核验，价格与额度以官网为准。</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>找工具</h4>
+        <a href="../../tools/">全部工具</a>
+        <a href="../../categories/chat/">对话与写作</a>
+        <a href="../../categories/search/">AI 搜索</a>
+        <a href="../../categories/image/">图像生成</a>
+        <a href="../../categories/video/">视频生成</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>学 AI</h4>
+        <a href="../../articles/">上手教程</a>
+        <a href="../../rankings/">排行榜</a>
+        <a href="../../topics/">AI 专题</a>
+        <a href="../../cases/">实操案例</a>
+        <a href="../../online/">在线工具</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>关于</h4>
+        <a href="../../about/">关于本站</a>
+        <a href="../../rankings/method/">评分方法</a>
+        <a href="../../about/#sources">内容来源</a>
+        <a href="../../about/#disclaimer">免责声明</a>
+        <a href="../../about/#contact">联系我</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> maopaoweic.top　·　冒泡维C · AI 工具导航与实践平台</span>
+      <span>本站为个人整理，非任何 AI 产品官方站点　·　<a href="../../service/">服务说明</a>　·　<a href="../../about/#privacy">隐私说明</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="drawer-backdrop" data-drawer-backdrop></div>
+<aside class="drawer" data-drawer aria-hidden="true" aria-label="移动端菜单">
+  <div class="drawer__head">
+    <span class="drawer__title">菜单</span>
+    <button class="icon-btn drawer__close" type="button" aria-label="关闭菜单" data-drawer-close>
+      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+  <form class="drawer__search" action="../../search/" method="get" role="search">
+    <input type="search" name="q" placeholder="搜索工具 / 教程" aria-label="站内搜索">
+  </form>
+  <nav class="drawer__nav">
+      <a href="../../">首页 <span class="arrow">›</span></a>
+      <a href="../../tools/">工具库 <span class="arrow">›</span></a>
+      <a href="../../online/">在线工具 <span class="arrow">›</span></a>
+      <a href="../../articles/" class="is-active" aria-current="page">教程 <span class="arrow">›</span></a>
+      <a href="../../rankings/">排行榜 <span class="arrow">›</span></a>
+      <a href="../../topics/">专题 <span class="arrow">›</span></a>
+      <a href="../../cases/">案例 <span class="arrow">›</span></a>
+      <a href="../../about/">关于 <span class="arrow">›</span></a>
+  </nav>
+  <div class="drawer__cats">
+    <a href="../../categories/chat/">对话与写作</a><a href="../../categories/search/">AI 搜索</a><a href="../../categories/image/">图像生成</a><a href="../../categories/video/">视频生成</a><a href="../../categories/audio/">音频与配音</a><a href="../../categories/office/">办公效率</a><a href="../../categories/code/">编程开发</a><a href="../../categories/agent/">Agent 与自动化</a>
+  </div>
+  <div class="drawer__foot">服务咨询：微信 Lg101369</div>
+</aside>
+
+<script src="../../assets/v2/js/site.js" defer></script>
+</body>
+</html>

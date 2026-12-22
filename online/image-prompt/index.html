@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B1220">
+<title>AI 绘画提示词生成器：提示词工具 · 冒泡维C</title>
+<meta name="description" content="把「我想要一张好看的图」拆成模型能听懂的分段提示词。 纯前端本地运行，无需登录，输入内容不上传。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://maopaoweic.top/online/image-prompt/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="冒泡维C">
+<meta property="og:title" content="AI 绘画提示词生成器：提示词工具 · 冒泡维C">
+<meta property="og:description" content="把「我想要一张好看的图」拆成模型能听懂的分段提示词。 纯前端本地运行，无需登录，输入内容不上传。">
+<meta property="og:url" content="https://maopaoweic.top/online/image-prompt/">
+<meta property="og:image" content="https://maopaoweic.top/assets/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon-32x32.png" type="image/png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/v2/css/tokens.css">
+<link rel="stylesheet" href="../../assets/v2/css/base.css">
+<link rel="stylesheet" href="../../assets/v2/css/components.css">
+<link rel="stylesheet" href="../../assets/v2/css/pages.css">
+
+</head>
+<body id="top">
+
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../../" aria-label="冒泡维C 首页">
+      <span class="brand__mark" aria-hidden="true">VC</span>
+      <span>冒泡维C
+        <span class="brand__sub">AI 工具导航与实践平台</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="主导航">
+      <a href="../../">首页</a>
+      <a href="../../tools/">工具库</a>
+      <a href="../../online/" class="is-active" aria-current="page">在线工具</a>
+      <a href="../../articles/">教程</a>
+      <a href="../../rankings/">排行榜</a>
+      <a href="../../topics/">专题</a>
+      <a href="../../cases/">案例</a>
+      <a href="../../about/">关于</a>
+    </nav>
+
+    <div class="header-tools">
+      <form class="header-search" action="../../search/" method="get" role="search">
+        <svg class="header-search__icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M13.5 13.5 17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <input class="header-search__input" type="search" name="q" placeholder="搜索工具 / 教程" aria-label="站内搜索">
+      </form>
+      <button class="icon-btn menu-btn" type="button" aria-label="打开菜单" aria-expanded="false" data-drawer-open>
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<div class="page-head">
+  <div class="wrap-wide">
+    <nav class="crumbs" aria-label="面包屑"><a href="../../">首页</a><span class="sep">/</span><a href="../../online/">在线工具</a><span class="sep">/</span><span>AI 绘画提示词生成器</span></nav>
+    <h1>AI 绘画提示词生成器</h1>
+    <p class="page-head__sub">把「我想要一张好看的图」拆成模型能听懂的分段提示词。</p>
+    <div class="chips">
+      <span class="chip">纯前端 · 本地计算</span>
+      <span class="chip">无需登录</span>
+      <span class="chip">提示词工具</span>
+    </div>
+  </div>
+</div>
+
+<section class="section section--tight">
+  <div class="wrap-wide">
+    <div class="tool-layout">
+  <form class="tool-form" data-tool>
+<div class="field-grid">
+<div class="field">
+      <label for="f-subject">画面主体</label>
+      <input id="f-subject" type="text" placeholder="例如：一杯加冰的柠檬气泡水，杯壁有水珠">
+      <p class="field__hint">写具体物件、数量、材质，别写「好看的东西」</p>
+    </div>
+<div class="field">
+      <label for="f-style">风格</label>
+      <select id="f-style">
+        <option>真实摄影</option><option>3D 渲染</option><option>扁平插画</option>
+        <option>水彩手绘</option><option>赛博朋克</option><option>国潮插画</option>
+        <option>极简线稿</option><option>粘土定格</option>
+      </select>
+
+    </div>
+<div class="field">
+      <label for="f-scene">场景 / 背景</label>
+      <input id="f-scene" type="text" placeholder="例如：浅木色台面，虚化的绿植背景">
+
+    </div>
+<div class="field">
+      <label for="f-light">光线</label>
+      <select id="f-light">
+        <option>自然侧光</option><option>柔和棚拍光</option><option>逆光轮廓光</option>
+        <option>冷暖对比光</option><option>夜景霓虹光</option><option>低照度氛围光</option>
+      </select>
+
+    </div>
+<div class="field">
+      <label for="f-ratio">画幅</label>
+      <select id="f-ratio">
+        <option value="16:9 横图">16:9 横图（文章封面、Banner）</option>
+        <option value="9:16 竖图">9:16 竖图（短视频封面、手机海报）</option>
+        <option value="1:1 方图">1:1 方图（头像、商品主图）</option>
+        <option value="4:5 竖版">4:5 竖版（小红书、种草图）</option>
+      </select>
+
+    </div>
+<div class="field">
+      <label for="f-use">用途</label>
+      <select id="f-use">
+        <option>文章 / 公众号封面</option><option>电商商品主图</option>
+        <option>社交平台配图</option><option>海报主视觉</option><option>头像 / IP 形象</option>
+      </select>
+
+    </div>
+<div class="field">
+      <label for="f-space">留白位置</label>
+      <select id="f-space">
+        <option>不需要留白</option><option>右侧留白放标题</option>
+        <option>上方留白放标题</option><option>下方留白放说明</option>
+      </select>
+
+    </div>
+<div class="field">
+      <label for="f-neg">不要出现的内容</label>
+      <input id="f-neg" type="text" placeholder="例如：文字、水印、多手指">
+
+    </div>
+</div>
+    <div class="btn-row">
+      <button class="btn btn--brand" type="submit">生成结果</button>
+      <button class="btn btn--ghost" type="reset">清空</button>
+    </div>
+  </form>
+  <div class="tool-out">
+    <div class="tool-out__head">
+      <span class="tool-out__t">结果</span>
+      <button class="btn btn--sm btn--ghost" type="button" data-copy-result disabled>复制结果</button>
+    </div>
+    <div class="tool-out__body" id="out" aria-live="polite">填完左边，点「生成结果」。</div>
+  </div>
+</div>
+    <div class="callout callout--gray online-note">生成的提示词按「主体—场景—风格—光线—构图—画幅」分段。不同模型对自然语言和关键词的偏好不同，可先整段试，再按结果删减。</div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap-wide">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../../">
+          <span class="brand__mark" aria-hidden="true">VC</span>
+          <span>冒泡维C</span>
+        </a>
+        <p class="footer-desc">AI 工具导航与实践平台。收录国内外主流 AI 工具，每个都写清定位、上手步骤、免费额度与替代方案。</p>
+        <p class="footer-desc footer-desc--last">工具信息每周核验，价格与额度以官网为准。</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>找工具</h4>
+        <a href="../../tools/">全部工具</a>
+        <a href="../../categories/chat/">对话与写作</a>
+        <a href="../../categories/search/">AI 搜索</a>
+        <a href="../../categories/image/">图像生成</a>
+        <a href="../../categories/video/">视频生成</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>学 AI</h4>
+        <a href="../../articles/">上手教程</a>
+        <a href="../../rankings/">排行榜</a>
+        <a href="../../topics/">AI 专题</a>
+        <a href="../../cases/">实操案例</a>
+        <a href="../../online/">在线工具</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>关于</h4>
+        <a href="../../about/">关于本站</a>
+        <a href="../../rankings/method/">评分方法</a>
+        <a href="../../about/#sources">内容来源</a>
+        <a href="../../about/#disclaimer">免责声明</a>
+        <a href="../../about/#contact">联系我</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> maopaoweic.top　·　冒泡维C · AI 工具导航与实践平台</span>
+      <span>本站为个人整理，非任何 AI 产品官方站点　·　<a href="../../service/">服务说明</a>　·　<a href="../../about/#privacy">隐私说明</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="drawer-backdrop" data-drawer-backdrop></div>
+<aside class="drawer" data-drawer aria-hidden="true" aria-label="移动端菜单">
+  <div class="drawer__head">
+    <span class="drawer__title">菜单</span>
+    <button class="icon-btn drawer__close" type="button" aria-label="关闭菜单" data-drawer-close>
+      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+  <form class="drawer__search" action="../../search/" method="get" role="search">
+    <input type="search" name="q" placeholder="搜索工具 / 教程" aria-label="站内搜索">
+  </form>
+  <nav class="drawer__nav">
+      <a href="../../">首页 <span class="arrow">›</span></a>
+      <a href="../../tools/">工具库 <span class="arrow">›</span></a>
+      <a href="../../online/" class="is-active" aria-current="page">在线工具 <span class="arrow">›</span></a>
+      <a href="../../articles/">教程 <span class="arrow">›</span></a>
+      <a href="../../rankings/">排行榜 <span class="arrow">›</span></a>
+      <a href="../../topics/">专题 <span class="arrow">›</span></a>
+      <a href="../../cases/">案例 <span class="arrow">›</span></a>
+      <a href="../../about/">关于 <span class="arrow">›</span></a>
+  </nav>
+  <div class="drawer__cats">
+    <a href="../../categories/chat/">对话与写作</a><a href="../../categories/search/">AI 搜索</a><a href="../../categories/image/">图像生成</a><a href="../../categories/video/">视频生成</a><a href="../../categories/audio/">音频与配音</a><a href="../../categories/office/">办公效率</a><a href="../../categories/code/">编程开发</a><a href="../../categories/agent/">Agent 与自动化</a>
+  </div>
+  <div class="drawer__foot">服务咨询：微信 Lg101369</div>
+</aside>
+
+<script src="../../assets/v2/js/site.js" defer></script>
+<script src="../../assets/v2/js/online/image-prompt.js" defer></script>
+</body>
+</html>

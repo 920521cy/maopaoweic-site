@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B1220">
+<title>把售后 FAQ 做成能回答的机器人 · 冒泡维C</title>
+<meta name="description" content="客服机器人的成败不在模型，在知识库：问题怎么归类、答案写到什么颗粒度、什么情况下转人工。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://maopaoweic.top/cases/faq-bot/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="冒泡维C">
+<meta property="og:title" content="把售后 FAQ 做成能回答的机器人 · 冒泡维C">
+<meta property="og:description" content="客服机器人的成败不在模型，在知识库：问题怎么归类、答案写到什么颗粒度、什么情况下转人工。">
+<meta property="og:url" content="https://maopaoweic.top/cases/faq-bot/">
+<meta property="og:image" content="https://maopaoweic.top/assets/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon-32x32.png" type="image/png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/v2/css/tokens.css">
+<link rel="stylesheet" href="../../assets/v2/css/base.css">
+<link rel="stylesheet" href="../../assets/v2/css/components.css">
+<link rel="stylesheet" href="../../assets/v2/css/pages.css">
+
+</head>
+<body id="top">
+
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../../" aria-label="冒泡维C 首页">
+      <span class="brand__mark" aria-hidden="true">VC</span>
+      <span>冒泡维C
+        <span class="brand__sub">AI 工具导航与实践平台</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="主导航">
+      <a href="../../">首页</a>
+      <a href="../../tools/">工具库</a>
+      <a href="../../online/">在线工具</a>
+      <a href="../../articles/">教程</a>
+      <a href="../../rankings/">排行榜</a>
+      <a href="../../topics/">专题</a>
+      <a href="../../cases/" class="is-active" aria-current="page">案例</a>
+      <a href="../../about/">关于</a>
+    </nav>
+
+    <div class="header-tools">
+      <form class="header-search" action="../../search/" method="get" role="search">
+        <svg class="header-search__icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M13.5 13.5 17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <input class="header-search__input" type="search" name="q" placeholder="搜索工具 / 教程" aria-label="站内搜索">
+      </form>
+      <button class="icon-btn menu-btn" type="button" aria-label="打开菜单" aria-expanded="false" data-drawer-open>
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<div class="page-head">
+  <div class="wrap-wide wrap-read">
+    <nav class="crumbs" aria-label="面包屑"><a href="../../">首页</a><span class="sep">/</span><a href="../../cases/">实操案例</a><span class="sep">/</span><span>客服运营</span></nav>
+    <p class="eyebrow">客服运营</p>
+    <h1>把售后 FAQ 做成能回答的机器人</h1>
+    <p class="page-head__sub">客服机器人的成败不在模型，在知识库：问题怎么归类、答案写到什么颗粒度、什么情况下转人工。</p>
+    <div class="chips">
+      <span class="chip">每天省 2 小时重复回复</span>
+      <a class="chip" href="../../tools/coze/">扣子 Coze</a><a class="chip" href="../../tools/doubao/">豆包</a>
+    </div>
+  </div>
+</div>
+
+<section class="section section--tight">
+  <div class="wrap-wide wrap-read">
+    <div class="case-block">
+      <p class="case-block__k">目标</p>
+      <p class="case-block__v">覆盖 80% 的常见售后问题，减少重复回复。</p>
+    </div>
+    <div class="case-block case-block--before">
+      <p class="case-block__k">原来怎么做</p>
+      <p class="case-block__v">三个人轮流回同样的 20 个问题，响应慢且口径不一。</p>
+    </div>
+
+    <h2>AI 工作流</h2>
+    <ol class="steps">
+      <li><strong>整理问题清单 <span class="badge">人工</span></strong><p>导出近 3 个月聊天记录，按频次排出 20 个高频问题，先解决这些。</p></li>
+        <li><strong>写标准答案 <span class="badge">豆包</span></strong><p>每个问题写「一句话结论 + 操作步骤 + 例外情况」，让它改写成统一口吻。</p></li>
+        <li><strong>搭机器人 <span class="badge">扣子 Coze</span></strong><p>人设写清「只回答售后问题，不承诺赔付」，上传知识库，设置兜底转人工。</p></li>
+        <li><strong>灰度试跑 <span class="badge">人工</span></strong><p>先内部用 30 个真实问题测，把答错的补进知识库，再开放给用户。</p></li>
+    </ol>
+
+    <div class="case-block case-block--result">
+      <p class="case-block__k">实际效果</p>
+      <p class="case-block__v">常见问题自助解决率约 70%，人工只处理例外；回复口径统一，投诉减少。</p>
+      <p class="case-block__meta">每天省 2 小时重复回复</p>
+    </div>
+
+    <h2>踩过的坑</h2>
+    <ul class="tick-list">
+      <li>必须设置「不知道就转人工」，否则会编答案</li>
+      <li>答案写操作步骤，不要只写结论</li>
+      <li>每周把新问题补进知识库，否则三个月就废</li>
+    </ul>
+
+    <h2>用到的工具</h2>
+    <div class="card-grid card-grid--tight">
+      <a class="card-tool" href="../../tools/coze/" data-tool data-cat="agent" data-region="cn" data-price="freemium" data-name="扣子 Coze Coze 零代码搭一个能干活的机器人" data-cat-name="Agent 与自动化">
+  <span class="card-tool__top">
+    <span class="tile tile--1" aria-hidden="true">扣</span>
+    <span>
+      <span class="card-tool__name">扣子 Coze</span>
+      <span class="card-tool__en">Coze</span>
+    </span>
+  </span>
+  <span class="card-tool__desc">零代码搭一个能干活的机器人</span>
+  <span class="card-tool__foot">
+    <span class="badge badge--cn">国内</span>
+    <span class="card-tool__cat">Agent 与自动化 · 免费 + 付费</span>
+  </span>
+</a>
+      <a class="card-tool" href="../../tools/doubao/" data-tool data-cat="chat" data-region="cn" data-price="freemium" data-name="豆包 Doubao 中文日常问答与写作的默认入口" data-cat-name="对话与写作">
+  <span class="card-tool__top">
+    <span class="tile tile--2" aria-hidden="true">豆</span>
+    <span>
+      <span class="card-tool__name">豆包</span>
+      <span class="card-tool__en">Doubao</span>
+    </span>
+  </span>
+  <span class="card-tool__desc">中文日常问答与写作的默认入口</span>
+  <span class="card-tool__foot">
+    <span class="badge badge--cn">国内</span>
+    <span class="card-tool__cat">对话与写作 · 免费 + 付费</span>
+  </span>
+</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="wrap-wide">
+    <div class="sec-head">
+  <div>
+    <h2>其他案例</h2>
+    <p class="sec-sub">同一个思路可以迁移到别的任务上。</p>
+  </div>
+  <a class="more" href="../../cases/">全部案例 →</a>
+</div>
+    <div class="card-grid">
+      <a class="card-sum" href="../../cases/copywriting/">
+  <span class="badge badge--brand">文案写作</span>
+  <span class="card-sum__t">把一份产品卖点，写成 5 条能发的朋友圈文案</span>
+  <span class="card-sum__d">不用等灵感：先让 AI 出 10 条，再自己挑 3 条改。关键是给它素材和禁忌，而不是只给一句「写个文案」。</span>
+  <span class="card-sum__m">从 2.5 小时压到 20 分钟</span>
+  <span class="card-sum__cta">看完整流程 →</span>
+</a>
+      <a class="card-sum" href="../../cases/cover-image/">
+  <span class="badge badge--brand">图片制作</span>
+  <span class="card-sum__t">给一篇文章配一张能用的封面图</span>
+  <span class="card-sum__d">封面图的难点不是画得好，是留出标题位置、比例适配、风格统一。思路是先用一句话定构图，再迭代细节。</span>
+  <span class="card-sum__m">从找图 40 分钟压到 10 分钟</span>
+  <span class="card-sum__cta">看完整流程 →</span>
+</a>
+      <a class="card-sum" href="../../cases/short-video/">
+  <span class="badge badge--brand">视频制作</span>
+  <span class="card-sum__t">30 秒产品短片：从分镜到成片</span>
+  <span class="card-sum__d">先用分镜把节奏定死，再逐镜生成素材，最后统一配音与字幕。顺序错了会反复返工。</span>
+  <span class="card-sum__m">从 2 天压到半天</span>
+  <span class="card-sum__cta">看完整流程 →</span>
+</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap-wide">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../../">
+          <span class="brand__mark" aria-hidden="true">VC</span>
+          <span>冒泡维C</span>
+        </a>
+        <p class="footer-desc">AI 工具导航与实践平台。收录国内外主流 AI 工具，每个都写清定位、上手步骤、免费额度与替代方案。</p>
+        <p class="footer-desc footer-desc--last">工具信息每周核验，价格与额度以官网为准。</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>找工具</h4>
+        <a href="../../tools/">全部工具</a>
+        <a href="../../categories/chat/">对话与写作</a>
+        <a href="../../categories/search/">AI 搜索</a>
+        <a href="../../categories/image/">图像生成</a>
+        <a href="../../categories/video/">视频生成</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>学 AI</h4>
+        <a href="../../articles/">上手教程</a>
+        <a href="../../rankings/">排行榜</a>
+        <a href="../../topics/">AI 专题</a>
+        <a href="../../cases/">实操案例</a>
+        <a href="../../online/">在线工具</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>关于</h4>
+        <a href="../../about/">关于本站</a>
+        <a href="../../rankings/method/">评分方法</a>
+        <a href="../../about/#sources">内容来源</a>
+        <a href="../../about/#disclaimer">免责声明</a>
+        <a href="../../about/#contact">联系我</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> maopaoweic.top　·　冒泡维C · AI 工具导航与实践平台</span>
+      <span>本站为个人整理，非任何 AI 产品官方站点　·　<a href="../../service/">服务说明</a>　·　<a href="../../about/#privacy">隐私说明</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="drawer-backdrop" data-drawer-backdrop></div>
+<aside class="drawer" data-drawer aria-hidden="true" aria-label="移动端菜单">
+  <div class="drawer__head">
+    <span class="drawer__title">菜单</span>
+    <button class="icon-btn drawer__close" type="button" aria-label="关闭菜单" data-drawer-close>
+      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+  <form class="drawer__search" action="../../search/" method="get" role="search">
+    <input type="search" name="q" placeholder="搜索工具 / 教程" aria-label="站内搜索">
+  </form>
+  <nav class="drawer__nav">
+      <a href="../../">首页 <span class="arrow">›</span></a>
+      <a href="../../tools/">工具库 <span class="arrow">›</span></a>
+      <a href="../../online/">在线工具 <span class="arrow">›</span></a>
+      <a href="../../articles/">教程 <span class="arrow">›</span></a>
+      <a href="../../rankings/">排行榜 <span class="arrow">›</span></a>
+      <a href="../../topics/">专题 <span class="arrow">›</span></a>
+      <a href="../../cases/" class="is-active" aria-current="page">案例 <span class="arrow">›</span></a>
+      <a href="../../about/">关于 <span class="arrow">›</span></a>
+  </nav>
+  <div class="drawer__cats">
+    <a href="../../categories/chat/">对话与写作</a><a href="../../categories/search/">AI 搜索</a><a href="../../categories/image/">图像生成</a><a href="../../categories/video/">视频生成</a><a href="../../categories/audio/">音频与配音</a><a href="../../categories/office/">办公效率</a><a href="../../categories/code/">编程开发</a><a href="../../categories/agent/">Agent 与自动化</a>
+  </div>
+  <div class="drawer__foot">服务咨询：微信 Lg101369</div>
+</aside>
+
+<script src="../../assets/v2/js/site.js" defer></script>
+</body>
+</html>

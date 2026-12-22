@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>移动端多宽度验收（开发用）</title>
+
+<link rel="stylesheet" href="_mobile-check.css">
+</head>
+<body>
+  <div class="bar">
+    <span>移动端验收 · 360 / 375 / 390 / 430</span>
+    <span>已关闭滚动条：每个框内 VW 应等于标称宽度，且 SW = VW</span>
+    <span>判断标准：SW 与 VW 相等 → 无横向溢出</span>
+  </div>
+  <div class="row">
+    <div class="col"><div class="t">360 × 1000</div>
+      <iframe scrolling="no" src="index.html?audit=1" width="360" height="1000" loading="eager"></iframe></div>
+    <div class="col"><div class="t">375 × 1000</div>
+      <iframe scrolling="no" src="index.html?audit=1" width="375" height="1000"></iframe></div>
+    <div class="col"><div class="t">390 × 1000</div>
+      <iframe scrolling="no" src="index.html?audit=1" width="390" height="1000"></iframe></div>
+    <div class="col"><div class="t">430 × 1000</div>
+      <iframe scrolling="no" src="index.html?audit=1" width="430" height="1000"></iframe></div>
+  </div>
+</body>
+</html>

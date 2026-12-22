@@ -15,6 +15,27 @@ if exist sitemap.xml (echo [OK] sitemap.xml exists) else (echo [FAIL] sitemap.xm
 if exist 404.html (echo [OK] 404.html exists) else (echo [FAIL] 404.html missing & set "FAIL=1")
 
 echo.
+echo [INFO] generated pages
+
+for %%P in (tools articles online rankings topics cases about search service) do (
+  if exist "%%P\index.html" (
+    echo [OK] %%P\index.html exists
+  ) else (
+    echo [FAIL] %%P\index.html missing
+    set "FAIL=1"
+  )
+)
+
+for %%P in (assets\v2\css\tokens.css assets\v2\css\base.css assets\v2\css\components.css assets\v2\css\pages.css assets\v2\js\site.js assets\v2\js\search.js assets\v2\js\filter.js assets\v2\data\search-index.json styleguide\index.html) do (
+  if exist "%%P" (
+    echo [OK] %%P exists
+  ) else (
+    echo [FAIL] %%P missing
+    set "FAIL=1"
+  )
+)
+
+echo.
 
 findstr /c:"Lg101369" index.html 404.html >nul
 if errorlevel 1 (echo [FAIL] WeChat ID Lg101369 missing & set "FAIL=1") else (echo [OK] WeChat ID Lg101369 found)

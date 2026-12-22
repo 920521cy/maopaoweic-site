@@ -1,0 +1,663 @@
+// 内容页：教程 / 排行榜 / 专题 / 案例 / 在线工具
+import { renderPage } from "./layout.mjs";
+import { SITE, esc, cnDate, totalScore, scoreBar, WEIGHTS, WEIGHT_LABEL, PRICING_LABEL } from "./config.mjs";
+import {
+  toolCard,
+  articleRow,
+  rankRow,
+  rankBoard,
+  sectionHead,
+  crumbs,
+  pager,
+  faqList,
+  summaryCard,
+  regionBadge,
+  priceTag
+} from "./ui.mjs";
+
+const page = (ctx, relPath, opts) =>
+  renderPage({ ...opts, path: relPath, base: ctx.baseOf(relPath), cats: ctx.cats });
+
+const PAGE_SIZE = 6;
+
+/* ------------------------------------------------------------- 教程列表 */
+export const articlesIndex = (ctx) => {
+  const pages = [];
+  const list = [...ctx.articles].sort((a, b) => (a.date < b.date ? 1 : -1));
+  for (let i = 0; i < list.length; i += PAGE_SIZE) pages.push(list.slice(i, i + PAGE_SIZE));
+
+  const cats = [...new Set(list.map((a) => a.category))];
+
+  const build = (pageNo) => {
+    const b = pageNo === 1 ? "../" : "../../../";
+    const current = pages[pageNo - 1];
+    const body = `
+<div class="page-head">
+  <div class="wrap-wide">
+    ${crumbs([{ label: "首页", href: `${b}` }, { label: "上手教程" }])}
+    <h1>上手教程</h1>
+    <p class="page-head__sub">一篇讲透一件事：怎么提问、怎么选工具、每个工具的第一步怎么走。全部基于实际使用过程，不写空话。</p>
+    ${pageNo > 1 ? `<p class="page-head__pageno">第 ${pageNo} 页 / 共 ${pages.length} 页</p>` : ""}
+    <div class="chips">
+      <a class="chip is-active" href="${b}articles/">全部</a>
+      ${cats.map((c) => `<span class="chip">${esc(c)}</span>`).join("\n      ")}
+    </div>
+  </div>
+</div>
+
+<section class="section section--tight">
+  <div class="wrap-wide">
+    <div class="article-list">
+      ${current.map((a) => articleRow(a, b)).join("\n      ")}
+    </div>
+    ${pager(pageNo, pages.length, (n) => (n === 1 ? `${b}articles/` : `${b}articles/page/${n}/`))}
+  </div>
+</section>`;
+
+    const relPath = pageNo === 1 ? "articles/index.html" : `articles/page/${pageNo}/index.html`;
+    return {
+      path: relPath,
+      html: page(ctx, relPath, {
+        title: pageNo === 1 ? "AI 上手教程：从提示词到具体工具" : `AI 上手教程（第 ${pageNo} 页）`,
+        description: "冒泡维C 的 AI 上手教程：提示词写法、工具选择、豆包与 DeepSeek 实操、绘图与视频、Excel 与会议纪要，每篇都给出可直接照做的步骤。",
+        active: "articles",
+        body,
+        noindex: pageNo > 1
+      })
+    };
+  };
+
+  return Array.from({ length: pages.length }, (_, i) => build(i + 1));
+};
+
+/* ------------------------------------------------------------- 教程详情 */
+export const articleDetail = (ctx, article) => {
+  const related = ctx.articles
+    .filter((a) => a.slug !== article.slug && (a.category === article.category || a.tags.some((t) => article.tags.includes(t))))
+    .slice(0, 3);
+  const tools = (article.relatedTools || []).map((s) => ctx.toolMap[s]).filter(Boolean);
+  const ordered = [...ctx.articles].sort((a, b) => (a.date < b.date ? -1 : 1));
+  const idx = ordered.findIndex((a) => a.slug === article.slug);
+  const prev = ordered[idx - 1];
+  const next = ordered[idx + 1];
+
+  const body = `
+<div class="page-head">
+  <div class="wrap-wide wrap-read">
+    ${crumbs([{ label: "首页", href: "../" }, { label: "上手教程", href: "../../articles/" }, { label: article.category }])}
+    <h1>${esc(article.title)}</h1>
+    <p class="page-head__sub">${esc(article.description)}</p>
+    <div class="row-article__meta article-meta">
+      <span>${cnDate(article.date)}</span><span class="sep">·</span><span>${esc(article.category)}</span><span class="sep">·</span><span>${article.minutes} 分钟读完</span>
+    </div>
+  </div>
+</div>
+
+<section class="section section--tight">
+  <div class="wrap-wide wrap-read">
+    <article class="prose">
+      ${article.html}
+    </article>
+
+    ${
+      tools.length
+        ? `<div class="article-tools">
+      <p class="article-tools__t">这篇提到的工具</p>
+      <div class="card-grid card-grid--tight">
+        ${tools.map((t, i) => toolCard(t, "../../", ctx.catMap[t.category].name, i)).join("\n        ")}
+      </div>
+    </div>`
+        : ""
+    }
+
+    <nav class="prev-next" aria-label="上一篇下一篇">
+      ${prev ? `<a href="../../articles/${prev.slug}/"><span>上一篇</span>${esc(prev.title)}</a>` : "<span></span>"}
+      ${next ? `<a href="../../articles/${next.slug}/"><span>下一篇</span>${esc(next.title)}</a>` : "<span></span>"}
+    </nav>
+
+    ${
+      related.length
+        ? `<div class="article-related">
+      <p class="article-tools__t">相关教程</p>
+      <div class="article-list">
+        ${related.map((a) => articleRow(a, "../../")).join("\n        ")}
+      </div>
+    </div>`
+        : ""
+    }
+  </div>
+</section>`;
+
+  return page(ctx, `articles/${article.slug}/index.html`, {
+    title: article.title,
+    description: article.description,
+    active: "articles",
+    ogType: "article",
+    body,
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: article.title,
+      description: article.description,
+      datePublished: article.date,
+      dateModified: article.date,
+      inLanguage: "zh-CN",
+      author: { "@type": "Organization", name: "冒泡维C" },
+      publisher: { "@type": "Organization", name: "冒泡维C" },
+      mainEntityOfPage: `${SITE.domain}/articles/${article.slug}/`
+    }
+  });
+};
+
+/* ------------------------------------------------------------- 排行榜 */
+const rankTools = (ctx, categorySlug) =>
+  ctx.byCat[categorySlug].slice().sort((a, b) => totalScore(b.score) - totalScore(a.score));
+
+export const rankingsIndex = (ctx) => {
+  const body = `
+<div class="page-head">
+  <div class="wrap-wide">
+    ${crumbs([{ label: "首页", href: "../" }, { label: "排行榜" }])}
+    <h1>AI 工具排行榜</h1>
+    <p class="page-head__sub">
+      榜单不是投票，是按固定权重加权算出来的：能力 30% · 中文可用性 25% · 免费额度 20% · 上手难度 15% · 生态与稳定 10%。
+      每个榜单都标明核验日期，打分理由逐条写出，可自行复算。
+    </p>
+    <div class="chips">
+      <a class="chip is-active" href="../rankings/">全部榜单</a>
+      <a class="chip" href="../rankings/method/">评分方法</a>
+    </div>
+  </div>
+</div>
+
+<section class="section section--tight">
+  <div class="wrap-wide">
+    <div class="rank-cards">
+      ${ctx.rankings
+        .map((r) => {
+          const top = rankTools(ctx, r.category)[0];
+          return `<a class="card-sum" href="../rankings/${r.slug}/">
+        <span class="badge badge--brand">${esc(ctx.catMap[r.category].name)}</span>
+        <span class="card-sum__t">${esc(r.name)}</span>
+        <span class="card-sum__d">${esc(r.intro)}</span>
+        <span class="card-sum__m">榜首：${esc(top.name)}（${totalScore(top.score).toFixed(1)}）· 复核 ${r.verifiedAt}</span>
+      </a>`;
+        })
+        .join("\n      ")}
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="wrap-wide">
+    ${sectionHead("怎么读这份榜单", "分数只解决「先试哪个」，不解决「一定适合你」。", "../rankings/method/", "完整评分方法")}
+    <div class="method-grid">
+      ${WEIGHT_LABEL.map(
+        (w) => `<div class="method-cell">
+        <p class="method-cell__t">${w.name} <b>${w.w}%</b></p>
+        <p class="method-cell__d">${esc(w.desc)}</p>
+      </div>`
+      ).join("\n      ")}
+    </div>
+  </div>
+</section>`;
+
+  return page(ctx, "rankings/index.html", {
+    title: "AI 工具排行榜：8 类榜单与公开评分口径",
+    description: "按能力、中文可用性、免费额度、上手难度、生态五项加权计算的 AI 工具排行榜，覆盖对话、搜索、绘图、视频、音频、办公、编程与自动化 8 类榜单，评分口径与核验日期全部公开。",
+    active: "rankings",
+    body
+  });
+};
+
+export const rankingMethod = (ctx) => {
+  const body = `
+<div class="page-head">
+  <div class="wrap-wide">
+    ${crumbs([{ label: "首页", href: "../../" }, { label: "排行榜", href: "../../rankings/" }, { label: "评分方法" }])}
+    <h1>榜单评分方法</h1>
+    <p class="page-head__sub">这一页解释分数是怎么来的、谁能复算、以及为什么有的工具明明很火却排在后面。</p>
+  </div>
+</div>
+
+<section class="section section--tight">
+  <div class="wrap-wide wrap-read">
+    <div class="prose">
+      <h2>五个维度与权重</h2>
+      <p>每个工具在五个维度上打 1–5 分，按权重加权后除以 5，得到 1–5 的总分。权重不在单次打分里调整，避免「为了让某个工具进前三而改权重」。</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>维度</th><th>权重</th><th>看什么</th></tr></thead>
+          <tbody>
+            ${WEIGHT_LABEL.map((w) => `<tr><td>${w.name}</td><td>${w.w}%</td><td>${esc(w.desc)}</td></tr>`).join("")}
+          </tbody>
+        </table>
+      </div>
+
+      <h2>打分口径</h2>
+      <ul>
+        <li><b>能力上限</b>：不看功能数量，看它在同类任务里的成品质量。同分档内允许并列。</li>
+        <li><b>中文可用性</b>：直接决定国内用户能不能用。需要额外网络条件的工具，此项最高只能给 2 分。</li>
+        <li><b>免费额度</b>：以「个人日常使用是否要马上付费」为标准，不看企业版。</li>
+        <li><b>上手难度</b>：从打开页面到拿到第一个可用结果需要几步。需要本地部署的直接扣分。</li>
+        <li><b>生态与稳定</b>：是否有开放 API、插件、社区，以及过去一年是否稳定可用。</li>
+      </ul>
+
+      <h2>核验与更新</h2>
+      <ul>
+        <li>每周核对一次价格、免费额度与可用性，核验日期写在榜单头部</li>
+        <li>官方调价或功能下线后，先更新工具详情页，再调整分数</li>
+        <li>连续两次核验无法访问的工具，从榜单移除并在此页记录原因</li>
+      </ul>
+
+      <h2>你不该把榜单当结论</h2>
+      <p>
+        榜单衡量的是「综合体验」，不是「你的具体任务」。做电商图、写代码、做会议纪要，最优解往往不在榜首。
+        更靠谱的做法是：先用<a href="../../online/tool-finder/">工具选择器</a>按任务缩范围，再回榜单看这几个候选的分数与理由。
+      </p>
+
+      <h2>复算示例</h2>
+      <p>以榜首工具为例：能力 5、中文 5、免费 5、上手 5、生态 4，则总分为
+        (5×0.30 + 5×0.25 + 5×0.20 + 5×0.15 + 4×0.10) = 4.9。榜单显示值保留一位小数。</p>
+    </div>
+  </div>
+</section>`;
+
+  return page(ctx, "rankings/method/index.html", {
+    title: "榜单评分方法：权重、打分口径与核验规则",
+    description: "冒泡维C 榜单的完整评分方法：能力 30%、中文 25%、免费额度 20%、上手 15%、生态 10%，含打分口径、核验更新规则与复算示例。",
+    active: "rankings",
+    body
+  });
+};
+
+export const rankingDetail = (ctx, ranking) => {
+  const list = rankTools(ctx, ranking.category);
+  const cat = ctx.catMap[ranking.category];
+  const body = `
+<div class="page-head">
+  <div class="wrap-wide">
+    ${crumbs([{ label: "首页", href: "../../" }, { label: "排行榜", href: "../../rankings/" }, { label: ranking.name }])}
+    <h1>${esc(ranking.name)}</h1>
+    <p class="page-head__sub">${esc(ranking.intro)}</p>
+  </div>
+</div>
+
+<section class="section section--tight">
+  <div class="wrap-wide">
+    ${rankBoard(
+      `${cat.name} · 共 ${list.length} 款`,
+      `评分口径：能力 30% · 中文 25% · 免费 20% · 上手 15% · 生态 10%　｜　复核：${ranking.verifiedAt}`,
+      list.map((t, i) => rankRow(t, "../../", i + 1, t.tagline)).join("\n")
+    )}
+    <p class="page-note">
+      名次由加权总分决定，同分时按「中文可用性 → 免费额度 → 上手难度」依次比较。
+      口径与复算方式见<a href="../../rankings/method/">评分方法</a>；工具信息核验于 ${ranking.verifiedAt}，价格与额度以官网为准。
+    </p>
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="wrap-wide">
+    ${sectionHead("本类全部工具", "榜单之外的同类工具也值得看一眼。", "../../categories/" + cat.slug + "/", "进入分类页")}
+    <div class="card-grid">
+      ${list.map((t, i) => toolCard(t, "../../", cat.name, i)).join("\n      ")}
+    </div>
+  </div>
+</section>`;
+
+  return page(ctx, `rankings/${ranking.slug}/index.html`, {
+    title: `${ranking.name}（${ranking.verifiedAt} 复核）`,
+    description: `${ranking.intro} 评分口径：能力 30%、中文 25%、免费额度 20%、上手 15%、生态 10%，复核日期 ${ranking.verifiedAt}。`,
+    active: "rankings",
+    body,
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      name: ranking.name,
+      url: `${SITE.domain}/rankings/${ranking.slug}/`,
+      itemListElement: list.map((t, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: t.name,
+        url: `${SITE.domain}/tools/${t.slug}/`
+      }))
+    }
+  });
+};
+
+/* --------------------------------------------------------------- 专题 */
+export const topicsIndex = (ctx) => {
+  const body = `
+<div class="page-head">
+  <div class="wrap-wide">
+    ${crumbs([{ label: "首页", href: "../" }, { label: "AI 专题" }])}
+    <h1>AI 专题</h1>
+    <p class="page-head__sub">把一个产品讲透：它到底强在哪、适合谁、和同类怎么选、有哪些可以直接照做的玩法。</p>
+  </div>
+</div>
+
+<section class="section section--tight">
+  <div class="wrap-wide">
+    <div class="card-grid">
+      ${ctx.topics
+        .map((t) =>
+          summaryCard(
+            `../topics/${t.slug}/`,
+            t.kicker,
+            t.name,
+            t.intro,
+            `${t.toolSlugs.length} 个相关工具 · ${t.guideSlugs.length} 篇教程 · ${t.playbook.length} 个玩法`,
+            "进入专题 →"
+          )
+        )
+        .join("\n      ")}
+    </div>
+  </div>
+</section>`;
+
+  return page(ctx, "topics/index.html", {
+    title: "AI 专题：豆包、DeepSeek、ChatGPT、即梦逐个讲透",
+    description: "按产品做专题：豆包、DeepSeek、ChatGPT、即梦 AI。每个专题聚合工具介绍、上手教程、可直接照做的玩法、同类对比与常见问题。",
+    active: "topics",
+    body
+  });
+};
+
+export const topicDetail = (ctx, topic) => {
+  const tools = topic.toolSlugs.map((s) => ctx.toolMap[s]).filter(Boolean);
+  const guides = topic.guideSlugs.map((s) => ctx.articles.find((a) => a.slug === s)).filter(Boolean);
+
+  const body = `
+<div class="page-head">
+  <div class="wrap-wide">
+    ${crumbs([{ label: "首页", href: "../../" }, { label: "AI 专题", href: "../../topics/" }, { label: topic.product }])}
+    <p class="eyebrow">${esc(topic.kicker)}</p>
+    <h1>${esc(topic.name)}</h1>
+    <p class="page-head__sub">${esc(topic.intro)}</p>
+    <div class="chips">
+      <span class="chip">${esc(topic.vendor)}</span>
+      <span class="chip">相关工具 ${tools.length}</span>
+      <span class="chip">教程 ${guides.length} 篇</span>
+    </div>
+  </div>
+</div>
+
+<section class="section section--tight">
+  <div class="wrap-wide topic-grid">
+    <div class="topic-main">
+      <h2>为什么值得单独开一个专题</h2>
+      <ul class="tick-list">
+        ${topic.why.map((w) => `<li>${esc(w)}</li>`).join("\n        ")}
+      </ul>
+
+      <h2>可以直接照做的玩法</h2>
+      <div class="play-list">
+        ${topic.playbook
+          .map(
+            (p, i) => `<div class="play-item">
+          <span class="play-item__no">${String(i + 1).padStart(2, "0")}</span>
+          <div>
+            <p class="play-item__t">${esc(p.title)}</p>
+            <p class="play-item__d">${esc(p.desc)}</p>
+          </div>
+        </div>`
+          )
+          .join("\n        ")}
+      </div>
+
+      <h2>和同类怎么选</h2>
+      <div class="compare-list">
+        ${topic.compare
+          .map(
+            (c) => `<div class="compare-row">
+          <span class="compare-row__k">${esc(c.target)}</span>
+          <span class="compare-row__v">${esc(c.verdict)}</span>
+        </div>`
+          )
+          .join("\n        ")}
+      </div>
+
+      <h2>常见问题</h2>
+      ${faqList(topic.faq)}
+    </div>
+
+    <aside class="detail-aside">
+      <div class="aside-card">
+        <p class="aside-card__t">相关工具</p>
+        <ul class="aside-list">
+          ${tools.map((t) => `<li><a href="../../tools/${t.slug}/">${esc(t.name)}</a><span>${esc(t.tagline)}</span></li>`).join("")}
+        </ul>
+      </div>
+      ${
+        guides.length
+          ? `<div class="aside-card">
+        <p class="aside-card__t">配套教程</p>
+        <ul class="aside-list">
+          ${guides.map((a) => `<li><a href="../../articles/${a.slug}/">${esc(a.title)}</a><span>${a.minutes} 分钟读完</span></li>`).join("")}
+        </ul>
+      </div>`
+          : ""
+      }
+      <div class="aside-card">
+        <p class="aside-card__t">其他专题</p>
+        <ul class="aside-list">
+          ${ctx.topics
+            .filter((t) => t.slug !== topic.slug)
+            .map((t) => `<li><a href="../../topics/${t.slug}/">${esc(t.name)}</a></li>`)
+            .join("")}
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="wrap-wide">
+    ${sectionHead("相关工具卡片", "把专题里提到的工具直接看一遍。", "../../tools/", "全部工具")}
+    <div class="card-grid">
+      ${tools.map((t, i) => toolCard(t, "../../", ctx.catMap[t.category].name, i)).join("\n      ")}
+    </div>
+  </div>
+</section>`;
+
+  return page(ctx, `topics/${topic.slug}/index.html`, {
+    title: `${topic.name}：${topic.kicker}`,
+    description: `${topic.intro.slice(0, 90)}。含相关工具、上手教程、${topic.playbook.length} 个可直接照做的玩法与同类对比。`,
+    active: "topics",
+    body
+  });
+};
+
+/* --------------------------------------------------------------- 案例 */
+export const casesIndex = (ctx) => {
+  const scenes = [...new Set(ctx.cases.map((c) => c.scene))];
+  const body = `
+<div class="page-head">
+  <div class="wrap-wide">
+    ${crumbs([{ label: "首页", href: "../" }, { label: "实操案例" }])}
+    <h1>实操案例</h1>
+    <p class="page-head__sub">每个案例都写四件事：原来怎么做、AI 怎么接进来、具体几步、做完省了多少时间。没做过的不写。</p>
+    <div class="chips">
+      <span class="chip is-active">全部 ${ctx.cases.length}</span>
+      ${scenes.map((s) => `<span class="chip">${esc(s)}</span>`).join("\n      ")}
+    </div>
+  </div>
+</div>
+
+<section class="section section--tight">
+  <div class="wrap-wide">
+    <div class="card-grid">
+      ${ctx.cases
+        .map((c) => summaryCard(`../cases/${c.slug}/`, c.scene, c.title, c.summary, c.timeSaved, "看完整流程 →"))
+        .join("\n      ")}
+    </div>
+  </div>
+</section>`;
+
+  return page(ctx, "cases/index.html", {
+    title: "AI 实操案例：文案、封面、短片、报表、客服与资料整理",
+    description: "六类真实任务的 AI 工作流：朋友圈文案、文章封面、30 秒短片、周报汇总、客服问答库、访谈资料整理。每个案例写清原始流程、操作步骤、实际效果与踩坑提示。",
+    active: "cases",
+    body
+  });
+};
+
+export const caseDetail = (ctx, item) => {
+  const tools = item.tools.map((s) => ctx.toolMap[s]).filter(Boolean);
+  const others = ctx.cases.filter((c) => c.slug !== item.slug).slice(0, 3);
+
+  const body = `
+<div class="page-head">
+  <div class="wrap-wide wrap-read">
+    ${crumbs([{ label: "首页", href: "../../" }, { label: "实操案例", href: "../../cases/" }, { label: item.scene }])}
+    <p class="eyebrow">${esc(item.scene)}</p>
+    <h1>${esc(item.title)}</h1>
+    <p class="page-head__sub">${esc(item.summary)}</p>
+    <div class="chips">
+      <span class="chip">${esc(item.timeSaved)}</span>
+      ${tools.map((t) => `<a class="chip" href="../../tools/${t.slug}/">${esc(t.name)}</a>`).join("")}
+    </div>
+  </div>
+</div>
+
+<section class="section section--tight">
+  <div class="wrap-wide wrap-read">
+    <div class="case-block">
+      <p class="case-block__k">目标</p>
+      <p class="case-block__v">${esc(item.goal)}</p>
+    </div>
+    <div class="case-block case-block--before">
+      <p class="case-block__k">原来怎么做</p>
+      <p class="case-block__v">${esc(item.before)}</p>
+    </div>
+
+    <h2>AI 工作流</h2>
+    <ol class="steps">
+      ${item.workflow
+        .map((w) => `<li><strong>${esc(w.title)} <span class="badge">${esc(w.tool)}</span></strong><p>${esc(w.detail)}</p></li>`)
+        .join("\n        ")}
+    </ol>
+
+    <div class="case-block case-block--result">
+      <p class="case-block__k">实际效果</p>
+      <p class="case-block__v">${esc(item.result)}</p>
+      <p class="case-block__meta">${esc(item.timeSaved)}</p>
+    </div>
+
+    <h2>踩过的坑</h2>
+    <ul class="tick-list">
+      ${item.tips.map((t) => `<li>${esc(t)}</li>`).join("\n      ")}
+    </ul>
+
+    <h2>用到的工具</h2>
+    <div class="card-grid card-grid--tight">
+      ${tools.map((t, i) => toolCard(t, "../../", ctx.catMap[t.category].name, i)).join("\n      ")}
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="wrap-wide">
+    ${sectionHead("其他案例", "同一个思路可以迁移到别的任务上。", "../../cases/", "全部案例")}
+    <div class="card-grid">
+      ${others.map((c) => summaryCard(`../../cases/${c.slug}/`, c.scene, c.title, c.summary, c.timeSaved, "看完整流程 →")).join("\n      ")}
+    </div>
+  </div>
+</section>`;
+
+  return page(ctx, `cases/${item.slug}/index.html`, {
+    title: item.title,
+    description: item.summary,
+    active: "cases",
+    ogType: "article",
+    body
+  });
+};
+
+/* ----------------------------------------------------------- 在线工具 */
+export const onlineIndex = (ctx) => {
+  const body = `
+<div class="page-head">
+  <div class="wrap-wide">
+    ${crumbs([{ label: "首页", href: "../" }, { label: "在线工具" }])}
+    <h1>在线工具</h1>
+    <p class="page-head__sub">
+      不用登录、不用安装，打开就能用。所有计算都在你的浏览器里完成，输入内容不上传服务器。
+    </p>
+  </div>
+</div>
+
+<section class="section section--tight">
+  <div class="wrap-wide">
+    ${sectionHead("全部工具", "5 个工具，全部在浏览器里跑，断网也能用。", "", "")}    <div class="card-grid">
+      ${ctx.onlineTools
+        .map(
+          (t) => `<a class="card-tool" href="../online/${t.slug}/">
+        <span class="card-tool__top">
+          <span class="tile tile--1" aria-hidden="true">${t.icon}</span>
+          <span>
+            <span class="card-tool__name">${esc(t.name)}</span>
+            <span class="card-tool__en">${esc(t.en)}</span>
+          </span>
+        </span>
+        <span class="card-tool__desc">${esc(t.tagline)}</span>
+        <span class="card-tool__foot">
+          <span class="badge badge--free">本地运行</span>
+          <span class="card-tool__cat">${esc(t.kind)}</span>
+        </span>
+      </a>`
+        )
+        .join("\n      ")}
+    </div>
+
+    <div class="tool-howto">
+      <h2>这些工具怎么用</h2>
+      <ol class="steps">
+        <li><strong>挑一个工具</strong><p>不知道用什么就先开「AI 工具选择器」，回答四个问题，它会把 40 个工具缩到 3 个。</p></li>
+        <li><strong>填表，点生成结果</strong><p>提示词类工具不需要注册，左边填完点按钮，右边出可复制的整段提示词。</p></li>
+        <li><strong>复制到模型里跑</strong><p>结果框右上角有「复制结果」，粘到豆包、即梦、可灵或任意 AI 里执行；效果不理想就回来改一个变量再生成。</p></li>
+      </ol>
+      <p class="page-note">所有输入只存在当前页面，刷新即清空，不上传服务器、不写 Cookie、不需要登录。工具规则固定在页面代码里，输出来自固定模板，不调用任何模型接口。</p>
+    </div>
+  </div>
+</section>`;
+
+  return page(ctx, "online/index.html", {
+    title: "在线 AI 小工具：选择器、提示词生成器、分镜与公式",
+    description: "5 个可直接用的在线 AI 小工具：AI 工具选择器、绘画提示词生成器、视频提示词生成器、短剧分镜生成器、Excel 公式提示词生成器。纯前端本地运行，无需登录。",
+    active: "online",
+    body
+  });
+};
+
+export const onlineDetail = (ctx, tool) => {
+  const body = `
+<div class="page-head">
+  <div class="wrap-wide">
+    ${crumbs([{ label: "首页", href: "../../" }, { label: "在线工具", href: "../../online/" }, { label: tool.name }])}
+    <h1>${esc(tool.name)}</h1>
+    <p class="page-head__sub">${esc(tool.tagline)}</p>
+    <div class="chips">
+      <span class="chip">纯前端 · 本地计算</span>
+      <span class="chip">无需登录</span>
+      <span class="chip">${esc(tool.kind)}</span>
+    </div>
+  </div>
+</div>
+
+<section class="section section--tight">
+  <div class="wrap-wide">
+    ${tool.form}
+    ${tool.note ? `<div class="callout callout--gray online-note">${tool.note}</div>` : ""}
+  </div>
+</section>`;
+
+  return page(ctx, `online/${tool.slug}/index.html`, {
+    title: `${tool.name}：${tool.kind}`,
+    description: `${tool.tagline} 纯前端本地运行，无需登录，输入内容不上传。`,
+    active: "online",
+    body,
+    script: `assets/v2/js/online/${tool.slug}.js`
+  });
+};
