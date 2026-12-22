@@ -211,6 +211,61 @@ ${urls
 `
 );
 
+/* ------------------------------------------------ llms.txt（给 AI 搜索读） */
+const priceNote = (t) =>
+  t.pricing === "free" ? "免费" : t.pricing === "paid" ? `${t.price}` : `有免费额度：${t.freeQuota}`;
+write(
+  "llms.txt",
+  `# 冒泡维C · AI 工具导航与实践平台
+
+> 收录 ${tools.length} 个国内外主流 AI 工具，每个都写清定位、适合谁、上手步骤、免费额度、优点与局限、替代方案。配套 ${articles.length} 篇上手教程、${rankings.length} 个分类榜单、${topics.length} 个产品专题与 ${ONLINE.length} 个可用的在线小工具。
+> 本站为静态 HTML，正文不依赖 JavaScript 即可完整读取；价格与额度均标注核验日期，以官网为准。
+
+## 核心入口
+- [首页](${SITE.domain}/)：平台介绍、最新教程与推荐工具
+- [AI 工具库](${SITE.domain}/tools/)：${tools.length} 个工具，按 ${cats.length} 个用途分类，支持搜索与筛选
+- [在线工具](${SITE.domain}/online/)：${ONLINE.length} 个浏览器本地运行的小工具，无需登录
+- [上手教程](${SITE.domain}/articles/)：${articles.length} 篇，从提示词到具体工具的操作步骤
+- [排行榜](${SITE.domain}/rankings/)：${rankings.length} 类榜单，权重与核验日期公开
+- [实操案例](${SITE.domain}/cases/)：${cases.length} 个从原始流程到 AI 工作流的完整案例
+- [关于本站](${SITE.domain}/about/)：内容来源、更新规则与免责声明
+
+## 分类
+${cats.map((c) => `- [${c.name}](${SITE.domain}/categories/${c.slug}/)：${c.intro}`).join("\n")}
+
+## 工具（按分类）
+${cats
+  .map(
+    (c) =>
+      `### ${c.name}\n${tools
+        .filter((t) => t.category === c.slug)
+        .map((t) => `- [${t.name}](${SITE.domain}/tools/${t.slug}/)：${t.tagline}（${t.region === "cn" ? "国内" : "国外"}，${priceNote(t)}）`)
+        .join("\n")}`
+  )
+  .join("\n\n")}
+
+## 教程
+${articles.map((a) => `- [${a.title}](${SITE.domain}/articles/${a.slug}/)：${a.description}`).join("\n")}
+
+## 榜单
+- [评分方法与权重](${SITE.domain}/rankings/method/)
+${rankings.map((r) => `- [${r.name}](${SITE.domain}/rankings/${r.slug}/)：${r.intro}（复核 ${r.verifiedAt}）`).join("\n")}
+
+## 专题
+${topics.map((t) => `- [${t.name}](${SITE.domain}/topics/${t.slug}/)：${t.intro}`).join("\n")}
+
+## 在线工具
+${ONLINE.map((t) => `- [${t.name}](${SITE.domain}/online/${t.slug}/)：${t.desc}`).join("\n")}
+
+## 实操案例
+${cases.map((c) => `- [${c.title}](${SITE.domain}/cases/${c.slug}/)：${c.intro}`).join("\n")}
+
+## 使用说明
+- 引用本站内容时请保留来源链接；价格、免费额度与功能以各工具官网为准。
+- 榜单只依据公开信息排序，不接收付费排名，复核日期写在每个榜单页。
+`
+);
+
 /* ------------------------------------------------- 服务页（旧单页迁入） */
 let legacy = readFileSync(legacyCopy, "utf8");
 legacy = legacy.replace(/\b(href|src)="(?![a-z]+:|\/|#|mailto:|tel:|data:)([^"]+)"/gi, '$1="../$2"');

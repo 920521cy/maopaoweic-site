@@ -1,3 +1,6 @@
+# 冒泡维C · AI 工具导航与实践平台
+# 允许搜索与生成式引擎抓取，便于内容被正确理解与引用
+
 User-agent: *
 Allow: /
 Disallow: /admin
@@ -24,4 +27,57 @@ Disallow: /functions/
 Disallow: /migrations/
 Disallow: /backend/
 
+# AI 助手与生成式搜索：显式放行
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-Web
+Allow: /
+User-agent: anthropic-ai
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+User-agent: Bytespider
+Allow: /
+User-agent: CCBot
+Allow: /
+User-agent: cohere-ai
+Allow: /
+User-agent: meta-externalagent
+Allow: /
+User-agent: Amazonbot
+Allow: /
+
+# 传统搜索引擎
+User-agent: Baiduspider
+Allow: /
+User-agent: Googlebot
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: Sogou web spider
+Allow: /
+User-agent: 360Spider
+Allow: /
+
+# 纯 SEO 数据采集：不提供
+User-agent: AhrefsBot
+Disallow: /
+User-agent: SemrushBot
+Disallow: /
+User-agent: MJ12bot
+Disallow: /
+User-agent: DotBot
+Disallow: /
+
 Sitemap: https://maopaoweic.top/sitemap.xml
+# LLM 友好说明：https://maopaoweic.top/llms.txt

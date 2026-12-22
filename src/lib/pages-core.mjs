@@ -445,7 +445,13 @@ export const toolDetail = (ctx, tool) => {
           ${related.map((a) => `<li><a href="../../articles/${a.slug}/">${esc(a.title)}</a></li>`).join("")}
         </ul>
       </div>`
-          : ""
+          : `<div class="aside-card">
+        <p class="aside-card__t">先看这几篇</p>
+        <ul class="aside-list">
+          ${ctx.articles.slice(0, 3).map((a) => `<li><a href="../../articles/${a.slug}/">${esc(a.title)}</a></li>`).join("")}
+        </ul>
+        <p class="aside-card__foot">${esc(tool.name)} 的专门教程还在写，先看通用的上手方法。</p>
+      </div>`
       }
 
       ${
@@ -476,23 +482,44 @@ export const toolDetail = (ctx, tool) => {
     ogType: "article",
     jsonLd: {
       "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      name: tool.name,
-      alternateName: tool.en,
-      applicationCategory: cat.name,
-      operatingSystem: "Web",
-      url: tool.url,
-      description: tool.tagline,
-      offers: tool.pricing === "paid"
-        ? { "@type": "Offer", price: "0", priceCurrency: "CNY", description: tool.price }
-        : { "@type": "Offer", price: "0", priceCurrency: "CNY", description: tool.freeQuota },
-      aggregateRating: {
-        "@type": "AggregateRating",
-        ratingValue: score.toFixed(1),
-        bestRating: "5",
-        ratingCount: 1
-      },
-      publisher: { "@type": "Organization", name: "冒泡维C" }
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          name: tool.name,
+          alternateName: tool.en,
+          applicationCategory: cat.name,
+          operatingSystem: "Web",
+          url: tool.url,
+          description: tool.tagline,
+          offers: tool.pricing === "paid"
+            ? { "@type": "Offer", price: "0", priceCurrency: "CNY", description: tool.price }
+            : { "@type": "Offer", price: "0", priceCurrency: "CNY", description: tool.freeQuota },
+          aggregateRating: {
+            "@type": "AggregateRating",
+            ratingValue: score.toFixed(1),
+            bestRating: "5",
+            ratingCount: 1
+          },
+          publisher: { "@type": "Organization", name: "冒泡维C" }
+        },
+        {
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "首页", item: `${SITE.domain}/` },
+            { "@type": "ListItem", position: 2, name: "AI 工具库", item: `${SITE.domain}/tools/` },
+            { "@type": "ListItem", position: 3, name: cat.name, item: `${SITE.domain}/categories/${cat.slug}/` },
+            { "@type": "ListItem", position: 4, name: tool.name, item: `${SITE.domain}/tools/${tool.slug}/` }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          mainEntity: (tool.faq || []).map((f) => ({
+            "@type": "Question",
+            name: f.q,
+            acceptedAnswer: { "@type": "Answer", text: f.a }
+          }))
+        }
+      ]
     }
   });
 };

@@ -1,0 +1,128 @@
+# 冒泡维C · AI 工具导航与实践平台
+
+> 收录 40 个国内外主流 AI 工具，每个都写清定位、适合谁、上手步骤、免费额度、优点与局限、替代方案。配套 10 篇上手教程、8 个分类榜单、4 个产品专题与 5 个可用的在线小工具。
+> 本站为静态 HTML，正文不依赖 JavaScript 即可完整读取；价格与额度均标注核验日期，以官网为准。
+
+## 核心入口
+- [首页](https://maopaoweic.top/)：平台介绍、最新教程与推荐工具
+- [AI 工具库](https://maopaoweic.top/tools/)：40 个工具，按 8 个用途分类，支持搜索与筛选
+- [在线工具](https://maopaoweic.top/online/)：5 个浏览器本地运行的小工具，无需登录
+- [上手教程](https://maopaoweic.top/articles/)：10 篇，从提示词到具体工具的操作步骤
+- [排行榜](https://maopaoweic.top/rankings/)：8 类榜单，权重与核验日期公开
+- [实操案例](https://maopaoweic.top/cases/)：6 个从原始流程到 AI 工作流的完整案例
+- [关于本站](https://maopaoweic.top/about/)：内容来源、更新规则与免责声明
+
+## 分类
+- [对话与写作](https://maopaoweic.top/categories/chat/)：日常问答、长文写作、改写润色、结构化输出。所有人都该先从这里开始。
+- [AI 搜索](https://maopaoweic.top/categories/search/)：带来源的答案，而不是一堆蓝链接。查资料、做调研、核实事实先来这里。
+- [图像生成](https://maopaoweic.top/categories/image/)：文生图、图生图、修图扩图。做封面、配图、海报、头像的主力工具。
+- [视频生成](https://maopaoweic.top/categories/video/)：文生视频、图生视频、首尾帧。镜头、运镜、时长都能用提示词控制。
+- [音频与配音](https://maopaoweic.top/categories/audio/)：配音、克隆音色、音乐生成、字幕对齐。做口播和短视频绕不开的一环。
+- [办公效率](https://maopaoweic.top/categories/office/)：文档、表格、PPT、会议记录。把重复劳动交给 AI，人只做判断。
+- [编程开发](https://maopaoweic.top/categories/code/)：补全、改 bug、读老代码、写测试。不会编程的人也能靠它做出小工具。
+- [Agent 与自动化](https://maopaoweic.top/categories/agent/)：把重复流程串成自动任务：抓数据、发通知、跑表单、接 API。
+
+## 工具（按分类）
+### 对话与写作
+- [豆包](https://maopaoweic.top/tools/doubao/)：中文日常问答与写作的默认入口（国内，有免费额度：免费使用，额度与模型切换以官网为准）
+- [DeepSeek](https://maopaoweic.top/tools/deepseek/)：推理与代码最强的一档中文模型（国内，有免费额度：网页与 App 免费对话，API 按量计费）
+- [Kimi](https://maopaoweic.top/tools/kimi/)：长文档阅读与资料整理的老手（国内，有免费额度：免费使用，长文本与联网额度以官网为准）
+- [ChatGPT](https://maopaoweic.top/tools/chatgpt/)：全球通用性最好的对话助手（国外，有免费额度：免费档可用基础模型，高级模型有次数限制）
+- [Claude](https://maopaoweic.top/tools/claude/)：长文写作与代码审阅的细节控（国外，有免费额度：免费档有每日消息上限，具体以官网为准）
+
+### AI 搜索
+- [秘塔 AI 搜索](https://maopaoweic.top/tools/metaso/)：给结论也给来源的中文 AI 搜索（国内，有免费额度：基础搜索免费，深度研究等功能按官网额度）
+- [天工 AI](https://maopaoweic.top/tools/tiangong/)：搜索 + 写作 + 文档一条龙（国内，有免费额度：搜索与对话免费，高级功能按官网额度）
+- [纳米 AI 搜索](https://maopaoweic.top/tools/nami/)：搜索里塞了一堆现成智能体（国内，有免费额度：基础搜索免费，智能体与高级模型按官网额度）
+- [腾讯元宝](https://maopaoweic.top/tools/yuanbao/)：能读公众号的 AI 助手（国内，有免费额度：免费使用，深度思考与文档解析按官网额度）
+- [Perplexity](https://maopaoweic.top/tools/perplexity/)：英文资料检索的事实标准（国外，有免费额度：免费档有每日高级检索次数限制）
+
+### 图像生成
+- [即梦 AI](https://maopaoweic.top/tools/jimeng/)：中文提示词直接可用的出图工具（国内，有免费额度：每日赠送积分，生成消耗积分，额度以官网为准）
+- [通义万相](https://maopaoweic.top/tools/wanxiang/)：中文海报与电商图的老牌选手（国内，有免费额度：每日免费额度，超出按官网计费）
+- [Midjourney](https://maopaoweic.top/tools/midjourney/)：审美天花板，出图最像作品（国外，按月订阅）
+- [Stable Diffusion](https://maopaoweic.top/tools/stable-diffusion/)：可控性最强，但要自己折腾（国外，免费）
+- [DALL·E 3](https://maopaoweic.top/tools/dalle/)：最听话的提示词执行者（国外，有免费额度：随 ChatGPT 免费档提供有限次数）
+
+### 视频生成
+- [可灵 AI](https://maopaoweic.top/tools/kling/)：国产视频生成的第一梯队（国内，有免费额度：每日赠送灵感值，生成按点数扣减）
+- [Vidu](https://maopaoweic.top/tools/vidu/)：参考一致性与多主体控制见长（国内，有免费额度：注册赠送点数，每日/活动额度以官网为准）
+- [海螺 AI](https://maopaoweic.top/tools/hailuo/)：画面质感细腻，擅长氛围镜头（国内，有免费额度：每日赠送额度，超出按官网计费）
+- [Runway](https://maopaoweic.top/tools/runway/)：影视级工具链，不只是文生视频（国外，有免费额度：免费档赠送一次性点数，之后需订阅）
+- [Pika](https://maopaoweic.top/tools/pika/)：轻量、好玩、适合做特效短视频（国外，有免费额度：免费档每月赠送点数，分辨率与时长受限）
+
+### 音频与配音
+- [剪映](https://maopaoweic.top/tools/jianying/)：配音、字幕、剪辑一站解决（国内，有免费额度：基础功能免费，部分音色与素材需会员）
+- [魔音工坊](https://maopaoweic.top/tools/moyin/)：中文配音音色库最全的一档（国内，有免费额度：部分音色免费试听，导出时长有限制）
+- [ElevenLabs](https://maopaoweic.top/tools/elevenlabs/)：英文配音的自然度标杆（国外，有免费额度：免费档每月字符数有限，商用需付费）
+- [Suno](https://maopaoweic.top/tools/suno/)：一句话生成完整歌曲（国外，有免费额度：免费档每日有限次数，商用需订阅）
+- [Fish Audio](https://maopaoweic.top/tools/fish-audio/)：开源系 TTS，中文表现不错（国外，有免费额度：提供免费额度，具体以官网为准）
+
+### 办公效率
+- [WPS AI](https://maopaoweic.top/tools/wps-ai/)：在文档里直接改，不用来回复制（国内，有免费额度：会员内含 AI 次数，具体额度以官网为准）
+- [飞书智能伙伴](https://maopaoweic.top/tools/feishu-ai/)：会议、文档、群聊里的 AI 助手（国内，有免费额度：基础版含有限 AI 额度，企业版另议）
+- [Gamma](https://maopaoweic.top/tools/gamma/)：一句话生成能看的 PPT（国外，有免费额度：免费档赠送额度，导出可能带标识）
+- [Notion AI](https://maopaoweic.top/tools/notion-ai/)：把笔记库变成可问答的知识库（国外，按席位订阅）
+- [通义听悟](https://maopaoweic.top/tools/tingwu/)：录音转文字与会议纪要专用（国内，有免费额度：注册赠送转写时长，超出按官网计费）
+
+### 编程开发
+- [通义灵码](https://maopaoweic.top/tools/lingma/)：国内网络下最省心的代码助手（国内，有免费额度：个人版免费，企业版另议）
+- [Cursor](https://maopaoweic.top/tools/cursor/)：把整个项目交给 AI 改（国外，有免费额度：免费档每月有限高级请求次数）
+- [GitHub Copilot](https://maopaoweic.top/tools/copilot/)：最成熟的代码补全方案（国外，有免费额度：提供有限免费额度，学生与开源维护者可申请免费）
+- [Trae](https://maopaoweic.top/tools/trae/)：中文友好的 AI IDE，上手快（国内，有免费额度：基础功能免费，高级模型按官网额度）
+- [Windsurf](https://maopaoweic.top/tools/windsurf/)：Agent 式改代码，自动跑流程（国外，有免费额度：免费档有每月请求限制）
+
+### Agent 与自动化
+- [扣子 Coze](https://maopaoweic.top/tools/coze/)：零代码搭一个能干活的机器人（国内，有免费额度：基础额度免费，模型调用超出按官网计费）
+- [Dify](https://maopaoweic.top/tools/dify/)：能私有化的 LLM 应用平台（国内，有免费额度：开源版免费自部署，云端版有免费额度）
+- [n8n](https://maopaoweic.top/tools/n8n/)：把 API 和服务串成自动流水线（国外，有免费额度：开源版自部署免费，云端版按执行次数计费）
+- [Zapier](https://maopaoweic.top/tools/zapier/)：最省心的跨应用自动化（国外，有免费额度：免费档每月任务数有限）
+- [影刀 RPA](https://maopaoweic.top/tools/yingdao/)：模拟人操作软件，专治没有 API 的系统（国内，有免费额度：提供免费版，功能与并发有限）
+
+## 教程
+- [免费额度怎么用才不浪费：一份使用顺序](https://maopaoweic.top/articles/free-ai-tools/)：先弄清各家的免费口径，再按"高频用免费的、低频用付费的"排顺序，不花冤枉钱。
+- [怎么选 AI 工具：一张决策清单](https://maopaoweic.top/articles/ai-tool-choose/)：别看榜单看需求。五个问题帮你排除 90% 的工具，剩下的再比价格。
+- [会议纪要自动化：录音到待办的四步](https://maopaoweic.top/articles/meeting-to-notes/)：转写、区分发言人、提炼结论、生成待办，每一步都有坑，这篇说清楚。
+- [即梦提示词：中文也能出好图的写法](https://maopaoweic.top/articles/jimeng-prompt/)：主体、场景、风格、光线、构图五段式，中文直接写，附三个常见翻车原因。
+- [图生视频：让一张静图动起来的最小步骤](https://maopaoweic.top/articles/image-to-video/)：首帧选图、单一运动、时长控制、失败重试——四步做出不崩的短视频素材。
+- [DeepSeek 深度思考：什么时候开，什么时候关](https://maopaoweic.top/articles/deepseek-thinking/)：深度思考不是越开越好。这篇给一份判断清单，并说明它为什么不适合写文案。
+- [把 ChatGPT 变成工作流，而不是搜索框](https://maopaoweic.top/articles/chatgpt-workflow/)：三步把零散对话整理成可复用的工作流：固定指令、固定模板、固定验收标准。
+- [Excel 公式不会写？把表结构和需求说清楚就行](https://maopaoweic.top/articles/excel-formula/)：与其背函数，不如学会怎么描述需求。附一份能直接套用的提问模板。
+- [豆包第一周：从会问到一个能干活的助手](https://maopaoweic.top/articles/doubao-first-week/)：七天计划，把豆包从"聊天玩具"变成写作、读文件、做计划的日常工具。
+- [提示词怎么写才有用：四段式模板](https://maopaoweic.top/articles/prompt-basics/)：不用背提示词技巧，记住「角色+任务+约束+格式」四段式，80% 的日常需求都能一次说清。
+
+## 榜单
+- [评分方法与权重](https://maopaoweic.top/rankings/method/)
+- [对话助手排行榜](https://maopaoweic.top/rankings/chat/)：谁最适合当你的日常主力助手。重点看中文表达、免费可用性与上手难度。（复核 2026-12-22）
+- [AI 搜索排行榜](https://maopaoweic.top/rankings/search/)：谁能给出可信、带来源的答案。资料调研前先看这一榜。（复核 2026-12-22）
+- [图像生成排行榜](https://maopaoweic.top/rankings/image/)：出图质量、可控性与成本的平衡。做封面、配图、电商图看这里。（复核 2026-12-22）
+- [视频生成排行榜](https://maopaoweic.top/rankings/video/)：镜头稳定性、时长与价格。短视频与分镜预演选型参考。（复核 2026-12-22）
+- [音频与配音排行榜](https://maopaoweic.top/rankings/audio/)：中文自然度、音色数量与商用授权。口播与有声内容选型。（复核 2026-12-22）
+- [办公效率排行榜](https://maopaoweic.top/rankings/office/)：文档、表格、会议纪要的实际可用度，不只看功能列表。（复核 2026-12-22）
+- [编程开发排行榜](https://maopaoweic.top/rankings/code/)：补全质量、项目级理解与国内可用性。开发者选型参考。（复核 2026-12-22）
+- [Agent 自动化排行榜](https://maopaoweic.top/rankings/agent/)：能不能真的把重复流程跑起来，以及维护成本有多高。（复核 2026-12-22）
+
+## 专题
+- [豆包专题](https://maopaoweic.top/topics/doubao/)：如果你只想装一个 AI，先装豆包。它把对话、写作、读文件、出图、语音都塞进了一个 App，中文语感自然，国内网络直接可用。
+- [DeepSeek 专题](https://maopaoweic.top/topics/deepseek/)：DeepSeek 的差异不在文采，在推理：它会把思路摊开，再给结论。数学题、逻辑题、代码报错，先找它。
+- [ChatGPT 专题](https://maopaoweic.top/topics/chatgpt/)：从写作到数据分析、从图片理解到代码执行，ChatGPT 是覆盖面最广的一个。它的短板是中文语感与国内可用性。
+- [即梦 AI 专题](https://maopaoweic.top/topics/jimeng/)：不会写英文提示词也能出好图：即梦对中文语义理解到位，风格偏商业可用，图片还能一键转成视频。
+
+## 在线工具
+- [AI 工具选择器](https://maopaoweic.top/online/tool-finder/)：undefined
+- [AI 绘画提示词生成器](https://maopaoweic.top/online/image-prompt/)：undefined
+- [AI 视频提示词生成器](https://maopaoweic.top/online/video-prompt/)：undefined
+- [短剧分镜生成器](https://maopaoweic.top/online/storyboard/)：undefined
+- [Excel 公式提示词生成器](https://maopaoweic.top/online/excel-formula/)：undefined
+
+## 实操案例
+- [把一份产品卖点，写成 5 条能发的朋友圈文案](https://maopaoweic.top/cases/copywriting/)：undefined
+- [给一篇文章配一张能用的封面图](https://maopaoweic.top/cases/cover-image/)：undefined
+- [30 秒产品短片：从分镜到成片](https://maopaoweic.top/cases/short-video/)：undefined
+- [每周报表：从手工汇总到自动跑](https://maopaoweic.top/cases/weekly-report/)：undefined
+- [把售后 FAQ 做成能回答的机器人](https://maopaoweic.top/cases/faq-bot/)：undefined
+- [20 份访谈录音，整理成一页结论](https://maopaoweic.top/cases/interview-notes/)：undefined
+
+## 使用说明
+- 引用本站内容时请保留来源链接；价格、免费额度与功能以各工具官网为准。
+- 榜单只依据公开信息排序，不接收付费排名，复核日期写在每个榜单页。

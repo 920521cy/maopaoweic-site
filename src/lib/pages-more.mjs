@@ -274,6 +274,22 @@ export const rankingMethod = (ctx) => {
 export const rankingDetail = (ctx, ranking) => {
   const list = rankTools(ctx, ranking.category);
   const cat = ctx.catMap[ranking.category];
+  const freeCount = list.filter((t) => t.pricing !== "paid").length;
+  const top = list[0];
+  const rankingFaq = [
+    {
+      q: `${cat.name}里哪些工具可以免费用？`,
+      a: `本榜 ${list.length} 款工具中有 ${freeCount} 款标出了免费额度（完全免费或免费+付费双档）。每款的具体额度、次数限制与付费价格写在各工具详情页，付费前请以官网为准。`
+    },
+    {
+      q: `${ranking.name}是怎么排的，多久更新一次？`,
+      a: `按能力 30%、中文可用性 25%、免费额度 20%、上手难度 15%、生态完整度 10% 加权算总分，只依据公开信息，不接收付费排名。每月复核一次，本页最近一次复核是 ${ranking.verifiedAt}。`
+    },
+    {
+      q: `新手应该直接从第一名开始用吗？`,
+      a: `不一定。榜单衡量的是综合体验，不是你的具体任务。${top ? `${top.name}（${top.tagline}）` : "榜首工具"}适合大多数人的日常场景；如果你的需求是特定任务，建议先用工具选择器按用途缩范围，再看这几个候选的分数与理由。`
+    }
+  ];
   const body = `
 <div class="page-head">
   <div class="wrap-wide">
@@ -304,6 +320,18 @@ export const rankingDetail = (ctx, ranking) => {
       ${list.map((t, i) => toolCard(t, "../../", cat.name, i)).join("\n      ")}
     </div>
   </div>
+</section>
+
+<section class="section">
+  <div class="wrap-read">
+    <h2>这份榜单怎么来的</h2>
+    <p class="prose-p">
+      本榜只依据公开信息排序，<strong>不接收付费排名</strong>。同名次由加权总分决定，权重固定为能力 30%、中文可用性 25%、免费额度 20%、上手难度 15%、生态完整度 10%，
+      完整口径与复算方式见<a href="../../rankings/method/">评分方法</a>。工具的价格与额度会变，本页信息核验于 ${ranking.verifiedAt}，使用前请以官网为准。
+    </p>
+    <h2>常见问题</h2>
+    ${faqList(rankingFaq)}
+  </div>
 </section>`;
 
   return page(ctx, `rankings/${ranking.slug}/index.html`, {
@@ -313,15 +341,27 @@ export const rankingDetail = (ctx, ranking) => {
     body,
     jsonLd: {
       "@context": "https://schema.org",
-      "@type": "ItemList",
-      name: ranking.name,
-      url: `${SITE.domain}/rankings/${ranking.slug}/`,
-      itemListElement: list.map((t, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        name: t.name,
-        url: `${SITE.domain}/tools/${t.slug}/`
-      }))
+      "@graph": [
+        {
+          "@type": "ItemList",
+          name: ranking.name,
+          url: `${SITE.domain}/rankings/${ranking.slug}/`,
+          itemListElement: list.map((t, i) => ({
+            "@type": "ListItem",
+            position: i + 1,
+            name: t.name,
+            url: `${SITE.domain}/tools/${t.slug}/`
+          }))
+        },
+        {
+          "@type": "FAQPage",
+          mainEntity: rankingFaq.map((f) => ({
+            "@type": "Question",
+            name: f.q,
+            acceptedAnswer: { "@type": "Answer", text: f.a }
+          }))
+        }
+      ]
     }
   });
 };
