@@ -568,6 +568,10 @@
   grid-template-columns: repeat(auto-fill, minmax(268px, 1fr));
   gap: var(--s-4);
 }
+.card-grid--tools { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1080px) { .card-grid--tools { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 780px) { .card-grid--tools { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .card-grid--tools { grid-template-columns: 1fr; } }
 .card-grid--tight { gap: var(--s-3); }
 .card-grid--four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 @media (max-width: 960px) { .card-grid--four { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

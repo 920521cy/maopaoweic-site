@@ -35,7 +35,7 @@ export const home = (ctx) => {
 <section class="hero" id="home">
   <div class="wrap-wide hero__inner">
     <p class="eyebrow">AI 工具导航 · 2026</p>
-    <h1>国内外 AI 工具，<em>讲清楚怎么用</em><br>普通人也能上手</h1>
+    <h1>国内外 <span class="nowrap">AI 工具</span>，<em>讲清楚怎么用</em><br>普通人也能上手</h1>
     <p class="hero__sub">
       收录 ${ctx.tools.length} 个主流 AI 工具，每个都写清定位、上手步骤、免费额度和真实适用场景。
       不堆链接，只回答四个问题：它是什么、适合谁、第一步怎么走、免费额度够不够。
@@ -99,7 +99,7 @@ export const home = (ctx) => {
 <section class="section">
   <div class="wrap-wide">
     ${sectionHead("推荐 AI 工具", "每个都写了适合谁、免费额度、上手第一步和替代方案。", "tools/", "查看全部 40 个")}
-    <div class="card-grid">
+    <div class="card-grid card-grid--tools">
       ${pick.map((t, i) => toolCard(t, "", ctx.catMap[t.category].name, i)).join("\n      ")}
     </div>
   </div>
@@ -280,7 +280,7 @@ export const toolsIndex = (ctx) => {
 <section class="section section--tight">
   <div class="wrap-wide">
     ${filterBar(ctx)}
-    <div class="card-grid" data-tool-grid>
+    <div class="card-grid card-grid--tools" data-tool-grid>
       ${ctx.tools.map((t, i) => toolCard(t, "../", ctx.catMap[t.category].name, i)).join("\n      ")}
     </div>
     <div class="empty" data-filter-empty hidden>
