@@ -19,6 +19,33 @@ import {
   platformText
 } from "./ui.mjs";
 
+/* 免费额度是否够用：只基于本站已记录的 freeQuota / price / pricing 做判断，不新增数据 */
+const quotaVerdict = (tool) => {
+  const q = tool.freeQuota || "";
+  const limits = [];
+  if (/水印/.test(q)) limits.push("导出带水印");
+  if (/时长|秒|分钟/.test(q)) limits.push("单次时长有限");
+  if (/次数|条数|张数|次\/|额度有限|限额/.test(q)) limits.push("按次数给额度");
+  if (/字/.test(q)) limits.push("按字数计");
+  if (/并发|同时/.test(q)) limits.push("并发受限");
+  if (/分辨率|清晰度|1080|720/.test(q)) limits.push("分辨率受限");
+  if (/不可商用|非商用|仅个人/.test(q)) limits.push("免费档不可商用");
+
+  const head = `本站记录：${q}。`;
+  const detail = limits.length ? `换句话说，免费档主要卡在${limits.join("、")}这几处。` : "";
+
+  let judge = "";
+  if (tool.pricing === "free") {
+    judge = `它是免费产品，不存在额度到期的问题，代价通常落在功能深度或导出限制上（收费说明：${tool.price}）。`;
+  } else if (tool.pricing === "paid") {
+    judge = `它没有能长期用的免费档，试用结束就要付费（${tool.price}），先按一个月的真实用量算成本再决定。`;
+  } else {
+    judge = `每周用一两次、任务也不赶时间：免费档够。每天都要用，或者成品要交给客户和领导：不够，${tool.price}。`;
+  }
+
+  return `${head}${detail}${judge}建议先别急着付费——用免费档把真实任务完整做完 3 次，再判断卡你的是额度还是能力。`;
+};
+
 const page = (ctx, relPath, opts) =>
   renderPage({ ...opts, path: relPath, base: ctx.baseOf(relPath), cats: ctx.cats });
 
@@ -58,8 +85,8 @@ export const home = (ctx) => {
     <div class="hero__stats">
       <div class="stat"><b>${ctx.tools.length}</b><span>收录工具</span></div>
       <div class="stat"><b>${ctx.cats.length}</b><span>工具分类</span></div>
-      <div class="stat"><b>${ctx.onlineTools.length}</b><span>在线工具</span></div>
       <div class="stat"><b>${ctx.articles.length}</b><span>上手教程</span></div>
+      <div class="stat"><b>${ctx.freshCount}</b><span>近 7 天更新</span></div>
     </div>
 
     <div class="hero__actions">
@@ -106,7 +133,7 @@ export const home = (ctx) => {
 
 <section class="section">
   <div class="wrap-wide">
-    ${sectionHead("推荐 AI 工具", "每个都写了适合谁、免费额度、上手第一步和替代方案。", "tools/", "查看全部 40 个")}
+    ${sectionHead("推荐 AI 工具", "每个都写了适合谁、免费额度、上手第一步和替代方案。", "tools/", `查看全部 ${ctx.tools.length} 个`)}
     <div class="card-grid card-grid--tools">
       ${pick.map((t, i) => toolCard(t, "", ctx.catMap[t.category].name, i)).join("\n      ")}
     </div>
@@ -401,6 +428,9 @@ export const toolDetail = (ctx, tool) => {
           <ul>${tool.cons.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
         </div>
       </div>
+
+      <h2>免费额度够不够用</h2>
+      <p class="prose-p">${esc(quotaVerdict(tool))}</p>
 
       <h2>常见问题</h2>
       ${faqList(tool.faq)}
@@ -711,6 +741,110 @@ export const aboutPage = (ctx) => {
     description: "冒泡维C 是个人整理的 AI 工具导航与实践平台。这里说明内容来源、信息核验与更新规则、榜单评分方法、联系方式、免责声明与隐私说明。",
     active: "about",
     body
+  });
+};
+
+/* ------------------------------------------------------------- 提交收录 */
+export const submitPage = (ctx) => {
+  const faq = [
+    {
+      q: "提交收录要收费吗？",
+      a: "不收费。审核与收录完全免费，也不存在快速通道。本站不接收付费排名，付费不会影响收录结果和榜单名次。"
+    },
+    {
+      q: "多久能收到结果？",
+      a: "一般 5 个工作日内评估。收录成功会出现在工具库、对应分类页和榜单里，并配一篇独立整理的上手指南；不收录的不会单独通知。"
+    },
+    {
+      q: "什么样的工具不会被收录？",
+      a: "官网打不开、只是导航跳板或镜像站、没有可用的免费额度、功能违反中国大陆法律法规，以及纯套壳没有实际能力的页面，都不收录。"
+    }
+  ];
+  const body = `
+<div class="page-head">
+  <div class="wrap-wide">
+    ${crumbs([{ label: "首页", href: "../" }, { label: "提交收录" }])}
+    <h1>提交收录</h1>
+    <p class="page-head__sub">本站收录面向普通人的 AI 工具。符合下面标准的产品欢迎提交，审核免费，不收取任何费用。</p>
+  </div>
+</div>
+
+<section class="section section--tight">
+  <div class="wrap-wide about-grid">
+    <div class="prose">
+      <h2 id="standard">收录标准</h2>
+      <ul>
+        <li>产品真实可用，官网能正常访问，不是镜像站或导航跳板</li>
+        <li>有免费额度或免费试用，价格信息在官网公开可查</li>
+        <li>面向普通用户或创作者，功能不违反中国大陆法律法规</li>
+        <li>能说清「它解决什么问题」，而不是又一个通用对话框</li>
+      </ul>
+
+      <h2 id="how">提交方式</h2>
+      <p>把下面四项信息整理成一条消息，发到微信 <b>${esc(SITE.wechat)}</b> 即可：</p>
+      <ol>
+        <li>工具名称（中英文名都给更准）</li>
+        <li>官网地址</li>
+        <li>一句话介绍（30 字以内，说清解决什么问题）</li>
+        <li>免费额度说明（免费能用多少、超出后怎么收费）</li>
+      </ol>
+      <p>
+        收到后会按统一口径核验：官网能否打开、免费额度是否属实、中文能不能直接用。
+        通过的工具会补一篇上手指南，然后进入工具库、对应分类页与榜单。
+      </p>
+      <div class="btn-row">
+        <a class="btn btn--brand" href="https://maopaoweic.top/about/#contact">看联系方式</a>
+        <a class="btn btn--ghost" href="../tools/">先看已收录的工具</a>
+      </div>
+
+      <h2 id="rule">收录与排序规则</h2>
+      <ul>
+        <li>收录与排序只依据公开信息评估，<b>不接收付费排名</b></li>
+        <li>付费合作不会改变收录结果，也不会改变榜单名次</li>
+        <li>已收录工具的信息（价格、额度、功能）如有变化，可用同一渠道反馈更正</li>
+        <li>连续两次核验无法访问的工具会被下架，并在页面标注原因</li>
+      </ul>
+
+      <h2 id="faq">常见问题</h2>
+      ${faqList(faq)}
+    </div>
+
+    <aside class="detail-aside">
+      <div class="aside-card">
+        <p class="aside-card__t">提交前自查</p>
+        <ul class="aside-list">
+          <li>官网能直接打开吗</li>
+          <li>免费额度写清楚了吗</li>
+          <li>一句话介绍在 30 字内吗</li>
+          <li>中文用户能直接用吗</li>
+        </ul>
+      </div>
+      <div class="aside-card">
+        <p class="aside-card__t">当前收录</p>
+        <dl class="kv">
+          <dt>工具</dt><dd>${ctx.tools.length} 个</dd>
+          <dt>分类</dt><dd>${ctx.cats.length} 类</dd>
+          <dt>榜单</dt><dd>${ctx.rankings.length} 份</dd>
+        </dl>
+      </div>
+    </aside>
+  </div>
+</section>`;
+
+  return page(ctx, "submit/index.html", {
+    title: "提交 AI 工具收录：标准、方式与排序规则",
+    description: "冒泡维C 收录面向普通人的 AI 工具。这里写清收录标准、提交方式（需要哪四项信息）、审核周期，以及收录与排序不接收付费排名的规则。",
+    active: "submit",
+    body,
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: faq.map((f) => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: { "@type": "Answer", text: f.a }
+      }))
+    }
   });
 };
 

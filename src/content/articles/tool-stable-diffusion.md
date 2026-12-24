@@ -1,7 +1,7 @@
 ---
 title: Stable Diffusion 怎么用：从注册到第一份成果的完整步骤
 description: Stable Diffusion 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
-date: 2026-12-09
+date: 2026-12-06
 category: 上手教程
 type: guide
 tags: 图像生成,海外工具,上手教程

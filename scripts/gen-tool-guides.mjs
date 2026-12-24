@@ -40,10 +40,10 @@ const PLATFORM_LABEL = {
   "self-host": "自部署"
 };
 
-// 从 2026-12-14 往前排，避免挤掉首页的精选教程
-const startDate = new Date("2026-12-14T00:00:00+08:00");
+// 从 2026-12-10 往前排，每 4 篇错开一天，避免整批同一天
+const startDate = new Date("2026-12-10T00:00:00+08:00");
 const dateOf = (i) => {
-  const d = new Date(startDate.getTime() - Math.floor(i / 3) * 86400000);
+  const d = new Date(startDate.getTime() - Math.floor(i / 4) * 86400000);
   return d.toISOString().slice(0, 10);
 };
 

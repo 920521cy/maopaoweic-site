@@ -1,7 +1,7 @@
 ---
 title: Langflow 怎么用：从注册到第一份成果的完整步骤
 description: Langflow 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
-date: 2026-11-22
+date: 2026-11-24
 category: 上手教程
 type: guide
 tags: Agent 与自动化,海外工具,上手教程

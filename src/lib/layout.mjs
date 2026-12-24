@@ -108,6 +108,7 @@ const footer = (base, cats) => `<footer class="site-footer">
       <div class="footer-col">
         <h4>关于</h4>
         <a href="${base}about/">关于本站</a>
+        <a href="${base}submit/">提交收录</a>
         <a href="${base}rankings/method/">评分方法</a>
         <a href="${base}about/#sources">内容来源</a>
         <a href="${base}about/#disclaimer">免责声明</a>

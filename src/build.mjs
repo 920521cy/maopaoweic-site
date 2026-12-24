@@ -91,6 +91,14 @@ const ctx = {
   tagMap: Object.fromEntries(tags.map((t) => [t.slug, t])),
   byCat,
   onlineTools: ONLINE,
+  freshCount: (() => {
+    const d = new Date();
+    const today = new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
+    return articles.filter((a) => {
+      const t = new Date(a.date + "T00:00:00+08:00").getTime();
+      return t <= today && today - t < 7 * 86400000;
+    }).length;
+  })(),
   baseOf
 };
 
@@ -134,6 +142,7 @@ add("online/index.html", more.onlineIndex(ctx));
 for (const t of ONLINE) add(`online/${t.slug}/index.html`, more.onlineDetail(ctx, t));
 
 add("about/index.html", core.aboutPage(ctx));
+add("submit/index.html", core.submitPage(ctx));
 add("search/index.html", core.searchPage(ctx));
 add("404.html", core.notFound(ctx));
 
@@ -180,7 +189,7 @@ const searchIndex = [
     n: r.name,
     d: r.intro,
     u: `rankings/${r.slug}/`,
-    k: catMap[r.category].name
+    k: r.catLabel || (catMap[r.category] ? catMap[r.category].name : "工具")
   }))
 ];
 write("assets/v2/data/search-index.json", JSON.stringify(searchIndex));
@@ -206,6 +215,7 @@ const urls = [
   "cases/",
   ...cases.map((c) => `cases/${c.slug}/`),
   "about/",
+  "submit/",
   "service/"
 ];
 const priority = (u) => (u === "" ? "1.0" : u.split("/").length <= 2 ? "0.9" : "0.7");

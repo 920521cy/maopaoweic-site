@@ -17,7 +17,7 @@ if exist 404.html (echo [OK] 404.html exists) else (echo [FAIL] 404.html missing
 echo.
 echo [INFO] generated pages
 
-for %%P in (tools articles online rankings topics cases tags about search service) do (
+for %%P in (tools articles online rankings topics cases tags about search service submit) do (
   if exist "%%P\index.html" (
     echo [OK] %%P\index.html exists
   ) else (
@@ -37,7 +37,7 @@ for %%P in (assets\v2\css\tokens.css assets\v2\css\base.css assets\v2\css\compon
 
 echo.
 
-for %%P in (articles\type\guide\index.html articles\page\2\index.html tags\free\index.html rankings\method\index.html tools\doubao\index.html) do (
+for %%P in (articles\type\guide\index.html articles\page\2\index.html tags\free\index.html rankings\method\index.html rankings\resume\index.html rankings\video-edit\index.html tools\doubao\index.html submit\index.html articles\use-doubao\index.html articles\roundup-chat\index.html) do (
   if exist "%%P" (
     echo [OK] %%P exists
   ) else (

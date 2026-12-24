@@ -1,10 +1,232 @@
 [
-  { "slug": "chat", "name": "对话助手排行榜", "category": "chat", "intro": "谁最适合当你的日常主力助手。重点看中文表达、免费可用性与上手难度。", "verifiedAt": "2026-12-22" },
-  { "slug": "search", "name": "AI 搜索排行榜", "category": "search", "intro": "谁能给出可信、带来源的答案。资料调研前先看这一榜。", "verifiedAt": "2026-12-22" },
-  { "slug": "image", "name": "图像生成排行榜", "category": "image", "intro": "出图质量、可控性与成本的平衡。做封面、配图、电商图看这里。", "verifiedAt": "2026-12-22" },
-  { "slug": "video", "name": "视频生成排行榜", "category": "video", "intro": "镜头稳定性、时长与价格。短视频与分镜预演选型参考。", "verifiedAt": "2026-12-22" },
-  { "slug": "audio", "name": "音频与配音排行榜", "category": "audio", "intro": "中文自然度、音色数量与商用授权。口播与有声内容选型。", "verifiedAt": "2026-12-22" },
-  { "slug": "office", "name": "办公效率排行榜", "category": "office", "intro": "文档、表格、会议纪要的实际可用度，不只看功能列表。", "verifiedAt": "2026-12-22" },
-  { "slug": "code", "name": "编程开发排行榜", "category": "code", "intro": "补全质量、项目级理解与国内可用性。开发者选型参考。", "verifiedAt": "2026-12-22" },
-  { "slug": "agent", "name": "Agent 自动化排行榜", "category": "agent", "intro": "能不能真的把重复流程跑起来，以及维护成本有多高。", "verifiedAt": "2026-12-22" }
+  {
+    "slug": "chat",
+    "name": "对话助手排行榜",
+    "category": "chat",
+    "intro": "谁最适合当你的日常主力助手。重点看中文表达、免费可用性与上手难度。",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "slug": "search",
+    "name": "AI 搜索排行榜",
+    "category": "search",
+    "intro": "谁能给出可信、带来源的答案。资料调研前先看这一榜。",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "slug": "image",
+    "name": "图像生成排行榜",
+    "category": "image",
+    "intro": "出图质量、可控性与成本的平衡。做封面、配图、电商图看这里。",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "slug": "video",
+    "name": "视频生成排行榜",
+    "category": "video",
+    "intro": "镜头稳定性、时长与价格。短视频与分镜预演选型参考。",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "slug": "audio",
+    "name": "音频与配音排行榜",
+    "category": "audio",
+    "intro": "中文自然度、音色数量与商用授权。口播与有声内容选型。",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "slug": "office",
+    "name": "办公效率排行榜",
+    "category": "office",
+    "intro": "文档、表格、会议纪要的实际可用度，不只看功能列表。",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "slug": "code",
+    "name": "编程开发排行榜",
+    "category": "code",
+    "intro": "补全质量、项目级理解与国内可用性。开发者选型参考。",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "slug": "agent",
+    "name": "Agent 自动化排行榜",
+    "category": "agent",
+    "intro": "能不能真的把重复流程跑起来，以及维护成本有多高。",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "slug": "resume",
+    "name": "简历制作工具榜",
+    "catLabel": "简历",
+    "intro": "投递前把简历过一遍 AI：检查表述、对齐岗位关键词、补量化结果。本榜收录简历生成、优化改写与模拟面试类工具，免费档通常含基础模板和有限次 AI 优化，导出 PDF 的额度各家不同。",
+    "tools": [
+      "wondercv",
+      "zhitu",
+      "yoo",
+      "kimi",
+      "doubao"
+    ],
+    "kind": "scene",
+    "verifiedAt": "2026-12-24"
+  },
+  {
+    "slug": "paper",
+    "name": "论文写作工具榜",
+    "catLabel": "论文",
+    "intro": "从选题、开题到降重润色，本榜收录论文写作、查重检测与英文润色类工具。提醒：各学校对 AIGC 的认定标准不同，AI 产出的内容务必自己核对并按学校要求处理。",
+    "tools": [
+      "paperpass",
+      "grammarly",
+      "deepseek",
+      "kimi",
+      "metaso",
+      "glm"
+    ],
+    "kind": "scene",
+    "verifiedAt": "2026-12-24"
+  },
+  {
+    "slug": "ppt",
+    "name": "PPT 制作工具榜",
+    "catLabel": "PPT",
+    "intro": "从一句话主题到完整幻灯片，AI 做 PPT 的流程是：给主题或大纲、选模板、逐页生成可编辑内容。本榜覆盖不同风格与免费额度，导出是否为可编辑 pptx 在条目中标注。",
+    "tools": [
+      "aippt",
+      "iflywen",
+      "gamma",
+      "wps-ai",
+      "napkin",
+      "gaoding"
+    ],
+    "kind": "scene",
+    "verifiedAt": "2026-12-24"
+  },
+  {
+    "slug": "ai-write",
+    "name": "AI 写作工具榜",
+    "catLabel": "AI 写作",
+    "intro": "工作总结、公文通知、新媒体文案的日常写作，通用大模型和垂直写作工具各有分工：通用模型适合起草和改写，垂直工具在格式与套路上更省事。本榜两类都收。",
+    "tools": [
+      "xiezuocat",
+      "iflywrite",
+      "doubao",
+      "wenxin",
+      "deepseek",
+      "kimi",
+      "grammarly"
+    ],
+    "kind": "scene",
+    "verifiedAt": "2026-12-24"
+  },
+  {
+    "slug": "digital-human",
+    "name": "数字人工具榜",
+    "catLabel": "数字人",
+    "intro": "口播短视频、课程讲解、商品介绍，数字人工具的流程是：选形象或克隆自己、贴文案、生成视频。本榜收录国内外数字人生成工具，免费档的时长、水印与清晰度限制逐条标注。",
+    "tools": [
+      "heygen",
+      "d-id",
+      "synthesia",
+      "zhiying",
+      "jianying"
+    ],
+    "kind": "scene",
+    "verifiedAt": "2026-12-24"
+  },
+  {
+    "slug": "cutout",
+    "name": "抠图修图工具榜",
+    "catLabel": "抠图修图",
+    "intro": "电商主图、证件照、海报素材的抠图去背景，加上放大、去杂物、老照片修复，这类单点工具免费额度普遍按每日张数计。本榜按场景标注了额度规则与导出限制。",
+    "tools": [
+      "remove-bg",
+      "photoroom",
+      "meitu-design",
+      "gaoding",
+      "upscayl",
+      "tusiart"
+    ],
+    "kind": "scene",
+    "verifiedAt": "2026-12-24"
+  },
+  {
+    "slug": "translate",
+    "name": "AI 翻译工具榜",
+    "catLabel": "翻译",
+    "intro": "整段文档、网页和术语密集的内容，大模型翻译比逐词对照的机翻更通顺，还能指定语气与术语表。本榜从通用大模型与专用翻译工具里选了中文和长文本表现靠前的几款。",
+    "tools": [
+      "deepl",
+      "immersive-translate",
+      "caiyun",
+      "gemini",
+      "chatgpt",
+      "doubao"
+    ],
+    "kind": "scene",
+    "verifiedAt": "2026-12-24"
+  },
+  {
+    "slug": "dubbing",
+    "name": "AI 配音工具榜",
+    "catLabel": "配音",
+    "intro": "短视频旁白、课程音频、有声内容，AI 配音按字符计费的多、按时长计费的少，中文场景和声音克隆是两条选型线。本榜覆盖合成、克隆与商用授权的差异。",
+    "tools": [
+      "iflytek-voice",
+      "minimax-audio",
+      "ttsmaker",
+      "fish-audio",
+      "elevenlabs",
+      "moyin"
+    ],
+    "kind": "scene",
+    "verifiedAt": "2026-12-24"
+  },
+  {
+    "slug": "music",
+    "name": "AI 音乐工具榜",
+    "catLabel": "音乐",
+    "intro": "写歌、配背景音乐、做 demo，AI 音乐工具输入歌词或风格描述就能出完整曲目。本榜覆盖歌曲生成、纯音乐与歌声合成三条路线，免费档的生成次数与商用授权逐条标注。",
+    "tools": [
+      "suno",
+      "mureka",
+      "haimian",
+      "udio",
+      "acestudio"
+    ],
+    "kind": "scene",
+    "verifiedAt": "2026-12-24"
+  },
+  {
+    "slug": "video-edit",
+    "name": "视频剪辑工具榜",
+    "catLabel": "视频剪辑",
+    "intro": "AI 剪辑集中在三件事：自动字幕、智能成片和长视频切片。本榜覆盖桌面端、手机端与在线切片工具，免费导出的水印与分辨率限制逐条标注。",
+    "tools": [
+      "jianying",
+      "kuaiclip",
+      "bijian",
+      "descript",
+      "opusclip",
+      "zhiying"
+    ],
+    "kind": "scene",
+    "verifiedAt": "2026-12-24"
+  },
+  {
+    "slug": "novel",
+    "name": "AI 写小说工具榜",
+    "catLabel": "小说",
+    "intro": "网文和大纲创作，AI 的正确用法是分段生成、人做主线控制：大纲和人物设定自己定，章节初稿让 AI 出，再逐段改。本榜选了长文本能力与中文创作表现靠前的几款。",
+    "tools": [
+      "novelai",
+      "wawa",
+      "kimi",
+      "deepseek",
+      "claude",
+      "doubao"
+    ],
+    "kind": "scene",
+    "verifiedAt": "2026-12-24"
+  }
 ]

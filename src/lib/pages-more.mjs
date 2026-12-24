@@ -288,7 +288,29 @@ ${
 const rankTools = (ctx, categorySlug) =>
   ctx.byCat[categorySlug].slice().sort((a, b) => totalScore(b.score) - totalScore(a.score));
 
+/** 榜单工具列表：分类榜取整类，细分场景榜取指定工具集合 */
+const rankingTools = (ctx, ranking) => {
+  const list = ranking.tools
+    ? ranking.tools.map((s) => ctx.toolMap[s]).filter(Boolean)
+    : ctx.byCat[ranking.category] || [];
+  return list.slice().sort((a, b) => totalScore(b.score) - totalScore(a.score));
+};
+
+const rankingLabel = (ctx, ranking) =>
+  ranking.catLabel || (ranking.category && ctx.catMap[ranking.category] ? ctx.catMap[ranking.category].name : "全部工具");
+
 export const rankingsIndex = (ctx) => {
+  const catRanks = ctx.rankings.filter((r) => !r.tools);
+  const sceneRanks = ctx.rankings.filter((r) => r.tools);
+  const card = (r) => {
+    const top = rankingTools(ctx, r)[0];
+    return `<a class="card-sum" href="../rankings/${r.slug}/">
+        <span class="badge badge--brand">${esc(rankingLabel(ctx, r))}</span>
+        <span class="card-sum__t">${esc(r.name)}</span>
+        <span class="card-sum__d">${esc(r.intro)}</span>
+        <span class="card-sum__m">榜首：${esc(top.name)}（${totalScore(top.score).toFixed(1)}）· 复核 ${r.verifiedAt}</span>
+      </a>`;
+  };
   const body = `
 <div class="page-head">
   <div class="wrap-wide">
@@ -307,23 +329,23 @@ export const rankingsIndex = (ctx) => {
 
 <section class="section section--tight">
   <div class="wrap-wide">
+    ${sectionHead("八个用途分类榜", "先按大类定范围，再进细分场景榜挑具体工具。", "", "")}
     <div class="rank-cards">
-      ${ctx.rankings
-        .map((r) => {
-          const top = rankTools(ctx, r.category)[0];
-          return `<a class="card-sum" href="../rankings/${r.slug}/">
-        <span class="badge badge--brand">${esc(ctx.catMap[r.category].name)}</span>
-        <span class="card-sum__t">${esc(r.name)}</span>
-        <span class="card-sum__d">${esc(r.intro)}</span>
-        <span class="card-sum__m">榜首：${esc(top.name)}（${totalScore(top.score).toFixed(1)}）· 复核 ${r.verifiedAt}</span>
-      </a>`;
-        })
-        .join("\n      ")}
+      ${catRanks.map(card).join("\n      ")}
     </div>
   </div>
 </section>
 
 <section class="section section--soft">
+  <div class="wrap-wide">
+    ${sectionHead("细分场景榜", "按具体任务找：做简历、写论文、配音、剪片、写小说，这里直接给对应的一小撮。", "../tools/", "全部工具")}
+    <div class="rank-cards">
+      ${sceneRanks.map(card).join("\n      ")}
+    </div>
+  </div>
+</section>
+
+<section class="section">
   <div class="wrap-wide">
     ${sectionHead("怎么读这份榜单", "分数只解决「先试哪个」，不解决「一定适合你」。", "../rankings/method/", "完整评分方法")}
     <div class="method-grid">
@@ -338,8 +360,8 @@ export const rankingsIndex = (ctx) => {
 </section>`;
 
   return page(ctx, "rankings/index.html", {
-    title: "AI 工具排行榜：8 类榜单与公开评分口径",
-    description: "按能力、中文可用性、免费额度、上手难度、生态五项加权计算的 AI 工具排行榜，覆盖对话、搜索、绘图、视频、音频、办公、编程与自动化 8 类榜单，评分口径与核验日期全部公开。",
+    title: `AI 工具排行榜：${catRanks.length} 类分类榜 + ${sceneRanks.length} 个细分场景榜`,
+    description: `按能力、中文可用性、免费额度、上手难度、生态五项加权计算的 AI 工具排行榜，含对话、搜索、绘图、视频、音频、办公、编程、自动化 ${catRanks.length} 类分类榜，以及简历、论文、PPT、配音、剪辑、小说等 ${sceneRanks.length} 个细分场景榜，评分口径与核验日期全部公开。`,
     active: "rankings",
     body
   });
@@ -407,13 +429,14 @@ export const rankingMethod = (ctx) => {
 };
 
 export const rankingDetail = (ctx, ranking) => {
-  const list = rankTools(ctx, ranking.category);
-  const cat = ctx.catMap[ranking.category];
+  const list = rankingTools(ctx, ranking);
+  const label = rankingLabel(ctx, ranking);
+  const cat = ranking.category && ctx.catMap[ranking.category] ? ctx.catMap[ranking.category] : null;
   const freeCount = list.filter((t) => t.pricing !== "paid").length;
   const top = list[0];
   const rankingFaq = [
     {
-      q: `${cat.name}里哪些工具可以免费用？`,
+      q: `${label}里哪些工具可以免费用？`,
       a: `本榜 ${list.length} 款工具中有 ${freeCount} 款标出了免费额度（完全免费或免费+付费双档）。每款的具体额度、次数限制与付费价格写在各工具详情页，付费前请以官网为准。`
     },
     {
@@ -437,7 +460,7 @@ export const rankingDetail = (ctx, ranking) => {
 <section class="section section--tight">
   <div class="wrap-wide">
     ${rankBoard(
-      `${cat.name} · 共 ${list.length} 款`,
+      `${label} · 共 ${list.length} 款`,
       `评分口径：能力 30% · 中文 25% · 免费 20% · 上手 15% · 生态 10%　｜　复核：${ranking.verifiedAt}`,
       list.map((t, i) => rankRow(t, "../../", i + 1, t.tagline)).join("\n")
     )}
@@ -450,9 +473,14 @@ export const rankingDetail = (ctx, ranking) => {
 
 <section class="section section--soft">
   <div class="wrap-wide">
-    ${sectionHead("本类全部工具", "榜单之外的同类工具也值得看一眼。", "../../categories/" + cat.slug + "/", "进入分类页")}
+    ${sectionHead(
+      cat ? "本类全部工具" : "本榜全部工具",
+      cat ? "榜单之外的同类工具也值得看一眼。" : "按细分任务挑出来的这几款，排名不代表适合所有人。",
+      cat ? `../../categories/${cat.slug}/` : "../../tools/",
+      cat ? "进入分类页" : "进入工具库"
+    )}
     <div class="card-grid">
-      ${list.map((t, i) => toolCard(t, "../../", cat.name, i)).join("\n      ")}
+      ${list.map((t, i) => toolCard(t, "../../", label, i)).join("\n      ")}
     </div>
   </div>
 </section>
@@ -471,7 +499,7 @@ export const rankingDetail = (ctx, ranking) => {
 
   return page(ctx, `rankings/${ranking.slug}/index.html`, {
     title: `${ranking.name}（${ranking.verifiedAt} 复核）`,
-    description: `${ranking.intro} 评分口径：能力 30%、中文 25%、免费额度 20%、上手 15%、生态 10%，复核日期 ${ranking.verifiedAt}。`,
+    description: `${ranking.intro} 评分口径：能力 30%、中文 25%、免费额度 20%、上手 15%、生态 10%，共 ${list.length} 款，复核日期 ${ranking.verifiedAt}。`,
     active: "rankings",
     body,
     jsonLd: {
