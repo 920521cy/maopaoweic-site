@@ -157,7 +157,7 @@ export function renderPage({
   const section = path.split("/")[0];
   const ogKey = OG_BY_SECTION[section] || "home";
   const ogImage = `${SITE.domain}/assets/og/${ogKey}.jpg`;
-  const ogAlt = `冒泡维C · ${section === "home" ? "AI 工具导航与实践平台" : fullTitle}`;
+  const ogAlt = section === "home" ? "冒泡维C · AI 工具导航与实践平台" : fullTitle;
 
   return `<!DOCTYPE html>
 <html lang="zh-CN">
