@@ -13,8 +13,6 @@ export async function onRequest(context) {
   if (!env?.DB) {
     return json({
       ok: false,
-      service: "maopaoweic-site-db",
-      version: "v0.3.1",
       message: "D1 binding DB is not configured"
     }, { status: 503 });
   }
@@ -22,18 +20,16 @@ export async function onRequest(context) {
   try {
     await env.DB.prepare("SELECT 1 AS alive").first();
 
+    // 边缘缓存 60 秒：这个接口无鉴权且每次都会打一次 D1，
+    // 被脚本高频轮询时会消耗 D1 读配额。健康状态允许 1 分钟延迟。
     return json({
       ok: true,
-      service: "maopaoweic-site-db",
-      version: "v0.3.1",
-      message: "D1 is connected",
+      alive: true,
       timestamp: new Date().toISOString()
-    });
+    }, { headers: { "Cache-Control": "public, max-age=30, s-maxage=60" } });
   } catch {
     return json({
       ok: false,
-      service: "maopaoweic-site-db",
-      version: "v0.3.1",
       message: "D1 health check failed"
     }, { status: 500 });
   }

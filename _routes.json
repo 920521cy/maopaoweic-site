@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "include": [
+    "/api/*",
+    "/migrations/*",
+    "/docs/*",
+    "/scripts/*",
+    "/src/*",
+    "/backend/*",
+    "/frontend/*",
+    "/playground/*",
+    "/archive/*",
+    "/functions/*",
+    "/tests/*",
+    "/.github/*",
+    "/AGENTS.md",
+    "/README.md",
+    "/PROJECT_STATUS.md",
+    "/check-site.bat",
+    "/.gitignore",
+    "/package.json",
+    "/package-lock.json",
+    "/wrangler.toml"
+  ],
+  "exclude": []
+}

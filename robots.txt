@@ -22,10 +22,11 @@ Disallow: /messages
 Disallow: /messages.html
 Disallow: /random-canvas
 Disallow: /random-canvas.html
-Disallow: /playground/
-Disallow: /functions/
-Disallow: /migrations/
-Disallow: /backend/
+
+# 说明：内部资料目录（/docs/、/scripts/、/src/、/migrations/ 等）已在
+# functions/_middleware.js 统一返回 404，因此不在此处 Disallow。
+# 允许爬虫抓取一次拿到 404，搜索引擎才会把可能残留的旧索引移除；
+# 写成 Disallow 反而会让已收录的页面长期停留在结果里。
 
 # AI 助手与生成式搜索：显式放行
 User-agent: GPTBot
