@@ -168,6 +168,7 @@ export function renderPage({
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(description)}">
 ${noindex ? '<meta name="robots" content="noindex,follow">' : '<meta name="robots" content="index,follow">'}
+${path === "index.html" ? '<meta name="baidu-site-verification" content="codeva-jTptPpK87U" />' : ""}
 <link rel="canonical" href="${canonicalUrl}">
 <meta property="og:type" content="${ogType}">
 <meta property="og:site_name" content="冒泡维C">
