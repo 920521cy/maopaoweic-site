@@ -154,7 +154,7 @@ export const ONLINE = [
     en: "AI Tool Finder",
     icon: "选",
     kind: "选型工具",
-    tagline: "回答四个问题，从 40 个工具里挑出最适合你的三个。",
+    tagline: "回答四个问题，从全库工具里挑出最适合你的三个。",
     note: "推荐逻辑基于本站工具库的分类、地区、收费与上手难度四项目标条件，不做广告排序；结果只是缩小范围，具体仍建议看工具详情页。",
     form: shell(finderForm, "选好四项条件，点「生成结果」。"),
     js: "finder"

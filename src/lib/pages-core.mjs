@@ -327,8 +327,8 @@ export const toolsIndex = (ctx) => {
 </section>`;
 
   return page(ctx, "tools/index.html", {
-    title: "AI 工具库：40 个主流工具按用途分类",
-    description: "按对话写作、AI 搜索、图像、视频、音频、办公、编程、Agent 自动化 8 类整理的 AI 工具库，每个工具都标注国内外、免费额度、上手难度与替代方案。",
+    title: `AI 工具库：${ctx.tools.length} 个主流工具按用途分类`,
+    description: `按对话写作、AI 搜索、图像、视频、音频、办公、编程、Agent 自动化 8 类整理的 ${ctx.tools.length} 个 AI 工具，每个工具都标注国内外、免费额度、上手难度与替代方案。`,
     active: "tools",
     body,
     script: "assets/v2/js/filter.js",
@@ -337,7 +337,7 @@ export const toolsIndex = (ctx) => {
       "@type": "CollectionPage",
       name: "AI 工具库",
       url: `${SITE.domain}/tools/`,
-      description: "40 个主流 AI 工具，按 8 类用途整理。",
+      description: `${ctx.tools.length} 个主流 AI 工具，按 8 类用途整理。`,
       mainEntity: {
         "@type": "ItemList",
         itemListElement: ctx.tools.map((t, i) => ({
@@ -934,7 +934,7 @@ export const notFound = (ctx) => {
     <div class="card-grid card-grid--tight card-grid--four">
       <a class="card-sum" href="/tools/">
         <span class="card-sum__t">全部 AI 工具</span>
-        <span class="card-sum__d">40 个工具按 8 个用途分类，可按国内 / 国外、免费 / 付费筛。</span>
+        <span class="card-sum__d">${ctx.tools.length} 个工具按 8 个用途分类，可按国内 / 国外、免费 / 付费筛。</span>
         <span class="card-sum__cta">进工具库 →</span>
       </a>
       <a class="card-sum" href="/online/">
