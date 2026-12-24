@@ -5,10 +5,10 @@ date: 2026-12-20
 category: 年度盘点
 type: guide
 tags: AI 搜索,年度盘点,选型方法
-relatedTools: yuanbao,metaso,quark-ai,tiangong,bing-copilot,nami
+relatedTools: yuanbao,metaso,quark-ai,tiangong,bing-copilot,baidu-ai-search
 ---
 
-AI 搜索是本站收录最多的方向之一，目前共 8 个。下面这 6 个是按统一评分口径排出来的前几名，每个都写清它解决什么问题、适合谁、免费额度什么水平，以及什么情况下别选它。
+AI 搜索是本站收录最多的方向之一，目前共 16 个。下面这 6 个是按统一评分口径排出来的前几名，每个都写清它解决什么问题、适合谁、免费额度什么水平，以及什么情况下别选它。
 
 评分口径固定：能力 30%、中文可用性 25%、免费额度 20%、上手难度 15%、生态与稳定 10%，同分按中文可用性 → 免费额度 → 上手难度依次比较。完整名次见[AI 搜索排行榜](../../rankings/search/)。
 
@@ -56,7 +56,7 @@ AI 搜索是本站收录最多的方向之一，目前共 8 个。下面这 6 �
 
 想直接上手：[天工 AI 工具页](../../tools/tiangong/) · [怎么用](../../articles/tool-tiangong/) · [5 个玩法](../../articles/use-tiangong/)
 
-## 5. Microsoft Copilot：必应搜索 + GPT 的组合
+## 5. Copilot 网页版：必应搜索 + GPT 的免费入口
 
 微软把 GPT 接进搜索和 Edge 浏览器：问答带引用来源、能读当前网页、能生成图片。Windows 和 Office 里也能直接叫出来。
 
@@ -65,18 +65,18 @@ AI 搜索是本站收录最多的方向之一，目前共 8 个。下面这 6 �
 - **收费**：Copilot Pro 按月订阅
 - **注意**：国内访问不稳定
 
-想直接上手：[Microsoft Copilot 工具页](../../tools/bing-copilot/) · [怎么用](../../articles/tool-bing-copilot/) · [5 个玩法](../../articles/use-bing-copilot/)
+想直接上手：[Copilot 网页版 工具页](../../tools/bing-copilot/) · [怎么用](../../articles/tool-bing-copilot/) · [5 个玩法](../../articles/use-bing-copilot/)
 
-## 6. 纳米 AI 搜索：搜索里塞了一堆现成智能体
+## 6. 百度 AI 搜索：国内网页信息覆盖最全的 AI 搜索
 
-360 做的 AI 搜索，特点是内置大量垂直智能体：写简历、做表格、查政策，选中一个直接对话，不用自己想提示词。
+背靠百度索引，中文网页、贴吧、百科、文库的覆盖是它的核心优势，查国内政策、地方信息、生活服务最省事。
 
-- **适合谁**：不想学提示词的新手；需要模板化产出的办公场景
-- **免费额度**：基础搜索免费，智能体与高级模型按官网额度
-- **收费**：基础免费，会员增值
-- **注意**：智能体质量参差
+- **适合谁**：查国内政策与地方信息；需要中文长尾内容的人
+- **免费额度**：免费使用
+- **收费**：免费
+- **注意**：广告与推广内容混在结果里
 
-想直接上手：[纳米 AI 搜索 工具页](../../tools/nami/) · [怎么用](../../articles/tool-nami/) · [5 个玩法](../../articles/use-nami/)
+想直接上手：[百度 AI 搜索 工具页](../../tools/baidu-ai-search/) · [怎么用](../../articles/tool-baidu-ai-search/) · [5 个玩法](../../articles/use-baidu-ai-search/)
 
 ## 怎么在这 6 个里挑一个
 

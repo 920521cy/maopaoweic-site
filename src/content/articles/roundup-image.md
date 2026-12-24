@@ -5,10 +5,10 @@ date: 2026-12-19
 category: 年度盘点
 type: guide
 tags: 图像生成,年度盘点,选型方法
-relatedTools: jimeng,meitu-design,gaoding,liblibai,tusiart,wanxiang
+relatedTools: jimeng,meitu-design,gaoding,liblibai,canva,tusiart
 ---
 
-图像生成是本站收录最多的方向之一，目前共 15 个。下面这 6 个是按统一评分口径排出来的前几名，每个都写清它解决什么问题、适合谁、免费额度什么水平，以及什么情况下别选它。
+图像生成是本站收录最多的方向之一，目前共 24 个。下面这 6 个是按统一评分口径排出来的前几名，每个都写清它解决什么问题、适合谁、免费额度什么水平，以及什么情况下别选它。
 
 评分口径固定：能力 30%、中文可用性 25%、免费额度 20%、上手难度 15%、生态与稳定 10%，同分按中文可用性 → 免费额度 → 上手难度依次比较。完整名次见[图像生成排行榜](../../rankings/image/)。
 
@@ -56,7 +56,18 @@ relatedTools: jimeng,meitu-design,gaoding,liblibai,tusiart,wanxiang
 
 想直接上手：[LiblibAI 工具页](../../tools/liblibai/) · [怎么用](../../articles/tool-liblibai/) · [5 个玩法](../../articles/use-liblibai/)
 
-## 5. 吐司 TusiArt：国内直接跑模型与工作流
+## 5. Canva：不会设计也能出成品图
+
+模板加 AI 的组合：说一句需求就出整套设计稿，改字改图都在浏览器里完成，做海报、PPT、社媒图最省时间。
+
+- **适合谁**：没有设计师的小团队；要快速出社媒图与海报
+- **免费额度**：免费版含海量模板与基础 AI 功能，高级素材与 Magic 功能付费
+- **收费**：按月订阅
+- **注意**：需要海外网络（国内版功能不同）
+
+想直接上手：[Canva 工具页](../../tools/canva/) · [怎么用](../../articles/tool-canva/) · [5 个玩法](../../articles/use-canva/)
+
+## 6. 吐司 TusiArt：国内直接跑模型与工作流
 
 国内的 AI 绘图社区与在线运行平台，模型、LoRA、工作流都能直接用，不用自己配显卡，中文界面友好。
 
@@ -66,17 +77,6 @@ relatedTools: jimeng,meitu-design,gaoding,liblibai,tusiart,wanxiang
 - **注意**：免费算力有限
 
 想直接上手：[吐司 TusiArt 工具页](../../tools/tusiart/) · [怎么用](../../articles/tool-tusiart/) · [5 个玩法](../../articles/use-tusiart/)
-
-## 6. 通义万相：中文海报与电商图的老牌选手
-
-阿里通义系列里的图像生成能力，中文排版类需求（海报、主图、banner）是它的舒适区，也能做图生图与风格化。
-
-- **适合谁**：做电商主图与活动 banner 的人；需要中文字体排版的场景
-- **免费额度**：每日免费额度，超出按官网计费
-- **收费**：免费额度 + 按量/会员
-- **注意**：创意风格不如 Midjourney 鲜明
-
-想直接上手：[通义万相 工具页](../../tools/wanxiang/) · [怎么用](../../articles/tool-wanxiang/) · [5 个玩法](../../articles/use-wanxiang/)
 
 ## 怎么在这 6 个里挑一个
 

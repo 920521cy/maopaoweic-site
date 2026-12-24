@@ -52,7 +52,7 @@ relatedTools: exa
 
 - **Perplexity**：英文资料检索的事实标准。免费档有每日高级检索次数限制
 - **Kagi**：没有广告的付费搜索。仅提供少量免费试用搜索，正式使用需订阅
-- **Microsoft Copilot**：必应搜索 + GPT 的组合。免费版可用，Copilot Pro 提升额度
+- **Copilot 网页版**：必应搜索 + GPT 的免费入口。免费版可用，Copilot Pro 提升额度
 
 ## 常见问题
 

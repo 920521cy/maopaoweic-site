@@ -1,6 +1,6 @@
 ---
-title: Microsoft Copilot 怎么用：从注册到第一份成果的完整步骤
-description: Microsoft Copilot 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+title: Microsoft 365 Copilot 怎么用：从注册到第一份成果的完整步骤
+description: Microsoft 365 Copilot 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
 date: 2026-11-02
 category: 上手教程
 type: guide
@@ -31,7 +31,7 @@ relatedTools: microsoft-copilot
 2. 在 Word 里试一次「按大纲扩写」
 3. 确认团队都在用 Office 再谈订阅
 
-工具入口：Microsoft Copilot 支持 网页 / app，打开官网就能开始，不需要装环境。
+工具入口：Microsoft 365 Copilot 支持 网页 / app，打开官网就能开始，不需要装环境。
 
 ## 免费额度与价格
 

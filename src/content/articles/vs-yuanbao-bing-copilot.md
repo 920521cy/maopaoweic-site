@@ -1,6 +1,6 @@
 ---
-title: 腾讯元宝还是 Microsoft Copilot？按场景给结论
-description: 腾讯元宝 与 Microsoft Copilot 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
+title: 腾讯元宝还是 Copilot 网页版？按场景给结论
+description: 腾讯元宝 与 Copilot 网页版 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 date: 2026-12-19
 category: 对比选型
 type: guide
@@ -8,16 +8,16 @@ tags: AI 搜索,对比选型,选型方法
 relatedTools: yuanbao,bing-copilot
 ---
 
-腾讯元宝和 Microsoft Copilot都在AI 搜索这个方向的前几名，但解决的问题不一样。这篇不做「谁更强」的排名，只回答一件事：你的任务该交给谁。
+腾讯元宝和 Copilot 网页版都在AI 搜索这个方向的前几名，但解决的问题不一样。这篇不做「谁更强」的排名，只回答一件事：你的任务该交给谁。
 
 ## 一句话区别
 
 - **腾讯元宝**：能读公众号的 AI 助手
-- **Microsoft Copilot**：必应搜索 + GPT 的组合
+- **Copilot 网页版**：必应搜索 + GPT 的免费入口
 
 ## 五项分数对照
 
-| 维度 | 腾讯元宝 | Microsoft Copilot |
+| 维度 | 腾讯元宝 | Copilot 网页版 |
 | --- | --- | --- |
 | 能力 | 4 | 4 |
 | 中文 | 5 | 3 |
@@ -43,7 +43,7 @@ relatedTools: yuanbao,bing-copilot
 
 反过来，它的短板也要认：综合能力不算最强；答案深度依赖检索到的文章质量。
 
-## 什么情况选 Microsoft Copilot
+## 什么情况选 Copilot 网页版
 
 - 用 Edge 或 Windows 的人
 - 要边看网页边提问的人
@@ -58,12 +58,12 @@ relatedTools: yuanbao,bing-copilot
 ## 收费与额度
 
 - 腾讯元宝：个人免费；免费额度：免费使用，深度思考与文档解析按官网额度
-- Microsoft Copilot：Copilot Pro 按月订阅；免费额度：免费版可用，Copilot Pro 提升额度
+- Copilot 网页版：Copilot Pro 按月订阅；免费额度：免费版可用，Copilot Pro 提升额度
 
 价格与额度核验于 2026-12-22，以官网为准。
 
 ## 相关
 
 - [腾讯元宝 工具页](../../tools/yuanbao/) · [5 个玩法](../../articles/use-yuanbao/)
-- [Microsoft Copilot 工具页](../../tools/bing-copilot/) · [5 个玩法](../../articles/use-bing-copilot/)
+- [Copilot 网页版 工具页](../../tools/bing-copilot/) · [5 个玩法](../../articles/use-bing-copilot/)
 - [AI 搜索排行榜](../../rankings/search/)

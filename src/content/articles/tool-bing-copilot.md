@@ -1,6 +1,6 @@
 ---
-title: Microsoft Copilot 怎么用：从注册到第一份成果的完整步骤
-description: Microsoft Copilot 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+title: Copilot 网页版 怎么用：从注册到第一份成果的完整步骤
+description: Copilot 网页版 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
 date: 2026-11-28
 category: 上手教程
 type: guide
@@ -11,7 +11,7 @@ relatedTools: bing-copilot
 
 微软把 GPT 接进搜索和 Edge 浏览器：问答带引用来源、能读当前网页、能生成图片。Windows 和 Office 里也能直接叫出来。
 
-一句话记住它：**必应搜索 + GPT 的组合**。
+一句话记住它：**必应搜索 + GPT 的免费入口**。
 
 ## 适合谁，不适合谁
 
@@ -31,7 +31,7 @@ relatedTools: bing-copilot
 2. 用「/」切换模式：搜索、写作、图像分开用
 3. 让它读当前网页时，先滚到正文再提问
 
-工具入口：Microsoft Copilot 支持 网页 / 桌面客户端 / 手机 App，打开官网就能开始，不需要装环境。
+工具入口：Copilot 网页版 支持 网页 / 桌面客户端 / 手机 App，打开官网就能开始，不需要装环境。
 
 ## 免费额度与价格
 

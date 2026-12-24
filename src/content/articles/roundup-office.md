@@ -5,10 +5,10 @@ date: 2026-12-16
 category: 年度盘点
 type: guide
 tags: 办公效率,年度盘点,选型方法
-relatedTools: wps-ai,deepl,immersive-translate,feishu-ai,tencent-docs,wondercv
+relatedTools: wps-ai,deepl,immersive-translate,tencent-meeting-ai,feishu-ai,tencent-docs
 ---
 
-办公效率是本站收录最多的方向之一，目前共 19 个。下面这 6 个是按统一评分口径排出来的前几名，每个都写清它解决什么问题、适合谁、免费额度什么水平，以及什么情况下别选它。
+办公效率是本站收录最多的方向之一，目前共 28 个。下面这 6 个是按统一评分口径排出来的前几名，每个都写清它解决什么问题、适合谁、免费额度什么水平，以及什么情况下别选它。
 
 评分口径固定：能力 30%、中文可用性 25%、免费额度 20%、上手难度 15%、生态与稳定 10%，同分按中文可用性 → 免费额度 → 上手难度依次比较。完整名次见[办公效率排行榜](../../rankings/office/)。
 
@@ -45,7 +45,18 @@ relatedTools: wps-ai,deepl,immersive-translate,feishu-ai,tencent-docs,wondercv
 
 想直接上手：[沉浸式翻译 工具页](../../tools/immersive-translate/) · [怎么用](../../articles/tool-immersive-translate/) · [5 个玩法](../../articles/use-immersive-translate/)
 
-## 4. 飞书智能伙伴：会议、文档、群聊里的 AI 助手
+## 4. 腾讯会议 AI 小助手：会后自动出纪要与待办
+
+腾讯会议自带的 AI 能力：会中实时转写、会后自动生成纪要与待办，开会的人不用再分工记录。
+
+- **适合谁**：每天多场线上会议；需要会后立刻发纪要
+- **免费额度**：基础纪要功能免费，高级功能随会员
+- **收费**：随会员订阅
+- **注意**：只在腾讯会议内生效
+
+想直接上手：[腾讯会议 AI 小助手 工具页](../../tools/tencent-meeting-ai/) · [怎么用](../../articles/tool-tencent-meeting-ai/) · [5 个玩法](../../articles/use-tencent-meeting-ai/)
+
+## 5. 飞书智能伙伴：会议、文档、群聊里的 AI 助手
 
 长在协作工具里的 AI：会议自动出纪要、文档里帮你写、群里 @ 它就能查资料。适合已经在用飞书的团队，不改变工作动线。
 
@@ -56,7 +67,7 @@ relatedTools: wps-ai,deepl,immersive-translate,feishu-ai,tencent-docs,wondercv
 
 想直接上手：[飞书智能伙伴 工具页](../../tools/feishu-ai/) · [怎么用](../../articles/tool-feishu-ai/) · [5 个玩法](../../articles/use-feishu-ai/)
 
-## 5. 腾讯文档 AI：在协作文档里直接写
+## 6. 腾讯文档 AI：在协作文档里直接写
 
 腾讯文档内置的 AI 助手：在文档、表格、幻灯片里直接生成大纲、续写、总结、翻译，还能对表格做公式与数据分析。
 
@@ -66,17 +77,6 @@ relatedTools: wps-ai,deepl,immersive-translate,feishu-ai,tencent-docs,wondercv
 - **注意**：AI 能力深度不如专业写作工具
 
 想直接上手：[腾讯文档 AI 工具页](../../tools/tencent-docs/) · [怎么用](../../articles/tool-tencent-docs/) · [5 个玩法](../../articles/use-tencent-docs/)
-
-## 6. 超级简历：把简历改成 HR 看得懂的样子
-
-简历工具里的老牌选手：模板按岗位分好，AI 帮你把「负责某某工作」改写成带结果的表述，还能按 JD 对齐关键词。
-
-- **适合谁**：应届生第一次写简历；转行要重写经历的人
-- **免费额度**：免费制作与导出基础简历
-- **收费**：会员解锁模板与 AI 优化次数
-- **注意**：高级模板与多次 AI 优化需会员
-
-想直接上手：[超级简历 工具页](../../tools/wondercv/) · [怎么用](../../articles/tool-wondercv/) · [5 个玩法](../../articles/use-wondercv/)
 
 ## 怎么在这 6 个里挑一个
 

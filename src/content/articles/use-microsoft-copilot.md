@@ -1,6 +1,6 @@
 ---
-title: 普通人用 Microsoft Copilot 能做什么？5 个可以直接照做的玩法
-description: Microsoft Copilot 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+title: 普通人用 Microsoft 365 Copilot 能做什么？5 个可以直接照做的玩法
+description: Microsoft 365 Copilot 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 date: 2026-11-24
 category: 玩法清单
 type: playbook
@@ -8,7 +8,7 @@ tags: 办公效率,玩法清单,海外工具
 relatedTools: microsoft-copilot
 ---
 
-Microsoft Copilot 不是只能干一件事。在 Office 里直接改文档做表。下面这 5 个玩法都能当天做完，每个都写清怎么做、产出什么、大概花多久。
+Microsoft 365 Copilot 不是只能干一件事。在 Office 里直接改文档做表。下面这 5 个玩法都能当天做完，每个都写清怎么做、产出什么、大概花多久。
 
 **动手之前**：先用网页版免费档试问答质量。这一步只做一次，后面 5 个玩法都在同一个账号里完成。
 
@@ -54,7 +54,7 @@ Microsoft Copilot 不是只能干一件事。在 Office 里直接改文档做表
 
 ## 上手顺序建议
 
-先用玩法 1 跑通一次完整流程，确认你能拿到可用结果；再挑一个你本周真要交的东西，用玩法 2 或 3 做一遍。剩下的别急着试——Microsoft Copilot 的核心能力是「Office 应用内嵌 AI」，把这一件事做熟，比什么都试一遍有用。
+先用玩法 1 跑通一次完整流程，确认你能拿到可用结果；再挑一个你本周真要交的东西，用玩法 2 或 3 做一遍。剩下的别急着试——Microsoft 365 Copilot 的核心能力是「Office 应用内嵌 AI」，把这一件事做熟，比什么都试一遍有用。
 
 ## 不该交给它的事
 
@@ -64,6 +64,6 @@ Microsoft Copilot 不是只能干一件事。在 Office 里直接改文档做表
 
 ## 相关
 
-- [Microsoft Copilot 工具页与免费额度](../../tools/microsoft-copilot/)
-- [Microsoft Copilot 怎么用：从注册到第一份成果](../../articles/tool-microsoft-copilot/)
+- [Microsoft 365 Copilot 工具页与免费额度](../../tools/microsoft-copilot/)
+- [Microsoft 365 Copilot 怎么用：从注册到第一份成果](../../articles/tool-microsoft-copilot/)
 - [办公效率排行榜](../../rankings/office/)

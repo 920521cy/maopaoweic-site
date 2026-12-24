@@ -144,6 +144,21 @@ export function renderPage({
   const canonicalUrl = `${SITE.domain}/${url}`;
   const fullTitle = title.includes("冒泡维C") ? title : `${title} · 冒泡维C`;
 
+  // 按栏目分配分享封面，分享到微信/群聊/X 时不再是全站同一张图
+  const OG_BY_SECTION = {
+    tools: "tools",
+    categories: "tools",
+    tags: "tools",
+    articles: "guide",
+    rankings: "rankings",
+    online: "online",
+    cases: "cases"
+  };
+  const section = path.split("/")[0];
+  const ogKey = OG_BY_SECTION[section] || "home";
+  const ogImage = `${SITE.domain}/assets/og/${ogKey}.jpg`;
+  const ogAlt = `冒泡维C · ${section === "home" ? "AI 工具导航与实践平台" : fullTitle}`;
+
   return `<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -159,8 +174,18 @@ ${noindex ? '<meta name="robots" content="noindex,follow">' : '<meta name="robot
 <meta property="og:title" content="${esc(fullTitle)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${canonicalUrl}">
-<meta property="og:image" content="${SITE.domain}/assets/og-cover.jpg">
+<meta property="og:image" content="${ogImage}">
+<meta property="og:image:secure_url" content="${ogImage}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${esc(ogAlt)}">
+<meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(fullTitle)}">
+<meta name="twitter:description" content="${esc(description)}">
+<meta name="twitter:image" content="${ogImage}">
+<meta name="twitter:image:alt" content="${esc(ogAlt)}">
+<link rel="alternate" type="application/rss+xml" title="冒泡维C · 最新教程" href="${SITE.domain}/feed.xml">
 <link rel="icon" href="${base}favicon-32x32.png" type="image/png">
 <link rel="apple-touch-icon" href="${base}apple-touch-icon.png">
 <link rel="stylesheet" href="${base}assets/v2/css/tokens.css">

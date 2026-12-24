@@ -3302,8 +3302,8 @@
   },
   {
     "slug": "bing-copilot",
-    "name": "Microsoft Copilot",
-    "en": "Copilot",
+    "name": "Copilot 网页版",
+    "en": "Microsoft Copilot",
     "vendor": "微软",
     "category": "search",
     "region": "global",
@@ -3311,7 +3311,7 @@
     "freeQuota": "免费版可用，Copilot Pro 提升额度",
     "price": "Copilot Pro 按月订阅",
     "url": "https://copilot.microsoft.com/",
-    "tagline": "必应搜索 + GPT 的组合",
+    "tagline": "必应搜索 + GPT 的免费入口",
     "intro": "微软把 GPT 接进搜索和 Edge 浏览器：问答带引用来源、能读当前网页、能生成图片。Windows 和 Office 里也能直接叫出来。",
     "fitFor": [
       "用 Edge 或 Windows 的人",
@@ -11091,8 +11091,8 @@
   {
     "verifiedAt": "2026-12-24",
     "slug": "microsoft-copilot",
-    "name": "Microsoft Copilot",
-    "en": "Copilot",
+    "name": "Microsoft 365 Copilot",
+    "en": "Microsoft 365 Copilot",
     "vendor": "Microsoft",
     "category": "office",
     "region": "global",

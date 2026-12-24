@@ -1,6 +1,6 @@
 ---
-title: 普通人用 Microsoft Copilot 能做什么？5 个可以直接照做的玩法
-description: Microsoft Copilot 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+title: 普通人用 Copilot 网页版能做什么？5 个可以直接照做的玩法
+description: Copilot 网页版的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 date: 2026-12-15
 category: 玩法清单
 type: playbook
@@ -8,7 +8,7 @@ tags: AI 搜索,玩法清单,海外工具
 relatedTools: bing-copilot
 ---
 
-Microsoft Copilot 不是只能干一件事。必应搜索 + GPT 的组合。下面这 5 个玩法都能当天做完，每个都写清怎么做、产出什么、大概花多久。
+Copilot 网页版不是只能干一件事。必应搜索 + GPT 的免费入口。下面这 5 个玩法都能当天做完，每个都写清怎么做、产出什么、大概花多久。
 
 **动手之前**：打开 copilot.microsoft.com 或 Edge 侧边栏。这一步只做一次，后面 5 个玩法都在同一个账号里完成。
 
@@ -54,7 +54,7 @@ Microsoft Copilot 不是只能干一件事。必应搜索 + GPT 的组合。下�
 
 ## 上手顺序建议
 
-先用玩法 1 跑通一次完整流程，确认你能拿到可用结果；再挑一个你本周真要交的东西，用玩法 2 或 3 做一遍。剩下的别急着试——Microsoft Copilot 的核心能力是「联网问答并附引用链接」，把这一件事做熟，比什么都试一遍有用。
+先用玩法 1 跑通一次完整流程，确认你能拿到可用结果；再挑一个你本周真要交的东西，用玩法 2 或 3 做一遍。剩下的别急着试——Copilot 网页版 的核心能力是「联网问答并附引用链接」，把这一件事做熟，比什么都试一遍有用。
 
 ## 不该交给它的事
 
@@ -64,6 +64,6 @@ Microsoft Copilot 不是只能干一件事。必应搜索 + GPT 的组合。下�
 
 ## 相关
 
-- [Microsoft Copilot 工具页与免费额度](../../tools/bing-copilot/)
-- [Microsoft Copilot 怎么用：从注册到第一份成果](../../articles/tool-bing-copilot/)
+- [Copilot 网页版 工具页与免费额度](../../tools/bing-copilot/)
+- [Copilot 网页版 怎么用：从注册到第一份成果](../../articles/tool-bing-copilot/)
 - [AI 搜索排行榜](../../rankings/search/)

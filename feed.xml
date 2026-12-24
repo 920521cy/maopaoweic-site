@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>冒泡维C · 最新教程</title>
+    <link>https://maopaoweic.top/articles/</link>
+    <description>AI 工具上手教程、玩法清单与选型对比，每篇都写清步骤、免费额度与容易踩的坑。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://maopaoweic.top/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>普通人用 Kimi 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-kimi/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-kimi/</guid>
+      <description>Kimi 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用豆包能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-doubao/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-doubao/</guid>
+      <description>豆包的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用 DeepSeek 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-deepseek/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-deepseek/</guid>
+      <description>DeepSeek 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用 Claude 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-claude/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-claude/</guid>
+      <description>Claude 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用 ChatGPT 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-chatgpt/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-chatgpt/</guid>
+      <description>ChatGPT 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用腾讯元宝能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-yuanbao/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-yuanbao/</guid>
+      <description>腾讯元宝的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用天工 AI 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-tiangong/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-tiangong/</guid>
+      <description>天工 AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用 Perplexity 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-perplexity/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-perplexity/</guid>
+      <description>Perplexity 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用纳米 AI 搜索能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-nami/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-nami/</guid>
+      <description>纳米 AI 搜索的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用秘塔 AI 搜索能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-metaso/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-metaso/</guid>
+      <description>秘塔 AI 搜索的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用通义万相能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-wanxiang/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-wanxiang/</guid>
+      <description>通义万相的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用 Stable Diffusion 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-stable-diffusion/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-stable-diffusion/</guid>
+      <description>Stable Diffusion 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用 Midjourney 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-midjourney/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-midjourney/</guid>
+      <description>Midjourney 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用即梦 AI 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-jimeng/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-jimeng/</guid>
+      <description>即梦 AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用 DALL·E 3 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-dalle/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-dalle/</guid>
+      <description>DALL·E 3 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>免费额度怎么用才不浪费：一份使用顺序</title>
+      <link>https://maopaoweic.top/articles/free-ai-tools/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/free-ai-tools/</guid>
+      <description>先弄清各家的免费口径，再按&quot;高频用免费的、低频用付费的&quot;排顺序，不花冤枉钱。</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>怎么选 AI 工具：一张决策清单</title>
+      <link>https://maopaoweic.top/articles/ai-tool-choose/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/ai-tool-choose/</guid>
+      <description>别看榜单看需求。五个问题帮你排除 90% 的工具，剩下的再比价格。</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用 Vidu 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-vidu/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-vidu/</guid>
+      <description>Vidu 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用 Runway 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-runway/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-runway/</guid>
+      <description>Runway 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用 Pika 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-pika/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-pika/</guid>
+      <description>Pika 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用可灵 AI 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-kling/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-kling/</guid>
+      <description>可灵 AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用海螺 AI 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-hailuo/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-hailuo/</guid>
+      <description>海螺 AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>2026 年值得用的 6 个对话与写作工具</title>
+      <link>https://maopaoweic.top/articles/roundup-chat/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/roundup-chat/</guid>
+      <description>按统一评分口径挑出的 6 个对话与写作工具，每个写清解决什么问题、适合谁、免费额度，以及什么情况下别选它。</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>会议纪要自动化：录音到待办的四步</title>
+      <link>https://maopaoweic.top/articles/meeting-to-notes/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/meeting-to-notes/</guid>
+      <description>转写、区分发言人、提炼结论、生成待办，每一步都有坑，这篇说清楚。</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>即梦提示词：中文也能出好图的写法</title>
+      <link>https://maopaoweic.top/articles/jimeng-prompt/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/jimeng-prompt/</guid>
+      <description>主体、场景、风格、光线、构图五段式，中文直接写，附三个常见翻车原因。</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>图生视频：让一张静图动起来的最小步骤</title>
+      <link>https://maopaoweic.top/articles/image-to-video/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/image-to-video/</guid>
+      <description>首帧选图、单一运动、时长控制、失败重试——四步做出不崩的短视频素材。</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>文心一言还是通义千问？按场景给结论</title>
+      <link>https://maopaoweic.top/articles/vs-wenxin-qwen/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/vs-wenxin-qwen/</guid>
+      <description>文心一言 与 通义千问 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>豆包还是文心一言？按场景给结论</title>
+      <link>https://maopaoweic.top/articles/vs-doubao-wenxin/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/vs-doubao-wenxin/</guid>
+      <description>豆包 与 文心一言 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>豆包还是通义千问？按场景给结论</title>
+      <link>https://maopaoweic.top/articles/vs-doubao-qwen/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/vs-doubao-qwen/</guid>
+      <description>豆包 与 通义千问 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>豆包还是 Kimi？按场景给结论</title>
+      <link>https://maopaoweic.top/articles/vs-doubao-kimi/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/vs-doubao-kimi/</guid>
+      <description>豆包 与 Kimi 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>豆包还是 DeepSeek？按场景给结论</title>
+      <link>https://maopaoweic.top/articles/vs-doubao-deepseek/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/vs-doubao-deepseek/</guid>
+      <description>豆包 与 DeepSeek 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>DeepSeek 还是文心一言？按场景给结论</title>
+      <link>https://maopaoweic.top/articles/vs-deepseek-wenxin/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/vs-deepseek-wenxin/</guid>
+      <description>DeepSeek 与 文心一言 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>DeepSeek 还是通义千问？按场景给结论</title>
+      <link>https://maopaoweic.top/articles/vs-deepseek-qwen/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/vs-deepseek-qwen/</guid>
+      <description>DeepSeek 与 通义千问 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>DeepSeek 还是 Kimi？按场景给结论</title>
+      <link>https://maopaoweic.top/articles/vs-deepseek-kimi/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/vs-deepseek-kimi/</guid>
+      <description>DeepSeek 与 Kimi 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用 Suno 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-suno/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-suno/</guid>
+      <description>Suno 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用魔音工坊能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-moyin/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-moyin/</guid>
+      <description>魔音工坊的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用剪映能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-jianying/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-jianying/</guid>
+      <description>剪映的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用 Fish Audio 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-fish-audio/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-fish-audio/</guid>
+      <description>Fish Audio 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用 ElevenLabs 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-elevenlabs/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-elevenlabs/</guid>
+      <description>ElevenLabs 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>2026 年值得用的 6 个AI 搜索工具</title>
+      <link>https://maopaoweic.top/articles/roundup-search/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/roundup-search/</guid>
+      <description>按统一评分口径挑出的 6 个AI 搜索工具，每个写清解决什么问题、适合谁、免费额度，以及什么情况下别选它。</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>DeepSeek 深度思考：什么时候开，什么时候关</title>
+      <link>https://maopaoweic.top/articles/deepseek-thinking/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/deepseek-thinking/</guid>
+      <description>深度思考不是越开越好。这篇给一份判断清单，并说明它为什么不适合写文案。</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>把 ChatGPT 变成工作流，而不是搜索框</title>
+      <link>https://maopaoweic.top/articles/chatgpt-workflow/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/chatgpt-workflow/</guid>
+      <description>三步把零散对话整理成可复用的工作流：固定指令、固定模板、固定验收标准。</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>腾讯元宝还是天工 AI？按场景给结论</title>
+      <link>https://maopaoweic.top/articles/vs-yuanbao-tiangong/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/vs-yuanbao-tiangong/</guid>
+      <description>腾讯元宝 与 天工 AI 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>腾讯元宝还是夸克？按场景给结论</title>
+      <link>https://maopaoweic.top/articles/vs-yuanbao-quark-ai/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/vs-yuanbao-quark-ai/</guid>
+      <description>腾讯元宝 与 夸克 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>腾讯元宝还是秘塔 AI 搜索？按场景给结论</title>
+      <link>https://maopaoweic.top/articles/vs-yuanbao-metaso/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/vs-yuanbao-metaso/</guid>
+      <description>腾讯元宝 与 秘塔 AI 搜索 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>腾讯元宝还是 Copilot 网页版？按场景给结论</title>
+      <link>https://maopaoweic.top/articles/vs-yuanbao-bing-copilot/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/vs-yuanbao-bing-copilot/</guid>
+      <description>腾讯元宝 与 Copilot 网页版 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>文心一言还是 Kimi？按场景给结论</title>
+      <link>https://maopaoweic.top/articles/vs-wenxin-kimi/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/vs-wenxin-kimi/</guid>
+      <description>文心一言 与 Kimi 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>通义千问还是 Kimi？按场景给结论</title>
+      <link>https://maopaoweic.top/articles/vs-qwen-kimi/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/vs-qwen-kimi/</guid>
+      <description>通义千问 与 Kimi 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>秘塔 AI 搜索还是天工 AI？按场景给结论</title>
+      <link>https://maopaoweic.top/articles/vs-metaso-tiangong/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/vs-metaso-tiangong/</guid>
+      <description>秘塔 AI 搜索 与 天工 AI 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>秘塔 AI 搜索还是夸克？按场景给结论</title>
+      <link>https://maopaoweic.top/articles/vs-metaso-quark-ai/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/vs-metaso-quark-ai/</guid>
+      <description>秘塔 AI 搜索 与 夸克 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

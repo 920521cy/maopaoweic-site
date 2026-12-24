@@ -225,6 +225,24 @@ const urls = [
   "service/"
 ];
 const priority = (u) => (u === "" ? "1.0" : u.split("/").length <= 2 ? "0.9" : "0.7");
+
+// lastmod 用页面真实内容的日期，而不是构建日期。
+// Google 明确说明：如果 lastmod 每次都变，会整体忽略它；真实日期才能换来更快的重抓。
+const toolBySlug = new Map(tools.map((t) => [t.slug, t]));
+const articleBySlug = new Map(articles.map((a) => [a.slug, a]));
+const rankingBySlug = new Map(rankings.map((r) => [r.slug, r]));
+const lastmodOf = (u) => {
+  const parts = u.replace(/\/$/, "").split("/");
+  if (parts[0] === "tools" && toolBySlug.has(parts[1])) return toolBySlug.get(parts[1]).verifiedAt;
+  if (parts[0] === "articles" && articleBySlug.has(parts[1])) return articleBySlug.get(parts[1]).date;
+  if (parts[0] === "rankings" && rankingBySlug.has(parts[1])) return rankingBySlug.get(parts[1]).verifiedAt;
+  if (parts[0] === "categories" && parts[1]) {
+    const dates = tools.filter((t) => t.category === parts[1]).map((t) => t.verifiedAt).sort();
+    if (dates.length) return dates[dates.length - 1];
+  }
+  return today;
+};
+
 write(
   "sitemap.xml",
   `<?xml version="1.0" encoding="UTF-8"?>
@@ -233,13 +251,51 @@ ${urls
   .map(
     (u) => `  <url>
     <loc>${SITE.domain}/${u}</loc>
-    <lastmod>${today}</lastmod>
+    <lastmod>${lastmodOf(u)}</lastmod>
     <changefreq>${u === "" ? "daily" : "weekly"}</changefreq>
     <priority>${priority(u)}</priority>
   </url>`
   )
   .join("\n")}
 </urlset>
+`
+);
+
+/* --------------------------------------------------- RSS（订阅与抓取信号） */
+const xmlEsc = (s) =>
+  String(s)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&apos;");
+// 纯 RFC 822 时间；统一按东八区发布日 08:00 生成，避免时区漂移
+const rfc822 = (d) => new Date(`${d}T08:00:00+08:00`).toUTCString();
+const feedItems = articles.slice(0, 50);
+write(
+  "feed.xml",
+  `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>冒泡维C · 最新教程</title>
+    <link>${SITE.domain}/articles/</link>
+    <description>AI 工具上手教程、玩法清单与选型对比，每篇都写清步骤、免费额度与容易踩的坑。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>${rfc822(feedItems[0]?.date || today)}</lastBuildDate>
+    <atom:link href="${SITE.domain}/feed.xml" rel="self" type="application/rss+xml" />
+${feedItems
+  .map(
+    (a) => `    <item>
+      <title>${xmlEsc(a.title)}</title>
+      <link>${SITE.domain}/articles/${a.slug}/</link>
+      <guid isPermaLink="true">${SITE.domain}/articles/${a.slug}/</guid>
+      <description>${xmlEsc(a.description)}</description>
+      <pubDate>${rfc822(a.date)}</pubDate>
+    </item>`
+  )
+  .join("\n")}
+  </channel>
+</rss>
 `
 );
 

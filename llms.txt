@@ -55,7 +55,7 @@
 - [Perplexity](https://maopaoweic.top/tools/perplexity/)：英文资料检索的事实标准（国外，有免费额度：免费档有每日高级检索次数限制）
 - [夸克](https://maopaoweic.top/tools/quark-ai/)：手机上的 AI 搜索入口（国内，有免费额度：搜索与 AI 问答免费，部分工具需会员）
 - [Genspark](https://maopaoweic.top/tools/genspark/)：会自己开网页干活的搜索代理（国外，有免费额度：免费额度按日/按月发放，以官网为准）
-- [Microsoft Copilot](https://maopaoweic.top/tools/bing-copilot/)：必应搜索 + GPT 的组合（国外，有免费额度：免费版可用，Copilot Pro 提升额度）
+- [Copilot 网页版](https://maopaoweic.top/tools/bing-copilot/)：必应搜索 + GPT 的免费入口（国外，有免费额度：免费版可用，Copilot Pro 提升额度）
 - [Felo](https://maopaoweic.top/tools/felo/)：中文友好的 AI 搜索（国外，有免费额度：免费档含每日搜索次数，深度研究功能付费）
 - [Kagi](https://maopaoweic.top/tools/kagi/)：没有广告的付费搜索（国外，按月订阅，按搜索次数分档）
 - [Exa](https://maopaoweic.top/tools/exa/)：给 AI 用的语义搜索 API（国外，有免费额度：注册含免费调用额度，超出按次计费）
@@ -169,7 +169,7 @@
 - [钉钉 AI](https://maopaoweic.top/tools/dingtalk-ai/)：长在办公协作里的 AI（国内，有免费额度：基础 AI 助手免费，企业级能力按版本收费）
 - [腾讯会议 AI 小助手](https://maopaoweic.top/tools/tencent-meeting-ai/)：会后自动出纪要与待办（国内，有免费额度：基础纪要功能免费，高级功能随会员）
 - [百度文库 AI](https://maopaoweic.top/tools/baidu-wenku-ai/)：中文资料库加 AI 写作（国内，有免费额度：免费档含每日生成次数，导出与高级模板付费）
-- [Microsoft Copilot](https://maopaoweic.top/tools/microsoft-copilot/)：在 Office 里直接改文档做表（国外，有免费额度：免费档可用基础对话与联网，Office 内嵌能力需订阅）
+- [Microsoft 365 Copilot](https://maopaoweic.top/tools/microsoft-copilot/)：在 Office 里直接改文档做表（国外，有免费额度：免费档可用基础对话与联网，Office 内嵌能力需订阅）
 
 ### 编程开发
 - [通义灵码](https://maopaoweic.top/tools/lingma/)：国内网络下最省心的代码助手（国内，有免费额度：个人版免费，企业版另议）
@@ -255,7 +255,7 @@
 - [腾讯元宝还是天工 AI？按场景给结论](https://maopaoweic.top/articles/vs-yuanbao-tiangong/)：腾讯元宝 与 天工 AI 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [腾讯元宝还是夸克？按场景给结论](https://maopaoweic.top/articles/vs-yuanbao-quark-ai/)：腾讯元宝 与 夸克 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [腾讯元宝还是秘塔 AI 搜索？按场景给结论](https://maopaoweic.top/articles/vs-yuanbao-metaso/)：腾讯元宝 与 秘塔 AI 搜索 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
-- [腾讯元宝还是 Microsoft Copilot？按场景给结论](https://maopaoweic.top/articles/vs-yuanbao-bing-copilot/)：腾讯元宝 与 Microsoft Copilot 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
+- [腾讯元宝还是 Copilot 网页版？按场景给结论](https://maopaoweic.top/articles/vs-yuanbao-bing-copilot/)：腾讯元宝 与 Copilot 网页版 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [文心一言还是 Kimi？按场景给结论](https://maopaoweic.top/articles/vs-wenxin-kimi/)：文心一言 与 Kimi 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [通义千问还是 Kimi？按场景给结论](https://maopaoweic.top/articles/vs-qwen-kimi/)：通义千问 与 Kimi 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [秘塔 AI 搜索还是天工 AI？按场景给结论](https://maopaoweic.top/articles/vs-metaso-tiangong/)：秘塔 AI 搜索 与 天工 AI 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
@@ -268,10 +268,10 @@
 - [2026 年值得用的 6 个图像生成工具](https://maopaoweic.top/articles/roundup-image/)：按统一评分口径挑出的 6 个图像生成工具，每个写清解决什么问题、适合谁、免费额度，以及什么情况下别选它。
 - [Excel 公式不会写？把表结构和需求说清楚就行](https://maopaoweic.top/articles/excel-formula/)：与其背函数，不如学会怎么描述需求。附一份能直接套用的提问模板。
 - [豆包第一周：从会问到一个能干活的助手](https://maopaoweic.top/articles/doubao-first-week/)：七天计划，把豆包从"聊天玩具"变成写作、读文件、做计划的日常工具。
-- [天工 AI 还是 Microsoft Copilot？按场景给结论](https://maopaoweic.top/articles/vs-tiangong-bing-copilot/)：天工 AI 与 Microsoft Copilot 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
+- [天工 AI 还是 Copilot 网页版？按场景给结论](https://maopaoweic.top/articles/vs-tiangong-bing-copilot/)：天工 AI 与 Copilot 网页版 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [夸克还是天工 AI？按场景给结论](https://maopaoweic.top/articles/vs-quark-ai-tiangong/)：夸克 与 天工 AI 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
-- [夸克还是 Microsoft Copilot？按场景给结论](https://maopaoweic.top/articles/vs-quark-ai-bing-copilot/)：夸克 与 Microsoft Copilot 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
-- [秘塔 AI 搜索还是 Microsoft Copilot？按场景给结论](https://maopaoweic.top/articles/vs-metaso-bing-copilot/)：秘塔 AI 搜索 与 Microsoft Copilot 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
+- [夸克还是 Copilot 网页版？按场景给结论](https://maopaoweic.top/articles/vs-quark-ai-bing-copilot/)：夸克 与 Copilot 网页版 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
+- [秘塔 AI 搜索还是 Copilot 网页版？按场景给结论](https://maopaoweic.top/articles/vs-metaso-bing-copilot/)：秘塔 AI 搜索 与 Copilot 网页版 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [即梦 AI 还是美图设计室？按场景给结论](https://maopaoweic.top/articles/vs-jimeng-meitu-design/)：即梦 AI 与 美图设计室 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [即梦 AI 还是 LiblibAI？按场景给结论](https://maopaoweic.top/articles/vs-jimeng-liblibai/)：即梦 AI 与 LiblibAI 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [即梦 AI 还是稿定设计？按场景给结论](https://maopaoweic.top/articles/vs-jimeng-gaoding/)：即梦 AI 与 稿定设计 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
@@ -323,7 +323,7 @@
 - [普通人用 Recraft 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-recraft/)：Recraft 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Ideogram 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-ideogram/)：Ideogram 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 FLUX 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-flux/)：FLUX 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 Microsoft Copilot 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-bing-copilot/)：Microsoft Copilot 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 Copilot 网页版能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-bing-copilot/)：Copilot 网页版的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [2026 年值得用的 6 个编程开发工具](https://maopaoweic.top/articles/roundup-code/)：按统一评分口径挑出的 6 个编程开发工具，每个写清解决什么问题、适合谁、免费额度，以及什么情况下别选它。
 - [WPS AI 还是腾讯会议 AI 小助手？按场景给结论](https://maopaoweic.top/articles/vs-wps-ai-tencent-meeting-ai/)：WPS AI 与 腾讯会议 AI 小助手 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [WPS AI 还是沉浸式翻译？按场景给结论](https://maopaoweic.top/articles/vs-wps-ai-immersive-translate/)：WPS AI 与 沉浸式翻译 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
@@ -490,7 +490,7 @@
 - [Ideogram 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-ideogram/)：Ideogram 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
 - [Genspark 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-genspark/)：Genspark 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
 - [FLUX 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-flux/)：FLUX 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
-- [Microsoft Copilot 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-bing-copilot/)：Microsoft Copilot 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Copilot 网页版 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-bing-copilot/)：Copilot 网页版 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
 - [普通人用 Soundraw 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-soundraw/)：Soundraw 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 PlayHT 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-playht/)：PlayHT 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Murf AI 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-murf/)：Murf AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -520,7 +520,7 @@
 - [AiPPT 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-aippt/)：AiPPT 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
 - [普通人用 Tabnine 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-tabnine/)：Tabnine 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Replit 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-replit/)：Replit 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 Microsoft Copilot 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-microsoft-copilot/)：Microsoft Copilot 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 Microsoft 365 Copilot 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-microsoft-copilot/)：Microsoft 365 Copilot 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Bolt.new 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-bolt/)：Bolt.new 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用百度文库 AI 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-baidu-wenku-ai/)：百度文库 AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [v0 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-v0/)：v0 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
@@ -627,7 +627,7 @@
 - [ChatPDF 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-chatpdf/)：ChatPDF 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
 - [Beautiful.ai 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-beautiful-ai/)：Beautiful.ai 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
 - [腾讯会议 AI 小助手 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-tencent-meeting-ai/)：腾讯会议 AI 小助手 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
-- [Microsoft Copilot 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-microsoft-copilot/)：Microsoft Copilot 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
+- [Microsoft 365 Copilot 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-microsoft-copilot/)：Microsoft 365 Copilot 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
 - [钉钉 AI 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-dingtalk-ai/)：钉钉 AI 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
 - [百度文库 AI 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-baidu-wenku-ai/)：百度文库 AI 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
 - [Tabnine 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-tabnine/)：Tabnine 的完整上手指南：定位说明、分步操作、免费额度与付费方案、容易踩的坑，以及可替代的工具。
