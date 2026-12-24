@@ -194,6 +194,12 @@ const searchIndex = [
 ];
 write("assets/v2/data/search-index.json", JSON.stringify(searchIndex));
 
+/* 文章日期表：供前端在运行时计算「近 7 天更新」，不依赖构建时间 */
+write(
+  "assets/v2/data/article-dates.json",
+  JSON.stringify({ dates: articles.map((a) => a.date).sort() })
+);
+
 /* --------------------------------------------------------------- 站点地图 */
 const today = new Date().toISOString().slice(0, 10);
 const urls = [

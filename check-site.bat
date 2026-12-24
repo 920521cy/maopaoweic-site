@@ -37,7 +37,7 @@ for %%P in (assets\v2\css\tokens.css assets\v2\css\base.css assets\v2\css\compon
 
 echo.
 
-for %%P in (articles\type\guide\index.html articles\page\2\index.html tags\free\index.html rankings\method\index.html rankings\resume\index.html rankings\video-edit\index.html tools\doubao\index.html submit\index.html articles\use-doubao\index.html articles\roundup-chat\index.html) do (
+for %%P in (articles\type\guide\index.html articles\page\2\index.html tags\free\index.html rankings\method\index.html rankings\resume\index.html rankings\video-edit\index.html tools\doubao\index.html submit\index.html articles\use-doubao\index.html articles\roundup-chat\index.html articles\vs-doubao-deepseek\index.html assets\v2\data\article-dates.json) do (
   if exist "%%P" (
     echo [OK] %%P exists
   ) else (

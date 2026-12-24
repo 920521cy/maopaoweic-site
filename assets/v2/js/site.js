@@ -109,4 +109,23 @@
   /* ---------------- 年份 ---------------- */
   var y = document.querySelector("[data-year]");
   if (y) y.textContent = new Date().getFullYear();
+
+  /* ---------------- 近 7 天更新（运行时按文章日期表计算） ---------------- */
+  var fresh = document.querySelector("[data-fresh-count]");
+  if (fresh && window.fetch) {
+    fetch("assets/v2/data/article-dates.json")
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (data) {
+        if (!data || !data.dates) return;
+        var now = new Date();
+        var today = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
+        var count = 0;
+        for (var i = 0; i < data.dates.length; i++) {
+          var t = new Date(data.dates[i] + "T00:00:00+08:00").getTime();
+          if (t <= today && today - t < 7 * 86400000) count++;
+        }
+        fresh.textContent = count;
+      })
+      .catch(function () {});
+  }
 })();

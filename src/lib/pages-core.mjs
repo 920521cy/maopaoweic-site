@@ -86,7 +86,7 @@ export const home = (ctx) => {
       <div class="stat"><b>${ctx.tools.length}</b><span>收录工具</span></div>
       <div class="stat"><b>${ctx.cats.length}</b><span>工具分类</span></div>
       <div class="stat"><b>${ctx.articles.length}</b><span>上手教程</span></div>
-      <div class="stat"><b>${ctx.freshCount}</b><span>近 7 天更新</span></div>
+      <div class="stat"><b data-fresh-count>${ctx.freshCount}</b><span>近 7 天更新</span></div>
     </div>
 
     <div class="hero__actions">
