@@ -1,5 +1,3 @@
-# www 子域统一 301 跳转到主域（域名需先在 Cloudflare Pages 绑定并签发证书，绑定后此规则自动生效）
-https://www.maopaoweic.top/*  https://maopaoweic.top/:splat  301
-
+# www → 主域的跨域 301 由 Cloudflare 控制台「重定向规则」负责，不在本文件配置（_redirects 规则只匹配路径、不识别域名）
 /messages /
 /messages.html /
