@@ -168,8 +168,7 @@ export function renderPage({
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(description)}">
 ${noindex ? '<meta name="robots" content="noindex,follow">' : '<meta name="robots" content="index,follow">'}
-${path === "index.html" ? '<meta name="baidu-site-verification" content="codeva-jTptPpK87U" />' : ""}
-${path === "index.html" ? '<meta name="msvalidate.01" content="FDF1789219B54B91C2D3BD694DBBF989" />' : ""}
+${path === "index.html" ? '<meta name="baidu-site-verification" content="codeva-jTptPpK87U" />\n<meta name="msvalidate.01" content="FDF1789219B54B91C2D3BD694DBBF989" />' : ""}
 <link rel="canonical" href="${canonicalUrl}">
 <meta property="og:type" content="${ogType}">
 <meta property="og:site_name" content="冒泡维C">
