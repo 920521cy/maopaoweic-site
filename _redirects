@@ -1,3 +1,11 @@
 # www → 主域的跨域 301 由 Cloudflare 控制台「重定向规则」负责，不在本文件配置（_redirects 规则只匹配路径、不识别域名）
 /messages /
 /messages.html /
+
+# 对标站根目录短路径 → 本站规范路径（301，避免同一内容出现两个地址）
+/doubao/ /topics/doubao/ 301
+/ai-tool-finder/ /online/tool-finder/ 301
+/ai-video-prompt/ /online/video-prompt/ 301
+/duanju-prompt/ /online/storyboard/ 301
+/excel-prompt/ /online/excel-formula/ 301
+/midjourney-prompt/ /online/image-prompt/ 301

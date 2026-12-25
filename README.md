@@ -34,7 +34,7 @@
 内容全部来自 `src/`，页面是生成产物，**不要手改生成的 HTML**：
 
 - `src/data/categories.json`：8 个分类
-- `src/data/tools.json`：170 个工具（含评分、免费额度、上手步骤、替代工具、核验日期、支持平台、标签）
+- `src/data/tools.json`：252 个工具（含评分、免费额度、上手步骤、替代工具、核验日期、支持平台、标签）
 - `src/data/tags.json`：24 个标签（`slug` / `name` / `group` / `intro`）
 - `src/data/topics.json`：4 个专题
 - `src/data/cases.json`：6 个案例

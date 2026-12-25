@@ -1,6 +1,6 @@
 // 静态站点构建器：node src/build.mjs
 // 只读写仓库内的 HTML/CSS/JS，无第三方依赖，无网络请求。
-import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
@@ -377,5 +377,36 @@ const headersPath = join(root, "_headers");
 const headers = readFileSync(headersPath, "utf8").replace(/'sha256-[A-Za-z0-9+/=]+'/, `'sha256-${hash}'`);
 writeFileSync(headersPath, headers, "utf8");
 
-console.log(`构建完成：${outputs.length} 个页面 · ${articles.length} 篇教程 · ${tools.length} 个工具`);
+/* --------------------------------------------- 孤儿目录清理（数据删减之后） */
+// 从数据里删掉工具、标签、专题后，旧目录仍留在磁盘上被继续访问，
+// 会形成重复内容、死链和 sitemap 之外的入口。
+// 只清理「目录里只有一个 index.html」的生成物，人工维护的目录原样保留。
+const prune = (dir) => {
+  const abs = join(root, dir);
+  if (!existsSync(abs)) return 0;
+  // 以本轮真正生成过的路径为准，避免误删 rankings/method 这类非数据驱动的页面
+  const keep = new Set(
+    outputs
+      .filter((o) => o.path.startsWith(`${dir}/`))
+      .map((o) => o.path.slice(dir.length + 1).split("/")[0])
+  );
+  let removed = 0;
+  for (const entry of readdirSync(abs, { withFileTypes: true })) {
+    if (!entry.isDirectory() || keep.has(entry.name)) continue;
+    const sub = join(abs, entry.name);
+    const files = readdirSync(sub, { withFileTypes: true });
+    if (!files.length) continue;
+    if (files.some((f) => !f.isFile() || f.name !== "index.html")) continue;
+    rmSync(sub, { recursive: true, force: true });
+    removed += 1;
+    console.log(`  - 清理孤儿页面：${dir}/${entry.name}/`);
+  }
+  return removed;
+};
+
+const pruned = ["tools", "tags", "topics", "cases", "articles", "rankings", "online"]
+  .map(prune)
+  .reduce((sum, n) => sum + n, 0);
+
+console.log(`构建完成：${outputs.length} 个页面 · ${articles.length} 篇教程 · ${tools.length} 个工具${pruned ? ` · 清理孤儿目录 ${pruned} 个` : ""}`);
 console.log(`CSP JSON-LD 哈希：sha256-${hash}`);

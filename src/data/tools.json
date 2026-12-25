@@ -11099,7 +11099,7 @@
     "pricing": "freemium",
     "freeQuota": "免费档可用基础对话与联网，Office 内嵌能力需订阅",
     "price": "按月订阅（含 Office 集成）",
-    "url": "https://copilot.microsoft.com/",
+    "url": "https://www.microsoft.com/microsoft-365/copilot",
     "tagline": "在 Office 里直接改文档做表",
     "intro": "微软的助手：网页端免费问答，订阅后在 Word、Excel、PPT、Outlook 里直接生成与修改，适合企业办公环境。",
     "fitFor": [
@@ -11151,7 +11151,7 @@
       "ecosystem": 5
     },
     "sources": [
-      "https://copilot.microsoft.com/"
+      "https://www.microsoft.com/microsoft-365/copilot"
     ],
     "platforms": [
       "web",
@@ -12511,6 +12511,5363 @@
       "free",
       "agent",
       "code"
+    ]
+  },
+  {
+    "slug": "aibrm",
+    "name": "白日梦AI",
+    "en": "AIBRM",
+    "vendor": "白日梦AI",
+    "category": "video",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "免费版赠 500 梦币，导出带水印、不可商用",
+    "price": "会员按月订阅，按梦币消耗生成",
+    "url": "https://aibrm.com",
+    "tagline": "写故事就能出叙事视频",
+    "intro": "把小说推文或一段文案贴进去，自动拆成分镜、生成角色一致的多镜头画面，最后合成一条有旁白有字幕的视频。适合做小说推文、短剧和带货口播的人。",
+    "fitFor": [
+      "做小说推文、短剧的自媒体",
+      "需要批量出画面的内容团队"
+    ],
+    "features": [
+      "智能剧本：一段文案自动拆镜、配旁白",
+      "形象定制与声音克隆，保证角色前后一致",
+      "支持 1080P 导出与字幕烧制"
+    ],
+    "pros": [
+      "角色一致性比通用视频模型稳",
+      "从文案到成片全在一个页面"
+    ],
+    "cons": [
+      "免费版带水印，商用要付费",
+      "梦币用不完不重置，试错成本要注意"
+    ],
+    "alternatives": [
+      "jimeng",
+      "kling"
+    ],
+    "steps": [
+      "上传或粘贴故事文案，选风格与画幅",
+      "调整分镜与角色形象后合成导出",
+      "换几个分镜重新生成，挑角色最稳的一版再合成"
+    ],
+    "faq": [
+      {
+        "q": "能商用吗？",
+        "a": "免费版带「Made with 白日梦」水印且不可商用，商用需要订阅付费档。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 3,
+      "ease": 4,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://aibrm.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "video-gen",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "aipptgo",
+    "name": "博思AIPPT",
+    "en": "AIPPTGo",
+    "vendor": "博思白板",
+    "category": "office",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "免费版赠少量点数，单次最多 25 页",
+    "price": "会员按年订阅，解锁 60 页与全部模型",
+    "url": "https://pptgo.cn",
+    "tagline": "导入文档直接出可编辑PPT",
+    "intro": "输入主题，或直接丢一个 Word、PDF、Markdown、Xmind 进去，几分钟生成一套可编辑的 PPT，最高 60 页，能导出 PPTX、PDF 和图片。",
+    "fitFor": [
+      "要快速做汇报的职场人",
+      "需要备课件的教师和答辩的学生"
+    ],
+    "features": [
+      "四种导入方式：主题、Word、PDF、思维导图",
+      "生成后可逐页改写、换模板",
+      "导出 PPTX 保留可编辑性"
+    ],
+    "pros": [
+      "长文档转 PPT 的还原度较好",
+      "中文模板适配国内汇报风格"
+    ],
+    "cons": [
+      "免费档页数与模型受限",
+      "排版细节仍需人工微调"
+    ],
+    "alternatives": [
+      "mindshow",
+      "gamma"
+    ],
+    "steps": [
+      "选择导入方式，贴主题或上传文档",
+      "挑模板生成，逐页修订后导出 PPTX",
+      "导出 PPTX 后回 PowerPoint 统一字体与配色"
+    ],
+    "faq": [
+      {
+        "q": "生成的是图片还是真 PPT？",
+        "a": "是可编辑的 PPTX，文字与图形能继续改。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 3,
+      "ease": 4,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://pptgo.cn"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "ppt",
+      "office",
+      "cn-first"
+    ]
+  },
+  {
+    "slug": "antigravity",
+    "name": "Google Antigravity",
+    "en": "Google Antigravity",
+    "vendor": "Google",
+    "category": "code",
+    "region": "global",
+    "pricing": "freemium",
+    "freeQuota": "个人档免费，含每周刷新的智能体配额",
+    "price": "企业档按席位付费",
+    "url": "https://antigravity.google",
+    "tagline": "Gemini 驱动的智能体编程台",
+    "intro": "Google 推出的智能体开发平台，桌面端、IDE 扩展、命令行和 Python SDK 都能用，让 Agent 自己规划任务、改代码、跑验证。",
+    "fitFor": [
+      "用 AI 承接开发任务的工程师",
+      "想在 IDE 之外跑 Agent 的团队"
+    ],
+    "features": [
+      "桌面应用 + IDE 插件 + CLI 三种入口",
+      "由 Gemini 驱动，支持多步任务规划",
+      "开放 Python SDK 便于二次集成"
+    ],
+    "pros": [
+      "Google 官方出品，模型能力强",
+      "个人档免费就能试智能体流程"
+    ],
+    "cons": [
+      "国内访问需要网络条件",
+      "生态较新，中文资料少"
+    ],
+    "alternatives": [
+      "cursor",
+      "claude-code"
+    ],
+    "steps": [
+      "安装桌面端并登录 Google 账号",
+      "用自然语言描述任务，审阅它给出的改动计划",
+      "让它跑一遍测试，通过后再提交改动"
+    ],
+    "faq": [
+      {
+        "q": "国内能直接用吗？",
+        "a": "需要能访问 Google 服务的网络环境。"
+      }
+    ],
+    "score": {
+      "capability": 5,
+      "chinese": 3,
+      "free": 4,
+      "ease": 3,
+      "ecosystem": 4
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://antigravity.google"
+    ],
+    "platforms": [
+      "desktop",
+      "ide",
+      "api"
+    ],
+    "tags": [
+      "code",
+      "agent",
+      "network"
+    ]
+  },
+  {
+    "slug": "autodl",
+    "name": "AutoDL",
+    "en": "AutoDL",
+    "vendor": " AutoDL",
+    "category": "code",
+    "region": "cn",
+    "pricing": "paid",
+    "freeQuota": "新用户赠 10 元体验金",
+    "price": "按秒计费，主流卡型每小时数元起",
+    "url": "https://www.autodl.com",
+    "tagline": "按秒租GPU跑模型",
+    "intro": "国内用得最多的 GPU 租用平台之一，按秒计费，选好镜像开机就能跑 PyTorch、ComfyUI 或微调脚本，不用自己装机。",
+    "fitFor": [
+      "本地显卡不够跑模型的开发者",
+      "要临时多卡训练的学生和团队"
+    ],
+    "features": [
+      "按秒计费，关机即停止烧钱",
+      "社区镜像一键部署常见框架",
+      "支持 Jupyter、SSH 与持久化存储"
+    ],
+    "pros": [
+      "性价比高，国内机房延迟低",
+      "镜像生态成熟，省去环境配置"
+    ],
+    "cons": [
+      "热门卡型常被占满",
+      "数据备份要自己管理"
+    ],
+    "alternatives": [
+      "xiangongyun",
+      "compshare"
+    ],
+    "steps": [
+      "注册后选卡型与镜像开机",
+      "用 Jupyter 或 SSH 连上去跑任务，用完关机",
+      "数据挂到持久盘，关机前先同步到网盘"
+    ],
+    "faq": [
+      {
+        "q": "关机还收费吗？",
+        "a": "计算资源按运行时长计费，关机停算力费，存储空间另计。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 2,
+      "ease": 4,
+      "ecosystem": 4
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.autodl.com"
+    ],
+    "platforms": [
+      "web",
+      "api"
+    ],
+    "tags": [
+      "code",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "baixiaoying",
+    "name": "百小医",
+    "en": "Baixiaoyi",
+    "vendor": "百川智能",
+    "category": "chat",
+    "region": "cn",
+    "pricing": "free",
+    "freeQuota": "核心问诊与解读功能免费，无次数限制",
+    "price": "暂无付费档",
+    "url": "https://yi.baichuan-ai.com",
+    "tagline": "先自查再决定要不要去医院",
+    "intro": "百川智能把原来的百小应升级成的 AI 家庭医生，覆盖症状问诊、就医准备、体检报告与医嘱解读，回答会附文献引用，便于核对。",
+    "fitFor": [
+      "身体不适想先做功课的人",
+      "要替老人孩子整理就诊信息的人"
+    ],
+    "features": [
+      "症状问诊，按科室给就医建议",
+      "体检报告、化验单逐项解释",
+      "回答附权威文献出处"
+    ],
+    "pros": [
+      "免费且不限次数",
+      "中文医疗语境表达清楚"
+    ],
+    "cons": [
+      "不能替代线下诊断",
+      "罕见病与用药细节仍需医生确认"
+    ],
+    "alternatives": [
+      "doubao",
+      "deepseek"
+    ],
+    "steps": [
+      "描述症状、持续时间与既往病史",
+      "拿到建议后按提示准备就诊材料",
+      "按它给的科室和检查项去挂号，回来对着医嘱再问"
+    ],
+    "faq": [
+      {
+        "q": "能当诊断结论用吗？",
+        "a": "不能。它做的是信息整理与就医准备，最终诊断必须由医生给出。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 5,
+      "ease": 4,
+      "ecosystem": 2
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://yi.baichuan-ai.com"
+    ],
+    "platforms": [
+      "web",
+      "mobile"
+    ],
+    "tags": [
+      "cn-first",
+      "free",
+      "reasoning"
+    ]
+  },
+  {
+    "slug": "bigan",
+    "name": "笔杆论文",
+    "en": "BiGan",
+    "vendor": "笔杆",
+    "category": "office",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "提供有限次免费查重与基础写作",
+    "price": "查重与深度写作按次或会员付费",
+    "url": "https://write.bigan.net",
+    "tagline": "开题到查重一站做完",
+    "intro": "面向高校师生的论文工具，开题报告、文献综述、初稿生成和查重降重放在一条流水线上，省掉在几个网站之间来回导文件。",
+    "fitFor": [
+      "赶毕业论文的本科生与研究生",
+      "要写开题报告的研一学生"
+    ],
+    "features": [
+      "开题报告与提纲自动生成",
+      "初稿按章节续写、可指定字数",
+      "查重与降重一体，报告可直接看重复段落"
+    ],
+    "pros": [
+      "流程连贯，减少格式返工",
+      "中文论文语料贴合国内要求"
+    ],
+    "cons": [
+      "生成内容仍需自己核对文献",
+      "免费额度只够试水"
+    ],
+    "alternatives": [
+      "paperxie",
+      "paperyy"
+    ],
+    "steps": [
+      "填题目、专业与字数要求生成提纲",
+      "按章节续写后上传查重，针对标红段落改写",
+      "定稿前用学校指定系统再查一次重复率"
+    ],
+    "faq": [
+      {
+        "q": "查重结果准吗？",
+        "a": "只能作自查参考，学校终检以指定系统为准。"
+      }
+    ],
+    "score": {
+      "capability": 3,
+      "chinese": 5,
+      "free": 2,
+      "ease": 3,
+      "ecosystem": 2
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://write.bigan.net"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "office",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "bigjpg",
+    "name": "Bigjpg",
+    "en": "Bigjpg",
+    "vendor": "Bigjpg",
+    "category": "image",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "免费每月 20 张，单图≤5MB，最高 4 倍",
+    "price": "付费档最高 16 倍放大",
+    "url": "https://bigjpg.com",
+    "tagline": "二次元图放大的老牌工具",
+    "intro": "专为动漫插画和照片训练的放大模型，免费档能放 4 倍，付费可到 16 倍，线条和色块比通用超分更干净。",
+    "fitFor": [
+      "要放大插画、表情包的人",
+      "需要处理低清老照片的普通用户"
+    ],
+    "features": [
+      "动漫 / 照片两套模型分开",
+      "降噪强度、放大倍数可调",
+      "支持批量上传"
+    ],
+    "pros": [
+      "动漫图放大效果好",
+      "网页直接用，无需装软件"
+    ],
+    "cons": [
+      "免费档排队慢、有张数限制",
+      "真实照片细节提升有限"
+    ],
+    "alternatives": [
+      "upscayl",
+      "picwish"
+    ],
+    "steps": [
+      "上传图片，选动漫或照片模型",
+      "设降噪与倍数后放大下载",
+      "先 2 倍试效果，满意再叠到 4 倍，避免过度涂抹"
+    ],
+    "faq": [
+      {
+        "q": "免费额度多少？",
+        "a": "每月 20 张、单图不超过 5MB、最高 4 倍，超出要付费。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 4,
+      "free": 3,
+      "ease": 5,
+      "ecosystem": 2
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://bigjpg.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "image-gen",
+      "cn-first",
+      "free"
+    ]
+  },
+  {
+    "slug": "chanjing",
+    "name": "蝉镜",
+    "en": "Chanjing",
+    "vendor": "蝉妈妈",
+    "category": "video",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "免费版 60 蝉豆，1080P、作品保留 60 天",
+    "price": "按蝉豆消耗，4K 与定制形象额外计费",
+    "url": "https://www.chanjing.cc",
+    "tagline": "文稿一键变数字人口播",
+    "intro": "输入文稿就能生成带数字人的口播视频，支持 2D 与 4K 形象定制、声音克隆，还能把 PPT、PDF 直接转成讲解视频。",
+    "fitFor": [
+      "做口播账号的自媒体",
+      "要批量出产品讲解的企业营销"
+    ],
+    "features": [
+      "文稿转口播，自动对口型",
+      "PPT / PDF 转讲解视频",
+      "声音克隆与形象定制"
+    ],
+    "pros": [
+      "数字人口型自然度在国内属第一梯队",
+      "电商与带货场景模板齐"
+    ],
+    "cons": [
+      "免费额度少且带水印",
+      "4K 与定制形象成本高"
+    ],
+    "alternatives": [
+      "heygen",
+      "shanjian"
+    ],
+    "steps": [
+      "选形象与音色，粘贴文稿",
+      "生成后逐句改重音，导出成片",
+      "逐句改重音与停顿，导出前检查水印和分辨率"
+    ],
+    "faq": [
+      {
+        "q": "能用自己的形象吗？",
+        "a": "可以，2D 定制免费 3 次、4K 定制 1 次，需上传合规素材。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 2,
+      "ease": 4,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.chanjing.cc"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "video-gen",
+      "voice-clone",
+      "cn-first"
+    ]
+  },
+  {
+    "slug": "chatbox",
+    "name": "Chatbox AI",
+    "en": "Chatbox",
+    "vendor": "Chatbox",
+    "category": "chat",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "免费版每日 1 万算力点，含 5 张图",
+    "price": "订阅档解锁更高额度与云端同步",
+    "url": "https://chatboxai.app",
+    "tagline": "自己带Key的多模型客户端",
+    "intro": "一个装在电脑和手机上的通用 AI 客户端，填自己的 API Key 就能用 GPT、Claude、Gemini，本地知识库、联网搜索、提示词库都在本地存。",
+    "fitFor": [
+      "有 API Key、想统一入口的开发者",
+      "要求数据留在本地的团队"
+    ],
+    "features": [
+      "多模型切换，支持自定义 API",
+      "本地知识库与文档问答",
+      "数据本地存储，支持导出备份"
+    ],
+    "pros": [
+      "一个客户端管所有模型",
+      "本地存储，隐私可控"
+    ],
+    "cons": [
+      "要自己配 Key，小白门槛高",
+      "高级同步功能需订阅"
+    ],
+    "alternatives": [
+      "cherrystudio",
+      "lmarena"
+    ],
+    "steps": [
+      "安装后填入模型服务商 Key",
+      "建知识库导入资料，开始对话",
+      "在设置里导出配置，换电脑时直接恢复"
+    ],
+    "faq": [
+      {
+        "q": "不用 Key 能用吗？",
+        "a": "免费档给每日算力点可直接聊，但额度有限，长期用建议自带 Key。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 4,
+      "free": 3,
+      "ease": 3,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://chatboxai.app"
+    ],
+    "platforms": [
+      "desktop",
+      "mobile",
+      "web"
+    ],
+    "tags": [
+      "multimodal",
+      "self-host"
+    ]
+  },
+  {
+    "slug": "chatppt",
+    "name": "ChatPPT",
+    "en": "ChatPPT",
+    "vendor": "ChatPPT",
+    "category": "office",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "有免费额度，可生成少量基础版",
+    "price": "会员按月订阅，解锁模板与页数",
+    "url": "https://chatppt.cn",
+    "tagline": "中文对话式做PPT",
+    "intro": "对着对话框说清主题、页数和风格，它生成结构完整、配图匹配的中文 PPT，还能一键美化、换整套模板。",
+    "fitFor": [
+      "临时要做汇报的职场人",
+      "要快速出课件的教师"
+    ],
+    "features": [
+      "对话式生成，可连续追加要求",
+      "一键美化与模板切换",
+      "支持导出 PPTX"
+    ],
+    "pros": [
+      "中文排版比通用工具整齐",
+      "改稿靠说话，不用点菜单"
+    ],
+    "cons": [
+      "配图偏素材库风格，个性不足",
+      "复杂图表要自己补"
+    ],
+    "alternatives": [
+      "aipptgo",
+      "wps-ai"
+    ],
+    "steps": [
+      "说清主题、页数与风格",
+      "指出要改的页面，再换模板导出",
+      "按听众层级改标题措辞，图表换成自己的真实数据"
+    ],
+    "faq": [
+      {
+        "q": "导出能编辑吗？",
+        "a": "可以导出 PPTX，文字图表都能继续改。"
+      }
+    ],
+    "score": {
+      "capability": 3,
+      "chinese": 5,
+      "free": 3,
+      "ease": 5,
+      "ecosystem": 2
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://chatppt.cn"
+    ],
+    "platforms": [
+      "web",
+      "plugin"
+    ],
+    "tags": [
+      "ppt",
+      "office",
+      "cn-first"
+    ]
+  },
+  {
+    "slug": "chattts",
+    "name": "ChatTTS",
+    "en": "ChatTTS",
+    "vendor": "开源社区",
+    "category": "audio",
+    "region": "cn",
+    "pricing": "free",
+    "freeQuota": "开源免费，权重限学术研究使用",
+    "price": "无官方付费版",
+    "url": "https://github.com/2noise/ChatTTS",
+    "tagline": "会说会笑的对话TTS",
+    "intro": "开源的中英对话语音合成模型，专门为对话场景调过，会停顿、会笑、有语气词，缺点是必须自己部署，官方不提供在线版。",
+    "fitFor": [
+      "有显卡、想把语音留在本地的开发者",
+      "做对话类配音的技术团队"
+    ],
+    "features": [
+      "对话语气自然，带笑声与停顿",
+      "支持中英混读",
+      "可控制语速与韵律参数"
+    ],
+    "pros": [
+      "完全本地跑，无调用费用",
+      "对话感比多数开源 TTS 强"
+    ],
+    "cons": [
+      "要自己装环境，没现成网页",
+      "授权限非商用，商用需谨慎"
+    ],
+    "alternatives": [
+      "fish-audio",
+      "reecho"
+    ],
+    "steps": [
+      "按仓库说明装依赖与模型权重",
+      "写脚本调用合成，按需调整韵律参数",
+      "换随机种子多试几条，挑语气最自然的"
+    ],
+    "faq": [
+      {
+        "q": "能商用吗？",
+        "a": "模型权重是 CC BY-NC 4.0，仅限学术研究，商用要另找方案。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 4,
+      "free": 5,
+      "ease": 2,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://github.com/2noise/ChatTTS"
+    ],
+    "platforms": [
+      "self-host",
+      "api"
+    ],
+    "tags": [
+      "tts",
+      "open-source",
+      "self-host"
+    ]
+  },
+  {
+    "slug": "cherrystudio",
+    "name": "Cherry Studio",
+    "en": "Cherry Studio",
+    "vendor": "Cherry Studio",
+    "category": "chat",
+    "region": "cn",
+    "pricing": "free",
+    "freeQuota": "社区版免费，模型调用自备 Key",
+    "price": "无强制订阅",
+    "url": "https://www.cherry-ai.com",
+    "tagline": "中文界面的多模型工作台",
+    "intro": "国产的多模型客户端，中文界面友好，内置助手、知识库、MCP 工具和翻译面板，模型走自己的 Key，数据存在本地。",
+    "fitFor": [
+      "要多模型并行对比的中文用户",
+      "想把知识库放本地的团队"
+    ],
+    "features": [
+      "多服务商一键切换与并排对比",
+      "本地知识库与向量检索",
+      "内置助手市场与 MCP 插件"
+    ],
+    "pros": [
+      "中文界面完整，上手比同类快",
+      "客户端开源，数据不出本机"
+    ],
+    "cons": [
+      "需要自己准备模型 Key",
+      "插件生态仍在完善"
+    ],
+    "alternatives": [
+      "chatbox",
+      "openrouter"
+    ],
+    "steps": [
+      "下载客户端，添加服务商与 Key",
+      "导入资料建知识库，按助手模板对话",
+      "把常用助手固定到侧栏，省掉每次重配"
+    ],
+    "faq": [
+      {
+        "q": "要付费吗？",
+        "a": "客户端本身免费，费用来自你使用的模型服务商。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 4,
+      "ease": 4,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.cherry-ai.com"
+    ],
+    "platforms": [
+      "desktop"
+    ],
+    "tags": [
+      "cn-first",
+      "self-host"
+    ]
+  },
+  {
+    "slug": "cleanup",
+    "name": "Cleanup.pictures",
+    "en": "Cleanup.pictures",
+    "vendor": "ClipDrop",
+    "category": "image",
+    "region": "global",
+    "pricing": "freemium",
+    "freeQuota": "免费试用 3 张，有分辨率上限",
+    "price": "订阅后解锁高清与批量",
+    "url": "https://cleanup.pictures",
+    "tagline": "涂一下就去掉杂物",
+    "intro": "用画笔涂抹要去掉的人物、文字、Logo 或电线，AI 就地补背景，边缘过渡自然，处理截图和小图很快。",
+    "fitFor": [
+      "要清掉图中路人或水印的运营",
+      "做素材整理的设计师"
+    ],
+    "features": [
+      "画笔涂抹即擦除，自动补背景",
+      "支持批量处理",
+      "无需登录即可试用"
+    ],
+    "pros": [
+      "补背景过渡自然，痕迹少",
+      "操作零学习成本"
+    ],
+    "cons": [
+      "免费只有 3 张且有分辨率限制",
+      "大面积擦除后细节会糊"
+    ],
+    "alternatives": [
+      "magiceraser",
+      "photoroom"
+    ],
+    "steps": [
+      "上传图片，涂抹要清除的区域",
+      "预览补全效果后下载",
+      "放大到 100% 检查边缘，不满意再缩小笔刷补一次"
+    ],
+    "faq": [
+      {
+        "q": "免费能用几次？",
+        "a": "免登录试用 3 张，且导出分辨率有限制。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 3,
+      "free": 2,
+      "ease": 5,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://cleanup.pictures"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "image-gen",
+      "paid",
+      "network"
+    ]
+  },
+  {
+    "slug": "compshare",
+    "name": "优云智算",
+    "en": "Compshare",
+    "vendor": "UCloud",
+    "category": "code",
+    "region": "cn",
+    "pricing": "paid",
+    "freeQuota": "无长期免费 GPU，云硬盘 50GB 免费",
+    "price": "按量或包月租卡，另有模型 API 套餐",
+    "url": "https://www.compshare.cn",
+    "tagline": "UCloud 的GPU与模型API",
+    "intro": "UCloud 旗下的算力平台，租卡跑训练推理之外，还提供模型 API、镜像社区和面向编码 Agent 的额度套餐。",
+    "fitFor": [
+      "要稳定 GPU 的小团队",
+      "想按次买模型额度喂 Agent 的开发者"
+    ],
+    "features": [
+      "按量 / 包月两种租卡方式",
+      "公共镜像社区，开机即用",
+      "模型 API 与 Coding Plan 套餐"
+    ],
+    "pros": [
+      "大厂机房，稳定性好",
+      "算力与 API 一个账号打通"
+    ],
+    "cons": [
+      "没有长期免费卡时",
+      "价格比小型平台略高"
+    ],
+    "alternatives": [
+      "autodl",
+      "xiangongyun"
+    ],
+    "steps": [
+      "选卡型与镜像创建实例",
+      "按需接模型 API 或直接用实例跑任务",
+      "先按小时试跑，确认显存够用再转包月"
+    ],
+    "faq": [
+      {
+        "q": "有免费额度吗？",
+        "a": "没有长期免费 GPU，云硬盘 50GB 与公共模型库存储免费。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 1,
+      "ease": 4,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.compshare.cn"
+    ],
+    "platforms": [
+      "web",
+      "api"
+    ],
+    "tags": [
+      "code",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "cora-by-canva",
+    "name": "Cora by Canva",
+    "en": "Cora",
+    "vendor": "Canva",
+    "category": "image",
+    "region": "global",
+    "pricing": "freemium",
+    "freeQuota": "有试用额度，具体以官网为准",
+    "price": "随 Canva Pro 订阅提供",
+    "url": "https://www.canva.com/cora/",
+    "tagline": "懂设计上下文的AI代理",
+    "intro": "Canva 里的设计 Agent，能读懂你正在做的这张图要表达什么，主动给出文案、版式和视觉建议，而不是丢一堆模板让你挑。",
+    "fitFor": [
+      "用 Canva 做物料的运营",
+      "不擅长排版的小商家"
+    ],
+    "features": [
+      "按当前画布上下文给建议",
+      "文案与视觉方案成对生成",
+      "结果直接落到 Canva 编辑器"
+    ],
+    "pros": [
+      "和编辑器无缝衔接，改完就能导",
+      "输出符合品牌规范"
+    ],
+    "cons": [
+      "绑在 Canva 生态里",
+      "中文文案质量一般"
+    ],
+    "alternatives": [
+      "canva",
+      "meitu-design"
+    ],
+    "steps": [
+      "在 Canva 里新建设计并调用 Cora",
+      "描述目标受众，让它出方案后微调",
+      "把满意方案存成团队模板，下次直接套"
+    ],
+    "faq": [
+      {
+        "q": "需要付费吗？",
+        "a": "部分能力随 Canva 免费版提供，完整功能需 Pro 订阅。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 3,
+      "free": 3,
+      "ease": 5,
+      "ecosystem": 4
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.canva.com/cora/"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "image-gen",
+      "network",
+      "paid"
+    ]
+  },
+  {
+    "slug": "domoai",
+    "name": "DomoAI",
+    "en": "DomoAI",
+    "vendor": "DomoAI",
+    "category": "video",
+    "region": "global",
+    "pricing": "freemium",
+    "freeQuota": "每日可免费生成少量视频",
+    "price": "订阅解锁更长时长与高清",
+    "url": "https://domoai.app",
+    "tagline": "把实拍转成动漫风格",
+    "intro": "文字或图片生成短视频之外，它最擅长的是视频转风格：把真人素材一键变成动漫、水墨、像素风，运镜也能指定。",
+    "fitFor": [
+      "要做风格化二创的剪辑师",
+      "需要动漫素材的短视频作者"
+    ],
+    "features": [
+      "视频转绘，多种画风可选",
+      "文本 / 图片生视频",
+      "动态运镜与镜头运动控制"
+    ],
+    "pros": [
+      "转绘风格稳定，人物不易变形",
+      "出片速度快"
+    ],
+    "cons": [
+      "免费额度按天算，很快用完",
+      "长视频要分段处理"
+    ],
+    "alternatives": [
+      "goenhance",
+      "runway"
+    ],
+    "steps": [
+      "上传素材或写提示词生成",
+      "选风格与镜头运动，导出片段",
+      "长镜头分段转绘再拼，避免人物中途漂移"
+    ],
+    "faq": [
+      {
+        "q": "能改真人视频吗？",
+        "a": "可以转绘风格，但涉及他人肖像要注意授权。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 2,
+      "free": 3,
+      "ease": 4,
+      "ecosystem": 2
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://domoai.app"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "video-gen",
+      "video-edit",
+      "network"
+    ]
+  },
+  {
+    "slug": "duiyou",
+    "name": "堆友",
+    "en": "Duiyou",
+    "vendor": "阿里巴巴",
+    "category": "image",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "注册送新人礼包，含免费创作额度",
+    "price": "会员解锁商用授权与高清导出",
+    "url": "https://d.design",
+    "tagline": "阿里系可商用图库加生图",
+    "intro": "阿里做的 AI 绘画与设计素材工具箱，除了文生图，还有大量可商用 3D 素材、模板和在线渲染，电商美工用得上。",
+    "fitFor": [
+      "电商美工与运营",
+      "要免费商用素材的中小商家"
+    ],
+    "features": [
+      "多风格文生图与图生图",
+      "3D 素材在线渲染",
+      "海量模板与元素可直接改"
+    ],
+    "pros": [
+      "素材标注可商用，版权风险低",
+      "国内访问快"
+    ],
+    "cons": [
+      "风格偏电商实用，艺术性一般",
+      "高清与商用需会员"
+    ],
+    "alternatives": [
+      "liblibai",
+      "haiyi"
+    ],
+    "steps": [
+      "挑模板或输入提示词生图",
+      "替换文案与元素后导出",
+      "把元素换成品牌色，再按平台尺寸批量导出"
+    ],
+    "faq": [
+      {
+        "q": "生成的图能商用吗？",
+        "a": "平台内标注可商用的素材可以，生成图请按会员协议确认授权范围。"
+      }
+    ],
+    "score": {
+      "capability": 3,
+      "chinese": 5,
+      "free": 3,
+      "ease": 4,
+      "ecosystem": 4
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://d.design"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "image-gen",
+      "cn-first",
+      "free"
+    ]
+  },
+  {
+    "slug": "ezgif",
+    "name": "ezgif",
+    "en": "ezgif",
+    "vendor": "ezgif",
+    "category": "video",
+    "region": "global",
+    "pricing": "free",
+    "freeQuota": "全部功能免费，无次数限制",
+    "price": "无付费版",
+    "url": "https://ezgif.com",
+    "tagline": "视频转GIF的老牌免费站",
+    "intro": "上传视频就能切成 GIF，能调帧率、裁尺寸、加文字、压缩体积，全部在浏览器里完成，不用装软件也不用注册。",
+    "fitFor": [
+      "要做表情包的运营与编辑",
+      "需要 GIF 素材的教师和创作者"
+    ],
+    "features": [
+      "视频转 GIF，可裁时间段",
+      "帧率、尺寸、压缩参数可调",
+      "附带裁剪、旋转、加字等小工具"
+    ],
+    "pros": [
+      "完全免费且不注册",
+      "参数细，能把体积压下来"
+    ],
+    "cons": [
+      "界面老旧，移动端难用",
+      "大文件上传偏慢"
+    ],
+    "alternatives": [
+      "kapwing",
+      "flexclip"
+    ],
+    "steps": [
+      "上传视频，框选要转的片段",
+      "调帧率与尺寸后生成下载",
+      "按平台体积上限压一轮，还超就降帧率"
+    ],
+    "faq": [
+      {
+        "q": "有大小限制吗？",
+        "a": "单文件有上限，通常几十 MB，超大视频建议先裁剪。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 3,
+      "free": 5,
+      "ease": 4,
+      "ecosystem": 2
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://ezgif.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "video-edit",
+      "free",
+      "network"
+    ]
+  },
+  {
+    "slug": "fal",
+    "name": "fal.ai",
+    "en": "fal.ai",
+    "vendor": "fal",
+    "category": "code",
+    "region": "global",
+    "pricing": "paid",
+    "freeQuota": "无固定免费套餐，按用量付费",
+    "price": "按调用与算力秒计费",
+    "url": "https://fal.ai",
+    "tagline": "一个接口调所有生成模型",
+    "intro": "面向生成式媒体的推理平台，一个 API 就能调 FLUX、可灵、视频与音频模型，省掉自己部署和排队，适合做产品集成。",
+    "fitFor": [
+      "要把生图生视频接进产品的开发者",
+      "需要稳定推理接口的技术团队"
+    ],
+    "features": [
+      "统一 API 覆盖图像、视频、音频模型",
+      "按需 GPU 算力，冷启动较快",
+      "提供队列与 Webhook 异步调用"
+    ],
+    "pros": [
+      "模型上新快，FLUX 类首选",
+      "接口稳定，文档清楚"
+    ],
+    "cons": [
+      "按量计费，量大会烧钱",
+      "无免费档，试错成本自担"
+    ],
+    "alternatives": [
+      "openrouter",
+      "autodl"
+    ],
+    "steps": [
+      "注册拿 API Key",
+      "按文档调用模型，先小批量压测成本",
+      "先跑十几次压测延迟，再决定是否上生产"
+    ],
+    "faq": [
+      {
+        "q": "有免费额度吗？",
+        "a": "没有固定免费套餐，按实际调用量计费。"
+      }
+    ],
+    "score": {
+      "capability": 5,
+      "chinese": 2,
+      "free": 1,
+      "ease": 3,
+      "ecosystem": 4
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://fal.ai"
+    ],
+    "platforms": [
+      "api"
+    ],
+    "tags": [
+      "code",
+      "image-gen",
+      "paid"
+    ]
+  },
+  {
+    "slug": "flexclip",
+    "name": "FlexClip",
+    "en": "FlexClip",
+    "vendor": "PearlMountain",
+    "category": "video",
+    "region": "global",
+    "pricing": "freemium",
+    "freeQuota": "免费版 720p 带水印，每月导出时长有限",
+    "price": "订阅解锁 1080P 无水印与素材库",
+    "url": "https://www.flexclip.com",
+    "tagline": "浏览器里剪片子",
+    "intro": "打开网页就能剪视频，内置上万套可商用模板、AI 配音、自动字幕和文字转视频，适合不想装剪辑软件的人。",
+    "fitFor": [
+      "做社媒短视频的运营",
+      "要快速出宣传片的店主"
+    ],
+    "features": [
+      "在线多轨剪辑，模板一键套用",
+      "AI 配音与自动字幕",
+      "海量可商用素材库"
+    ],
+    "pros": [
+      "零安装，跨设备可用",
+      "模板风格覆盖广"
+    ],
+    "cons": [
+      "免费版水印与 720P 限制明显",
+      "大工程浏览器会卡"
+    ],
+    "alternatives": [
+      "kapwing",
+      "jianying"
+    ],
+    "steps": [
+      "选模板或新建工程导素材",
+      "改文案配乐，导出成片",
+      "导出前检查字幕与配乐是否有版权提示"
+    ],
+    "faq": [
+      {
+        "q": "免费导出去水印吗？",
+        "a": "不能，免费版导出带水印，需订阅才能去掉。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 4,
+      "free": 2,
+      "ease": 5,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.flexclip.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "video-edit",
+      "paid",
+      "network"
+    ]
+  },
+  {
+    "slug": "goenhance",
+    "name": "GoEnhance AI",
+    "en": "GoEnhance",
+    "vendor": "GoEnhance",
+    "category": "video",
+    "region": "global",
+    "pricing": "paid",
+    "freeQuota": "无免费额度",
+    "price": "按积分包付费",
+    "url": "https://www.goenhance.ai",
+    "tagline": "视频超分与换脸一站",
+    "intro": "聚合多种生成模型的视频平台，主打的不是从零生成，而是把已有视频变清晰、换脸、换风格，也支持视频转视频。",
+    "fitFor": [
+      "要修复老素材的剪辑师",
+      "做二创与换脸效果的内容团队"
+    ],
+    "features": [
+      "视频超分与画质修复",
+      "视频换脸与风格转换",
+      "图像生成与放大等辅助工具"
+    ],
+    "pros": [
+      "修复老片效果明显",
+      "多模型聚合，一个界面搞定"
+    ],
+    "cons": [
+      "没有免费额度，先付费才能试",
+      "换脸涉及合规风险，商用需谨慎"
+    ],
+    "alternatives": [
+      "domoai",
+      "runway"
+    ],
+    "steps": [
+      "上传视频选功能（超分 / 换脸）",
+      "设参数生成，下载后到剪辑软件里调色",
+      "对比修复前后同一帧，确认没有过度锐化"
+    ],
+    "faq": [
+      {
+        "q": "能免费用吗？",
+        "a": "官方未提供免费档，需购买积分才能生成。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 2,
+      "free": 1,
+      "ease": 3,
+      "ecosystem": 2
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.goenhance.ai"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "video-edit",
+      "video-gen",
+      "paid"
+    ]
+  },
+  {
+    "slug": "gongwenbao",
+    "name": "公文宝",
+    "en": "Gongwenbao",
+    "vendor": "公文宝",
+    "category": "office",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "基础模板浏览免费，智能生成限次试用",
+    "price": "会员按年订阅，解锁全部模板与校验",
+    "url": "https://www.gongwenbao666.com",
+    "tagline": "党政公文格式不会错",
+    "intro": "专做党政机关和国企文书，内置上千份国家标准格式模板，写通知、请示、总结、会议纪要时帮你把格式、称谓、落款都摆对。",
+    "fitFor": [
+      "机关与事业单位的文字岗",
+      "国企需要写正式公文的办公人员"
+    ],
+    "features": [
+      "国标格式模板库，按文种分类",
+      "起草时自动套用格式与要素",
+      "合规校验：格式、称谓、日期逐项检查"
+    ],
+    "pros": [
+      "文种与格式比通用大模型靠谱",
+      "改稿不用再对着格式手册查"
+    ],
+    "cons": [
+      "只覆盖公文，写营销文案用不上",
+      "免费额度少"
+    ],
+    "alternatives": [
+      "wps-ai",
+      "iflywrite"
+    ],
+    "steps": [
+      "选文种与模板，填关键要素",
+      "生成后逐段改，导出前跑一遍合规校验",
+      "按单位模板改落款与称谓，导出 PDF 走盖章流程"
+    ],
+    "faq": [
+      {
+        "q": "能自定义单位模板吗？",
+        "a": "可以按单位习惯建模板库，具体入口以官网为准。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 2,
+      "ease": 4,
+      "ecosystem": 2
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.gongwenbao666.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "office",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "guangsu",
+    "name": "光速写作",
+    "en": "Guangsu Writer",
+    "vendor": "广州博美",
+    "category": "office",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "免费版每日约 3 次生成",
+    "price": "会员解锁作文批改与更多额度",
+    "url": "https://www.guangsuxie.com",
+    "tagline": "从职场材料到学生作文",
+    "intro": "把用户分成大学 / 职场和小初高两个模块：前者写总结、方案、发言稿，后者写作文、批改、出范文，还带 PPT 生成。",
+    "fitFor": [
+      "要写总结汇报的职场人",
+      "给孩子改作文的家长与教师"
+    ],
+    "features": [
+      "全文 / 大纲生成，支持续写润色",
+      "作文批改与评分建议",
+      "顺带生成 PPT"
+    ],
+    "pros": [
+      "学生与职场两套语料分开，不走味",
+      "批改会给具体修改理由"
+    ],
+    "cons": [
+      "免费每天只有几次",
+      "长文连贯性一般"
+    ],
+    "alternatives": [
+      "iflywrite",
+      "wawa"
+    ],
+    "steps": [
+      "选模块与文体，填题目与要求",
+      "生成后逐段改，学生作文用批改功能对照",
+      "把生成稿拆段，逐段替换成自己的真实案例"
+    ],
+    "faq": [
+      {
+        "q": "作文批改收费吗？",
+        "a": "免费档不含评分与修改建议，需开会员。"
+      }
+    ],
+    "score": {
+      "capability": 3,
+      "chinese": 5,
+      "free": 2,
+      "ease": 4,
+      "ecosystem": 2
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.guangsuxie.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "office",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "haiyi",
+    "name": "海艺AI",
+    "en": "Haiyi",
+    "vendor": "海艺",
+    "category": "image",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "免费在线生图，额度以官网为准",
+    "price": "会员解锁高清、商用与加速",
+    "url": "https://www.haiyi.art",
+    "tagline": "国内免费在线绘画站",
+    "intro": "输入文字或传参考图就能出插画、写实、动漫图，工作流和模型可自己搭，还带资产管理，适合国内网络下批量出图。",
+    "fitFor": [
+      "国内网络下要批量出图的美工",
+      "做插画与头像的爱好者"
+    ],
+    "features": [
+      "文生图 / 图生图，多风格模型",
+      "可视化工作流与 Agent 创作",
+      "作品资产管理"
+    ],
+    "pros": [
+      "国内直连，出图快",
+      "免费额度能覆盖日常试玩"
+    ],
+    "cons": [
+      "高清与商用要会员",
+      "复杂工作流有学习成本"
+    ],
+    "alternatives": [
+      "liblibai",
+      "tusiart"
+    ],
+    "steps": [
+      "选模型写提示词，或用工作流模板",
+      "调参出图后高清放大导出",
+      "同一提示词换种子出四张，挑构图最好的"
+    ],
+    "faq": [
+      {
+        "q": "免费能用多久？",
+        "a": "日常有免费额度，高清导出与商用授权需会员。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 3,
+      "ease": 3,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.haiyi.art"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "image-gen",
+      "cn-first",
+      "free"
+    ]
+  },
+  {
+    "slug": "happywan",
+    "name": "HappyWan",
+    "en": "HappyWan",
+    "vendor": "阿里巴巴",
+    "category": "video",
+    "region": "cn",
+    "pricing": "paid",
+    "freeQuota": "官网按会员与积分计费，暂无公开免费档",
+    "price": "会员 / 积分包",
+    "url": "https://www.happywan.cn",
+    "tagline": "一次直出45秒长视频",
+    "intro": "阿里的长视频模型，一次就能生成 45 秒叙事片段，最多可喂 70 个文本、图片、视频、音频参考，省掉分段拼片的麻烦。",
+    "fitFor": [
+      "要出完整短片的内容团队",
+      "做广告分镜预演的创作者"
+    ],
+    "features": [
+      "单次生成最长 45 秒",
+      "多模态参考输入，最多 70 个",
+      "角色与场景可跨镜头保持"
+    ],
+    "pros": [
+      "长镜头连贯性比短片段模型好",
+      "参考输入多，可控性强"
+    ],
+    "cons": [
+      "没有免费额度，试错成本高",
+      "生成耗时长"
+    ],
+    "alternatives": [
+      "kling",
+      "hailuo"
+    ],
+    "steps": [
+      "上传参考图与文案，设时长与画幅",
+      "生成后挑片段，导入剪辑软件串联",
+      "先出 15 秒验证风格，确认后再生成长片"
+    ],
+    "faq": [
+      {
+        "q": "能免费试吗？",
+        "a": "官方目前按会员与积分计费，无公开免费档。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 1,
+      "ease": 3,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.happywan.cn"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "video-gen",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "hexieai",
+    "name": "鹤写AI",
+    "en": "Hexie AI",
+    "vendor": "鹤写",
+    "category": "video",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "未公示固定额度，按工作台积分",
+    "price": "按积分包付费",
+    "url": "https://www.hexieai.com",
+    "tagline": "一句话出竖屏漫剧",
+    "intro": "输入一句话，它把剧本、分镜、角色形象、配音、字幕串起来，直接输出竖屏漫剧成片，适合试水短剧赛道。",
+    "fitFor": [
+      "做 AI 漫剧的创作者",
+      "网文 IP 改编试水团队"
+    ],
+    "features": [
+      "一句话生成剧本与分镜",
+      "角色形象统一，跨镜一致",
+      "配音字幕自动对齐"
+    ],
+    "pros": [
+      "流程完整，不用自己拼工具链",
+      "竖屏成片直接可发"
+    ],
+    "cons": [
+      "成片细节仍需逐镜返工",
+      "额度不透明，要先问清价格"
+    ],
+    "alternatives": [
+      "xiaoyunque",
+      "libtv"
+    ],
+    "steps": [
+      "写一句故事梗概，选画风",
+      "逐镜审片、替换不满意的镜头后导出",
+      "只重生成不满意的单镜，别整片重跑浪费额度"
+    ],
+    "faq": [
+      {
+        "q": "有免费额度吗？",
+        "a": "官网未公示固定免费额度，注册后以工作台额度为准。"
+      }
+    ],
+    "score": {
+      "capability": 3,
+      "chinese": 5,
+      "free": 2,
+      "ease": 3,
+      "ecosystem": 2
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.hexieai.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "video-gen",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "hicv",
+    "name": "HI简历",
+    "en": "HI Resume",
+    "vendor": "HI简历",
+    "category": "office",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "免费简历分析 + 1 次智能改写",
+    "price": "按次或会员付费",
+    "url": "https://hicv.cn",
+    "tagline": "对着JD改简历",
+    "intro": "把招聘 JD 贴进来，它逐条对照你的经历，指出缺什么、该把哪段提前，再改出一版更贴合岗位的表述。",
+    "fitFor": [
+      "投递前想再改一版的求职者",
+      "跨行业转岗的人"
+    ],
+    "features": [
+      "JD 匹配度分析，标出缺口",
+      "按岗位重写经历描述",
+      "中文表达润色"
+    ],
+    "pros": [
+      "给的是具体改写句，不是空泛建议",
+      "中文简历语境准"
+    ],
+    "cons": [
+      "免费只够一两次",
+      "不能替你补真实经历"
+    ],
+    "alternatives": [
+      "yoo",
+      "zhitu"
+    ],
+    "steps": [
+      "上传简历并粘贴 JD",
+      "看匹配报告，按建议逐条改",
+      "导出前把量化数据补成真实数字"
+    ],
+    "faq": [
+      {
+        "q": "会编造经历吗？",
+        "a": "不会，只会在你已有经历上改表述，事实要自己保证真实。"
+      }
+    ],
+    "score": {
+      "capability": 3,
+      "chinese": 5,
+      "free": 2,
+      "ease": 5,
+      "ecosystem": 2
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://hicv.cn"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "office",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "huiyingzimu",
+    "name": "绘影字幕",
+    "en": "Huiying Zimu",
+    "vendor": "绘影",
+    "category": "audio",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "首次 5 分钟内免费",
+    "price": "按时长计费",
+    "url": "https://huiyingzimu.com",
+    "tagline": "识别加翻译加配音对齐",
+    "intro": "上传视频自动识别中文人声出字幕，支持 21 种语言识别、110 种语言翻译，译文还能按时间轴对齐导出。",
+    "fitFor": [
+      "做短视频字幕的剪辑",
+      "跨境内容需要多语字幕的团队"
+    ],
+    "features": [
+      "人声识别自动打轴",
+      "多语翻译与双语字幕",
+      "导出 SRT / ASS 等格式"
+    ],
+    "pros": [
+      "中文识别准，断句合理",
+      "翻译后时间轴不跑偏"
+    ],
+    "cons": [
+      "按分钟计费，长视频成本高",
+      "方言与口音重时错字多"
+    ],
+    "alternatives": [
+      "notta",
+      "turboscribe"
+    ],
+    "steps": [
+      "上传视频或音频",
+      "校对人声识别结果，翻译后导出字幕文件",
+      "抽查人名与专业词，统一替换错字再导出"
+    ],
+    "faq": [
+      {
+        "q": "能导出什么格式？",
+        "a": "常见字幕格式如 SRT、ASS 都能导出，可直接进剪辑软件。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 2,
+      "ease": 4,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://huiyingzimu.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "asr",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "hunyuan3d",
+    "name": "腾讯混元3D",
+    "en": "Hunyuan3D",
+    "vendor": "腾讯",
+    "category": "image",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "网页端每天免费 5 次",
+    "price": "按积分或 API 调用计费",
+    "url": "https://3d.hunyuan.tencent.com",
+    "tagline": "文图直接生成高模3D",
+    "intro": "按文字或一张图生成可继续加工的 3D 模型，最高两百万面并带 PBR 材质，还能智能拓扑和 UV 展开，省掉手工建模的第一步。",
+    "fitFor": [
+      "做电商 3D 展示的运营",
+      "游戏与产品设计的建模师"
+    ],
+    "features": [
+      "文生 3D / 图生 3D",
+      "高模带 PBR 贴图",
+      "智能拓扑与 UV 展开"
+    ],
+    "pros": [
+      "国内直接用，每天有免费次数",
+      "导出格式能进主流 3D 软件"
+    ],
+    "cons": [
+      "复杂结构与薄壁件容易出错",
+      "免费次数少，细化还得手工"
+    ],
+    "alternatives": [
+      "meshy",
+      "tripo"
+    ],
+    "steps": [
+      "上传图片或写描述生成模型",
+      "检查拓扑与贴图，导出后进 Blender 修",
+      "导出进 Blender 补拓扑与法线，再用于渲染"
+    ],
+    "faq": [
+      {
+        "q": "免费多少次？",
+        "a": "网页端每天 5 次，API 走腾讯云额度。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 3,
+      "ease": 3,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://3d.hunyuan.tencent.com"
+    ],
+    "platforms": [
+      "web",
+      "api"
+    ],
+    "tags": [
+      "image-gen",
+      "cn-first",
+      "multimodal"
+    ]
+  },
+  {
+    "slug": "ihuiwa",
+    "name": "绘蛙",
+    "en": "iHuiwa",
+    "vendor": "阿里巴巴",
+    "category": "image",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "有基础免费额度，每日若干张",
+    "price": "按张数或会员付费",
+    "url": "https://www.ihuiwa.com",
+    "tagline": "虚拟模特拍商品图",
+    "intro": "不用请模特，用虚拟模特加自训商品模型直接出商拍图，图还能配套生成小红书种草文案，电商换季上新很省事。",
+    "fitFor": [
+      "电商运营与跨境卖家",
+      "要批量出商拍图的商家"
+    ],
+    "features": [
+      "虚拟模特试穿与摆姿",
+      "商品专属模型，保持款式一致",
+      "配套种草文案生成"
+    ],
+    "pros": [
+      "省下摄影与模特成本",
+      "阿里系，淘宝场景适配好"
+    ],
+    "cons": [
+      "服装褶皱与材质细节仍会失真",
+      "免费额度只能试"
+    ],
+    "alternatives": [
+      "weshop",
+      "piccopilot"
+    ],
+    "steps": [
+      "上传商品平铺图，选模特与场景",
+      "生成后挑图，配文案一起导出",
+      "放大看面料纹理，不行就换场景重跑一套"
+    ],
+    "faq": [
+      {
+        "q": "生成的图能上架吗？",
+        "a": "可用作主图与详情素材，但平台对 AI 图有标注要求，按各平台规则处理。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 2,
+      "ease": 4,
+      "ecosystem": 4
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.ihuiwa.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "image-gen",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "ima",
+    "name": "ima",
+    "en": "ima",
+    "vendor": "腾讯",
+    "category": "chat",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "基础功能免费，新用户 30GB 知识库",
+    "price": "扩容与高级能力按会员",
+    "url": "https://ima.qq.com",
+    "tagline": "把资料收进知识库再问",
+    "intro": "腾讯的 AI 知识管家，把 PDF、Word、PPT、网页和公众号文章收进知识库，之后问答只基于你的资料，答案能点回原文出处。",
+    "fitFor": [
+      "要反复读论文报告合同的职场人",
+      "习惯在微信里收藏资料的人"
+    ],
+    "features": [
+      "多格式导入，公众号文章一键收藏",
+      "基于自有资料的问答，带出处引用",
+      "搜—读—写一条链，可继续生成文档"
+    ],
+    "pros": [
+      "引用可回溯，查证成本低",
+      "和微信生态打通"
+    ],
+    "cons": [
+      "大文件解析速度一般",
+      "知识库超过免费空间要扩容"
+    ],
+    "alternatives": [
+      "notebooklm",
+      "dify"
+    ],
+    "steps": [
+      "建知识库并导入资料",
+      "针对资料提问，点引用核对原文",
+      "把常用资料设为置顶知识库，问句短一点也能命中"
+    ],
+    "faq": [
+      {
+        "q": "免费空间多大？",
+        "a": "新用户 30GB，双端安装与邀请可再扩，最高约 100GB。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 4,
+      "ease": 4,
+      "ecosystem": 4
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://ima.qq.com"
+    ],
+    "platforms": [
+      "web",
+      "desktop",
+      "mobile"
+    ],
+    "tags": [
+      "cn-first",
+      "long-context"
+    ]
+  },
+  {
+    "slug": "jichuang",
+    "name": "即创",
+    "en": "Jichuang",
+    "vendor": "巨量引擎",
+    "category": "video",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "有基础免费额度，部分能力需企业认证",
+    "price": "会员与企业套餐",
+    "url": "https://aic.oceanengine.com",
+    "tagline": "投流素材批量生产",
+    "intro": "巨量引擎的创意生产平台，AI 视频、图文、直播工具和投放素材管理放在一起，做抖音投放的团队能直接从素材到投放。",
+    "fitFor": [
+      "抖音投手与代运营",
+      "需要批量出投放素材的商家"
+    ],
+    "features": [
+      "AI 视频与图文批量生成",
+      "数字人与直播辅助工具",
+      "素材库与投放数据联动"
+    ],
+    "pros": [
+      "素材直接对接投放后台",
+      "模板贴合抖音爆款结构"
+    ],
+    "cons": [
+      "离开抖音体系价值打折",
+      "高级能力要企业认证"
+    ],
+    "alternatives": [
+      "kaipai",
+      "chanjing"
+    ],
+    "steps": [
+      "选行业模板生成素材",
+      "批量改文案与封面，投放到巨量后台",
+      "回看哪版封面点击率高，再按同结构批量复制"
+    ],
+    "faq": [
+      {
+        "q": "个人能用吗？",
+        "a": "基础功能可用，部分能力需企业认证或开通会员。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 2,
+      "ease": 4,
+      "ecosystem": 5
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://aic.oceanengine.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "video-gen",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "jpghd",
+    "name": "jpgHD",
+    "en": "jpgHD",
+    "vendor": "jpgHD",
+    "category": "image",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "免费单张限 3000×3000 像素、10MB",
+    "price": "按张或会员付费",
+    "url": "https://jpghd.com",
+    "tagline": "老照片修复与上色",
+    "intro": "修划痕、补破损、黑白上色、降噪放大一次做完，也支持动漫插画放大，家里翻出来的老照片能救回不少。",
+    "fitFor": [
+      "要修复家庭老照片的普通用户",
+      "处理低清素材的摄影与自媒体"
+    ],
+    "features": [
+      "划痕与破损修复",
+      "黑白照片自动上色",
+      "降噪 + 超分放大"
+    ],
+    "pros": [
+      "修复与上色一个页面搞定",
+      "免费档能处理日常尺寸"
+    ],
+    "cons": [
+      "上色有时偏色，要手动挑版本",
+      "超过 3000px 要付费"
+    ],
+    "alternatives": [
+      "bigjpg",
+      "picwish"
+    ],
+    "steps": [
+      "上传照片选修复类型",
+      "对比几个结果挑最自然的下载",
+      "对比两三个上色版本，挑肤色最自然的"
+    ],
+    "faq": [
+      {
+        "q": "免费有什么限制？",
+        "a": "单张 3000×3000 像素、10MB 以内免费，超出需付费。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 4,
+      "free": 3,
+      "ease": 5,
+      "ecosystem": 2
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://jpghd.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "image-gen",
+      "cn-first",
+      "free"
+    ]
+  },
+  {
+    "slug": "jurilu",
+    "name": "巨日禄",
+    "en": "Jurilu",
+    "vendor": "巨日禄",
+    "category": "video",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "免费体验，附赠小说推文授权",
+    "price": "按生成额度付费",
+    "url": "https://ai.jurilu.com",
+    "tagline": "小说推文一键出漫剪",
+    "intro": "做小说推文和漫画推文的专用平台，AI 故事绘图、文生图、文生视频串起来，还能拿到免费的小说推文授权，避免版权踩坑。",
+    "fitFor": [
+      "做小说推文的短视频号",
+      "漫画推文与漫剪创作者"
+    ],
+    "features": [
+      "故事分段自动配图",
+      "文生图 / 文生视频一体",
+      "提供小说推文授权入口"
+    ],
+    "pros": [
+      "授权问题帮你解决一半",
+      "出图速度快，适合日更"
+    ],
+    "cons": [
+      "画风统一性一般",
+      "额度按官网计，价格不透明"
+    ],
+    "alternatives": [
+      "aibrm",
+      "xiaoyunque"
+    ],
+    "steps": [
+      "选小说片段，分段生成画面",
+      "配音配乐后合成竖屏视频",
+      "统一角色形象后，再批量出下一条推文"
+    ],
+    "faq": [
+      {
+        "q": "授权怎么拿？",
+        "a": "平台提供免费小说推文授权入口，按页面提示申请。"
+      }
+    ],
+    "score": {
+      "capability": 3,
+      "chinese": 5,
+      "free": 3,
+      "ease": 4,
+      "ecosystem": 2
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://ai.jurilu.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "video-gen",
+      "cn-first",
+      "free"
+    ]
+  },
+  {
+    "slug": "kaipai",
+    "name": "开拍",
+    "en": "Kaipai",
+    "vendor": "美图",
+    "category": "video",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "免费版含基础模板、字幕与少量脚本额度",
+    "price": "会员解锁无水印导出与商用",
+    "url": "https://www.kaipai.com",
+    "tagline": "提词器拍口播再自动剪",
+    "intro": "美图做的口播工具：AI 写脚本、提词器对着拍、拍完自动剪掉停顿与废话，还有数字人和对口型，一个人也能稳定日更。",
+    "fitFor": [
+      "做知识口播的博主",
+      "电商主播与教培老师"
+    ],
+    "features": [
+      "AI 脚本 + 提词器拍摄",
+      "自动去停顿、加字幕、配 BGM",
+      "数字人与 AI 对口型"
+    ],
+    "pros": [
+      "拍摄到成片一条流程",
+      "自动剪辑省掉大半时间"
+    ],
+    "cons": [
+      "免费导出带水印",
+      "复杂运镜还是得自己拍"
+    ],
+    "alternatives": [
+      "jianying",
+      "shanjian"
+    ],
+    "steps": [
+      "写脚本进提词器拍素材",
+      "自动剪辑后微调字幕导出",
+      "剪掉口误段落，统一字幕样式再导出"
+    ],
+    "faq": [
+      {
+        "q": "必须用手机拍吗？",
+        "a": "主流程在手机端，已有素材也能导入剪。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 3,
+      "ease": 5,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.kaipai.com"
+    ],
+    "platforms": [
+      "mobile",
+      "web"
+    ],
+    "tags": [
+      "video-edit",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "kreadoai",
+    "name": "KreadoAI",
+    "en": "KreadoAI",
+    "vendor": "KreadoAI",
+    "category": "video",
+    "region": "global",
+    "pricing": "freemium",
+    "freeQuota": "永久免费档 180 K币，约 3 分钟视频",
+    "price": "订阅按分钟与形象数计费",
+    "url": "https://www.kreadoai.com",
+    "tagline": "跨境电商的数字人广告",
+    "intro": "一千多个虚拟形象、一百多种语言配音，粘个商品链接就能批量出口播和商品广告视频，跨境投放场景做得很顺。",
+    "fitFor": [
+      "跨境电商与投放团队",
+      "要多语种口播的出海品牌"
+    ],
+    "features": [
+      "1000+ 数字人形象，140 种语言配音",
+      "商品链接直接成片",
+      "批量生成与多版本 AB 测试"
+    ],
+    "pros": [
+      "多语种覆盖广，出海好用",
+      "免费档够试水"
+    ],
+    "cons": [
+      "中文口型自然度不如国内厂商",
+      "形象多为欧美面孔"
+    ],
+    "alternatives": [
+      "heygen",
+      "vidnoz"
+    ],
+    "steps": [
+      "选形象与语言，粘贴商品链接或文案",
+      "生成多版本后挑投",
+      "同一文案出两版形象做 AB 测试再投放"
+    ],
+    "faq": [
+      {
+        "q": "免费档多少？",
+        "a": "180 K币约 3 分钟视频，含 5 个形象与 120+ 音色。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 3,
+      "free": 3,
+      "ease": 4,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.kreadoai.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "video-gen",
+      "voice-clone",
+      "network"
+    ]
+  },
+  {
+    "slug": "laihua",
+    "name": "来画",
+    "en": "Laihua",
+    "vendor": "来画",
+    "category": "video",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "有免费试用，导出带水印",
+    "price": "会员与企业授权",
+    "url": "https://www.laihua.com",
+    "tagline": "动画与数字人内容平台",
+    "intro": "老牌动画工具转型的 AI 内容平台，MG 动画、短剧漫剧、数字人、3D 资产都能做，教育和企业培训场景积累深。",
+    "fitFor": [
+      "做课件动画的教师与培训师",
+      "需要 MG 动画的品牌营销"
+    ],
+    "features": [
+      "MG 动画模板与时间轴编辑",
+      "数字人口播与短剧生成",
+      "3D 资产与场景素材"
+    ],
+    "pros": [
+      "动画模板专业度高",
+      "教育行业素材多"
+    ],
+    "cons": [
+      "免费导出带水印",
+      "上手比纯 AI 工具复杂"
+    ],
+    "alternatives": [
+      "chanjing",
+      "jianying"
+    ],
+    "steps": [
+      "选动画或数字人模板",
+      "替换文案素材，导出后精修",
+      "导出后到剪辑软件补音效与转场"
+    ],
+    "faq": [
+      {
+        "q": "免费版能导出吗？",
+        "a": "可以导出，但带水印且分辨率受限。"
+      }
+    ],
+    "score": {
+      "capability": 3,
+      "chinese": 5,
+      "free": 2,
+      "ease": 3,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.laihua.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "video-edit",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "landbase",
+    "name": "Landbase",
+    "en": "Landbase",
+    "vendor": "Landbase",
+    "category": "agent",
+    "region": "global",
+    "pricing": "freemium",
+    "freeQuota": "新账户赠 1000 积分，约 1000 个验证邮箱",
+    "price": "按积分订阅",
+    "url": "https://landbase.com",
+    "tagline": "自动找客户并验证邮箱",
+    "intro": "面向 B2B 销售的拓客 Agent：按目标客户画像自动搜索公司、筛人、验证邮箱有效性，输出可直接导入 CRM 的名单。",
+    "fitFor": [
+      "做 B2B 获客的销售与市场",
+      "需要干净名单的外贸团队"
+    ],
+    "features": [
+      "按画像自动找公司与联系人",
+      "邮箱有效性验证，降低退信",
+      "结果导出到 CRM"
+    ],
+    "pros": [
+      "验证环节省掉大量清洗工作",
+      "注册送额度，先跑小批量能验证效果"
+    ],
+    "cons": [
+      "中文市场数据覆盖弱",
+      "名单质量依赖画像写得准"
+    ],
+    "alternatives": [
+      "make",
+      "zapier"
+    ],
+    "steps": [
+      "写清目标行业、规模与职位",
+      "导出验证后的名单，接到邮件序列",
+      "先小批量验证退信率，再放大名单规模"
+    ],
+    "faq": [
+      {
+        "q": "适合国内业务吗？",
+        "a": "更适合海外 B2B，国内企业数据覆盖有限。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 2,
+      "free": 3,
+      "ease": 3,
+      "ecosystem": 2
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://landbase.com"
+    ],
+    "platforms": [
+      "web",
+      "api"
+    ],
+    "tags": [
+      "agent",
+      "automation",
+      "network"
+    ]
+  },
+  {
+    "slug": "libtv",
+    "name": "LibTV",
+    "en": "LibTV",
+    "vendor": "LibTV",
+    "category": "video",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "注册可用，每日登录赠 20 积分、3GB 存储",
+    "price": "按积分与存储扩容",
+    "url": "https://www.libtv.com",
+    "tagline": "剧本到成片的短剧流水线",
+    "intro": "接入了 Seedance、MAGI-2、HappyWan 等多个视频模型，按剧本、分镜、成片的顺序批量出短剧和漫剧，不用在多个站之间倒素材。",
+    "fitFor": [
+      "AI 短剧与漫剧团队",
+      "影视前期预演"
+    ],
+    "features": [
+      "剧本 → 分镜 → 成片一体化",
+      "多模型可选，按镜头挑最合适的",
+      "云端存储与团队协作"
+    ],
+    "pros": [
+      "多模型聚合，镜头能挑最优",
+      "批量生产能力较强"
+    ],
+    "cons": [
+      "免费额度带水印且限分辨率",
+      "积分消耗快"
+    ],
+    "alternatives": [
+      "xiaoyunque",
+      "wonderclip"
+    ],
+    "steps": [
+      "导入剧本自动拆镜",
+      "逐镜选模型生成，合成导出",
+      "锁定角色设定后按集批量生成后续内容"
+    ],
+    "faq": [
+      {
+        "q": "免费能用吗？",
+        "a": "每日登录赠 20 积分，免费额度生成带水印且限分辨率。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 2,
+      "ease": 3,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.libtv.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "video-gen",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "linglong",
+    "name": "京东羚珑",
+    "en": "Linglong",
+    "vendor": "京东",
+    "category": "image",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "有基础免费额度，每日若干张",
+    "price": "按量或会员付费",
+    "url": "https://ling.jd.com",
+    "tagline": "电商图批量换背景",
+    "intro": "京东生态里的图像工具，商品图智能换背景、批量修图、多尺寸适配一次做完，主图详情页一套素材能快速铺开。",
+    "fitFor": [
+      "京东与电商中小商家",
+      "要批量出多尺寸图的设计"
+    ],
+    "features": [
+      "商品图抠图换背景",
+      "批量修图与尺寸适配",
+      "促销模板一键套用"
+    ],
+    "pros": [
+      "电商尺寸规范内置，少返工",
+      "批量处理省人工"
+    ],
+    "cons": [
+      "风格偏电商套路",
+      "非京东商家素材略少"
+    ],
+    "alternatives": [
+      "piccopilot",
+      "meitu-design"
+    ],
+    "steps": [
+      "上传商品图批量抠图",
+      "选场景模板与尺寸导出",
+      "按各平台尺寸规范批量导出主图与详情图"
+    ],
+    "faq": [
+      {
+        "q": "能批量吗？",
+        "a": "支持批量上传与统一换背景，具体张数以套餐为准。"
+      }
+    ],
+    "score": {
+      "capability": 3,
+      "chinese": 5,
+      "free": 2,
+      "ease": 4,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://ling.jd.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "image-gen",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "lmarena",
+    "name": "LMArena",
+    "en": "LMArena",
+    "vendor": "LMSYS",
+    "category": "chat",
+    "region": "global",
+    "pricing": "free",
+    "freeQuota": "免费使用，公开评测数据可自由查看",
+    "price": "无付费档",
+    "url": "https://lmarena.ai",
+    "tagline": "盲测投票看谁更强",
+    "intro": "同一个问题丢给两个匿名模型，你投票选更好的那个，票数累积成公开排行榜，选模型时比看广告靠谱。",
+    "fitFor": [
+      "想对比模型强弱的研究者",
+      "选型前要实测的开发者"
+    ],
+    "features": [
+      "匿名双模型盲测对战",
+      "公开排行榜与分项数据",
+      "支持多模态与代码任务评测"
+    ],
+    "pros": [
+      "完全免费，数据公开",
+      "排行榜已成为行业参考"
+    ],
+    "cons": [
+      "需要稳定访问海外网络",
+      "单轮对话，不适合长任务"
+    ],
+    "alternatives": [
+      "openrouter",
+      "poe"
+    ],
+    "steps": [
+      "输入问题，看两个回答",
+      "投票后看排行榜定位模型水平",
+      "把常问的问题存成模板，复测时省时间"
+    ],
+    "faq": [
+      {
+        "q": "投票有什么用？",
+        "a": "票数汇成公开 Elo 榜，是第三方选型的重要依据。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 3,
+      "free": 5,
+      "ease": 5,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://lmarena.ai"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "free",
+      "network"
+    ]
+  },
+  {
+    "slug": "lobsterai",
+    "name": "LobsterAI",
+    "en": "LobsterAI",
+    "vendor": "网易有道",
+    "category": "agent",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "客户端开源免费，新用户 0.01 元领 1000 积分",
+    "price": "积分包与模型调用费",
+    "url": "https://lobsterai.youdao.com",
+    "tagline": "数据不出本机的办公Agent",
+    "intro": "有道做的桌面办公 Agent，跑在自己电脑上，文档整理、数据分析、定时简报都能交出去，还能用微信、企微、钉钉、飞书远程指挥。",
+    "fitFor": [
+      "在意数据不出本地的职场人",
+      "要自动化整理文档的团队"
+    ],
+    "features": [
+      "本地运行，文件不上传",
+      "IM 远程下达任务",
+      "定时任务与简报生成"
+    ],
+    "pros": [
+      "隐私边界清楚",
+      "IM 接入省掉切换成本"
+    ],
+    "cons": [
+      "只能在电脑开机时跑",
+      "复杂任务仍需人盯着"
+    ],
+    "alternatives": [
+      "manus",
+      "fastgpt"
+    ],
+    "steps": [
+      "装客户端并授权目录",
+      "在企微或微信里发指令，看它执行并回传结果",
+      "先只授权一个目录试跑，确认行为符合预期再放开"
+    ],
+    "faq": [
+      {
+        "q": "数据会上传吗？",
+        "a": "默认在本地处理，模型调用除外，可在设置里确认边界。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 4,
+      "ease": 3,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://lobsterai.youdao.com"
+    ],
+    "platforms": [
+      "desktop"
+    ],
+    "tags": [
+      "agent",
+      "cn-first",
+      "self-host"
+    ]
+  },
+  {
+    "slug": "longcat",
+    "name": "LongCat AI",
+    "en": "LongCat",
+    "vendor": "美团",
+    "category": "chat",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "网页对话免费；API 实名赠 1000 万 Tokens",
+    "price": "API 按 token 计费",
+    "url": "https://longcat.chat",
+    "tagline": "百万上下文读长代码库",
+    "intro": "美团自研大模型的官方入口，旗舰型号支持百万级上下文，拿来读整本手册或整个代码库再提问，不用切片塞。",
+    "fitFor": [
+      "要读超长文档的开发者",
+      "想低成本试国产大模型的人"
+    ],
+    "features": [
+      "100 万 token 上下文",
+      "网页对话 + 开放 API",
+      "支持截图写码与长程任务"
+    ],
+    "pros": [
+      "长上下文在国产模型里领先",
+      "网页端免费，试错零成本"
+    ],
+    "cons": [
+      "海外访问与生态较弱",
+      "超长上下文的实际精度会出现遗忘"
+    ],
+    "alternatives": [
+      "deepseek",
+      "kimi"
+    ],
+    "steps": [
+      "打开网页直接聊，或申请 API Key",
+      "长文档先问整体结构，再逐段深挖",
+      "超长文档先让它输出目录，再逐章追问细节"
+    ],
+    "faq": [
+      {
+        "q": "免费吗？",
+        "a": "网页对话免费；API 新用户实名赠 1000 万 tokens。"
+      }
+    ],
+    "score": {
+      "capability": 5,
+      "chinese": 5,
+      "free": 4,
+      "ease": 4,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://longcat.chat"
+    ],
+    "platforms": [
+      "web",
+      "api"
+    ],
+    "tags": [
+      "long-context",
+      "cn-first"
+    ]
+  },
+  {
+    "slug": "luchentech",
+    "name": "潞晨云",
+    "en": "Luchen Cloud",
+    "vendor": "潞晨科技",
+    "category": "code",
+    "region": "cn",
+    "pricing": "paid",
+    "freeQuota": "无公开免费额度",
+    "price": "按算力与企业方案报价",
+    "url": "https://cloud.luchentech.com",
+    "tagline": "企业级训练与推理平台",
+    "intro": "基于 Colossal-AI 和 Open-Sora 做起来的训练推理云，多机多卡、私有化部署和模型 API 都能接，偏企业采购场景。",
+    "fitFor": [
+      "要多机多卡训练的企业",
+      "需要私有化部署的技术团队"
+    ],
+    "features": [
+      "多机多卡分布式训练",
+      "模型 API（MaaS）接入",
+      "私有化部署方案"
+    ],
+    "pros": [
+      "训练框架成熟，文档成体系",
+      "适合有合规要求的公司"
+    ],
+    "cons": [
+      "无自助免费试用",
+      "面向企业，个人门槛高"
+    ],
+    "alternatives": [
+      "compshare",
+      "autodl"
+    ],
+    "steps": [
+      "提交需求拿方案与报价",
+      "按方案开实例或私有化部署",
+      "先小规模跑通，再扩到多机多卡"
+    ],
+    "faq": [
+      {
+        "q": "个人能注册用吗？",
+        "a": "可以注册，但主要面向企业客户，价格走报价。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 1,
+      "ease": 2,
+      "ecosystem": 2
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://cloud.luchentech.com"
+    ],
+    "platforms": [
+      "web",
+      "api"
+    ],
+    "tags": [
+      "code",
+      "self-host",
+      "paid"
+    ]
+  },
+  {
+    "slug": "luobojl",
+    "name": "萝卜简历",
+    "en": "Luobo Resume",
+    "vendor": "萝卜简历",
+    "category": "office",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "基础模板免费 + 少量生成次数",
+    "price": "会员解锁批量优化与导出",
+    "url": "https://www.luobojl.cn",
+    "tagline": "按岗位改中文简历",
+    "intro": "上传简历、粘贴岗位描述，它按中文招聘习惯重写经历措辞，把「负责什么」改成「做出什么结果」，同时给格式模板。",
+    "fitFor": [
+      "校招与社招求职者",
+      "跨行转岗要重构简历的人"
+    ],
+    "features": [
+      "JD 匹配改写经历条目",
+      "中文简历模板与排版",
+      "多版本管理"
+    ],
+    "pros": [
+      "改写偏结果导向，符合 HR 口味",
+      "模板可直接导出"
+    ],
+    "cons": [
+      "免费次数少",
+      "量化数据仍要自己填真实数字"
+    ],
+    "alternatives": [
+      "yoo",
+      "hicv"
+    ],
+    "steps": [
+      "上传简历并填目标岗位",
+      "逐条采用改写建议，导出 PDF",
+      "导出 PDF 前检查页数与照片比例"
+    ],
+    "faq": [
+      {
+        "q": "会自动编数据吗？",
+        "a": "不会编造，但会提示你在哪些条目补量化结果，数字要自己填真实值。"
+      }
+    ],
+    "score": {
+      "capability": 3,
+      "chinese": 5,
+      "free": 2,
+      "ease": 5,
+      "ecosystem": 2
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.luobojl.cn"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "office",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "magiceraser",
+    "name": "Magic Eraser",
+    "en": "Magic Eraser",
+    "vendor": "Magic Eraser",
+    "category": "image",
+    "region": "global",
+    "pricing": "freemium",
+    "freeQuota": "免费版各功能有有限 credits",
+    "price": "订阅解锁批量与高清",
+    "url": "https://magiceraser.org",
+    "tagline": "免登录擦除水印路人",
+    "intro": "不用注册就能试的在线擦除工具，除了去杂物，还带走水印、图片放大、老照片修复和简单视频生成，一个站解决零碎需求。",
+    "fitFor": [
+      "要清截图水印的运营",
+      "需要去路人的普通用户"
+    ],
+    "features": [
+      "涂抹擦除，自动补背景",
+      "去水印与图片放大",
+      "老照片修复与视频生成"
+    ],
+    "pros": [
+      "免登录可直接试",
+      "功能集中，少开网页"
+    ],
+    "cons": [
+      "免费 credits 很少",
+      "高清导出要订阅"
+    ],
+    "alternatives": [
+      "cleanup",
+      "picwish"
+    ],
+    "steps": [
+      "上传图片，涂抹要消除的区域",
+      "调笔刷大小重试，满意后下载",
+      "先小笔刷试边缘，不满意再补一次"
+    ],
+    "faq": [
+      {
+        "q": "要注册吗？",
+        "a": "免登录可以试用，额度用完再注册或订阅。"
+      }
+    ],
+    "score": {
+      "capability": 3,
+      "chinese": 3,
+      "free": 3,
+      "ease": 5,
+      "ecosystem": 2
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://magiceraser.org"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "image-gen",
+      "free",
+      "network"
+    ]
+  },
+  {
+    "slug": "maomaochong",
+    "name": "茅茅虫AI论文",
+    "en": "Maomaochong",
+    "vendor": "茅茅虫",
+    "category": "office",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "免费试用，含有限次数摘要与润色",
+    "price": "按次或会员付费",
+    "url": "https://www.mmc.cc",
+    "tagline": "中文学术写作全流程",
+    "intro": "从选题、提纲到摘要、段落润色，专为中文学术写作调的模型，写作时能带上参考文献格式，减少后期排版返工。",
+    "fitFor": [
+      "写课程论文与毕业论文的学生",
+      "要润色中文稿的青年科研人员"
+    ],
+    "features": [
+      "选题与提纲生成",
+      "摘要、引言、综述分段写作",
+      "中文学术语法与格式润色"
+    ],
+    "pros": [
+      "学术语气比通用模型稳",
+      "中文标点与引用格式规范"
+    ],
+    "cons": [
+      "参考文献真实性要自己核对",
+      "免费额度只够试"
+    ],
+    "alternatives": [
+      "paperxie",
+      "bigan"
+    ],
+    "steps": [
+      "填题目与要求生成提纲",
+      "分段生成后自己补数据与文献",
+      "生成后逐段补自己的实验数据与引用"
+    ],
+    "faq": [
+      {
+        "q": "能保证查重通过吗？",
+        "a": "不能，生成内容仍需自己改写并做查重检测。"
+      }
+    ],
+    "score": {
+      "capability": 3,
+      "chinese": 5,
+      "free": 2,
+      "ease": 4,
+      "ecosystem": 2
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.mmc.cc"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "office",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "mastergo",
+    "name": "MasterGo AI",
+    "en": "MasterGo",
+    "vendor": "蓝湖",
+    "category": "image",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "个人与小型团队有免费版",
+    "price": "团队版按席位计费",
+    "url": "https://mastergo.com",
+    "tagline": "国产Figma加AI生成",
+    "intro": "国内的在线协作 UI 设计平台，原型、设计系统、研发交付一条链，AI 能按描述生成界面草图和文案，团队协作在国内网络下更顺。",
+    "fitFor": [
+      "UI/UX 设计师与产品经理",
+      "要国内协作的设计团队"
+    ],
+    "features": [
+      "多人实时协作与评论",
+      "设计系统与组件库管理",
+      "AI 生成界面与文案"
+    ],
+    "pros": [
+      "国内访问稳定，协作不卡",
+      "研发交付标注做得细"
+    ],
+    "cons": [
+      "插件生态不如 Figma",
+      "AI 生成界面偏模板化"
+    ],
+    "alternatives": [
+      "canva",
+      "meijian"
+    ],
+    "steps": [
+      "新建文件或用 AI 描述生成初稿",
+      "拉组件库补齐，交付研发标注",
+      "把组件库同步给研发，减少标注返工"
+    ],
+    "faq": [
+      {
+        "q": "能导入 Figma 文件吗？",
+        "a": "支持导入常见设计文件，复杂组件可能需微调。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 3,
+      "ease": 4,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://mastergo.com"
+    ],
+    "platforms": [
+      "web",
+      "desktop"
+    ],
+    "tags": [
+      "image-gen",
+      "cn-first",
+      "team"
+    ]
+  },
+  {
+    "slug": "meijian",
+    "name": "美间",
+    "en": "Meijian",
+    "vendor": "美间",
+    "category": "image",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "个人免费版可做基础设计，导出标清带水印",
+    "price": "VIP 解锁高清与 PPT 源文件",
+    "url": "https://www.meijian.com",
+    "tagline": "十分钟拼出软装方案",
+    "intro": "家居软装方向的在线 2D 设计工具，正版家具素材和模板直接拖，拼完能出提案 PPT 和营销海报，装修公司与软装设计师常用。",
+    "fitFor": [
+      "室内与软装设计师",
+      "家居品牌与门店运营"
+    ],
+    "features": [
+      "正版家具素材库与户型模板",
+      "拖拽拼方案，自动出提案 PPT",
+      "导出海报与高清效果图"
+    ],
+    "pros": [
+      "素材带品牌与尺寸信息，提案可信",
+      "出图速度快"
+    ],
+    "cons": [
+      "只服务家居场景",
+      "高清无水印要付费"
+    ],
+    "alternatives": [
+      "canva",
+      "meitu-design"
+    ],
+    "steps": [
+      "选户型或空白画布导入素材",
+      "排布后生成提案 PPT 导出",
+      "导出提案前替换成真实户型与报价"
+    ],
+    "faq": [
+      {
+        "q": "素材能商用吗？",
+        "a": "平台内正版素材按授权范围使用，导出用于客户提案一般允许，分销需确认条款。"
+      }
+    ],
+    "score": {
+      "capability": 3,
+      "chinese": 5,
+      "free": 2,
+      "ease": 4,
+      "ecosystem": 2
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.meijian.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "image-gen",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "meshy",
+    "name": "Meshy",
+    "en": "Meshy",
+    "vendor": "Meshy",
+    "category": "image",
+    "region": "global",
+    "pricing": "freemium",
+    "freeQuota": "免费每月 100 积分，约 10 个模型",
+    "price": "订阅按月积分",
+    "url": "https://www.meshy.ai",
+    "tagline": "文图一键出3D模型",
+    "intro": "写一句话或传一张图就能生成带贴图的 3D 模型，能导出 GLB、USDZ 直接进引擎或用 AR 看，动画和重拓扑也在里面。",
+    "fitFor": [
+      "游戏与产品原型开发者",
+      "做 3D 素材的短视频创作者"
+    ],
+    "features": [
+      "文生 3D / 图生 3D",
+      "自动重拓扑与贴图烘焙",
+      "导出 GLB、FBX、USDZ"
+    ],
+    "pros": [
+      "生成质量在同类里靠前",
+      "导出格式覆盖主流引擎"
+    ],
+    "cons": [
+      "复杂结构需多次重试",
+      "免费积分很快用完"
+    ],
+    "alternatives": [
+      "tripo",
+      "hunyuan3d"
+    ],
+    "steps": [
+      "输入提示词或上传参考图",
+      "挑模型版本，导出后进 Blender 或引擎",
+      "导出到引擎里再调材质与光照"
+    ],
+    "faq": [
+      {
+        "q": "能商用吗？",
+        "a": "按订阅档的授权条款，付费档一般可商用，免费档受限。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 2,
+      "free": 3,
+      "ease": 4,
+      "ecosystem": 4
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.meshy.ai"
+    ],
+    "platforms": [
+      "web",
+      "api"
+    ],
+    "tags": [
+      "image-gen",
+      "network",
+      "paid"
+    ]
+  },
+  {
+    "slug": "mianshiya",
+    "name": "面多多",
+    "en": "Mianshiya",
+    "vendor": "面多多",
+    "category": "office",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "提供有限次免费模拟面试",
+    "price": "按次或会员付费",
+    "url": "https://ai.mianshiya.com",
+    "tagline": "语音模拟面试加逐句反馈",
+    "intro": "按行业和岗位出真题，用语音实时对练，答完给逐句点评：哪里跑题、哪里缺数据、哪里该收尾，比对着镜子练有效。",
+    "fitFor": [
+      "准备校招社招的应届生",
+      "要练技术面与行为面的转行者"
+    ],
+    "features": [
+      "多行业真题库，按岗位出题",
+      "语音对练，模拟真实节奏",
+      "逐句反馈与改进建议"
+    ],
+    "pros": [
+      "反馈具体到句子，不是打分了事",
+      "能反复练同一岗位"
+    ],
+    "cons": [
+      "语音识别对口音敏感",
+      "高级题库与深度报告要付费"
+    ],
+    "alternatives": [
+      "hicv",
+      "yoo"
+    ],
+    "steps": [
+      "选岗位与面试轮次",
+      "语音作答，复盘反馈再练一遍",
+      "同一岗位连练三轮，把卡壳的问题记下来复练"
+    ],
+    "faq": [
+      {
+        "q": "能练技术面吗？",
+        "a": "覆盖常见技术岗题库，深度追问视岗位而定。"
+      }
+    ],
+    "score": {
+      "capability": 3,
+      "chinese": 5,
+      "free": 2,
+      "ease": 4,
+      "ecosystem": 2
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://ai.mianshiya.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "office",
+      "cn-first",
+      "asr"
+    ]
+  },
+  {
+    "slug": "miaohua",
+    "name": "秒画",
+    "en": "Miaohua",
+    "vendor": "商汤",
+    "category": "image",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "有免费试用额度，每日若干张",
+    "price": "按积分或会员付费",
+    "url": "https://miaohua.sensetime.com",
+    "tagline": "商汤的国风生图模型",
+    "intro": "商汤做的文生图平台，中文提示词理解准，古风、国漫、写实人像这类本土审美场景出图稳定，还能训练自己的风格。",
+    "fitFor": [
+      "要国风与国漫素材的设计",
+      "中文提示词写不利索的普通用户"
+    ],
+    "features": [
+      "中文提示词精准理解",
+      "古风国漫与写实多风格",
+      "支持自定义风格训练"
+    ],
+    "pros": [
+      "中文语义理解比海外模型好",
+      "国风效果在国产里靠前"
+    ],
+    "cons": [
+      "社区与工作流生态较弱",
+      "免费额度有限"
+    ],
+    "alternatives": [
+      "yige",
+      "liblibai"
+    ],
+    "steps": [
+      "中文写提示词选风格",
+      "出图后局部重绘与高清放大",
+      "用局部重绘修脸和手，别整张重生成"
+    ],
+    "faq": [
+      {
+        "q": "免费吗？",
+        "a": "有每日免费额度，高清与批量需付费。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 3,
+      "ease": 4,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://miaohua.sensetime.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "image-gen",
+      "cn-first",
+      "free"
+    ]
+  },
+  {
+    "slug": "nadouai",
+    "name": "爱奇艺纳逗 Pro",
+    "en": "Nadou Pro",
+    "vendor": "爱奇艺",
+    "category": "video",
+    "region": "cn",
+    "pricing": "paid",
+    "freeQuota": "未见公开免费额度，以控制台为准",
+    "price": "按项目或额度计费",
+    "url": "https://nadoupro.iqiyi.com",
+    "tagline": "剧本到剪辑的专业链路",
+    "intro": "爱奇艺的专业级 AI 影视平台，剧本、分镜、视频、音频、剪辑串在一个画布里，带 3D 导演台，最长能出 90 秒成片。",
+    "fitFor": [
+      "短剧与影视创作者",
+      "MCN 与广告制作团队"
+    ],
+    "features": [
+      "剧本 → 分镜 → 视频 → 音频全链路",
+      "3D 导演台调机位与调度",
+      "最长 90 秒成片导出"
+    ],
+    "pros": [
+      "机位与调度可控，接近影视流程",
+      "视频平台背景，成片质感在线"
+    ],
+    "cons": [
+      "无公开免费档",
+      "学习曲线陡"
+    ],
+    "alternatives": [
+      "xiaoyunque",
+      "libtv"
+    ],
+    "steps": [
+      "写剧本并生成分镜",
+      "在导演台调机位，合成导出",
+      "先出 15 秒测试镜头，调好机位再生成整段"
+    ],
+    "faq": [
+      {
+        "q": "个人能买吗？",
+        "a": "可注册使用，具体价格与额度在控制台查看。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 1,
+      "ease": 2,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://nadoupro.iqiyi.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "video-gen",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "notebooklm",
+    "name": "NotebookLM",
+    "en": "NotebookLM",
+    "vendor": "Google",
+    "category": "chat",
+    "region": "global",
+    "pricing": "freemium",
+    "freeQuota": "免费版 100 个笔记本、每个 50 个来源",
+    "price": "更高额度随 Google AI 订阅",
+    "url": "https://notebooklm.google.com",
+    "tagline": "只按你的资料作答",
+    "intro": "上传文档、网页、视频后，它只依据这些资料回答并附引用，还能把一堆资料变成摘要、思维导图甚至一段播客音频。",
+    "fitFor": [
+      "要读大量文献的学生研究者",
+      "把长资料变成播客或简报的人"
+    ],
+    "features": [
+      "多来源导入，答案带引用",
+      "自动摘要与思维导图",
+      "生成双人播客音频"
+    ],
+    "pros": [
+      "限定资料作答，幻觉少",
+      "音频概览是独有体验"
+    ],
+    "cons": [
+      "需稳定访问 Google",
+      "中文长文档解析偶有丢失"
+    ],
+    "alternatives": [
+      "ima",
+      "chatpdf"
+    ],
+    "steps": [
+      "建笔记本上传资料",
+      "提问并核对引用，再导出摘要",
+      "把结论导出成简报，附上引用所在页码"
+    ],
+    "faq": [
+      {
+        "q": "免费额度多少？",
+        "a": "免费版最多 100 个笔记本、每个 50 个来源，单来源上限 50 万字。"
+      }
+    ],
+    "score": {
+      "capability": 5,
+      "chinese": 3,
+      "free": 4,
+      "ease": 4,
+      "ecosystem": 4
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://notebooklm.google.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "long-context",
+      "search-cite",
+      "network"
+    ]
+  },
+  {
+    "slug": "ollama",
+    "name": "Ollama",
+    "en": "Ollama",
+    "vendor": "Ollama",
+    "category": "code",
+    "region": "global",
+    "pricing": "freemium",
+    "freeQuota": "本地运行免费无限制",
+    "price": "云端模型按 token 计费",
+    "url": "https://ollama.com",
+    "tagline": "一条命令跑本地大模型",
+    "intro": "装好之后一行命令就能拉下模型并跑起来，没有显卡也能跑小模型，接口兼容 OpenAI，自己写的程序能直接换成本地。",
+    "fitFor": [
+      "要离线跑模型的开发者",
+      "在意数据不出本机的技术人"
+    ],
+    "features": [
+      "一行命令拉取与运行模型",
+      "兼容 OpenAI 接口，便于替换",
+      "支持量化模型，低配也能跑"
+    ],
+    "pros": [
+      "部署极简，学习成本低",
+      "完全本地，隐私可控"
+    ],
+    "cons": [
+      "本地速度取决于显卡",
+      "小模型能力与云端差距明显"
+    ],
+    "alternatives": [
+      "chatbox",
+      "cherrystudio"
+    ],
+    "steps": [
+      "安装后 ollama run 模型名",
+      "把本地接口地址填进其他客户端使用",
+      "用 Modelfile 固化参数，换机一条命令复现"
+    ],
+    "faq": [
+      {
+        "q": "没有独立显卡能跑吗？",
+        "a": "能跑小参数模型，速度慢，体验受限。"
+      }
+    ],
+    "score": {
+      "capability": 3,
+      "chinese": 3,
+      "free": 5,
+      "ease": 4,
+      "ecosystem": 5
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://ollama.com"
+    ],
+    "platforms": [
+      "desktop",
+      "api",
+      "self-host"
+    ],
+    "tags": [
+      "code",
+      "open-source",
+      "self-host"
+    ]
+  },
+  {
+    "slug": "openrouter",
+    "name": "OpenRouter",
+    "en": "OpenRouter",
+    "vendor": "OpenRouter",
+    "category": "code",
+    "region": "global",
+    "pricing": "freemium",
+    "freeQuota": "25+ 免费模型，免费档每日 50 次请求",
+    "price": "按 token 计费，可自加价转售",
+    "url": "https://openrouter.ai",
+    "tagline": "一个Key调七百个模型",
+    "intro": "把各家模型的调用统一成一个接口和一个 Key，按需切换并横向比较输出，还能看到每个模型的价格与延迟，做选型很方便。",
+    "fitFor": [
+      "要灵活切换模型的开发者",
+      "做模型对比评测的团队"
+    ],
+    "features": [
+      "统一 API 覆盖 700+ 模型",
+      "免费模型每日额度",
+      "价格、延迟、可用性可视化"
+    ],
+    "pros": [
+      "换模型不用改代码",
+      "免费档能低成本横评"
+    ],
+    "cons": [
+      "部分模型有区域限制",
+      "免费档限速明显"
+    ],
+    "alternatives": [
+      "fal",
+      "poe"
+    ],
+    "steps": [
+      "注册拿 Key，选模型发请求",
+      "按价格延迟挑主力模型再切生产",
+      "按价格和延迟筛出两三个候选再做压测"
+    ],
+    "faq": [
+      {
+        "q": "免费能用吗？",
+        "a": "有 25 个以上免费模型，免费档每天约 50 次请求。"
+      }
+    ],
+    "score": {
+      "capability": 5,
+      "chinese": 3,
+      "free": 4,
+      "ease": 3,
+      "ecosystem": 4
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://openrouter.ai"
+    ],
+    "platforms": [
+      "api",
+      "web"
+    ],
+    "tags": [
+      "code",
+      "network",
+      "free"
+    ]
+  },
+  {
+    "slug": "paperpal",
+    "name": "Paperpal",
+    "en": "Paperpal",
+    "vendor": "Cactus",
+    "category": "office",
+    "region": "global",
+    "pricing": "freemium",
+    "freeQuota": "免费润色限每篇 1000 词内",
+    "price": "订阅按月",
+    "url": "https://paperpal.com",
+    "tagline": "英文论文润色与投稿检查",
+    "intro": "给科研人员的英文润色工具，改语法也改学术表达，能按目标期刊格式检查引用与结构，投稿前少被格式退稿。",
+    "fitFor": [
+      "要投英文期刊的硕博与青椒",
+      "非英语母语的研究者"
+    ],
+    "features": [
+      "学术英文润色与重写",
+      "期刊格式与引用检查",
+      "投稿前完整性与语言预检"
+    ],
+    "pros": [
+      "学术语体改得比通用工具准",
+      "期刊格式库覆盖广"
+    ],
+    "cons": [
+      "免费只到 1000 词",
+      "中文稿要先自己翻成英文"
+    ],
+    "alternatives": [
+      "grammarly",
+      "scite"
+    ],
+    "steps": [
+      "上传稿件选目标期刊",
+      "逐段接受润色，跑一遍投稿检查",
+      "润色后逐句核对专业术语没被改错"
+    ],
+    "faq": [
+      {
+        "q": "能整篇免费改吗？",
+        "a": "免费档单篇限 1000 词，整篇需订阅。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 2,
+      "free": 2,
+      "ease": 4,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://paperpal.com"
+    ],
+    "platforms": [
+      "web",
+      "plugin"
+    ],
+    "tags": [
+      "office",
+      "paid",
+      "network"
+    ]
+  },
+  {
+    "slug": "paperxie",
+    "name": "PaperXie",
+    "en": "PaperXie",
+    "vendor": "PaperXie",
+    "category": "office",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "免费查重与基础写作体验额度",
+    "price": "高级写作、降重与检测按会员",
+    "url": "https://www.paperxie.cn",
+    "tagline": "毕业论文全流程工具",
+    "intro": "从选题、开题、文献综述到初稿，再到查重降重、AIGC 检测和排版，毕业季要用的环节基本都在一个站里。",
+    "fitFor": [
+      "写毕业论文的本科与硕博",
+      "要发期刊或评职称的科研人员"
+    ],
+    "features": [
+      "选题到初稿的分段写作",
+      "查重、降重与 AIGC 检测",
+      "参考文献与格式排版"
+    ],
+    "pros": [
+      "环节齐，少在多个站之间导文件",
+      "中文论文格式适配好"
+    ],
+    "cons": [
+      "生成内容需自己核实文献真实性",
+      "深度检测要付费"
+    ],
+    "alternatives": [
+      "paperyy",
+      "bigan"
+    ],
+    "steps": [
+      "填题目生成提纲与初稿",
+      "查重后针对标红段落降重",
+      "降重后自己通读一遍，避免语义断裂"
+    ],
+    "faq": [
+      {
+        "q": "查重免费吗？",
+        "a": "有免费查重额度，深度报告与降重需会员。"
+      }
+    ],
+    "score": {
+      "capability": 3,
+      "chinese": 5,
+      "free": 2,
+      "ease": 4,
+      "ecosystem": 2
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.paperxie.cn"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "office",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "paperyy",
+    "name": "PaperYY",
+    "en": "PaperYY",
+    "vendor": "PaperYY",
+    "category": "office",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "至尊版查重每日免费 5 篇，AIGC 检测每日 2 篇",
+    "price": "降重与深度报告按次付费",
+    "url": "https://www.paperyy.com",
+    "tagline": "查重和AIGC检测都免费",
+    "intro": "学生党常用的查重站，每天有免费篇数，还能查出 AI 生成占比，降重和 AIGC 降重配套，毕业前自查成本低。",
+    "fitFor": [
+      "要反复自查重复率的毕业生",
+      "担心 AIGC 占比超标的写作者"
+    ],
+    "features": [
+      "论文查重，报告标红重复段",
+      "AIGC 检测识别 AI 生成痕迹",
+      "降重改写与 AIGC 降重"
+    ],
+    "pros": [
+      "每天免费额度够反复自查",
+      "AIGC 检测是国内较早做的"
+    ],
+    "cons": [
+      "免费版报告维度少",
+      "定稿仍需用学校指定系统"
+    ],
+    "alternatives": [
+      "paperxie",
+      "zhuque"
+    ],
+    "steps": [
+      "上传论文查重，看标红段落",
+      "按提示改写后再查一次",
+      "定稿前用学校指定系统再查一次"
+    ],
+    "faq": [
+      {
+        "q": "免费几次？",
+        "a": "至尊版查重每天 5 篇、AIGC 检测每天 2 篇。"
+      }
+    ],
+    "score": {
+      "capability": 3,
+      "chinese": 5,
+      "free": 4,
+      "ease": 5,
+      "ecosystem": 2
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.paperyy.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "office",
+      "cn-first",
+      "free"
+    ]
+  },
+  {
+    "slug": "piccopilot",
+    "name": "Pic Copilot",
+    "en": "Pic Copilot",
+    "vendor": "阿里巴巴",
+    "category": "image",
+    "region": "global",
+    "pricing": "freemium",
+    "freeQuota": "免费版 25 Pcoins，约几张商品图",
+    "price": "Pro 每月 300 Pcoins",
+    "url": "https://www.piccopilot.com",
+    "tagline": "跨境卖家的营销图工厂",
+    "intro": "阿里面向出海卖家的图工具，批量出商品图、AI 模特试穿、背景替换，还能把商品图文翻成目标市场语言。",
+    "fitFor": [
+      "跨境电商卖家与外贸运营",
+      "要批量主图的独立站团队"
+    ],
+    "features": [
+      "AI 模特试穿与场景图",
+      "批量商品图与背景替换",
+      "商品文案多语翻译"
+    ],
+    "pros": [
+      "专为跨境场景做的，尺寸语言都对",
+      "免费档能试出效果"
+    ],
+    "cons": [
+      "服饰细节仍有失真",
+      "Pcoins 消耗快"
+    ],
+    "alternatives": [
+      "ihuiwa",
+      "weshop"
+    ],
+    "steps": [
+      "上传商品图选目标市场",
+      "生成场景图并翻译文案导出",
+      "按目标市场尺寸批量导出，检查文案没被裁切"
+    ],
+    "faq": [
+      {
+        "q": "免费额度多少？",
+        "a": "免费版 25 Pcoins，约可生成数张商品图。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 4,
+      "free": 3,
+      "ease": 4,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.piccopilot.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "image-gen",
+      "network",
+      "paid"
+    ]
+  },
+  {
+    "slug": "picwish",
+    "name": "佐糖",
+    "en": "PicWish",
+    "vendor": "佐糖",
+    "category": "image",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "免费版核心功能下载受限，AI 功能按次限免",
+    "price": "会员按月算粒计费",
+    "url": "https://picwish.cn",
+    "tagline": "抠图去水印证件照一站",
+    "intro": "国内常用的图像处理站，智能抠图、去水印、模糊变清晰、无损放大、证件照换底色、老照片修复全都有，中文界面不用摸索。",
+    "fitFor": [
+      "要抠图做证件照的普通用户",
+      "电商与自媒体的日常修图"
+    ],
+    "features": [
+      "一键抠图，发丝边缘处理干净",
+      "去水印、变清晰、无损放大",
+      "证件照换底色与排版"
+    ],
+    "pros": [
+      "功能覆盖日常全部修图需求",
+      "中文界面，手机端也好用"
+    ],
+    "cons": [
+      "免费下载有水印或限尺寸",
+      "复杂背景抠图仍需手修"
+    ],
+    "alternatives": [
+      "bigjpg",
+      "jpghd"
+    ],
+    "steps": [
+      "上传图片选功能",
+      "预览满意后按需付费下载高清",
+      "导出前放大看发丝边缘，必要时手修"
+    ],
+    "faq": [
+      {
+        "q": "抠图免费吗？",
+        "a": "可免费试用，高清无水印下载需会员或按次付费。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 3,
+      "ease": 5,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://picwish.cn"
+    ],
+    "platforms": [
+      "web",
+      "mobile",
+      "desktop"
+    ],
+    "tags": [
+      "image-gen",
+      "cn-first",
+      "free"
+    ]
+  },
+  {
+    "slug": "qoder",
+    "name": "Qoder",
+    "en": "Qoder",
+    "vendor": "阿里巴巴",
+    "category": "code",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "提供基础免费额度",
+    "price": "订阅档解锁更高额度",
+    "url": "https://qoder.com",
+    "tagline": "读懂整个仓库的编码助手",
+    "intro": "阿里的 AI 编程工具，先给项目建索引再动手，改代码前能说清影响范围，中文注释与需求描述支持好。",
+    "fitFor": [
+      "维护老项目的中文开发者",
+      "要快速上手陌生仓库的程序员"
+    ],
+    "features": [
+      "仓库级索引与上下文理解",
+      "自然语言改代码并给影响分析",
+      "支持多文件重构"
+    ],
+    "pros": [
+      "中文需求描述理解到位",
+      "老项目上手快"
+    ],
+    "cons": [
+      "大型单体仓库索引耗时",
+      "免费额度有限"
+    ],
+    "alternatives": [
+      "cursor",
+      "lingma"
+    ],
+    "steps": [
+      "打开项目让它建索引",
+      "用中文描述改动，审 diff 后再提交",
+      "先让它出改动计划，确认范围后再执行"
+    ],
+    "faq": [
+      {
+        "q": "支持哪些语言？",
+        "a": "主流语言都支持，Java、Python、前端栈适配较好。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 3,
+      "ease": 3,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://qoder.com"
+    ],
+    "platforms": [
+      "ide",
+      "desktop"
+    ],
+    "tags": [
+      "code",
+      "cn-first",
+      "agent"
+    ]
+  },
+  {
+    "slug": "quillbot",
+    "name": "QuillBot",
+    "en": "QuillBot",
+    "vendor": "QuillBot",
+    "category": "office",
+    "region": "global",
+    "pricing": "freemium",
+    "freeQuota": "免费版每次 200 字符，每日约 10 次",
+    "price": "订阅解锁长文与全部模式",
+    "url": "https://quillbot.com",
+    "tagline": "英文改写与同义替换",
+    "intro": "英文改写的老牌工具，提供多种改写模式和同义词滑块，能在保留原意的前提下换表达，写英文邮件和论文时很实用。",
+    "fitFor": [
+      "要改英文表达的留学生",
+      "非母语写英文文档的职场人"
+    ],
+    "features": [
+      "多模式改写（正式 / 简洁 / 学术）",
+      "同义词强度可调",
+      "附带语法检查与摘要"
+    ],
+    "pros": [
+      "改写不跑题，语义保持好",
+      "学术模式适合论文"
+    ],
+    "cons": [
+      "免费限制 200 字符很短",
+      "中文根本不支持"
+    ],
+    "alternatives": [
+      "grammarly",
+      "deepl"
+    ],
+    "steps": [
+      "粘贴英文段落选改写模式",
+      "调同义词强度，逐句替换回去",
+      "改完自己读一遍，避免同义词替换后走味"
+    ],
+    "faq": [
+      {
+        "q": "支持中文吗？",
+        "a": "不支持，只处理英文。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 1,
+      "free": 2,
+      "ease": 5,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://quillbot.com"
+    ],
+    "platforms": [
+      "web",
+      "extension"
+    ],
+    "tags": [
+      "office",
+      "paid",
+      "network"
+    ]
+  },
+  {
+    "slug": "raphael",
+    "name": "Raphael AI",
+    "en": "Raphael AI",
+    "vendor": "Raphael",
+    "category": "image",
+    "region": "global",
+    "pricing": "freemium",
+    "freeQuota": "不登录可一直生成，登录后基础模式不限量但带水印",
+    "price": "订阅去水印与商用",
+    "url": "https://raphael.app",
+    "tagline": "不花钱不限量的生图站",
+    "intro": "打开网页不用注册就能出图，后台自动路由 Nano Banana、GPT Image、Seedream 等模型，适合先横向试各家风格再决定买哪家。",
+    "fitFor": [
+      "想零成本试多种模型的用户",
+      "做社媒配图的小编"
+    ],
+    "features": [
+      "免登录直接生成",
+      "多模型自动路由",
+      "付费去水印并商用"
+    ],
+    "pros": [
+      "零门槛零成本",
+      "一次能摸到多家模型风格"
+    ],
+    "cons": [
+      "免费出图带水印且要排队",
+      "高峰期模型切换不可控"
+    ],
+    "alternatives": [
+      "haiyi",
+      "leonardo"
+    ],
+    "steps": [
+      "打开网页写提示词直接生成",
+      "满意再登录或付费去水印",
+      "挑出满意的图再登录去水印导出"
+    ],
+    "faq": [
+      {
+        "q": "真的不限量吗？",
+        "a": "基础模式不限量但有排队与水印，深度功能需付费。"
+      }
+    ],
+    "score": {
+      "capability": 3,
+      "chinese": 2,
+      "free": 5,
+      "ease": 5,
+      "ecosystem": 2
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://raphael.app"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "image-gen",
+      "free",
+      "network"
+    ]
+  },
+  {
+    "slug": "reecho",
+    "name": "Vocu悟声",
+    "en": "Vocu",
+    "vendor": "Vocu（原睿声）",
+    "category": "audio",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "注册赠点数，每日签到可领",
+    "price": "按字符消耗点数",
+    "url": "https://www.wusound.cn",
+    "tagline": "几秒样本克隆音色",
+    "intro": "原来的睿声改名成 Vocu 悟声，给几秒参考音频就能克隆音色，支持音色转换、音效生成和语音对话，中文自然度在国产里靠前。",
+    "fitFor": [
+      "做有声书与播客的创作者",
+      "要固定音色的虚拟主播团队"
+    ],
+    "features": [
+      "短样本音色克隆",
+      "音色转换与音效生成",
+      "支持 API 接入"
+    ],
+    "pros": [
+      "克隆相似度高，情绪可控",
+      "中文韵律自然"
+    ],
+    "cons": [
+      "克隆他人音色有合规风险",
+      "点数消耗按字符算，长文本成本高"
+    ],
+    "alternatives": [
+      "fish-audio",
+      "iflytek-voice"
+    ],
+    "steps": [
+      "上传几秒参考音频建音色",
+      "输入文本选情绪生成，按需调参",
+      "先用短句试音色，稳定后再跑长文本"
+    ],
+    "faq": [
+      {
+        "q": "克隆别人的声音合法吗？",
+        "a": "需要本人授权，商用尤其要注意，平台也有相应约束。"
+      }
+    ],
+    "score": {
+      "capability": 5,
+      "chinese": 5,
+      "free": 3,
+      "ease": 4,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.wusound.cn"
+    ],
+    "platforms": [
+      "web",
+      "api"
+    ],
+    "tags": [
+      "tts",
+      "voice-clone",
+      "cn-first"
+    ]
+  },
+  {
+    "slug": "reelmate",
+    "name": "万兴剧厂",
+    "en": "ReelMate",
+    "vendor": "万兴科技",
+    "category": "video",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "提供试用体验，额度以官网为准",
+    "price": "按套餐订阅",
+    "url": "https://www.reelmate.cn",
+    "tagline": "漫剧短剧协同生产",
+    "intro": "万兴做的一站式 AI 影视平台，覆盖漫剧、短剧、短片，从剧本、角色资产到智能分镜能多人协同，适合小团队批量做剧。",
+    "fitFor": [
+      "短剧与漫剧制作团队",
+      "MCN 与内容营销团队"
+    ],
+    "features": [
+      "剧本到分镜的协同工作流",
+      "角色资产库，跨集保持一致",
+      "成片合成与导出"
+    ],
+    "pros": [
+      "角色一致性管理做得好",
+      "团队协作比单人工具顺"
+    ],
+    "cons": [
+      "免费额度只能试",
+      "复杂剧集仍需人工把关"
+    ],
+    "alternatives": [
+      "libtv",
+      "xiaoyunque"
+    ],
+    "steps": [
+      "建项目导入剧本",
+      "生成角色与分镜，协同审片后导出",
+      "锁定角色资产后按集批量生成"
+    ],
+    "faq": [
+      {
+        "q": "能多人一起改吗？",
+        "a": "支持项目协同，具体席位与权限按套餐。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 2,
+      "ease": 3,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.reelmate.cn"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "video-gen",
+      "cn-first",
+      "team"
+    ]
+  },
+  {
+    "slug": "shanjian",
+    "name": "闪剪",
+    "en": "Shanjian",
+    "vendor": "闪剪",
+    "category": "video",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "有免费试用额度，可生成数条短视频",
+    "price": "会员按月，按形象与时长计费",
+    "url": "https://shanjian.tv",
+    "tagline": "数字人口播加直播切片",
+    "intro": "选好数字人形象，粘文案就出口播成片，还能把直播回放切成一条条短视频，本地生活与知识口播场景用得多。",
+    "fitFor": [
+      "知识口播与本地生活商家",
+      "要批量切直播回放的运营"
+    ],
+    "features": [
+      "数字人形象库与文案成片",
+      "直播切片智能剪辑",
+      "批量生成多版本"
+    ],
+    "pros": [
+      "出片速度快，适合日更",
+      "直播切片省掉大量人工"
+    ],
+    "cons": [
+      "免费额度少且带水印",
+      "数字人表情偏僵硬"
+    ],
+    "alternatives": [
+      "chanjing",
+      "kaipai"
+    ],
+    "steps": [
+      "选形象与音色粘贴文案",
+      "生成后改断句，导出批量版本",
+      "导出前统一字幕样式与封面"
+    ],
+    "faq": [
+      {
+        "q": "能切直播回放吗？",
+        "a": "支持上传回放自动切片，识别爆点片段。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 2,
+      "ease": 4,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://shanjian.tv"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "video-gen",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "stepfun",
+    "name": "阶跃AI",
+    "en": "StepFun",
+    "vendor": "阶跃星辰",
+    "category": "chat",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "网页与 App 注册即可免费对话",
+    "price": "API 按量计费",
+    "url": "https://www.stepfun.com",
+    "tagline": "多模态能力强的国产模型",
+    "intro": "阶跃星辰的官方入口，自家 Step 系列模型在图像理解、语音和多模态上做得早，网页和 App 能直接用，也开放兼容 OpenAI 的接口。",
+    "fitFor": [
+      "要试国产多模态能力的开发者",
+      "日常问答与读图的中文用户"
+    ],
+    "features": [
+      "Step 系列模型对话与多模态理解",
+      "语音与图像输入",
+      "OpenAI 兼容 API"
+    ],
+    "pros": [
+      "多模态与语音表现突出",
+      "网页端免费，接入门槛低"
+    ],
+    "cons": [
+      "复杂推理不如头部推理模型",
+      "生态与插件较少"
+    ],
+    "alternatives": [
+      "longcat",
+      "deepseek"
+    ],
+    "steps": [
+      "打开网页或 App 直接对话",
+      "要集成时用兼容接口换 base_url",
+      "多模态任务先传图再提问，比纯文字描述准"
+    ],
+    "faq": [
+      {
+        "q": "免费吗？",
+        "a": "网页与 App 可免费使用，有频率限制；API 按量计费。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 4,
+      "ease": 4,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.stepfun.com"
+    ],
+    "platforms": [
+      "web",
+      "mobile",
+      "api"
+    ],
+    "tags": [
+      "multimodal",
+      "cn-first"
+    ]
+  },
+  {
+    "slug": "tripo",
+    "name": "Tripo AI",
+    "en": "Tripo",
+    "vendor": "VAST",
+    "category": "image",
+    "region": "global",
+    "pricing": "freemium",
+    "freeQuota": "有免费试用额度，可生成少量基础模型",
+    "price": "订阅按月积分",
+    "url": "https://www.tripo3d.ai",
+    "tagline": "图和文字都能出3D",
+    "intro": "输入文字或一张图生成 3D 模型，速度比同类快，还能顺手渲染成展示视频，做原型与电商 3D 展示够用。",
+    "fitFor": [
+      "做产品原型的 3D 设计师",
+      "需要 3D 素材的电商与短视频"
+    ],
+    "features": [
+      "文生 3D / 图生 3D",
+      "自动贴图与轻量拓扑",
+      "一键渲染展示视频"
+    ],
+    "pros": [
+      "生成速度快，迭代成本低",
+      "导出格式兼容主流流程"
+    ],
+    "cons": [
+      "精细结构容易出错",
+      "免费额度少"
+    ],
+    "alternatives": [
+      "meshy",
+      "hunyuan3d"
+    ],
+    "steps": [
+      "上传图片或写描述",
+      "挑版本导出 GLB，再进引擎细化",
+      "导出后检查法线与材质，再进引擎"
+    ],
+    "faq": [
+      {
+        "q": "能导出什么格式？",
+        "a": "常见 3D 格式如 GLB、FBX、OBJ 都能导出。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 2,
+      "free": 2,
+      "ease": 4,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.tripo3d.ai"
+    ],
+    "platforms": [
+      "web",
+      "api"
+    ],
+    "tags": [
+      "image-gen",
+      "network",
+      "paid"
+    ]
+  },
+  {
+    "slug": "turboscribe",
+    "name": "TurboScribe",
+    "en": "TurboScribe",
+    "vendor": "TurboScribe",
+    "category": "audio",
+    "region": "global",
+    "pricing": "freemium",
+    "freeQuota": "免费每日 3 个文件，单文件 30 分钟",
+    "price": "订阅解锁长文件与批量",
+    "url": "https://turboscribe.ai",
+    "tagline": "批量转写并导出字幕",
+    "intro": "把音视频丢进去批量转文字，支持 134 种语言，能导出带时间轴的 SRT，会议录音、采访、课程都能转。",
+    "fitFor": [
+      "要整理会议与采访的人",
+      "需要字幕文件的内容团队"
+    ],
+    "features": [
+      "134 种语言识别",
+      "批量上传与队列处理",
+      "导出 SRT、TXT、DOCX"
+    ],
+    "pros": [
+      "免费额度对个人够用",
+      "多语言识别准确率稳定"
+    ],
+    "cons": [
+      "单文件 30 分钟限制",
+      "强噪声环境准确率下降"
+    ],
+    "alternatives": [
+      "notta",
+      "otter"
+    ],
+    "steps": [
+      "上传音视频选语言",
+      "校对文本后导出字幕或文档",
+      "导出字幕后抽查时间轴是否对齐"
+    ],
+    "faq": [
+      {
+        "q": "免费额度？",
+        "a": "每天 3 个文件，单文件最长 30 分钟。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 3,
+      "free": 4,
+      "ease": 5,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://turboscribe.ai"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "asr",
+      "free",
+      "network"
+    ]
+  },
+  {
+    "slug": "vidnoz",
+    "name": "Vidnoz",
+    "en": "Vidnoz",
+    "vendor": "Vidnoz",
+    "category": "video",
+    "region": "global",
+    "pricing": "freemium",
+    "freeQuota": "免费版每日 30 积分，约 60 秒成片",
+    "price": "订阅解锁更长时长与高清",
+    "url": "https://aiapp.vidnoz.com",
+    "tagline": "百种语言数字人讲解",
+    "intro": "输入文字就生成带口型同步的数字人讲解视频，音色和语言上百种，做多语种产品介绍和培训课件很快。",
+    "fitFor": [
+      "做多语种培训课件的企业",
+      "要批量出讲解视频的营销"
+    ],
+    "features": [
+      "数字人形象与口型同步",
+      "多语言音色库",
+      "模板化视频与批量生成"
+    ],
+    "pros": [
+      "语言覆盖广，出海可用",
+      "模板多，改文案就出片"
+    ],
+    "cons": [
+      "免费只够 60 秒且带水印",
+      "形象偏欧美"
+    ],
+    "alternatives": [
+      "kreadoai",
+      "heygen"
+    ],
+    "steps": [
+      "选形象与语言输入文案",
+      "生成后微调语速，导出成片",
+      "导出前检查口型与字幕是否同步"
+    ],
+    "faq": [
+      {
+        "q": "免费能出多长？",
+        "a": "每日 30 积分约 60 秒，导出带水印。"
+      }
+    ],
+    "score": {
+      "capability": 3,
+      "chinese": 3,
+      "free": 3,
+      "ease": 5,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://aiapp.vidnoz.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "video-gen",
+      "voice-clone",
+      "network"
+    ]
+  },
+  {
+    "slug": "weshop",
+    "name": "WeShop唯象",
+    "en": "WeShop",
+    "vendor": "WeShop",
+    "category": "image",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "提供免费试用入口",
+    "price": "按额度或套餐付费",
+    "url": "https://www.weshop.com",
+    "tagline": "商拍图与模特试穿",
+    "intro": "面向电商的 AI 商拍平台，聚了可灵、Seedance、Qwen 图像等模型，做商品图、模特试穿、换背景和商品视频。",
+    "fitFor": [
+      "要省商拍成本的电商运营",
+      "需要模特图的品牌方"
+    ],
+    "features": [
+      "AI 模特试穿与姿态控制",
+      "商品图换背景与场景合成",
+      "商品短视频生成"
+    ],
+    "pros": [
+      "多模型聚合，效果能挑",
+      "电商场景模板齐"
+    ],
+    "cons": [
+      "细节纹理仍会失真",
+      "免费额度少"
+    ],
+    "alternatives": [
+      "ihuiwa",
+      "piccopilot"
+    ],
+    "steps": [
+      "上传商品图选模特与场景",
+      "生成多版挑最优，导出主图与视频",
+      "同一商品出多套场景图做投放测试"
+    ],
+    "faq": [
+      {
+        "q": "试穿效果真实吗？",
+        "a": "整体版型接近，面料纹理和褶皱细节仍需人工判断。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 2,
+      "ease": 4,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.weshop.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "image-gen",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "wonderclip",
+    "name": "万镜一刻",
+    "en": "WonderClip",
+    "vendor": "阿里云",
+    "category": "video",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "新用户赠 200 积分 + 5 天标准版",
+    "price": "按积分与套餐付费",
+    "url": "https://www.yikeai.com",
+    "tagline": "故事板加无限画布做短剧",
+    "intro": "阿里云的全链路 AIGC 视频平台，故事板、无限画布、Agent 三种模式，从剧本到成片在一个工作区里推进。",
+    "fitFor": [
+      "短剧与漫剧制作团队",
+      "要批量出种草视频的电商"
+    ],
+    "features": [
+      "故事板模式逐镜生成",
+      "无限画布自由排布素材",
+      "Agent 模式一句话出片"
+    ],
+    "pros": [
+      "三种模式覆盖不同熟练度",
+      "阿里云底座，稳定性好"
+    ],
+    "cons": [
+      "积分消耗快",
+      "新用户免费期短"
+    ],
+    "alternatives": [
+      "libtv",
+      "reelmate"
+    ],
+    "steps": [
+      "选模式导入剧本",
+      "逐镜生成后拼成片导出",
+      "按镜头挑模型生成，再把片段拼成整条"
+    ],
+    "faq": [
+      {
+        "q": "新手用哪个模式？",
+        "a": "先用 Agent 模式出雏形，熟了再转故事板精修。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 2,
+      "ease": 3,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.yikeai.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "video-gen",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "wujie",
+    "name": "无界AI",
+    "en": "Wujie AI",
+    "vendor": "无界",
+    "category": "image",
+    "region": "cn",
+    "pricing": "paid",
+    "freeQuota": "未见公开免费档，以官网为准",
+    "price": "按插件与企业方案报价",
+    "url": "https://www.wujieai.com",
+    "tagline": "把绘画模型接进企业系统",
+    "intro": "早期做中文 AI 绘画起家，现在主推插件化 AI 工作台：插件、工作流加命令行，能把模型能力接进 OA、ERP 这类现有系统。",
+    "fitFor": [
+      "要把 AI 接进内部系统的企业",
+      "做内容批量生产的中台团队"
+    ],
+    "features": [
+      "插件化工作流编排",
+      "CLI 与接口对接企业系统",
+      "文生图与图生图基础能力"
+    ],
+    "pros": [
+      "强调与既有系统集成",
+      "国内合规部署"
+    ],
+    "cons": [
+      "个人创作体验不如专业绘画站",
+      "无公开免费档"
+    ],
+    "alternatives": [
+      "haiyi",
+      "dify"
+    ],
+    "steps": [
+      "按文档部署插件与工作流",
+      "把接口接入内部系统触发任务",
+      "先在工作流跑通单条，再接到系统批量触发"
+    ],
+    "faq": [
+      {
+        "q": "个人能用吗？",
+        "a": "可以访问，但产品重心在企业集成，个人体验取官网。"
+      }
+    ],
+    "score": {
+      "capability": 3,
+      "chinese": 5,
+      "free": 1,
+      "ease": 2,
+      "ecosystem": 2
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.wujieai.com"
+    ],
+    "platforms": [
+      "web",
+      "api",
+      "self-host"
+    ],
+    "tags": [
+      "image-gen",
+      "cn-first",
+      "self-host"
+    ]
+  },
+  {
+    "slug": "wukongagent",
+    "name": "悟空",
+    "en": "Wukong",
+    "vendor": "钉钉",
+    "category": "agent",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "基础智能体能力免费开通",
+    "price": "高级能力由企业管理员开通",
+    "url": "https://www.dingtalk.com/wukong",
+    "tagline": "钉钉里的企业智能体",
+    "intro": "深度集成在钉钉里的 Agent，能用人话调用企业内部系统和文档知识库，查数据、走审批、找制度不用来回切系统。",
+    "fitFor": [
+      "用钉钉办公的企业团队",
+      "要把内部知识库接进对话的公司"
+    ],
+    "features": [
+      "自然语言调用企业系统",
+      "文档知识库问答",
+      "审批与流程自动触发"
+    ],
+    "pros": [
+      "权限走钉钉体系，边界清楚",
+      "落地成本比自建低"
+    ],
+    "cons": [
+      "强依赖钉钉生态",
+      "跨企业数据不通用"
+    ],
+    "alternatives": [
+      "feishu-ai",
+      "dify"
+    ],
+    "steps": [
+      "管理员开通并配置可见范围",
+      "在钉钉对话里下达任务，按提示补齐授权",
+      "先在测试群验证权限边界，再放开给全员"
+    ],
+    "faq": [
+      {
+        "q": "要单独付费吗？",
+        "a": "基础能力随钉钉开通，高级功能由企业管理员配置。"
+      }
+    ],
+    "score": {
+      "capability": 3,
+      "chinese": 5,
+      "free": 4,
+      "ease": 4,
+      "ecosystem": 4
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.dingtalk.com/wukong"
+    ],
+    "platforms": [
+      "web",
+      "mobile"
+    ],
+    "tags": [
+      "agent",
+      "cn-first",
+      "team"
+    ]
+  },
+  {
+    "slug": "xhsdiandian",
+    "name": "小红书点点",
+    "en": "Diandian",
+    "vendor": "小红书",
+    "category": "search",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "有免费额度，每日基础搜索若干次",
+    "price": "随小红书会员体系",
+    "url": "https://www.xiaohongshu.com/ai_chat",
+    "tagline": "只搜真实笔记的AI",
+    "intro": "基于小红书海量真实笔记的搜索助手，问穿搭、探店、育儿这类生活问题，答案带真实用户经验而不是二手总结。",
+    "fitFor": [
+      "做生活决策的普通用户",
+      "找真实体验参考的内容创作者"
+    ],
+    "features": [
+      "基于真实笔记的回答",
+      "引用可点回原笔记",
+      "围绕生活场景提问"
+    ],
+    "pros": [
+      "经验类问题比通用搜索更实",
+      "能直接看到原文与评论区"
+    ],
+    "cons": [
+      "专业问题覆盖弱",
+      "依赖小红书站内内容"
+    ],
+    "alternatives": [
+      "nami",
+      "metaso"
+    ],
+    "steps": [
+      "在小红书里打开点点",
+      "问具体场景，点引用看原笔记",
+      "点引用看原笔记，判断是否适合自己场景"
+    ],
+    "faq": [
+      {
+        "q": "和普通小红书搜索区别？",
+        "a": "它会把多条笔记综合成结论并给出处，省得自己翻。"
+      }
+    ],
+    "score": {
+      "capability": 3,
+      "chinese": 5,
+      "free": 4,
+      "ease": 5,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.xiaohongshu.com/ai_chat"
+    ],
+    "platforms": [
+      "mobile",
+      "web"
+    ],
+    "tags": [
+      "search-cite",
+      "cn-first"
+    ]
+  },
+  {
+    "slug": "xiangongyun",
+    "name": "仙宫云",
+    "en": "Xiangong Cloud",
+    "vendor": "仙宫云",
+    "category": "code",
+    "region": "cn",
+    "pricing": "paid",
+    "freeQuota": "新用户赠 5 元体验金",
+    "price": "按小时租卡，价位随卡型",
+    "url": "https://www.xiangongyun.com",
+    "tagline": "预装ComfyUI的算力卡",
+    "intro": "按小时租 GPU 的国产平台，镜像里预装 ComfyUI、Stable Diffusion 这类工作流，开机就能画图跑视频，不用自己配环境。",
+    "fitFor": [
+      "本地显卡跑不动工作流的创作者",
+      "想低成本试新模型的学生"
+    ],
+    "features": [
+      "预装 AI 绘画与视频镜像",
+      "按小时计费，随时开关机",
+      "支持持久化存储"
+    ],
+    "pros": [
+      "画图工作流开箱即用",
+      "小时计费，试错便宜"
+    ],
+    "cons": [
+      "热门时段卡型紧张",
+      "长期用不如包月划算"
+    ],
+    "alternatives": [
+      "autodl",
+      "compshare"
+    ],
+    "steps": [
+      "选镜像开机，进 WebUI 或 ComfyUI",
+      "跑完关机，作品存到网盘或持久盘",
+      "跑完把作品与模型存到持久盘再关机"
+    ],
+    "faq": [
+      {
+        "q": "体验金够用多久？",
+        "a": "5 元大约能开几小时入门卡型，具体看卡价。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 2,
+      "ease": 5,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.xiangongyun.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "code",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "xiaomi-ai-glasses-pro",
+    "name": "小米 AI 眼镜 Pro",
+    "en": "Xiaomi AI Glasses Pro",
+    "vendor": "小米",
+    "category": "chat",
+    "region": "cn",
+    "pricing": "paid",
+    "freeQuota": "硬件买断，AI 功能不另收费",
+    "price": "整机售价 2799 元档",
+    "url": "https://www.mi.com",
+    "tagline": "看向什么就能问什么",
+    "intro": "小米的 AI 眼镜，看到的东西可以直接提问，支持 21 种语言同声传译、4K 第一人称拍摄和虹膜支付，属于 AI 硬件形态。",
+    "fitFor": [
+      "想拍第一人称素材的创作者",
+      "出差需要随手同传的人"
+    ],
+    "features": [
+      "视觉问答：看向物体直接提问",
+      "21 种语言同声传译",
+      "4K 第一人称拍摄与虹膜支付"
+    ],
+    "pros": [
+      "戴着就能问，比掏手机快",
+      "同传与拍摄一体"
+    ],
+    "cons": [
+      "不是 AR 显示屏，别期待叠加画面",
+      "续航受拍摄强度影响大"
+    ],
+    "alternatives": [
+      "doubao",
+      "metaso"
+    ],
+    "steps": [
+      "配对手机 App 完成设置",
+      "长按唤醒提问或开始拍摄录音",
+      "先在弱网下试同传，确认延迟可接受"
+    ],
+    "faq": [
+      {
+        "q": "需要订阅吗？",
+        "a": "硬件买断，AI 功能不额外收费。"
+      }
+    ],
+    "score": {
+      "capability": 3,
+      "chinese": 5,
+      "free": 3,
+      "ease": 3,
+      "ecosystem": 4
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.mi.com"
+    ],
+    "platforms": [
+      "app"
+    ],
+    "tags": [
+      "cn-first",
+      "paid",
+      "multimodal"
+    ]
+  },
+  {
+    "slug": "xiaoyunque",
+    "name": "小云雀AI",
+    "en": "Xiaoyunque",
+    "vendor": "字节跳动",
+    "category": "video",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "非会员可限次体验，按积分消耗",
+    "price": "积分包与会员",
+    "url": "https://www.xiaoyunque.com",
+    "tagline": "画布加短剧Agent",
+    "intro": "字节的故事与短剧创作平台，自由画布配 Seedance 短剧 Agent，剧本、分镜到成片能一路生成，改画面靠拖拽。",
+    "fitFor": [
+      "AI 短剧与漫剧创作者",
+      "短视频博主与电商内容团队"
+    ],
+    "features": [
+      "自由画布排布分镜",
+      "Seedance 短剧 Agent 出片",
+      "剧本到成片一体化"
+    ],
+    "pros": [
+      "画布交互直观，改镜头快",
+      "字节系模型出片质量稳"
+    ],
+    "cons": [
+      "非会员额度很少",
+      "长片仍需逐镜修"
+    ],
+    "alternatives": [
+      "libtv",
+      "jimeng"
+    ],
+    "steps": [
+      "写剧本让 Agent 拆镜",
+      "画布上调整镜头顺序后合成导出",
+      "在画布上调整镜头顺序后再统一导出"
+    ],
+    "faq": [
+      {
+        "q": "免费能出片吗？",
+        "a": "非会员有限次体验额度，按积分消耗。"
+      }
+    ],
+    "score": {
+      "capability": 4,
+      "chinese": 5,
+      "free": 3,
+      "ease": 4,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.xiaoyunque.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "video-gen",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "yige",
+    "name": "文心一格",
+    "en": "Wenxin Yige",
+    "vendor": "百度",
+    "category": "image",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "每日免费生成 5 次基础分辨率",
+    "price": "按点数或会员付费",
+    "url": "https://yige.baidu.com",
+    "tagline": "中文提示词画国风",
+    "intro": "百度的 AI 绘画平台，中文提示词理解到位，古风、国漫、水墨这类本土风格出图稳，适合做封面与国潮配图。",
+    "fitFor": [
+      "做国风封面的内容创作者",
+      "需要国潮配图的运营"
+    ],
+    "features": [
+      "中文提示词直出",
+      "国风国漫水墨风格模型",
+      "图生图与局部重绘"
+    ],
+    "pros": [
+      "中文语义准，不用翻译提示词",
+      "国风效果突出"
+    ],
+    "cons": [
+      "写实人像一般",
+      "免费每天只有 5 次"
+    ],
+    "alternatives": [
+      "miaohua",
+      "liblibai"
+    ],
+    "steps": [
+      "中文写提示词选风格",
+      "出图后局部重绘，下载高清",
+      "用图生图迭代构图，别每次从零写提示词"
+    ],
+    "faq": [
+      {
+        "q": "每天免费几次？",
+        "a": "每日 5 次基础分辨率，高清需消耗点数。"
+      }
+    ],
+    "score": {
+      "capability": 3,
+      "chinese": 5,
+      "free": 3,
+      "ease": 4,
+      "ecosystem": 3
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://yige.baidu.com"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "image-gen",
+      "cn-first",
+      "free"
+    ]
+  },
+  {
+    "slug": "zdjianli",
+    "name": "职得AI简历",
+    "en": "Zhide Resume",
+    "vendor": "职得",
+    "category": "office",
+    "region": "cn",
+    "pricing": "freemium",
+    "freeQuota": "基础分析 + 1 次免费优化",
+    "price": "按次或会员付费",
+    "url": "https://www.zdjianli.cn",
+    "tagline": "拿真实岗位JD改简历",
+    "intro": "用真实招聘岗位的 JD 做匹配，指出简历哪段和岗位不对口、该补什么关键词，再给出一版改写，目标是过 HR 初筛。",
+    "fitFor": [
+      "应届生与转岗求职者",
+      "投递前想提高通过率的人"
+    ],
+    "features": [
+      "JD 关键词匹配打分",
+      "按岗位重写经历与技能栏",
+      "中文简历排版模板"
+    ],
+    "pros": [
+      "匹配逻辑贴近国内 HR 筛选习惯",
+      "改写建议可直接用"
+    ],
+    "cons": [
+      "免费只够一次",
+      "数据要自己保证真实"
+    ],
+    "alternatives": [
+      "yoo",
+      "zhitu"
+    ],
+    "steps": [
+      "上传简历并粘贴目标 JD",
+      "看匹配报告，按建议逐条改",
+      "改完导出，检查 ATS 能读到的关键词是否齐全"
+    ],
+    "faq": [
+      {
+        "q": "会编造经历吗？",
+        "a": "不会新增虚假经历，只改表述与侧重。"
+      }
+    ],
+    "score": {
+      "capability": 3,
+      "chinese": 5,
+      "free": 2,
+      "ease": 5,
+      "ecosystem": 2
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://www.zdjianli.cn"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "office",
+      "cn-first",
+      "paid"
+    ]
+  },
+  {
+    "slug": "zhuque",
+    "name": "朱雀AI检测",
+    "en": "Zhuque AI Detect",
+    "vendor": "腾讯",
+    "category": "office",
+    "region": "cn",
+    "pricing": "free",
+    "freeQuota": "游客每日文本图片各 5 次，登录后额度更高",
+    "price": "暂不收费",
+    "url": "https://matrix.tencent.com/ai-detect/ai_gen_txt",
+    "tagline": "查内容是不是AI写的",
+    "intro": "腾讯的 AIGC 检测工具，能判断文本、图片、视频是否由 AI 生成，给内容审核、论文自查和平台合规提供参考依据。",
+    "fitFor": [
+      "做内容审核的编辑与运营",
+      "担心 AIGC 占比的师生"
+    ],
+    "features": [
+      "文本 AIGC 检测与占比",
+      "图片与视频 AI 痕迹识别",
+      "检测报告可留存"
+    ],
+    "pros": [
+      "免费且腾讯出品",
+      "中文文本检测较准"
+    ],
+    "cons": [
+      "检测有误判，不能当唯一依据",
+      "改写过的文本容易漏判"
+    ],
+    "alternatives": [
+      "paperyy",
+      "paperxie"
+    ],
+    "steps": [
+      "粘贴文本或上传文件",
+      "看检测结论与可疑段落，再人工复核",
+      "把可疑段落单独再检一次，降低误判"
+    ],
+    "faq": [
+      {
+        "q": "检测结果准吗？",
+        "a": "只能作参考，误判客观存在，重要判断要人工复核。"
+      }
+    ],
+    "score": {
+      "capability": 3,
+      "chinese": 5,
+      "free": 5,
+      "ease": 5,
+      "ecosystem": 2
+    },
+    "verifiedAt": "2026-12-25",
+    "sources": [
+      "https://matrix.tencent.com/ai-detect/ai_gen_txt"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "tags": [
+      "office",
+      "cn-first",
+      "free"
     ]
   }
 ]
