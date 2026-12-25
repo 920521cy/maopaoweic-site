@@ -360,6 +360,12 @@ export const toolDetail = (ctx, tool) => {
   const alts = (tool.alternatives || []).map((s) => ctx.toolMap[s]).filter(Boolean);
   const related = ctx.articles.filter((a) => (a.relatedTools || []).includes(tool.slug)).slice(0, 4);
   const sameCat = ctx.byCat[tool.category].filter((t) => t.slug !== tool.slug).slice(0, 3);
+  // 同类工具座次：按综合评分排序，给工具页与榜单页之间建立交叉链接
+  const ranked = [...ctx.byCat[tool.category]].sort(
+    (a, b) => totalScore(b.score) - totalScore(a.score) || a.name.localeCompare(b.name, "zh")
+  );
+  const pos = ranked.findIndex((t) => t.slug === tool.slug) + 1;
+  const board = ranked.slice(0, 5);
 
   const body = `
 <div class="page-head">
@@ -456,6 +462,24 @@ export const toolDetail = (ctx, tool) => {
       </div>`
           : ""
       }
+
+      <h2>同类工具已排好座次</h2>
+      <p class="prose-p">${esc(cat.name)}类共 ${ranked.length} 个工具按综合评分排序，${esc(tool.name)} 当前第 ${pos} 位。评分口径与核验日期见 <a href="../../rankings/method/">评分方法</a>，榜单不接收付费排名。</p>
+      <div class="alt-list">
+        ${board
+          .map(
+            (t, i) => `<a class="card-line" href="../${t.slug}/">
+          <span class="card-line__icon" aria-hidden="true">${i + 1}</span>
+          <span class="card-line__body">
+            <span class="card-line__t">${esc(t.name)}${t.slug === tool.slug ? ' <span class="chip chip--sm">当前</span>' : ""}</span>
+            <span class="card-line__d">综合 ${totalScore(t.score).toFixed(1)} · ${esc(t.tagline)}</span>
+          </span>
+          <span class="card-line__arrow" aria-hidden="true">→</span>
+        </a>`
+          )
+          .join("\n        ")}
+      </div>
+      <p class="meta">第 ${pos} / ${ranked.length} 位 · <a href="../../rankings/${cat.slug}/">看完整的 ${esc(cat.name)} 榜单 →</a></p>
     </div>
 
     <aside class="detail-aside">
