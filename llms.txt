@@ -306,6 +306,7 @@
 - [普通人用文心一言能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-wenxin/)：文心一言的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用问小白能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-wenxiaobai/)：问小白的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用蛙蛙写作能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-wawa/)：蛙蛙写作的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 Viggle 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-viggle/)：Viggle 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Veo 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-veo/)：Veo 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 v0 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-v0/)：v0 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Upscayl 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-upscayl/)：Upscayl 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -342,9 +343,11 @@
 - [普通人用 MiniMax 语音能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-minimax-audio/)：MiniMax 语音的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Meta AI 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-meta-ai/)：Meta AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用美图设计室能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-meitu-design/)：美图设计室的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 Medeo 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-medeo/)：Medeo 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Manus 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-manus/)：Manus 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Make 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-make/)：Make 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Luma Dream Machine 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-luma/)：Luma Dream Machine 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 LTX Studio 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-ltx/)：LTX Studio 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用通义灵码能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-lingma/)：通义灵码的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 LiblibAI 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-liblibai/)：LiblibAI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Leonardo.Ai 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-leonardo/)：Leonardo.Ai 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -360,7 +363,9 @@
 - [普通人用讯飞智文能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-iflywen/)：讯飞智文的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用讯飞配音能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-iflytek-voice/)：讯飞配音的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Ideogram 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-ideogram/)：Ideogram 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用腾讯混元视频能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-hunyuan-video/)：腾讯混元视频的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 HuggingChat 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-huggingchat/)：HuggingChat 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 Higgsfield 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-higgsfield/)：Higgsfield 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 HeyGen 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-heygen/)：HeyGen 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用海绵音乐能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-haimian/)：海绵音乐的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Grok 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-grok/)：Grok 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -776,11 +781,6 @@
 - [Dify 还是 FastGPT？按场景给结论](https://maopaoweic.top/articles/vs-dify-fastgpt/)：Dify 与 FastGPT 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [扣子 Coze 还是腾讯元器？按场景给结论](https://maopaoweic.top/articles/vs-coze-yuanqi/)：扣子 Coze 与 腾讯元器 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [扣子 Coze 还是 FastGPT？按场景给结论](https://maopaoweic.top/articles/vs-coze-fastgpt/)：扣子 Coze 与 FastGPT 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
-- [普通人用 Viggle 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-viggle/)：Viggle 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 Medeo 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-medeo/)：Medeo 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 LTX Studio 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-ltx/)：LTX Studio 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用腾讯混元视频能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-hunyuan-video/)：腾讯混元视频的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 Higgsfield 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-higgsfield/)：Higgsfield 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Soundraw 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-soundraw/)：Soundraw 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 PlayHT 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-playht/)：PlayHT 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Murf AI 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-murf/)：Murf AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
