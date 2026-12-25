@@ -32,7 +32,7 @@
 <link rel="stylesheet" href="../../assets/v2/css/base.css">
 <link rel="stylesheet" href="../../assets/v2/css/components.css">
 <link rel="stylesheet" href="../../assets/v2/css/pages.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"普通人用 Claude Code 能做什么？5 个可以直接照做的玩法","description":"Claude Code 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。","datePublished":"2026-12-13","dateModified":"2026-12-13","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/use-claude-code/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"普通人用 Claude Code 能做什么？5 个可以直接照做的玩法","description":"Claude Code 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。","datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/use-claude-code/"}</script>
 </head>
 <body id="top">
 
@@ -84,7 +84,7 @@
     <p class="page-head__sub">Claude Code 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</p>
     <div class="row-article__meta article-meta">
       <a class="tag-type" href="../../articles/type/playbook/">玩法清单</a>
-      <span>2026 年 12 月 13 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>5 分钟读完</span>
+      <span>2026 年 12 月 26 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
     </div>
   </div>
 </div>
@@ -93,54 +93,53 @@
   <div class="wrap-wide wrap-read">
     <article class="prose">
       <h2>要点速览</h2>
-<ul><li><strong>一句话</strong>：在终端里改整个仓库</li><li><strong>免费额度</strong>：无免费额度，随订阅或 API 计费</li><li><strong>付费方案</strong>：包含在 Claude 订阅内或按 API 用量</li><li><strong>支持平台</strong>：desktop / api</li><li><strong>适合</strong>：熟悉命令行的后端/全栈工程师、要批量重构老项目的人、想让 AI 直接跑测试修 bug 的人</li></ul>
-<p>Claude Code 不是只能干一件事。在终端里改整个仓库。这 5 个玩法覆盖了它最常用的场景，每个都写清了步骤、产出和要留意的点。</p>
-<p><strong>动手之前</strong>：在干净分支的项目目录里安装并登录 CLI。这一步是公共准备，做完之后 5 个玩法可以直接开始。</p>
+<ul><li><strong>一句话定位</strong>：在终端里工作的编程代理，能读项目、改文件、跑测试并参与 Git 流程，适合看得懂代码差异的开发者</li><li><strong>谁适合用</strong>：熟悉命令行的工程师、要批量重构老项目的人、想让 AI 跑测试修小问题的人</li><li><strong>免费范围</strong>：没有稳定免费额度，随订阅或 API 用量计费，以官网为准</li><li><strong>上手门槛</strong>：要会用终端、看得懂 diff 和测试输出，误改风险较高</li><li><strong>最省事的玩法</strong>：先让它只读代码、解释某个模块，建立信任后再让它改明确的小问题</li></ul>
 <h2>为什么普通人值得试这个工具</h2>
-<p>它最值钱的地方不是「什么都能做」，而是这几点能力：终端内直接读写项目文件；自主执行命令与测试；跨文件重构与迁移；可接入 MCP 扩展工具。它的价值在于把专业工具的操作门槛换成了「把需求说清楚」，后者大多数人练两次就会。</p>
-<p>它的投入曲线是前陡后平：开头熟悉要花时间，之后同类任务越做越快。</p>
+<p>编辑器里的补全工具擅长写下一行，而 Claude Code 这类命令行代理更接近&quot;接到一个任务后自己动手&quot;：它可以在项目目录中读取多个文件、制定修改步骤、执行命令和测试，再把改动以 diff 的形式交给你审查。对跨文件重构、补测试、升级依赖这类步骤明确但繁琐的工作，能减少大量复制粘贴和来回切换。</p>
+<p>它和 Git 工作流贴合，适合在独立分支上让它完成改动，你逐条 review 后再提交。长任务上下文相对稳定，也能通过扩展能力连接更多工具。对有判断力的开发者，它是一个执行力很强的结对助手；但对看不懂代码的人，它直接改文件、执行命令的能力也意味着更高风险。</p>
+<p>关键原则是：干净分支、小任务、勤审查、自己提交。不要在有大量未提交改动的目录里让它放手操作，也不要把它的命令输出当作必然正确。</p>
 <h2>5 个可以直接照做的玩法</h2>
-<h3>玩法 1：写一条 SQL</h3>
-<p><strong>怎么做</strong>：说清表结构、字段含义、要什么结果；要求给出 SQL 并解释每个条件；在只读库上先跑一次。</p>
-<p><strong>产出</strong>：一条可用的查询　　<strong>耗时</strong>：约 8 分钟</p>
-<p><strong>适合</strong>：第一次用这个工具、想先跑通流程的人</p>
-<blockquote><p>涉及删除更新，先在事务里试</p></blockquote>
-<h3>玩法 2：生成并解释正则</h3>
-<p><strong>怎么做</strong>：给出要匹配与要排除的样例；要求给出正则并逐段解释；用边界样例测一遍。</p>
-<p><strong>产出</strong>：一条可维护的正则　　<strong>耗时</strong>：约 6 分钟</p>
-<p><strong>适合</strong>：本周就要交东西、需要一个能直接用的成品的人</p>
-<blockquote><p>正则容易过度匹配，边界样例必须测</p></blockquote>
-<h3>玩法 3：解释一条报错</h3>
-<p><strong>怎么做</strong>：贴完整堆栈，不要只贴最后一行；要求按「原因—影响—修法」回答；改完再跑确认。</p>
-<p><strong>产出</strong>：一个明确的修复方向　　<strong>耗时</strong>：约 8 分钟</p>
-<p><strong>适合</strong>：已经有固定需求、想把流程做成模板反复用的人</p>
-<blockquote><p>版本差异会导致答案不对，报上版本号</p></blockquote>
-<h3>玩法 4：写接口文档</h3>
-<p><strong>怎么做</strong>：贴入路由与参数定义；要求输出请求示例、响应示例、错误码；补上鉴权与限流说明。</p>
-<p><strong>产出</strong>：一份可直接给前端的文档　　<strong>耗时</strong>：约 15 分钟</p>
-<p><strong>适合</strong>：手里有现成素材、想快速验证效果值不值得付费的人</p>
-<blockquote><p>示例值要真实，别用 foo/bar</p></blockquote>
-<h3>玩法 5：做一个页面原型</h3>
-<p><strong>怎么做</strong>：描述信息层级与交互，不要描述颜色；要求先出结构再出样式；确认结构后再让它写代码。</p>
-<p><strong>产出</strong>：一个可点的原型　　<strong>耗时</strong>：约 25 分钟</p>
-<p><strong>适合</strong>：愿意多试一轮、想把这个工具用到上限的人</p>
-<blockquote><p>先结构后样式，反过来会反复改</p></blockquote>
+<h3>玩法 1：快速理解陌生代码库</h3>
+<p><strong>怎么做</strong>：在项目根目录启动，先要求它梳理目录结构、入口文件和核心调用链，并指出关键模块；让它引用具体文件和行号，再针对某个函数追问，而不是只听概括。</p>
+<p><strong>产出</strong>：一份带文件位置的代码导览　　<strong>耗时</strong>：约 20 分钟</p>
+<p><strong>适合谁</strong>：刚接手老项目或新仓库的开发者</p>
+<p>它的理解可能不完整，关键结论要打开对应文件确认，避免基于错误前提改动。</p>
+<h3>玩法 2：修复明确的小 bug</h3>
+<p><strong>怎么做</strong>：在干净分支上描述问题和复现步骤，让它先定位原因、给出修改方案，再动手；改动后让它运行相关测试，你逐条查看 diff，确认无误再自己提交。</p>
+<p><strong>产出</strong>：一个带测试验证的修复提交　　<strong>耗时</strong>：约 30 分钟</p>
+<p><strong>适合谁</strong>：有一定代码审查能力的工程师</p>
+<p>涉及数据删除、权限、支付的修改要额外谨慎，不能因为测试通过就忽略业务逻辑审查。</p>
+<h3>玩法 3：批量补单元测试</h3>
+<p><strong>怎么做</strong>：指定一个模块或函数，让它分析边界条件并补充测试用例；先运行现有测试确认基线，再让它新增测试，检查测试是否真的覆盖异常分支，而不是只生成能通过的空泛断言。</p>
+<p><strong>产出</strong>：一组可运行的测试文件　　<strong>耗时</strong>：约 30–60 分钟</p>
+<p><strong>适合谁</strong>：要提升老项目测试覆盖率的团队</p>
+<p>AI 可能写出&quot;为了通过而通过&quot;的测试，断言有效性需要人工判断。</p>
+<h3>玩法 4：跨文件重构和依赖升级</h3>
+<p><strong>怎么做</strong>：把重构目标拆成小步骤，例如统一命名、替换某个旧接口、升级一个依赖；每完成一步就运行构建和测试，出错时让它根据报错修正，分步提交以便回滚。</p>
+<p><strong>产出</strong>：一系列小而清晰的重构提交　　<strong>耗时</strong>：视项目规模而定</p>
+<p><strong>适合谁</strong>：处理技术债和框架迁移的开发者</p>
+<p>大范围重构不要一次性合并，保持每个提交可审查、可回退，并在合并前走团队正常评审。</p>
+<h3>玩法 5：自动化脚本和命令行工作流</h3>
+<p><strong>怎么做</strong>：让它帮你编写数据处理、日志分析或批量重命名脚本，先在少量样本上试运行；涉及删除、覆盖和网络请求的命令，先让它解释影响范围并备份数据。</p>
+<p><strong>产出</strong>：可重复使用的本地脚本　　<strong>耗时</strong>：约 20 分钟</p>
+<p><strong>适合谁</strong>：要处理重复开发或运维杂活的技术用户</p>
+<p>任何带 <code>rm</code>、强制覆盖、数据库写入的操作都要人工确认，避免在错误目录执行造成不可逆损失。</p>
 <h2>从哪个玩法开始</h2>
-<p>第一次只做玩法 1，第二次挑玩法 2 或 3 对着真实任务做，其余留到以后——Claude Code 的核心能力是「终端内直接读写项目文件」，把这一件事做熟，比什么都试一遍有用。</p>
-<p>跑通的标志是不用二次加工。如果每次都要补半天，问题通常在提示词和素材，而不在工具。</p>
+<p>从玩法 1 开始，而且第一轮只让它读和解释，不允许改文件。用一个你熟悉的模块验证它的理解是否准确，再逐步开放玩法 2 的小修改。</p>
+<p>测试和重构（玩法 3、4）建议在有版本控制和测试基线的项目里进行，脚本自动化（玩法 5）务必先小样本演练。</p>
 <h2>哪些任务别指望它做</h2>
-<ul><li>需要付费订阅或 API</li><li>误改风险高，必须看 diff</li><li>需要你签字负责的判断：合同条款、医疗建议、法律结论，它只能辅助</li><li>需要真实身份与资质的场景：官方申报、实名认证材料</li><li>你不愿意公开的内容：涉及客户隐私、未公开的商业数据，先脱敏</li></ul>
+<ul><li>零代码基础也能安全使用，看不懂 diff 就无法判断它改了什么</li><li>在脏工作区和生产环境直接放手执行高风险命令</li><li>保证复杂业务逻辑、架构决策和安全设计一定正确</li><li>无需付费和 API 成本，具体计费以官网为准</li><li>替代代码评审、测试和团队的上线流程</li></ul>
 <h2>常见问题</h2>
 <p><strong>安全吗？</strong></p>
-<p>它会真实改文件、执行命令。务必在干净分支上跑，逐条 review diff，别在有未提交改动的目录里直接放手。</p>
+<p>它会真实读写文件并执行命令。务必在独立分支、可回滚的环境中使用，逐条审查 diff，不要在有未提交改动或生产凭据的目录里盲目授权。</p>
 <p><strong>需要什么基础？</strong></p>
-<p>要会用终端、看得懂 diff 和测试输出，否则出问题无法判断。</p>
-<p><strong>这 5 个玩法要付费才能做吗？</strong></p>
-<p>不一定。先用免费额度（无免费额度，随订阅或 API 计费）跑玩法 1 和 2，跑得动再谈订阅，年付尤其要慎重。</p>
+<p>要会使用终端、运行测试并理解代码差异，否则出现误改或报错时难以判断和恢复。</p>
+<p><strong>和 Cursor、Codex 怎么选？</strong></p>
+<p>Claude Code 偏终端内的自主代理和长任务；Cursor 偏编辑器内的可视化协作；Codex 偏云端沙箱和 PR 流程，可按自己的开发习惯搭配。</p>
 <h2>本文涉及的工具</h2>
-<ul><li><a href="../../tools/claude-code/">Claude Code 工具页与免费额度</a></li><li><a href="../../articles/tool-claude-code/">Claude Code 怎么用：从注册到第一份成果</a></li></ul>
+<ul><li><a href="/tools/claude-code/">Claude Code 工具页与计费说明</a></li><li><a href="/articles/tool-claude-code/">Claude Code 怎么用：终端里的编程代理</a></li><li><a href="/tools/cursor/">Cursor 工具页</a></li></ul>
 <h2>接着读这几篇</h2>
-<ul><li><a href="../../rankings/code/">编程开发排行榜</a>：同类工具座次与评分明细</li><li><a href="../../rankings/method/">评分方法与权重</a></li><li><a href="../../online/tool-finder/">AI 工具选择器</a></li><li><a href="../../articles/">全部玩法清单</a></li></ul>
+<ul><li><a href="/rankings/code/">编程开发排行榜</a></li><li><a href="/articles/ai-tool-choose/">怎么挑第一个 AI 工具</a></li><li><a href="/articles/free-ai-tools/">免费 AI 工具清单</a></li></ul>
     </article>
 
     <div class="article-tools">
@@ -165,7 +164,7 @@
 
     <nav class="prev-next" aria-label="上一篇下一篇">
       <a href="../../articles/use-codex-cli/"><span>上一篇</span>普通人用 Codex 能做什么？5 个可以直接照做的玩法</a>
-      <a href="../../articles/use-aippt/"><span>下一篇</span>普通人用 AiPPT 能做什么？5 个可以直接照做的玩法</a>
+      <a href="../../articles/use-bing-copilot/"><span>下一篇</span>普通人用 Copilot 网页版能做什么？5 个可以直接照做的玩法</a>
     </nav>
 
     <div class="article-related">
