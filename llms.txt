@@ -317,6 +317,7 @@
 - [Vidnoz怎么用：一天一条多语种讲解片](https://maopaoweic.top/articles/tool-vidnoz/)：Vidnoz 上手指南：形象与语言怎么选、免费 60 秒怎么用出价值、语速与断句怎么调、多语种培训三种实战用法、每日 30 积分限制、常见坑，以及和 KreadoAI、HeyGen 的对比。
 - [Veo怎么用：电影感镜头加同步音效](https://maopaoweic.top/articles/tool-veo/)：Veo 上手指南：在 Gemini 与 Flow 里怎么进视频生成、英文运镜词怎么写、静帧转视频的流程、品牌短片三种实战用法、订阅与网络门槛、常见坑，以及和 Sora、Runway 的对比。
 - [Upscayl 怎么用：离线放大图片，不上传也能补细节](https://maopaoweic.top/articles/tool-upscayl/)：Upscayl 完整上手指南：模型怎么选、2 倍还是 4 倍怎么定、三种实战用法、适合谁、硬件要求、常见坑，以及和美图、Stable Diffusion 放大的对比。
+- [Udio怎么用：先出30秒再续写成整首](https://maopaoweic.top/articles/tool-udio/)：Udio 上手指南：为什么先试片段再续写、局部重混能救哪一段、分轨下载后怎么混音、BGM 与小样三种实战用法、免费档不可商用、常见坑，以及和 Suno 的差别。
 - [吐司 TusiArt 怎么用：先复现别人的参数，再改自己的](https://maopaoweic.top/articles/tool-tusiart/)：吐司 TusiArt 完整上手指南：工作流怎么复现、种子与参数怎么固定、适合谁、上手前准备、分步操作、免费算力与购买、常见坑，以及和 LiblibAI、即梦的对比。
 - [TurboScribe怎么用：批量转写并导出SRT](https://maopaoweic.top/articles/tool-turboscribe/)：TurboScribe 上手指南：134 种语言怎么选、批量队列怎么排、校对为什么不能省、会议与采访三种实战用法、免费每日 3 个文件 30 分钟限制、常见坑，以及和其他转写工具的对比。
 - [TTSMaker怎么用：免费配音先试听三个音色](https://maopaoweic.top/articles/tool-ttsmaker/)：TTSMaker 上手指南：为什么不用注册就能试听、长文分段合成的字数控制、下载后为什么要统一响度、课件与短视频旁白三种实战用法、单次字数限制、常见坑，以及和讯飞配音的对比。
@@ -357,6 +358,7 @@
 - [Paperpal怎么用：投稿前先过语言和格式](https://maopaoweic.top/articles/tool-paperpal/)：Paperpal 上手指南：目标期刊选了为什么重要、学术润色跟普通语法检查的差别、术语为什么必须人工核对、投稿前三种实战用法、1000 词免费边界、常见坑，以及和 Grammarly 的对比。
 - [OpusClip怎么用：一条长视频切出十几条](https://maopaoweic.top/articles/tool-opusclip/)：OpusClip 上手指南：高光片段怎么挑、竖屏裁切怎么跟住人、字幕与关键词高亮怎么设、矩阵运营三种实战用法、免费分钟数怎么算、常见坑，以及和剪映、快剪辑的对比。
 - [NovelAI 怎么用：把设定写进记忆区，长篇才不崩](https://maopaoweic.top/articles/tool-novelai/)：NovelAI 完整上手指南：长篇设定记忆怎么用、生成参数怎么调、AI 配图怎么用、适合谁、上手前准备、分步操作、订阅成本、常见坑，以及和蛙蛙写作的对比。
+- [Notta怎么用：多语混说的会议纪要](https://maopaoweic.top/articles/tool-notta/)：Notta 上手指南：多语言混说怎么识别、发言人区分有什么用、AI 摘要与待办怎么核对、跨国会议与访谈三种实战用法、免费分钟数、常见坑，以及和通义听悟的对比。
 - [Notion AI怎么用：先整理页面再问它](https://maopaoweic.top/articles/tool-notion-ai/)：Notion AI 上手指南：为什么资料结构决定回答质量、跨页面问答怎么问才准、周报与会议纪要怎么套模板、团队知识库三种实战用法、无免费档的成本、常见坑，以及和飞书AI、WPS AI 的对比。
 - [NotebookLM 怎么用：把一堆资料变成可核查的笔记和播客](https://maopaoweic.top/articles/tool-notebooklm/)：NotebookLM 完整上手指南：多来源导入怎么用、引用怎么核、播客音频怎么生成、适合谁、上手前准备、分步操作、免费额度、常见坑，以及和 ima、ChatPDF 的对比。
 - [NightCafe 怎么用：靠社区挑战把提示词练出来](https://maopaoweic.top/articles/tool-nightcafe/)：NightCafe 完整上手指南：算法怎么选、每日挑战怎么练手、点数怎么攒、三种实战用法、免费与订阅、常见坑，以及和 Leonardo、SeaArt 的对比。
@@ -412,6 +414,7 @@
 - [Ideogram 怎么用：海报上的字终于能写对](https://maopaoweic.top/articles/tool-ideogram/)：Ideogram 完整上手指南：图上文字怎么写得准、三种典型实战用法、风格预设怎么选、适合谁、成本、常见坑，以及和 DALL·E 3、Recraft 的对比。
 - [腾讯混元3D 怎么用：文图出模型，省掉建模的第一步](https://maopaoweic.top/articles/tool-hunyuan3d/)：腾讯混元3D 完整上手指南：图生 3D 怎么用、拓扑与 UV 怎么修、三种实战用法、免费次数与计费、常见坑，以及和 Meshy、Tripo 的对比。
 - [混元视频怎么用：开源模型也能出片](https://maopaoweic.top/articles/tool-hunyuan-video/)：腾讯混元视频上手指南：网页端免费试、提示词怎么写、本地部署的门槛与取舍、三种实战用法、免费额度、常见坑，以及和万象、可灵、即梦的对比。
+- [绘影字幕怎么用：识别翻译一条链出双语字幕](https://maopaoweic.top/articles/tool-huiyingzimu/)：绘影字幕上手指南：人声识别自动打轴的原理、双语字幕怎么做、按分钟计费怎么控制成本、短视频与跨境内容三种实战用法、首次 5 分钟免费、常见坑，以及和 Notta、TurboScribe 的对比。
 - [HuggingChat 怎么用：不买显卡也能把开源模型试一遍](https://maopaoweic.top/articles/tool-huggingchat/)：HuggingChat 完整上手指南：开源模型怎么切换对比、选型后怎么看部署要求、适合谁、上手前准备、分步操作、免费额度、常见坑，以及和 Poe、Le Chat 的对比。
 - [Higgsfield怎么用：运镜模板做出钩子镜头](https://maopaoweic.top/articles/tool-higgsfield/)：Higgsfield 上手指南：预设运镜怎么挑、强度怎么调、钩子镜头怎么设计、短视频与广告三种实战用法、免费次数怎么省、常见坑，以及和 Luma、Runway、Pika 的对比。
 - [HI简历怎么用：把JD贴进来逐条对照](https://maopaoweic.top/articles/tool-hicv/)：HI简历上手指南：JD 匹配报告怎么读、缺口是补经历还是改表述、按岗位重写经历怎么做、投递前三改三种实战用法、免费次数、常见坑，以及和 YOO 简历、职徒简历的对比。
@@ -440,6 +443,7 @@
 - [豆包怎么用：中文写作与日常问答的默认入口](https://maopaoweic.top/articles/tool-doubao/)：豆包完整上手指南：它为什么适合中文日常任务、适合谁、上手前准备、分步操作、免费范围、常见坑，以及和 DeepSeek、Kimi 的横向对比。
 - [DomoAI怎么用：把实拍一条条转成动漫](https://maopaoweic.top/articles/tool-domoai/)：DomoAI 上手指南：视频转绘怎么分段、画风怎么选不漂、运镜词怎么写、二创与动漫素材三种实战用法、每日免费额度、肖像授权风险、常见坑，以及和 Runway、GoEnhance 的对比。
 - [钉钉AI怎么用：群消息和会议自动整理](https://maopaoweic.top/articles/tool-dingtalk-ai/)：钉钉 AI 上手指南：会议纪要怎么开、群摘要怎么用、企业知识库怎么接、三种实战用法、企业版价格怎么谈、常见坑，以及和飞书 AI、WPS AI 的对比。
+- [Descript怎么用：改文字就等于剪视频](https://maopaoweic.top/articles/tool-descript/)：Descript 上手指南：文字稿驱动剪辑的原理、删口误为什么这么快、AI 补录怎么保持音色一致、口播与访谈三种实战用法、免费转写时长、常见坑，以及和剪映的对比。
 - [DeepSeek 怎么用：把「想清楚」这件事交给它](https://maopaoweic.top/articles/tool-deepseek/)：DeepSeek 完整上手指南：推理模式什么时候开、适合谁、上手前准备、分步操作、免费与 API 怎么选、常见坑，以及和豆包、Kimi 的横向对比。
 - [DeepL怎么用：整份合同翻完格式不乱](https://maopaoweic.top/articles/tool-deepl/)：DeepL 上手指南：术语表怎么建、整份文档翻译怎么不出错、数字与否定句怎么核、合同与论文三种实战用法、免费档字数限制、常见坑，以及和沉浸式翻译、彩云的对比。
 - [DALL·E 3 怎么用：会听人话的绘图能力，适合把想法说清的人](https://maopaoweic.top/articles/tool-dalle/)：DALL·E 3 完整上手指南：在 ChatGPT 里怎么出图、怎么用一句话改图、三种典型实战用法、适合谁、成本、常见坑，以及和 Midjourney、即梦的对比。
@@ -449,6 +453,7 @@
 - [Claude 怎么用：一份长文从头改到尾不出戏](https://maopaoweic.top/articles/tool-claude/)：Claude 完整上手指南：长文写作与代码审阅怎么用、适合谁、上手前准备、分步操作、免费档与订阅怎么选、常见坑，以及和 ChatGPT 的横向对比。
 - [Civitai 怎么用：先看示例参数，再下载模型](https://maopaoweic.top/articles/tool-civitai/)：Civitai 完整上手指南：模型与 LoRA 怎么找、示例参数怎么复现、许可怎么确认、三种实战用法、Buzz 计费、常见坑，以及和 LiblibAI、SeaArt 的对比。
 - [Cherry Studio 怎么用：一个窗口切换多家模型](https://maopaoweic.top/articles/tool-cherrystudio/)：Cherry Studio 完整上手指南：多模型客户端怎么配、本地知识库怎么建、适合谁、上手前准备、分步操作、免费与 Key 成本、常见坑，以及和 Chatbox、OpenRouter 的对比。
+- [ChatTTS怎么用：开源的对话语音模型](https://maopaoweic.top/articles/tool-chattts/)：ChatTTS 上手指南：为什么必须自己部署、韵律参数怎么调、随机种子为什么要多试几条、本地隐私与开发用途三种实战用法、非商用授权边界、常见坑，以及和 Vocu悟声的对比。
 - [ChatPPT怎么用：像聊天一样改幻灯片](https://maopaoweic.top/articles/tool-chatppt/)：ChatPPT 上手指南：怎么把要求说清楚、追加修改为什么比重新生成好、一键美化什么时候用、汇报与课件三种实战用法、免费额度边界、常见坑，以及和博思AIPPT、WPS AI 的对比。
 - [ChatPDF怎么用：读合同先问核心结论](https://maopaoweic.top/articles/tool-chatpdf/)：ChatPDF 上手指南：为什么要先问结论再问细节、页码标注怎么用来核对、扫描件为什么识别差、合同与论文三种实战用法、免费页数限制、常见坑，以及和 Kimi、Notion AI 的对比。
 - [ChatGPT 怎么用：从零到第一份可用成果的完整步骤](https://maopaoweic.top/articles/tool-chatgpt/)：ChatGPT 完整上手指南：强在哪、适合谁、上手前准备、分步操作、免费档与订阅怎么选、国内使用的坑，以及和 Claude、DeepSeek 的横向对比。
@@ -734,7 +739,6 @@
 - [普通人用网易天音能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-tianyin/)：网易天音的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Resemble AI 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-resemble/)：Resemble AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Beautiful.ai 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-beautiful-ai/)：Beautiful.ai 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [Udio 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-udio/)：Udio（Udio）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [普通人用腾讯会议 AI 小助手能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-tencent-meeting-ai/)：腾讯会议 AI 小助手的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Monica 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-monica/)：Monica 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 MindShow 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-mindshow/)：MindShow 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -792,14 +796,12 @@
 - [普通人用光速写作能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-guangsu/)：光速写作的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用公文宝能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-gongwenbao/)：公文宝的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 GoEnhance AI 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-goenhance/)：GoEnhance AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [Descript 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-descript/)：Descript（Descript）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [普通人用绘蛙能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-ihuiwa/)：绘蛙的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用腾讯混元3D 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-hunyuan3d/)：腾讯混元3D 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用绘影字幕能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-huiyingzimu/)：绘影字幕的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 HI简历能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-hicv/)：HI简历的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用鹤写AI 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-hexieai/)：鹤写AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [Otter 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-otter/)：Otter（Otter.ai）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
-- [Notta 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-notta/)：Notta（Notta）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [普通人用开拍能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-kaipai/)：开拍的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用巨日禄能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-jurilu/)：巨日禄的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 jpgHD 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-jpghd/)：jpgHD 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -886,9 +888,7 @@
 - [AutoDL 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-autodl/)：AutoDL（AutoDL）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [Google Antigravity 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-antigravity/)：Google Antigravity（Google Antigravity）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [优云智算 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-compshare/)：优云智算（Compshare）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
-- [ChatTTS 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-chattts/)：ChatTTS（ChatTTS）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [fal.ai 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-fal/)：fal.ai（fal.ai）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
-- [绘影字幕 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-huiyingzimu/)：绘影字幕（Huiying Zimu）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [Landbase 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-landbase/)：Landbase（Landbase）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [LobsterAI 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-lobsterai/)：LobsterAI（LobsterAI）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [潞晨云 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-luchentech/)：潞晨云（Luchen Cloud）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
