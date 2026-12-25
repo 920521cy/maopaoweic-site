@@ -293,14 +293,17 @@
 
 ## 教程
 - [普通人用腾讯元宝能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-yuanbao/)：腾讯元宝的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用WPS AI能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-wps-ai/)：WPS AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用通义万相能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-wanxiang/)：通义万相的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用Vidu能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-vidu/)：Vidu 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用通义听悟能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-tingwu/)：通义听悟的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用天工AI能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-tiangong/)：天工 AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用Suno能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-suno/)：Suno 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用Stable Diffusion能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-stable-diffusion/)：Stable Diffusion 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用Runway能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-runway/)：Runway 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用Pika能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-pika/)：Pika 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用Perplexity能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-perplexity/)：Perplexity 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用Notion AI能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-notion-ai/)：Notion AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用纳米AI搜索能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-nami/)：纳米 AI 搜索的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用魔音工坊能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-moyin/)：魔音工坊的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用Midjourney能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-midjourney/)：Midjourney 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -310,7 +313,9 @@
 - [普通人用即梦AI能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-jimeng/)：即梦 AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用剪映能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-jianying/)：剪映的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用海螺AI能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-hailuo/)：海螺 AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用Gamma能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-gamma/)：Gamma 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用Fish Audio能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-fish-audio/)：Fish Audio 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用飞书智能伙伴能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-feishu-ai/)：飞书智能伙伴的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用ElevenLabs能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-elevenlabs/)：ElevenLabs 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用豆包能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-doubao/)：豆包的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用DeepSeek能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-deepseek/)：DeepSeek 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -594,11 +599,6 @@
 - [通义千问还是 Kimi？按场景给结论](https://maopaoweic.top/articles/vs-qwen-kimi/)：通义千问 与 Kimi 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [秘塔 AI 搜索还是天工 AI？按场景给结论](https://maopaoweic.top/articles/vs-metaso-tiangong/)：秘塔 AI 搜索 与 天工 AI 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [秘塔 AI 搜索还是夸克？按场景给结论](https://maopaoweic.top/articles/vs-metaso-quark-ai/)：秘塔 AI 搜索 与 夸克 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
-- [普通人用 WPS AI 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-wps-ai/)：WPS AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用通义听悟能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-tingwu/)：通义听悟的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 Notion AI 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-notion-ai/)：Notion AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 Gamma 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-gamma/)：Gamma 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用飞书智能伙伴能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-feishu-ai/)：飞书智能伙伴的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [2026 年值得用的 6 个图像生成工具](https://maopaoweic.top/articles/roundup-image/)：按统一评分口径挑出的 6 个图像生成工具，每个写清解决什么问题、适合谁、免费额度，以及什么情况下别选它。
 - [Excel 公式不会写？把表结构和需求说清楚就行](https://maopaoweic.top/articles/excel-formula/)：与其背函数，不如学会怎么描述需求。附一份能直接套用的提问模板。
 - [豆包第一周：从会问到一个能干活的助手](https://maopaoweic.top/articles/doubao-first-week/)：七天计划，把豆包从"聊天玩具"变成写作、读文件、做计划的日常工具。
