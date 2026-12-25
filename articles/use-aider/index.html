@@ -32,7 +32,7 @@
 <link rel="stylesheet" href="../../assets/v2/css/base.css">
 <link rel="stylesheet" href="../../assets/v2/css/components.css">
 <link rel="stylesheet" href="../../assets/v2/css/pages.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"普通人用 Aider 能做什么？5 个可以直接照做的玩法","description":"Aider 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。","datePublished":"2026-11-23","dateModified":"2026-11-23","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/use-aider/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"普通人用 Aider 能做什么？5 个可以直接照做的玩法","description":"Aider 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。","datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/use-aider/"}</script>
 </head>
 <body id="top">
 
@@ -84,7 +84,7 @@
     <p class="page-head__sub">Aider 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</p>
     <div class="row-article__meta article-meta">
       <a class="tag-type" href="../../articles/type/playbook/">玩法清单</a>
-      <span>2026 年 11 月 23 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>5 分钟读完</span>
+      <span>2026 年 12 月 26 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
     </div>
   </div>
 </div>
@@ -93,54 +93,55 @@
   <div class="wrap-wide wrap-read">
     <article class="prose">
       <h2>要点速览</h2>
-<ul><li><strong>一句话</strong>：命令行里改代码的老手工具</li><li><strong>免费额度</strong>：开源软件免费，需自备模型 API Key（按量付费）</li><li><strong>付费方案</strong>：免费（模型费用另计）</li><li><strong>支持平台</strong>：desktop</li><li><strong>适合</strong>：习惯终端工作流的开发者、想自己控模型与成本、需要自动生成提交记录</li></ul>
-<p>Aider 不是只能干一件事。命令行里改代码的老手工具。5 个玩法，从最轻的开始：每个都告诉你做什么、得到什么、花多久。</p>
-<p><strong>动手之前</strong>：装好后先在一个小仓库试单文件修改。账号和基础设置一次搞定，接下来 5 个玩法无需重复操作。</p>
+<ul><li><strong>一句话定位</strong>：开源命令行 AI 编程工具，在终端里让它改文件并自动生成 git 提交，适合习惯命令行、想完全掌控上下文的开发者</li><li><strong>谁适合用</strong>：习惯终端的开发者、想自己选模型与控成本的团队、需要在本地仓库里批量改代码的人</li><li><strong>免费范围</strong>：软件开源免费，但需自备模型接口密钥并按量付费，以官网为准</li><li><strong>上手门槛</strong>：需要命令行基础，没有图形界面、配置要花时间</li><li><strong>最省事的玩法</strong>：在干净的 git 分支里跑一次&quot;改一个小函数&quot;，看它提交的 diff 是否干净</li></ul>
 <h2>为什么普通人值得试这个工具</h2>
-<p>它最值钱的地方不是「什么都能做」，而是这几点能力：终端内多文件编辑；自动 git commit；可接任意模型 API；仓库地图减少上下文消耗。对非专业用户，这是最实际的一点：先看到结果，再决定要不要为它花钱。</p>
-<p>第一次总是最慢的，做过两三次之后你会发现它比自己从零动手快得多。</p>
+<p>编辑器里的 AI 补全有个共同问题：你不太清楚它到底动了什么。Aider 的做法是每一步都留痕：它改了哪些文件、改了什么，都变成一个 git 提交，你可以逐行审、可以回滚，出了问题也追得回。</p>
+<p>用自己模型的密钥是另一个关键差异：成本与效果都由你控制，想用便宜模型做机械改动、想用强模型做复杂重构，都能换。对写代码不多但想长期用的人，这一点比订阅制划算。</p>
+<p>仓库地图是它的省额度设计：只把相关文件拉进上下文，不整库塞进去，长会话也不容易失控。</p>
+<p>但它的门槛真实存在：纯命令行，没有图形界面，第一次用会不知道从哪开始；配置要花时间；不熟悉 git 的人容易被提交记录搞晕。</p>
+<p>它适合&quot;愿意花半小时配置、换取长期可控&quot;的人。配置上有条省事的做法：把常用模型和参数写成固定启动命令，以后每次直接调用，省掉反复输入的时间，也减少用错模型的概率。第一次用建议只在一份可以随时恢复的调查项目里试，把行为摸清后再放到真实仓库里，避免误改影响正常工作。跑通之后你会发现它的节奏其实很像结对编程：你描述一句、它改一段、你看一眼，习惯了之后效率提升很明显。另外，提交信息最好自己写清楚，它的自动提交说明往往很笼统，半年后回头看根本不知道那次改了什么。如果团队多人用，建议约定每人用自己的分支和密钥，避免账单和提交混在一起难追溯。</p>
 <h2>5 个可以直接照做的玩法</h2>
-<h3>玩法 1：重构一段函数</h3>
-<p><strong>怎么做</strong>：贴入函数并说明输入输出约束；要求保持行为不变、拆分职责；对比重构前后测试结果。</p>
-<p><strong>产出</strong>：一段更易读的代码　　<strong>耗时</strong>：约 20 分钟</p>
-<p><strong>适合</strong>：第一次用这个工具、想先跑通流程的人</p>
-<blockquote><p>没有测试就别重构，先补测试</p></blockquote>
-<h3>玩法 2：写一条 SQL</h3>
-<p><strong>怎么做</strong>：说清表结构、字段含义、要什么结果；要求给出 SQL 并解释每个条件；在只读库上先跑一次。</p>
-<p><strong>产出</strong>：一条可用的查询　　<strong>耗时</strong>：约 8 分钟</p>
-<p><strong>适合</strong>：本周就要交东西、需要一个能直接用的成品的人</p>
-<blockquote><p>涉及删除更新，先在事务里试</p></blockquote>
-<h3>玩法 3：生成并解释正则</h3>
-<p><strong>怎么做</strong>：给出要匹配与要排除的样例；要求给出正则并逐段解释；用边界样例测一遍。</p>
-<p><strong>产出</strong>：一条可维护的正则　　<strong>耗时</strong>：约 6 分钟</p>
-<p><strong>适合</strong>：已经有固定需求、想把流程做成模板反复用的人</p>
-<blockquote><p>正则容易过度匹配，边界样例必须测</p></blockquote>
-<h3>玩法 4：解释一条报错</h3>
-<p><strong>怎么做</strong>：贴完整堆栈，不要只贴最后一行；要求按「原因—影响—修法」回答；改完再跑确认。</p>
-<p><strong>产出</strong>：一个明确的修复方向　　<strong>耗时</strong>：约 8 分钟</p>
-<p><strong>适合</strong>：手里有现成素材、想快速验证效果值不值得付费的人</p>
-<blockquote><p>版本差异会导致答案不对，报上版本号</p></blockquote>
-<h3>玩法 5：写接口文档</h3>
-<p><strong>怎么做</strong>：贴入路由与参数定义；要求输出请求示例、响应示例、错误码；补上鉴权与限流说明。</p>
-<p><strong>产出</strong>：一份可直接给前端的文档　　<strong>耗时</strong>：约 15 分钟</p>
-<p><strong>适合</strong>：愿意多试一轮、想把这个工具用到上限的人</p>
-<blockquote><p>示例值要真实，别用 foo/bar</p></blockquote>
+<h3>玩法 1：小范围改代码</h3>
+<p><strong>怎么做</strong>：在干净分支上启动，只指定一个文件让它改；改完看 git 差异，确认没碰其它文件再提交。</p>
+<p><strong>产出</strong>：一个干净的提交　　<strong>耗时</strong>：每次约 15 分钟</p>
+<p><strong>适合谁</strong>：有 git 基础的开发者</p>
+<p>不指定文件时它可能顺手动别的模块，越界改动是常见问题。</p>
+<h3>玩法 2：批量重构</h3>
+<p><strong>怎么做</strong>：把重构目标写成清单，逐个文件执行；每完成一个看 diff 与测试结果，别一次吞下全部改动。</p>
+<p><strong>产出</strong>：分步的重构提交　　<strong>耗时</strong>：每个约 30 分钟</p>
+<p><strong>适合谁</strong>：要做机械式重构的人</p>
+<p>批量改动后测试失败很难定位，小步提交是最有效的排查手段。</p>
+<h3>玩法 3：补测试与文档</h3>
+<p><strong>怎么做</strong>：让它为指定模块补测试或补注释，要求只动相关文件；跑一遍测试确认没有破坏原有逻辑。</p>
+<p><strong>产出</strong>：测试与注释补充　　<strong>耗时</strong>：每个约 25 分钟</p>
+<p><strong>适合谁</strong>：测试与文档欠账的项目</p>
+<p>它可能写出看起来合理但断言无效的测试，需要人工检查覆盖点。</p>
+<h3>玩法 4：换模型控成本</h3>
+<p><strong>怎么做</strong>：机械改动用便宜模型，复杂逻辑用强模型；把两种用法写成脚本或别名，按任务类型切换。</p>
+<p><strong>产出</strong>：按场景分级的用法　　<strong>耗时</strong>：首次约 30 分钟</p>
+<p><strong>适合谁</strong>：用量较大、在意成本的人</p>
+<p>密钥与账单要单独管理，别把密钥写进仓库或提交历史。</p>
+<h3>玩法 5：在本地仓库批量处理</h3>
+<p><strong>怎么做</strong>：把一批需要相同改动的文件列出来，逐个执行并核对；适合做命名规范、日志格式这类的统一调整。</p>
+<p><strong>产出</strong>：统一规范的代码库　　<strong>耗时</strong>：每批约 1 小时</p>
+<p><strong>适合谁</strong>：需要统一代码风格的人</p>
+<p>统一改动容易漏文件，改完用全局搜索确认没有遗漏。</p>
 <h2>从哪个玩法开始</h2>
-<p>从玩法 1 开始，跑通后直接上玩法 2 做真活；一次试五个只会都停在半成品——Aider 的核心能力是「终端内多文件编辑」，把这一件事做熟，比什么都试一遍有用。</p>
-<p>只要产出能过你自己的工作标准，这条流程就算立住了；过不了，先改输入再怪工具。</p>
+<p>从玩法 1 开始：在一个能随时丢弃的分支上跑一次小改动，你看它提交的差异就知道这套工作方式是否合你习惯。</p>
+<p>重构、测试、换模型和批量处理对应玩法 2、3、4、5。软件本身免费，成本来自模型调用，建议先小额充值试跑，摸清用量再放大。</p>
 <h2>哪些任务别指望它做</h2>
-<ul><li>需要命令行基础</li><li>没有图形界面</li><li>需要你签字负责的判断：合同条款、医疗建议、法律结论，它只能辅助</li><li>需要真实身份与资质的场景：官方申报、实名认证材料</li><li>你不愿意公开的内容：涉及客户隐私、未公开的商业数据，先脱敏</li></ul>
+<ul><li>提供图形界面与可视化操作</li><li>免费使用（模型调用需自付费用）</li><li>替代人工做架构设计与业务判断</li><li>保证自动生成的测试与注释质量</li><li>在不懂 git 的情况下安全使用</li></ul>
 <h2>常见问题</h2>
-<p><strong>免费吗？</strong></p>
-<p>软件开源免费，模型调用按 API 计费。</p>
-<p><strong>新手能用吗？</strong></p>
-<p>需要熟悉 git 与命令行，新手建议先用 Cursor。</p>
-<p><strong>这 5 个玩法要付费才能做吗？</strong></p>
-<p>先免费验证：额度为「开源软件免费，需自备模型 API Key（按量付费）」，做两三个玩法基本够。确认能替我省时间，再考虑付费档。</p>
+<p><strong>和 Claude Code、Codex CLI、Continue 怎么选？</strong></p>
+<p>要在终端里改文件并自动提交可优先 Aider；要更强的对话式协作看 Claude Code；要命令行自动化看 Codex CLI；要在编辑器内补全看 Continue。</p>
+<p><strong>真的免费吗？</strong></p>
+<p>软件开源免费，但需自备模型密钥并按量付费，具体成本以所用模型为准。</p>
+<p><strong>没有命令行基础能用吗？</strong></p>
+<p>不建议，先熟悉终端与 git 再上手会顺利得多。</p>
 <h2>本文涉及的工具</h2>
-<ul><li><a href="../../tools/aider/">Aider 工具页与免费额度</a></li><li><a href="../../articles/tool-aider/">Aider 怎么用：从注册到第一份成果</a></li></ul>
+<ul><li><a href="/tools/aider/">Aider 工具页与使用方式</a></li><li><a href="/articles/tool-aider/">Aider 怎么用：终端改代码</a></li><li><a href="/tools/continue/">Continue 工具页</a></li></ul>
 <h2>接着读这几篇</h2>
-<ul><li><a href="../../rankings/code/">编程开发排行榜</a>：同类工具座次与评分明细</li><li><a href="../../rankings/method/">评分方法与权重</a></li><li><a href="../../online/tool-finder/">AI 工具选择器</a></li><li><a href="../../articles/">全部玩法清单</a></li></ul>
+<ul><li><a href="/rankings/code/">AI 编程排行榜</a></li><li><a href="/articles/ai-tool-choose/">怎么挑第一个 AI 工具</a></li><li><a href="/articles/free-ai-tools/">免费 AI 工具清单</a></li></ul>
     </article>
 
     <div class="article-tools">
@@ -164,8 +165,8 @@
     </div>
 
     <nav class="prev-next" aria-label="上一篇下一篇">
-      <a href="../../articles/use-amazon-q/"><span>上一篇</span>普通人用 Amazon Q Developer 能做什么？5 个可以直接照做的玩法</a>
-      <a href="../../articles/vs-yuanqi-fastgpt/"><span>下一篇</span>腾讯元器还是 FastGPT？按场景给结论</a>
+      <a href="../../articles/use-aippt/"><span>上一篇</span>普通人用 AiPPT 能做什么？5 个可以直接照做的玩法</a>
+      <a href="../../articles/use-adobe-podcast/"><span>下一篇</span>普通人用 Adobe Podcast 能做什么？5 个可以直接照做的玩法</a>
     </nav>
 
     <div class="article-related">

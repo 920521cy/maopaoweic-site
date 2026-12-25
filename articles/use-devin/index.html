@@ -32,7 +32,7 @@
 <link rel="stylesheet" href="../../assets/v2/css/base.css">
 <link rel="stylesheet" href="../../assets/v2/css/components.css">
 <link rel="stylesheet" href="../../assets/v2/css/pages.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"普通人用 Devin 能做什么？5 个可以直接照做的玩法","description":"Devin 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。","datePublished":"2026-11-23","dateModified":"2026-11-23","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/use-devin/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"普通人用 Devin 能做什么？5 个可以直接照做的玩法","description":"Devin 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。","datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/use-devin/"}</script>
 </head>
 <body id="top">
 
@@ -84,7 +84,7 @@
     <p class="page-head__sub">Devin 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</p>
     <div class="row-article__meta article-meta">
       <a class="tag-type" href="../../articles/type/playbook/">玩法清单</a>
-      <span>2026 年 11 月 23 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>5 分钟读完</span>
+      <span>2026 年 12 月 26 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
     </div>
   </div>
 </div>
@@ -93,54 +93,55 @@
   <div class="wrap-wide wrap-read">
     <article class="prose">
       <h2>要点速览</h2>
-<ul><li><strong>一句话</strong>：能自己跑完整任务的 AI 工程师</li><li><strong>免费额度</strong>：无免费档，按订阅或团队席位付费</li><li><strong>付费方案</strong>：按月订阅（团队按席位）</li><li><strong>支持平台</strong>：web</li><li><strong>适合</strong>：有大量重复性工程任务的团队、想让 AI 独立跑完小需求、工程流程规范的团队</li></ul>
-<p>Devin 不是只能干一件事。能自己跑完整任务的 AI 工程师。这 5 个玩法按「先简单后复杂」排，每个都标了产出和耗时，照着做就行。</p>
-<p><strong>动手之前</strong>：先给一个边界清晰的小任务：修一个已知 bug。登录和基础设置只要做一遍，后面 5 个玩法共用这个账号。</p>
+<ul><li><strong>一句话定位</strong>：把任务丢给它，它自己读仓库、写代码、跑测试、提 PR，适合处理边界清晰的重复性工程任务</li><li><strong>谁适合用</strong>：需要清理技术债的团队、任务可拆细的中大型项目、希望把杂活外包出去的工程师</li><li><strong>免费范围</strong>：无免费档，按订阅或团队席位付费，以官网为准</li><li><strong>上手门槛</strong>：价格高、需海外结算，任务边界不清时容易跑偏</li><li><strong>最省事的玩法</strong>：先派一个&quot;只改一个文件、有明确验收标准&quot;的小任务试水</li></ul>
 <h2>为什么普通人值得试这个工具</h2>
-<p>它最值钱的地方不是「什么都能做」，而是这几点能力：自主读仓库与规划；自己跑测试与修错；直接提 PR；支持 Slack 等入口派任务。对普通人来说，好处是不用学专业软件，也不用为一个一次性任务付整月订阅。</p>
-<p>这类工具的性价比体现在复用：第一次二十分钟，之后每次只改一两处输入就能再用。</p>
+<p>大多数 AI 编程工具是&quot;你问它答&quot;，你还得自己把代码粘贴到文件里。Devin 的区别是它真的动手：读仓库、定位文件、改代码、跑测试、提 PR，人只需要审。</p>
+<p>这对一类具体任务特别有效：依赖升级、批量重命名、补单元测试、修已知报错。边界清楚、验收标准明确，它可以连续跑几个小时，人来只做审查。</p>
+<p>它的价值不在&quot;最聪明&quot;，而在&quot;能把活干完&quot;。工程师最烦的往往不是难题，而是几十个琐碎改动，这类工作交给它，人能集中在真正需要判断的部分。</p>
+<p>但风险同样真实：任务边界不清时它会越改越多，甚至改动不该动的文件；价格高，按席位付费对小团队不轻松；需要海外结算；审查不严就直接合并，等于把风险放大。</p>
+<p>用它之前，团队要有一条纪律：谁审、审什么、什么情况下驳回。实际用下来有个关键经验：任务描述里写上&quot;不要改哪些文件&quot;，比只写&quot;要改哪些文件&quot;更能防止它越界，这一句往往决定成败。</p>
 <h2>5 个可以直接照做的玩法</h2>
-<h3>玩法 1：读懂一个陌生项目</h3>
-<p><strong>怎么做</strong>：把目录结构和技术栈告诉它；要求先讲清入口文件与数据流；再挑一个具体功能问实现路径。</p>
-<p><strong>产出</strong>：一份项目地图　　<strong>耗时</strong>：约 20 分钟</p>
-<p><strong>适合</strong>：第一次用这个工具、想先跑通流程的人</p>
-<blockquote><p>它的推断可能过时，以实际代码为准</p></blockquote>
-<h3>玩法 2：给函数补单元测试</h3>
-<p><strong>怎么做</strong>：贴入函数与其依赖；要求覆盖正常、边界、异常三类；跑一遍，失败的用例逐个看。</p>
-<p><strong>产出</strong>：一组能跑通的测试　　<strong>耗时</strong>：约 15 分钟</p>
-<p><strong>适合</strong>：本周就要交东西、需要一个能直接用的成品的人</p>
-<blockquote><p>它写的断言有时是错的，测试失败先怀疑断言</p></blockquote>
-<h3>玩法 3：定位一个 bug</h3>
-<p><strong>怎么做</strong>：给出报错全文、复现步骤、相关代码；要求先列 3 个可能原因再逐个验证；只改它验证通过的那个。</p>
-<p><strong>产出</strong>：一个修复补丁　　<strong>耗时</strong>：约 25 分钟</p>
-<p><strong>适合</strong>：已经有固定需求、想把流程做成模板反复用的人</p>
-<blockquote><p>别让它一次改十个文件，改动越小越好回滚</p></blockquote>
-<h3>玩法 4：重构一段函数</h3>
-<p><strong>怎么做</strong>：贴入函数并说明输入输出约束；要求保持行为不变、拆分职责；对比重构前后测试结果。</p>
-<p><strong>产出</strong>：一段更易读的代码　　<strong>耗时</strong>：约 20 分钟</p>
-<p><strong>适合</strong>：手里有现成素材、想快速验证效果值不值得付费的人</p>
-<blockquote><p>没有测试就别重构，先补测试</p></blockquote>
-<h3>玩法 5：写一条 SQL</h3>
-<p><strong>怎么做</strong>：说清表结构、字段含义、要什么结果；要求给出 SQL 并解释每个条件；在只读库上先跑一次。</p>
-<p><strong>产出</strong>：一条可用的查询　　<strong>耗时</strong>：约 8 分钟</p>
-<p><strong>适合</strong>：愿意多试一轮、想把这个工具用到上限的人</p>
-<blockquote><p>涉及删除更新，先在事务里试</p></blockquote>
+<h3>玩法 1：批量小改动</h3>
+<p><strong>怎么做</strong>：把任务写成一句明确目标和一条验收标准，例如&quot;把所有接口里的旧字段名替换成新名，测试通过&quot;；派任务后审 PR 的改动范围是否越界。</p>
+<p><strong>产出</strong>：可合并的 PR　　<strong>耗时</strong>：每个约 1 小时（含审查）</p>
+<p><strong>适合谁</strong>：有大量机械改动的团队</p>
+<p>改动范围是最需要审的，越界修改往往比做错更难排查。</p>
+<h3>玩法 2：补单元测试</h3>
+<p><strong>怎么做</strong>：指定某个模块，要求补齐关键分支测试并跑到全部通过；审 PR 时看测试是否真的覆盖边界，而不是只走主流程。</p>
+<p><strong>产出</strong>：测试覆盖率提升　　<strong>耗时</strong>：每个模块约 2 小时</p>
+<p><strong>适合谁</strong>：测试薄弱的项目</p>
+<p>自动生成的测试容易&quot;为了通过而写&quot;，要检查断言是否有效。</p>
+<h3>玩法 3：修已知缺陷</h3>
+<p><strong>怎么做</strong>：把复现步骤、日志和预期行为一起给它，要求先写复现测试再修；修完自己跑一遍真实场景确认。</p>
+<p><strong>产出</strong>：修复后的分支　　<strong>耗时</strong>：每个约 1.5 小时</p>
+<p><strong>适合谁</strong>：缺陷堆积的团队</p>
+<p>它可能修复表象而没解决根因，合并前确认根因是否被真正处理。</p>
+<h3>玩法 4：依赖升级</h3>
+<p><strong>怎么做</strong>：指定要升级的依赖与目标版本，要求处理编译错误与测试失败；审改动时重点看是否偷偷降级别的包。</p>
+<p><strong>产出</strong>：升级后的仓库　　<strong>耗时</strong>：每轮约 2 小时</p>
+<p><strong>适合谁</strong>：技术债较多的项目</p>
+<p>依赖升级牵一发动全身，必须在完整流水线上跑过再合并。</p>
+<h3>玩法 5：交接与任务拆分</h3>
+<p><strong>怎么做</strong>：把一个大任务拆成多个边界清楚的小任务依次派发；每个任务单独审查与合并，避免一次巨大改动难以回溯。</p>
+<p><strong>产出</strong>：可分步推进的计划　　<strong>耗时</strong>：视任务量</p>
+<p><strong>适合谁</strong>：要把大改动拆散推进的人</p>
+<p>一次性派大任务失败率很高，拆细是提高成功率最有效的手段。</p>
 <h2>从哪个玩法开始</h2>
-<p>建议顺序：玩法 1 先跑通，玩法 2 或 3 拿本周真实任务练一遍，其余先放着——Devin 的核心能力是「自主读仓库与规划」，把这一件事做熟，比什么都试一遍有用。</p>
-<p>什么叫跑通？产出能直接发出去、不用重做一半，就算通。反复返工多半是描述不清或素材不够。</p>
+<p>从玩法 1 开始最稳：挑一个只涉及少量文件、验收标准明确的小改动，看它能否干净地完成。</p>
+<p>测试、缺陷、依赖与拆分对应玩法 2、3、4、5。没有免费档，建议先买最小席位跑两周，用真实任务评估产出与审查成本是否划算。评估的时候别只算它省下的编码时间，把审查时间和返工时间一起算，很多团队最后发现省下的没有想象中多。它也不是一直听得懂：同样一句话，写清文件路径和函数名，成功率会明显高于只说&quot;改一下支付那块&quot;。任务失败时也别反复重派同一个描述，把报错和它改过的差异一起贴回去，调整描述再试，成功率会高一截。还有一点：分支策略要提前定好，让它永远在自己的分支上跑，别让它直接推主分支。</p>
 <h2>哪些任务别指望它做</h2>
-<ul><li>价格高</li><li>需要海外结算</li><li>需要你签字负责的判断：合同条款、医疗建议、法律结论，它只能辅助</li><li>需要真实身份与资质的场景：官方申报、实名认证材料</li><li>你不愿意公开的内容：涉及客户隐私、未公开的商业数据，先脱敏</li></ul>
+<ul><li>处理需求模糊、边界不清的大改造</li><li>免费试用与低成本个人使用</li><li>替代工程师做架构决策与业务判断</li><li>保证生成代码无需审查即可合并</li><li>覆盖需要真实环境验证的集成问题</li></ul>
 <h2>常见问题</h2>
-<p><strong>能替代程序员吗？</strong></p>
-<p>不能。适合重复性任务，架构与判断仍要人做。</p>
-<p><strong>有免费版吗？</strong></p>
-<p>没有，按订阅计费。</p>
-<p><strong>这 5 个玩法要付费才能做吗？</strong></p>
-<p>这 5 个玩法里，前两个通常在免费额度内就能跑完（当前额度：无免费档，按订阅或团队席位付费）。先把它们做一遍，再判断要不要付费。</p>
+<p><strong>和 Claude Code、Codex CLI、Cursor 怎么选？</strong></p>
+<p>要自主跑完整个任务可对比 Devin；要在本地终端里协作改代码看 Claude Code；要命令行自动化看 Codex CLI；要编辑器内实时协作看 Cursor。</p>
+<p><strong>值得买吗？</strong></p>
+<p>看你是否有大量边界清晰的杂活，任务足够多才摊得平席位成本，具体价格以官网为准。</p>
+<p><strong>会改坏代码吗？</strong></p>
+<p>可能越界改动，靠审查与分支策略兜底，别直接合入主分支。</p>
 <h2>本文涉及的工具</h2>
-<ul><li><a href="../../tools/devin/">Devin 工具页与免费额度</a></li><li><a href="../../articles/tool-devin/">Devin 怎么用：从注册到第一份成果</a></li></ul>
+<ul><li><a href="/tools/devin/">Devin 工具页与席位价格</a></li><li><a href="/articles/tool-devin/">Devin 怎么用：派任务与审 PR</a></li><li><a href="/tools/cursor/">Cursor 工具页</a></li></ul>
 <h2>接着读这几篇</h2>
-<ul><li><a href="../../rankings/code/">编程开发排行榜</a>：同类工具座次与评分明细</li><li><a href="../../rankings/method/">评分方法与权重</a></li><li><a href="../../online/tool-finder/">AI 工具选择器</a></li><li><a href="../../articles/">全部玩法清单</a></li></ul>
+<ul><li><a href="/rankings/code/">AI 编程排行榜</a></li><li><a href="/articles/ai-tool-choose/">怎么挑第一个 AI 工具</a></li><li><a href="/articles/free-ai-tools/">免费 AI 工具清单</a></li></ul>
     </article>
 
     <div class="article-tools">
@@ -164,8 +165,8 @@
     </div>
 
     <nav class="prev-next" aria-label="上一篇下一篇">
-      <a href="../../articles/use-lovable/"><span>上一篇</span>普通人用 Lovable 能做什么？5 个可以直接照做的玩法</a>
-      <a href="../../articles/use-cody/"><span>下一篇</span>普通人用 Sourcegraph Cody 能做什么？5 个可以直接照做的玩法</a>
+      <a href="../../articles/use-dify/"><span>上一篇</span>普通人用 Dify 能做什么？5 个可以直接照做的玩法</a>
+      <a href="../../articles/use-descript/"><span>下一篇</span>普通人用 Descript 能做什么？5 个可以直接照做的玩法</a>
     </nav>
 
     <div class="article-related">

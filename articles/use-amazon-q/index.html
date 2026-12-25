@@ -32,7 +32,7 @@
 <link rel="stylesheet" href="../../assets/v2/css/base.css">
 <link rel="stylesheet" href="../../assets/v2/css/components.css">
 <link rel="stylesheet" href="../../assets/v2/css/pages.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"普通人用 Amazon Q Developer 能做什么？5 个可以直接照做的玩法","description":"Amazon Q Developer 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。","datePublished":"2026-11-23","dateModified":"2026-11-23","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/use-amazon-q/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"普通人用 Amazon Q Developer 能做什么？5 个可以直接照做的玩法","description":"Amazon Q Developer 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。","datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/use-amazon-q/"}</script>
 </head>
 <body id="top">
 
@@ -84,7 +84,7 @@
     <p class="page-head__sub">Amazon Q Developer 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</p>
     <div class="row-article__meta article-meta">
       <a class="tag-type" href="../../articles/type/playbook/">玩法清单</a>
-      <span>2026 年 11 月 23 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>5 分钟读完</span>
+      <span>2026 年 12 月 26 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
     </div>
   </div>
 </div>
@@ -93,54 +93,55 @@
   <div class="wrap-wide wrap-read">
     <article class="prose">
       <h2>要点速览</h2>
-<ul><li><strong>一句话</strong>：贴着 AWS 干活的开发助手</li><li><strong>免费额度</strong>：免费档含每月有限对话与补全次数</li><li><strong>付费方案</strong>：按月订阅</li><li><strong>支持平台</strong>：plugin / web</li><li><strong>适合</strong>：重度使用 AWS 的团队、需要做代码版本迁移、写 Terraform/CloudFormation 的人</li></ul>
-<p>Amazon Q Developer 不是只能干一件事。贴着 AWS 干活的开发助手。这 5 个玩法覆盖了它最常用的场景，每个都写清了步骤、产出和要留意的点。</p>
-<p><strong>动手之前</strong>：先用它查一个具体的 AWS 报错。这一步是公共准备，做完之后 5 个玩法可以直接开始。</p>
+<ul><li><strong>一句话定位</strong>：AWS 官方的开发助手，写基础设施配置、查云服务报错、做代码迁移（例如 Java 版本升级）比通用模型准</li><li><strong>谁适合用</strong>：用 AWS 的开发者、要升级老项目版本的技术负责人、需要写部署配置的运维</li><li><strong>免费范围</strong>：免费档含每月有限对话与补全次数，以官网为准</li><li><strong>上手门槛</strong>：需要海外账号，离开 AWS 优势就小、界面体验一般</li><li><strong>最省事的玩法</strong>：先问一个你正在踩的云服务报错，看它是否给出具体的配置项</li></ul>
 <h2>为什么普通人值得试这个工具</h2>
-<p>它最值钱的地方不是「什么都能做」，而是这几点能力：AWS 服务与文档深度集成；代码转换与升级（Java 等）；安全扫描与修复建议；IDE 与命令行插件。它的价值在于把专业工具的操作门槛换成了「把需求说清楚」，后者大多数人练两次就会。</p>
-<p>它的投入曲线是前陡后平：开头熟悉要花时间，之后同类任务越做越快。</p>
+<p>云服务的坑往往不在代码，在配置：权限策略写错、区域选错、参数名拼错，报错信息还特别含糊。通用模型只能凭训练里见过的片段猜，Amazon Q 则深接官方文档与服务定义，给的答案更贴近真实参数。</p>
+<p>代码迁移是它另一个硬场景：Java 大版本升级牵扯依赖、语法、构建配置，一步步人工改能拖几周，它能把批量替换与适配建议一次给出。</p>
+<p>安全扫描与修复建议也实用：它能在你的代码里指出常见风险点，给出改法，比事后被审计指出要主动得多。</p>
+<p>但它有明显前提：只在 AWS 生态里强，用别的云或用自建机房，优势立刻缩小；需要海外账号；界面与交互体验一般，不如专门的编辑器插件顺手。</p>
+<p>它的定位是&quot;云上工程助手&quot;，不是&quot;通用编程助手&quot;。选它之前先确认自己是否长期在 AWS 里工作。另一个实用点：写技术文档时让它把参数说明和限制一并列出，比自己翻文档一页页找快得多，也更容易发现漏掉的配额与限制。反过来，它的建议别盲信：权限配置和计费相关的改动尤其要自己对一遍官方原文，出错的代价很高。迁移这类大工程建议先做一个小模块验证流程，跑通之后再铺开，中途发现问题还来得及调整策略。用它写部署配置时，把区域、账号和资源名都写清，含糊的描述会得到一套跑不起来的模板。排查云上问题时也别只贴报错，把最近改过什么一起说明，很多问题来自改动而不是服务本身。账单与配额相关的建议更要多验证一遍，一条写错的配置可能带来实际扣费。</p>
 <h2>5 个可以直接照做的玩法</h2>
-<h3>玩法 1：定位一个 bug</h3>
-<p><strong>怎么做</strong>：给出报错全文、复现步骤、相关代码；要求先列 3 个可能原因再逐个验证；只改它验证通过的那个。</p>
-<p><strong>产出</strong>：一个修复补丁　　<strong>耗时</strong>：约 25 分钟</p>
-<p><strong>适合</strong>：第一次用这个工具、想先跑通流程的人</p>
-<blockquote><p>别让它一次改十个文件，改动越小越好回滚</p></blockquote>
-<h3>玩法 2：重构一段函数</h3>
-<p><strong>怎么做</strong>：贴入函数并说明输入输出约束；要求保持行为不变、拆分职责；对比重构前后测试结果。</p>
-<p><strong>产出</strong>：一段更易读的代码　　<strong>耗时</strong>：约 20 分钟</p>
-<p><strong>适合</strong>：本周就要交东西、需要一个能直接用的成品的人</p>
-<blockquote><p>没有测试就别重构，先补测试</p></blockquote>
-<h3>玩法 3：写一条 SQL</h3>
-<p><strong>怎么做</strong>：说清表结构、字段含义、要什么结果；要求给出 SQL 并解释每个条件；在只读库上先跑一次。</p>
-<p><strong>产出</strong>：一条可用的查询　　<strong>耗时</strong>：约 8 分钟</p>
-<p><strong>适合</strong>：已经有固定需求、想把流程做成模板反复用的人</p>
-<blockquote><p>涉及删除更新，先在事务里试</p></blockquote>
-<h3>玩法 4：生成并解释正则</h3>
-<p><strong>怎么做</strong>：给出要匹配与要排除的样例；要求给出正则并逐段解释；用边界样例测一遍。</p>
-<p><strong>产出</strong>：一条可维护的正则　　<strong>耗时</strong>：约 6 分钟</p>
-<p><strong>适合</strong>：手里有现成素材、想快速验证效果值不值得付费的人</p>
-<blockquote><p>正则容易过度匹配，边界样例必须测</p></blockquote>
-<h3>玩法 5：解释一条报错</h3>
-<p><strong>怎么做</strong>：贴完整堆栈，不要只贴最后一行；要求按「原因—影响—修法」回答；改完再跑确认。</p>
-<p><strong>产出</strong>：一个明确的修复方向　　<strong>耗时</strong>：约 8 分钟</p>
-<p><strong>适合</strong>：愿意多试一轮、想把这个工具用到上限的人</p>
-<blockquote><p>版本差异会导致答案不对，报上版本号</p></blockquote>
+<h3>玩法 1：云服务报错排查</h3>
+<p><strong>怎么做</strong>：把报错原文、涉及的资源类型和操作步骤一起贴进去；按它建议的配置项逐条核对，改完复测一遍。</p>
+<p><strong>产出</strong>：问题定位与修复步骤　　<strong>耗时</strong>：每次约 20 分钟</p>
+<p><strong>适合谁</strong>：常被云配置卡住的人</p>
+<p>它可能给出看似正确但不适用于你区域的配置，涉及权限的改动务必先在小环境验证。</p>
+<h3>玩法 2：写基础设施配置</h3>
+<p><strong>怎么做</strong>：描述要部署的架构与约束，让它生成配置模板；逐项核对资源名、区域和权限范围，再在小环境试跑。</p>
+<p><strong>产出</strong>：可执行的部署配置　　<strong>耗时</strong>：约 40 分钟</p>
+<p><strong>适合谁</strong>：要做部署与运维的人</p>
+<p>配置里的权限默认可能过宽，上线前按最小权限原则收窄。</p>
+<h3>玩法 3：代码版本迁移</h3>
+<p><strong>怎么做</strong>：指定目标版本与范围，让它给出迁移清单与改动；先在分支上跑通构建与测试，再逐步合并。</p>
+<p><strong>产出</strong>：升级后的分支　　<strong>耗时</strong>：每轮约 3 小时</p>
+<p><strong>适合谁</strong>：需要升级老项目的团队</p>
+<p>迁移常牵出隐藏依赖，构建能过不代表运行正常，必须补回归测试。</p>
+<h3>玩法 4：安全扫描与修复</h3>
+<p><strong>怎么做</strong>：对核心模块跑一次扫描，按风险等级排序处理；修完再扫一次，确认没有引入新问题。</p>
+<p><strong>产出</strong>：风险清单与修复　　<strong>耗时</strong>：每轮约 2 小时</p>
+<p><strong>适合谁</strong>：需要做代码安全自查的团队</p>
+<p>扫描结果有误报，逐条确认影响再改，不要批量照改。</p>
+<h3>玩法 5：查官方文档细节</h3>
+<p><strong>怎么做</strong>：直接问某个服务的参数含义与限制，让它指到官方文档位置；按文档原文确认后再写进配置说明。</p>
+<p><strong>产出</strong>：可核对的参数笔记　　<strong>耗时</strong>：每次约 15 分钟</p>
+<p><strong>适合谁</strong>：需要写技术文档的人</p>
+<p>文档会更新，关键参数仍以官网最新说明为准。</p>
 <h2>从哪个玩法开始</h2>
-<p>第一次只做玩法 1，第二次挑玩法 2 或 3 对着真实任务做，其余留到以后——Amazon Q Developer 的核心能力是「AWS 服务与文档深度集成」，把这一件事做熟，比什么都试一遍有用。</p>
-<p>跑通的标志是不用二次加工。如果每次都要补半天，问题通常在提示词和素材，而不在工具。</p>
+<p>从玩法 1 开始最省事：拿一个正在踩的报错去问，二十分钟就能判断它是否比通用模型更懂你的云环境。</p>
+<p>配置、迁移、安全与文档对应玩法 2、3、4、5。免费次数有限，建议先把报错排查用顺，这是最高频也最见效的场景。</p>
 <h2>哪些任务别指望它做</h2>
-<ul><li>离开 AWS 优势就小</li><li>需要海外账号</li><li>需要你签字负责的判断：合同条款、医疗建议、法律结论，它只能辅助</li><li>需要真实身份与资质的场景：官方申报、实名认证材料</li><li>你不愿意公开的内容：涉及客户隐私、未公开的商业数据，先脱敏</li></ul>
+<ul><li>在非 AWS 环境里保持同样优势</li><li>替代人工做架构设计与容量规划</li><li>免费无限使用对话与补全</li><li>保证所有安全扫描结论都准确无误</li><li>提供比专业 IDE 插件更顺手的编码体验</li></ul>
 <h2>常见问题</h2>
+<p><strong>和 Copilot、Cody、Claude Code 怎么选？</strong></p>
+<p>长期在 AWS 里工作可优先 Amazon Q；通用补全看 Copilot；跨仓库检索看 Cody；要终端内协作改代码看 Claude Code。</p>
 <p><strong>不用 AWS 值得用吗？</strong></p>
-<p>不值得，它的优势都在 AWS 生态里。</p>
-<p><strong>免费档够吗？</strong></p>
-<p>轻量够，团队日常要订阅。</p>
-<p><strong>这 5 个玩法要付费才能做吗？</strong></p>
-<p>不一定。先用免费额度（免费档含每月有限对话与补全次数）跑玩法 1 和 2，跑得动再谈订阅，年付尤其要慎重。</p>
+<p>不太值得，优势主要来自官方服务与文档集成，具体以实际体验为准。</p>
+<p><strong>免费额度够吗？</strong></p>
+<p>每月有限次数，够试主要场景，具体以官网为准。</p>
 <h2>本文涉及的工具</h2>
-<ul><li><a href="../../tools/amazon-q/">Amazon Q Developer 工具页与免费额度</a></li><li><a href="../../articles/tool-amazon-q/">Amazon Q Developer 怎么用：从注册到第一份成果</a></li></ul>
+<ul><li><a href="/tools/amazon-q/">Amazon Q Developer 工具页与免费额度</a></li><li><a href="/articles/tool-amazon-q/">Amazon Q 怎么用：云服务与迁移</a></li><li><a href="/tools/copilot/">GitHub Copilot 工具页</a></li></ul>
 <h2>接着读这几篇</h2>
-<ul><li><a href="../../rankings/code/">编程开发排行榜</a>：同类工具座次与评分明细</li><li><a href="../../rankings/method/">评分方法与权重</a></li><li><a href="../../online/tool-finder/">AI 工具选择器</a></li><li><a href="../../articles/">全部玩法清单</a></li></ul>
+<ul><li><a href="/rankings/code/">AI 编程排行榜</a></li><li><a href="/articles/ai-tool-choose/">怎么挑第一个 AI 工具</a></li><li><a href="/articles/free-ai-tools/">免费 AI 工具清单</a></li></ul>
     </article>
 
     <div class="article-tools">
@@ -164,8 +165,8 @@
     </div>
 
     <nav class="prev-next" aria-label="上一篇下一篇">
-      <a href="../../articles/use-cody/"><span>上一篇</span>普通人用 Sourcegraph Cody 能做什么？5 个可以直接照做的玩法</a>
-      <a href="../../articles/use-aider/"><span>下一篇</span>普通人用 Aider 能做什么？5 个可以直接照做的玩法</a>
+      <a href="../../articles/use-baidu-ai-search/"><span>上一篇</span>普通人用百度 AI 搜索能做什么？5 个可以直接照做的玩法</a>
+      <a href="../../articles/use-aippt/"><span>下一篇</span>普通人用 AiPPT 能做什么？5 个可以直接照做的玩法</a>
     </nav>
 
     <div class="article-related">
