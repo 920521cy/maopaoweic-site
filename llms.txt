@@ -297,17 +297,22 @@
 - [普通人用 Windsurf 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-windsurf/)：Windsurf 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用文心一言能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-wenxin/)：文心一言的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Veo 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-veo/)：Veo 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 v0 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-v0/)：v0 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Udio 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-udio/)：Udio 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Trae 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-trae/)：Trae 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用腾讯文档 AI 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-tencent-docs/)：腾讯文档 AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Sora 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-sora/)：Sora 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Recraft 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-recraft/)：Recraft 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用通义千问能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-qwen/)：通义千问的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用夸克能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-quark-ai/)：夸克的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 PixVerse 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-pixverse/)：PixVerse 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Napkin 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-napkin/)：Napkin 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 n8n 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-n8n/)：n8n 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 MiniMax 语音能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-minimax-audio/)：MiniMax 语音的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 Manus 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-manus/)：Manus 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 Make 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-make/)：Make 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用通义灵码能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-lingma/)：通义灵码的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 Langflow 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-langflow/)：Langflow 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用讯飞配音能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-iflytek-voice/)：讯飞配音的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Ideogram 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-ideogram/)：Ideogram 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用智谱清言能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-glm/)：智谱清言的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -698,11 +703,6 @@
 - [GitHub Copilot 还是 v0？按场景给结论](https://maopaoweic.top/articles/vs-copilot-v0/)：GitHub Copilot 与 v0 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [GitHub Copilot 还是 Ollama？按场景给结论](https://maopaoweic.top/articles/vs-copilot-ollama/)：GitHub Copilot 与 Ollama 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [GitHub Copilot 还是 Cursor？按场景给结论](https://maopaoweic.top/articles/vs-copilot-cursor/)：GitHub Copilot 与 Cursor 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
-- [普通人用 v0 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-v0/)：v0 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用通义千问能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-qwen/)：通义千问的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 Manus 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-manus/)：Manus 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 Make 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-make/)：Make 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 Langflow 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-langflow/)：Langflow 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [腾讯元器还是 FastGPT？按场景给结论](https://maopaoweic.top/articles/vs-yuanqi-fastgpt/)：腾讯元器 与 FastGPT 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [n8n 还是腾讯元器？按场景给结论](https://maopaoweic.top/articles/vs-n8n-yuanqi/)：n8n 与 腾讯元器 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [n8n 还是 FastGPT？按场景给结论](https://maopaoweic.top/articles/vs-n8n-fastgpt/)：n8n 与 FastGPT 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
