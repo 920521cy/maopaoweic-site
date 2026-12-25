@@ -347,6 +347,7 @@
 - [闪剪怎么用：数字人日更和直播切片](https://maopaoweic.top/articles/tool-shanjian/)：闪剪上手指南：数字人形象怎么选、文案怎么改自然、直播回放怎么自动切片、本地生活与口播账号三种实战用法、免费额度与水印、常见坑，以及和蝉镜、开拍的对比。
 - [商汤商量怎么用：先试图文理解，再看企业方案](https://maopaoweic.top/articles/tool-sensenova/)：商汤商量完整上手指南：图文理解怎么用、文档解析怎么试、适合谁、上手前准备、分步操作、免费与企业计费、常见坑，以及和豆包、通义的对比。
 - [SeaArt 怎么用：没显卡也能跑 SD 工作流](https://maopaoweic.top/articles/tool-seaart/)：SeaArt 完整上手指南：工作流模板怎么跑、模型与 LoRA 怎么配、三种实战用法、点数与订阅、常见坑，以及和 LiblibAI、Civitai 的对比。
+- [Scite怎么用：看一篇论文是被支持还是被反驳](https://maopaoweic.top/articles/tool-scite/)：Scite 上手指南：引用语境分类为什么能避免引用被推翻的结论、支持与质疑引用怎么看、为什么先用熟悉论文做试用、综述写作三种实战用法、付费制、常见坑，以及和 Consensus 的对比。
 - [Runway怎么用：运动笔刷把镜头控住](https://maopaoweic.top/articles/tool-runway/)：Runway 上手指南：运动笔刷怎么用、抠像与擦除怎么配合、预演片怎么迭代、广告与影视三种实战用法、一次性点数怎么花、常见坑，以及和可灵、Pika 的对比。
 - [Resemble AI怎么用：企业级克隆与鉴伪的接口](https://maopaoweic.top/articles/tool-resemble/)：Resemble AI 上手指南：试用额度怎么评估自然度、深度伪造检测接口怎么审、按量成本怎么估、品牌音色与鉴伪三种实战用法、需海外结算、常见坑，以及和 ElevenLabs 的对比。
 - [Replit怎么用：浏览器里从零做出能跑的应用](https://maopaoweic.top/articles/tool-replit/)：Replit 上手指南：为什么先做最小可跑页面、报错直接贴给 Agent、免费算力的边界、小工具与原型三种实战用法、一键部署、常见坑，以及和 v0 的对比。
@@ -386,6 +387,7 @@
 - [Napkin怎么用：一段文字就画成流程图](https://maopaoweic.top/articles/tool-napkin/)：Napkin 上手指南：粘贴什么文字它才画得准、图表类型怎么选、配色与导出怎么设、方案配图三种实战用法、免费档导出限制、常见坑，以及和 Gamma、WPS AI 的对比。
 - [纳米AI搜索怎么用：不用学提示词的模板化搜索](https://maopaoweic.top/articles/tool-nami/)：纳米 AI 搜索上手指南：内置智能体为什么对新手友好、按模板填空式提问怎么用、智能体质量参差时怎么换、办公与查政策三种实战用法、基础免费、常见坑，以及和秘塔的对比。
 - [纳逗Pro怎么用：3D导演台把机位调好](https://maopaoweic.top/articles/tool-nadouai/)：爱奇艺纳逗 Pro 上手指南：剧本到剪辑的链路怎么走、3D 导演台怎么调机位、90 秒成片怎么控制、短剧与广告三种实战用法、无免费档的成本、常见坑，以及和小云雀、LibTV 的对比。
+- [n8n怎么用：把API和服务串成自动流水线](https://maopaoweic.top/articles/tool-n8n/)：n8n 上手指南：为什么先画「触发-处理-输出」再动手、Webhook 最小闭环怎么跑通、错误通知为什么必须有、数据同步与定时抓取三种实战用法、开源免费自部署、常见坑，以及和扣子的对比。
 - [Murf AI怎么用：企业培训旁白先筛音色](https://maopaoweic.top/articles/tool-murf/)：Murf AI 上手指南：为什么先按语种场景筛音色、停顿标记怎么打出自然断句、多人对话旁白怎么做、培训与产品演示三种实战用法、免费不能导出、常见坑，以及和 ElevenLabs 的对比。
 - [Mureka怎么用：中文咬字先试三十秒](https://maopaoweic.top/articles/tool-mureka/)：Mureka 上手指南：提示里要写清风格情绪语言时长、为什么先试听 30 秒、分轨下载怎么混音、BGM 与歌曲小样三种实战用法、每日免费额度、常见坑，以及和海绵音乐的对比。
 - [魔音工坊怎么用：配音先修多音字再谈情绪](https://maopaoweic.top/articles/tool-moyin/)：魔音工坊上手指南：音色怎么挑、多音字与停顿为什么先修、多角色配音怎么排、解说与有声书三种实战用法、免费时长限制、常见坑，以及和讯飞配音的对比。
@@ -427,6 +429,7 @@
 - [Kimi 怎么用：把几十份资料压成一张表](https://maopaoweic.top/articles/tool-kimi/)：Kimi 完整上手指南：长文档阅读怎么用、适合谁、上手前准备、分步操作、免费范围、常见坑，以及和豆包、DeepSeek 的横向对比。
 - [Kapwing怎么用：浏览器里改片子和加字幕](https://maopaoweic.top/articles/tool-kapwing/)：Kapwing 上手指南：自动字幕怎么校对、竖版智能裁切怎么用、协作怎么分工、临时改片三种实战用法、免费档水印与分辨率、常见坑，以及和剪映、FlexClip 的对比。
 - [开拍怎么用：提词器拍完自动剪](https://maopaoweic.top/articles/tool-kaipai/)：开拍上手指南：AI 写脚本、提词器怎么拍不卡壳、自动去停顿与字幕、数字人与对口型、三种实战用法、免费版水印怎么处理、常见坑，以及和剪映、闪剪的对比。
+- [Kagi怎么用：付费无广告搜索值不值](https://maopaoweic.top/articles/tool-kagi/)：Kagi 上手指南：为什么必须付费、站点提升与屏蔽怎么调出你要的结果、用自己熟悉的十个问题做试用判断、研究者三种实战用法、无免费档、常见坑，以及和秘塔的对比。
 - [巨日禄怎么用：小说推文一键出漫剪](https://maopaoweic.top/articles/tool-jurilu/)：巨日禄上手指南：小说片段怎么选、分段配图怎么统一画风、推文授权怎么申请、小说推文与漫剪三种实战用法、额度成本、常见坑，以及和白日梦、小云雀的对比。
 - [jpgHD 怎么用：老照片的划痕、破损、黑白上色一次修](https://maopaoweic.top/articles/tool-jpghd/)：jpgHD 完整上手指南：修复类型怎么选、上色版本怎么挑、三种实战用法、免费尺寸限制、常见坑，以及和 Bigjpg、佐糖的对比。
 - [即梦 AI 怎么用：用中文提示词出第一张能用的图](https://maopaoweic.top/articles/tool-jimeng/)：即梦 AI 完整上手指南：中文提示词怎么写、适合谁、上手前准备、分步操作、积分与充值怎么用、常见坑，以及和 Midjourney 的横向对比。
@@ -476,6 +479,7 @@
 - [豆包怎么用：中文写作与日常问答的默认入口](https://maopaoweic.top/articles/tool-doubao/)：豆包完整上手指南：它为什么适合中文日常任务、适合谁、上手前准备、分步操作、免费范围、常见坑，以及和 DeepSeek、Kimi 的横向对比。
 - [DomoAI怎么用：把实拍一条条转成动漫](https://maopaoweic.top/articles/tool-domoai/)：DomoAI 上手指南：视频转绘怎么分段、画风怎么选不漂、运镜词怎么写、二创与动漫素材三种实战用法、每日免费额度、肖像授权风险、常见坑，以及和 Runway、GoEnhance 的对比。
 - [钉钉AI怎么用：群消息和会议自动整理](https://maopaoweic.top/articles/tool-dingtalk-ai/)：钉钉 AI 上手指南：会议纪要怎么开、群摘要怎么用、企业知识库怎么接、三种实战用法、企业版价格怎么谈、常见坑，以及和飞书 AI、WPS AI 的对比。
+- [Dify怎么用：能私有化部署的AI应用平台](https://maopaoweic.top/articles/tool-dify/)：Dify 上手指南：为什么先云端跑通再迁自部署、知识库与工作流怎么配、多模型切换的价值、内部集成三种实战用法、开源免费加云端订阅、常见坑，以及和扣子Coze的对比。
 - [Devin怎么用：边界清晰的小任务才交出去](https://maopaoweic.top/articles/tool-devin/)：Devin 上手指南：为什么先给一个已知 bug、要求它先写测试的意义、PR 为什么必须人工 review、重复性任务三种实战用法、高价与团队席位、常见坑，以及和 Claude Code 的对比。
 - [Descript怎么用：改文字就等于剪视频](https://maopaoweic.top/articles/tool-descript/)：Descript 上手指南：文字稿驱动剪辑的原理、删口误为什么这么快、AI 补录怎么保持音色一致、口播与访谈三种实战用法、免费转写时长、常见坑，以及和剪映的对比。
 - [DeepSeek 怎么用：把「想清楚」这件事交给它](https://maopaoweic.top/articles/tool-deepseek/)：DeepSeek 完整上手指南：推理模式什么时候开、适合谁、上手前准备、分步操作、免费与 API 怎么选、常见坑，以及和豆包、Kimi 的横向对比。
@@ -483,6 +487,7 @@
 - [DALL·E 3 怎么用：会听人话的绘图能力，适合把想法说清的人](https://maopaoweic.top/articles/tool-dalle/)：DALL·E 3 完整上手指南：在 ChatGPT 里怎么出图、怎么用一句话改图、三种典型实战用法、适合谁、成本、常见坑，以及和 Midjourney、即梦的对比。
 - [D-ID怎么用：一张照片让人开口说话](https://maopaoweic.top/articles/tool-d-id/)：D-ID 上手指南：照片怎么选才自然、多语言口播怎么配、API 批量怎么排、展馆讲解与客服视频三种实战用法、免费试用与水印、常见坑，以及和 HeyGen、智影的对比。
 - [Cursor怎么用：让它先给改动清单](https://maopaoweic.top/articles/tool-cursor/)：Cursor 上手指南：为什么先读 README 与目录、改动清单为什么必须过一遍、多文件应用怎么分批、老项目与原型三种实战用法、免费请求额度、常见坑，以及和 Copilot 的对比。
+- [扣子Coze怎么用：零代码搭一个能干活的机器人](https://maopaoweic.top/articles/tool-coze/)：扣子 Coze 上手指南：为什么先要想清「能答什么不能答什么」、知识库为什么要先洗数据、十个真实问题怎么试跑、客服与内部问答三种实战用法、免费额度、常见坑，以及和 Dify 的对比。
 - [Cora by Canva 怎么用：让设计 Agent 先读懂你在做什么](https://maopaoweic.top/articles/tool-cora-by-canva/)：Cora by Canva 完整上手指南：设计上下文怎么用、文案与版式怎么让它给方案、适合谁、上手前准备、分步操作、订阅与额度、常见坑，以及和 Canva 自带模板、美图设计室的对比。
 - [GitHub Copilot怎么用：写注释描述意图再补全](https://maopaoweic.top/articles/tool-copilot/)：GitHub Copilot 上手指南：为什么先写注释再让补全、逐段 review 的必要性、对话式改代码怎么问、PR 摘要怎么用、学生免费申请、常见坑，以及和 Cursor 的对比。
 - [Continue怎么用：自己配一套IDE里的AI](https://maopaoweic.top/articles/tool-continue/)：Continue 上手指南：为什么先接本地模型跑通、项目规则文件怎么配、团队统一配置怎么共享、私有化与本地模型三种实战用法、开源免费但模型另算、常见坑，以及和 Tabnine 的对比。
@@ -744,7 +749,6 @@
 - [普通人用 Leonardo.Ai 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-leonardo/)：Leonardo.Ai 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Consensus 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-consensus/)：Consensus 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用百度 AI 搜索能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-baidu-ai-search/)：百度 AI 搜索的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [扣子 Coze 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-coze/)：扣子 Coze（Coze）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [普通人用 WHEE 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-whee/)：WHEE 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Krea 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-krea/)：Krea 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Adobe Firefly 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-firefly/)：Adobe Firefly 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -752,8 +756,6 @@
 - [普通人用 Canva 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-canva/)：Canva 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [Zapier 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-zapier/)：Zapier（Zapier）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [影刀 RPA 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-yingdao/)：影刀 RPA（Yingdao）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
-- [n8n 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-n8n/)：n8n（n8n）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
-- [Dify 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-dify/)：Dify（Dify）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [普通人用 SeaArt 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-seaart/)：SeaArt 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 NightCafe 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-nightcafe/)：NightCafe 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Luma Dream Machine 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-luma/)：Luma Dream Machine 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -847,7 +849,6 @@
 - [普通人用 LongCat AI 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-longcat/)：LongCat AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 LobsterAI 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-lobsterai/)：LobsterAI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 LMArena 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-lmarena/)：LMArena 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [Kagi 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-kagi/)：Kagi（Kagi）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [普通人用 Meshy 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-meshy/)：Meshy 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用美间能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-meijian/)：美间的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 MasterGo AI 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-mastergo/)：MasterGo AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -858,7 +859,6 @@
 - [普通人用爱奇艺纳逗 Pro 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-nadouai/)：爱奇艺纳逗 Pro 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用秒画能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-miaohua/)：秒画的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用面多多能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-mianshiya/)：面多多的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [Scite 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-scite/)：Scite（Scite）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [普通人用 Pic Copilot 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-piccopilot/)：Pic Copilot 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 PaperYY 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-paperyy/)：PaperYY 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 PaperXie 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-paperxie/)：PaperXie 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
