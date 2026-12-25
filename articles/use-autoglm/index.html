@@ -32,7 +32,7 @@
 <link rel="stylesheet" href="../../assets/v2/css/base.css">
 <link rel="stylesheet" href="../../assets/v2/css/components.css">
 <link rel="stylesheet" href="../../assets/v2/css/pages.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"普通人用 AutoGLM 能做什么？5 个可以直接照做的玩法","description":"AutoGLM 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。","datePublished":"2026-11-22","dateModified":"2026-11-22","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/use-autoglm/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"普通人用 AutoGLM 能做什么？5 个可以直接照做的玩法","description":"AutoGLM 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。","datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/use-autoglm/"}</script>
 </head>
 <body id="top">
 
@@ -84,7 +84,7 @@
     <p class="page-head__sub">AutoGLM 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</p>
     <div class="row-article__meta article-meta">
       <a class="tag-type" href="../../articles/type/playbook/">玩法清单</a>
-      <span>2026 年 11 月 22 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>5 分钟读完</span>
+      <span>2026 年 12 月 26 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
     </div>
   </div>
 </div>
@@ -93,54 +93,55 @@
   <div class="wrap-wide wrap-read">
     <article class="prose">
       <h2>要点速览</h2>
-<ul><li><strong>一句话</strong>：让 AI 自己点手机和网页</li><li><strong>免费额度</strong>：免费档可体验自动操作，高频使用需订阅</li><li><strong>付费方案</strong>：按月订阅</li><li><strong>支持平台</strong>：web / api</li><li><strong>适合</strong>：想自动化重复的网页操作、研究 GUI Agent 的开发者、做流程自动化的团队</li></ul>
-<p>AutoGLM 不是只能干一件事。让 AI 自己点手机和网页。这 5 个玩法按「先简单后复杂」排，每个都标了产出和耗时，照着做就行。</p>
-<p><strong>动手之前</strong>：先给它一个低风险任务：查资料并整理。登录和基础设置只要做一遍，后面 5 个玩法共用这个账号。</p>
+<ul><li><strong>一句话定位</strong>：智谱的界面操作智能体，能自己打开网页、点按钮、填表单，把&quot;帮我订个东西&quot;变成真的执行</li><li><strong>谁适合用</strong>：经常做重复网页操作的人、想试试自动化但不会写脚本的人、需要批量填写表单的运营</li><li><strong>免费范围</strong>：免费档可体验自动操作，高频使用需订阅，以官网为准</li><li><strong>上手门槛</strong>：国内可直连，复杂页面容易卡住、稳定性待提升</li><li><strong>最省事的玩法</strong>：先让它做一件只读不写的任务，例如&quot;把这几个页面的价格记下来&quot;</li></ul>
 <h2>为什么普通人值得试这个工具</h2>
-<p>它最值钱的地方不是「什么都能做」，而是这几点能力：网页与手机界面自动操作；任务分解与执行；失败重试与人工接管；开放 API。对普通人来说，好处是不用学专业软件，也不用为一个一次性任务付整月订阅。</p>
-<p>这类工具的性价比体现在复用：第一次二十分钟，之后每次只改一两处输入就能再用。</p>
+<p>自动化长期被脚本垄断：想批量查点东西、批量填个表，就得会写代码或用工具爬。AutoGLM 把入口换成自然语言：你说要做什么，它自己看着屏幕点按钮。</p>
+<p>这对普通人意义很直接：很多重复工作本质是&quot;照着流程点几下&quot;，比如每天查几个平台的报名信息、把表格内容填进后台。不用学编程也能让机器代劳，省下的是实打实的时间。</p>
+<p>它的任务分解能力也让复杂流程变得可行：一句话里包含多个步骤，它会自己拆开执行，中途失败还能重试。</p>
+<p>但风险必须说清楚：涉及支付、提交申请、删除数据的操作，一旦它理解错，后果由你承担；复杂页面容易卡住，稳定性还不够；账号安全也是问题，别把重要账号随便交给它操作。</p>
+<p>正确用法是&quot;只读优先、写操作人工确认&quot;。判断是否值得用，看两件事：任务是否高频重复，以及出错后能不能回退，两条都成立，它就能稳定省时间；只要有一条不成立，宁可手工做。</p>
 <h2>5 个可以直接照做的玩法</h2>
-<h3>玩法 1：搭一个内部知识库问答</h3>
-<p><strong>怎么做</strong>：上传制度、手册、历史文档；设置回答必须带出处；让同事用真实问题试一周。</p>
-<p><strong>产出</strong>：一个内部查询入口　　<strong>耗时</strong>：约 90 分钟</p>
-<p><strong>适合</strong>：第一次用这个工具、想先跑通流程的人</p>
-<blockquote><p>权限要按部门隔离，别把敏感文档全开放</p></blockquote>
-<h3>玩法 2：做数据同步</h3>
-<p><strong>怎么做</strong>：确认两边字段映射与唯一键；先单向同步跑一周；确认无重复再开双向。</p>
-<p><strong>产出</strong>：一条稳定的数据通道　　<strong>耗时</strong>：约 40 分钟</p>
-<p><strong>适合</strong>：本周就要交东西、需要一个能直接用的成品的人</p>
-<blockquote><p>双向同步最容易产生重复数据，先单向</p></blockquote>
-<h3>玩法 3：设置监控告警</h3>
-<p><strong>怎么做</strong>：明确监控什么指标、阈值多少；接通知渠道并分级；故意触发一次验证。</p>
-<p><strong>产出</strong>：一套能响的告警　　<strong>耗时</strong>：约 35 分钟</p>
-<p><strong>适合</strong>：已经有固定需求、想把流程做成模板反复用的人</p>
-<blockquote><p>告警太多等于没有，先只留最关键的三个</p></blockquote>
-<h3>玩法 4：自动分类邮件</h3>
-<p><strong>怎么做</strong>：定义分类规则与去向；先用一周邮件做回放测试；确认准确率再开启自动处理。</p>
-<p><strong>产出</strong>：一个自动分拣的收件箱　　<strong>耗时</strong>：约 30 分钟</p>
-<p><strong>适合</strong>：手里有现成素材、想快速验证效果值不值得付费的人</p>
-<blockquote><p>涉及自动回复时要加人工复核</p></blockquote>
-<h3>玩法 5：多平台发布内容</h3>
-<p><strong>怎么做</strong>：准备一份内容与各平台适配版本；接发布接口或半自动草稿；发布后人工检查首图与标签。</p>
-<p><strong>产出</strong>：一次发布到多个平台　　<strong>耗时</strong>：约 40 分钟</p>
-<p><strong>适合</strong>：愿意多试一轮、想把这个工具用到上限的人</p>
-<blockquote><p>平台规则不同，自动发布前先看是否违规</p></blockquote>
+<h3>玩法 1：批量查信息</h3>
+<p><strong>怎么做</strong>：让它打开几个页面，把需要的信息（价格、日期、状态）读出来并整理；只让它读，不让它点任何提交按钮。</p>
+<p><strong>产出</strong>：整理好的信息表　　<strong>耗时</strong>：每次约 15 分钟</p>
+<p><strong>适合谁</strong>：需要每天查多个平台的人</p>
+<p>页面改版会让它找不到元素，重要数据仍需人工抽查。</p>
+<h3>玩法 2：填表单草稿</h3>
+<p><strong>怎么做</strong>：让它把已知信息填进表单，停在提交前让你确认；核对每一栏内容，确认无误再手动提交。</p>
+<p><strong>产出</strong>：填好的表单草稿　　<strong>耗时</strong>：每次约 10 分钟</p>
+<p><strong>适合谁</strong>：经常填重复表单的人</p>
+<p>提交类操作不要全自动，价格、身份、承诺类字段必须人眼过一遍。</p>
+<h3>玩法 3：流程演示与教学</h3>
+<p><strong>怎么做</strong>：让它把一段操作流程走一遍并截图记录，用作教程素材；按截图整理成步骤说明，比自己边操作边截更省事。</p>
+<p><strong>产出</strong>：流程步骤图　　<strong>耗时</strong>：每次约 20 分钟</p>
+<p><strong>适合谁</strong>：要做操作教程和培训的人</p>
+<p>截图里可能包含账号信息，发布前务必打码处理。</p>
+<h3>玩法 4：演示自动化可行性</h3>
+<p><strong>怎么做</strong>：拿一个真实流程让它试跑，记录卡在哪一步；根据卡点判断这件事值不值得做正式自动化。</p>
+<p><strong>产出</strong>：可行性判断　　<strong>耗时</strong>：约 30 分钟</p>
+<p><strong>适合谁</strong>：想推动流程优化的人</p>
+<p>试跑失败不代表流程不可自动化，可能只是页面结构不适合，换入口再试。</p>
+<h3>玩法 5：多站点巡检</h3>
+<p><strong>怎么做</strong>：把需要检查的站点列成清单，让它逐站查看关键信息是否变化；把结果汇总成日报，人工只看异常项。</p>
+<p><strong>产出</strong>：巡检汇总　　<strong>耗时</strong>：每次约 20 分钟</p>
+<p><strong>适合谁</strong>：需要监控多个平台状态的人</p>
+<p>登录态失效是常见问题，重要站点建议设置人工兜底检查。</p>
 <h2>从哪个玩法开始</h2>
-<p>建议顺序：玩法 1 先跑通，玩法 2 或 3 拿本周真实任务练一遍，其余先放着——AutoGLM 的核心能力是「网页与手机界面自动操作」，把这一件事做熟，比什么都试一遍有用。</p>
-<p>什么叫跑通？产出能直接发出去、不用重做一半，就算通。反复返工多半是描述不清或素材不够。</p>
+<p>从玩法 1 开始最安全：只读任务出错代价小，你能先看清它的稳定性和理解能力。</p>
+<p>填表、教学、可行性与巡检对应玩法 2、3、4、5。免费额度有限，建议先用一个具体任务跑通，别一上来就让它处理复杂流程。使用中也可以给它写清&quot;不要点哪些按钮&quot;，这类负面指令比正面描述更能防止误操作。另外，账号最好单独准备，别用你主账号登录，一旦它点了不该点的地方，损失能控制在小范围。跑任务时最好人在旁边看着，尤其是填表和提交类动作，出问题能立刻打断。第一次用时也建议把任务写具体到&quot;打开哪个地址、找到哪个按钮&quot;，描述越具体，它跑偏的概率越低。任务跑完后它给出的步骤记录也值得看一眼，能发现它是在哪一步开始偏离的。</p>
 <h2>哪些任务别指望它做</h2>
-<ul><li>复杂页面容易卡住</li><li>涉及支付等敏感操作需谨慎</li><li>需要你签字负责的判断：合同条款、医疗建议、法律结论，它只能辅助</li><li>需要真实身份与资质的场景：官方申报、实名认证材料</li><li>你不愿意公开的内容：涉及客户隐私、未公开的商业数据，先脱敏</li></ul>
+<ul><li>涉及支付、转账等资金操作的全自动执行</li><li>稳定处理结构复杂、频繁改版的页面</li><li>替代人工做重要账号的登录管理</li><li>保证长流程多步骤一次跑完不出错</li><li>在没有人工复核的情况下对外提交信息</li></ul>
 <h2>常见问题</h2>
-<p><strong>能自动买东西吗？</strong></p>
-<p>技术上能走到下单页，但支付环节务必自己确认。</p>
+<p><strong>和 Manus、Coze、FastGPT 怎么选？</strong></p>
+<p>要界面自动操作可优先 AutoGLM；要通用任务型智能体对比 Manus；要做工作流与机器人编排看 Coze；要做知识库问答看 FastGPT。</p>
+<p><strong>能自动下单吗？</strong></p>
+<p>技术上可以试，但不建议全自动，资金相关操作必须人工确认，风险由用户承担。</p>
 <p><strong>稳定吗？</strong></p>
-<p>简单页面稳定，复杂改版页面容易失败。</p>
-<p><strong>这 5 个玩法要付费才能做吗？</strong></p>
-<p>这 5 个玩法里，前两个通常在免费额度内就能跑完（当前额度：免费档可体验自动操作，高频使用需订阅）。先把它们做一遍，再判断要不要付费。</p>
+<p>复杂页面容易卡住，建议只读任务为主，具体表现以实测为准。</p>
 <h2>本文涉及的工具</h2>
-<ul><li><a href="../../tools/autoglm/">AutoGLM 工具页与免费额度</a></li><li><a href="../../articles/tool-autoglm/">AutoGLM 怎么用：从注册到第一份成果</a></li></ul>
+<ul><li><a href="/tools/autoglm/">AutoGLM 工具页与免费额度</a></li><li><a href="/articles/tool-autoglm/">AutoGLM 怎么用：界面操作</a></li><li><a href="/tools/manus/">Manus 工具页</a></li></ul>
 <h2>接着读这几篇</h2>
-<ul><li><a href="../../rankings/agent/">Agent 与自动化排行榜</a>：同类工具座次与评分明细</li><li><a href="../../rankings/method/">评分方法与权重</a></li><li><a href="../../online/tool-finder/">AI 工具选择器</a></li><li><a href="../../articles/">全部玩法清单</a></li></ul>
+<ul><li><a href="/rankings/agent/">AI 智能体排行榜</a></li><li><a href="/articles/ai-tool-choose/">怎么挑第一个 AI 工具</a></li><li><a href="/articles/free-ai-tools/">免费 AI 工具清单</a></li></ul>
     </article>
 
     <div class="article-tools">
@@ -164,8 +165,8 @@
     </div>
 
     <nav class="prev-next" aria-label="上一篇下一篇">
-      <a href="../../articles/use-continue/"><span>上一篇</span>普通人用 Continue 能做什么？5 个可以直接照做的玩法</a>
-      <a href="../../articles/vs-yuanqi-fastgpt/"><span>下一篇</span>腾讯元器还是 FastGPT？按场景给结论</a>
+      <a href="../../articles/use-baidu-ai-search/"><span>上一篇</span>普通人用百度 AI 搜索能做什么？5 个可以直接照做的玩法</a>
+      <a href="../../articles/use-amazon-q/"><span>下一篇</span>普通人用 Amazon Q Developer 能做什么？5 个可以直接照做的玩法</a>
     </nav>
 
     <div class="article-related">

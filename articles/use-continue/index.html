@@ -32,7 +32,7 @@
 <link rel="stylesheet" href="../../assets/v2/css/base.css">
 <link rel="stylesheet" href="../../assets/v2/css/components.css">
 <link rel="stylesheet" href="../../assets/v2/css/pages.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"普通人用 Continue 能做什么？5 个可以直接照做的玩法","description":"Continue 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。","datePublished":"2026-11-22","dateModified":"2026-11-22","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/use-continue/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"普通人用 Continue 能做什么？5 个可以直接照做的玩法","description":"Continue 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。","datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/use-continue/"}</script>
 </head>
 <body id="top">
 
@@ -84,7 +84,7 @@
     <p class="page-head__sub">Continue 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</p>
     <div class="row-article__meta article-meta">
       <a class="tag-type" href="../../articles/type/playbook/">玩法清单</a>
-      <span>2026 年 11 月 22 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>5 分钟读完</span>
+      <span>2026 年 12 月 26 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
     </div>
   </div>
 </div>
@@ -93,54 +93,55 @@
   <div class="wrap-wide wrap-read">
     <article class="prose">
       <h2>要点速览</h2>
-<ul><li><strong>一句话</strong>：自己搭一套 IDE 里的 AI</li><li><strong>免费额度</strong>：开源免费，可接本地模型或自有 API</li><li><strong>付费方案</strong>：免费（模型费用另计）</li><li><strong>支持平台</strong>：plugin</li><li><strong>适合</strong>：要求代码不出内网的团队、想用本地模型的开发者、要自定义提示词的团队</li></ul>
-<p>Continue 不是只能干一件事。自己搭一套 IDE 里的 AI。下面这 5 个玩法都能当天做完，每个都写清怎么做、产出什么、大概花多久。</p>
-<p><strong>动手之前</strong>：先接一个本地模型跑通补全。这一步只做一次，后面 5 个玩法都在同一个账号里完成。</p>
+<ul><li><strong>一句话定位</strong>：开源的 IDE 插件，模型、上下文和提示词全部自己配，能接本地模型，适合要私有化又不想换编辑器的团队</li><li><strong>谁适合用</strong>：在意代码不出内网的团队、想自己选模型的开发者、不愿离开现有 IDE 的人</li><li><strong>免费范围</strong>：开源免费，可接本地模型或自有接口，成本来自模型调用与算力</li><li><strong>上手门槛</strong>：要自己配环境，体验取决于所选模型、文档偏技术</li><li><strong>最省事的玩法</strong>：先接一个本地或自有模型，只开行内补全，看响应速度能否接受</li></ul>
 <h2>为什么普通人值得试这个工具</h2>
-<p>它最值钱的地方不是「什么都能做」，而是这几点能力：VS Code / JetBrains 插件；可接本地模型（Ollama 等）；自定义上下文与规则；开源可改。对普通用户来说，这意味着你不必先学一套专业软件的操作，也不用为了一个一次性任务去买月费。</p>
-<p>从投入产出看，它属于那种「一次做好模板就能反复用」的工具：第一次花二十分钟跑通，后面每次只要改一段描述或换一份素材。</p>
+<p>几乎所有商业编程助手都有同一个隐含条件：代码要发到别人的服务器。对很多团队，这一条就足以否掉整个方案。Continue 的解法是把插件开源、模型接口开放，你自己决定代码去哪、用哪个模型。</p>
+<p>这种自由度带来的实际好处是成本可控：机械性补全用便宜的本地模型，复杂重构临时换更强的模型，不必为所有场景付同一份订阅费。</p>
+<p>它也不强迫你换工具：装在现有编辑器里，快捷键和习惯都不变，学习成本主要是配置一次，而不是每天适应新界面。</p>
+<p>代价同样明确：要自己配环境，报错要自己查；体验好坏几乎完全取决于你选的模型，配错模型会得到很糟的印象；文档偏技术，不熟悉配置的人容易卡住。</p>
+<p>它适合&quot;愿意一次性投半天配置、换取长期自主&quot;的人，不适合&quot;想装完就能用&quot;的人。一个实用判断：如果你所在团队有明确的&quot;代码不许出内网&quot;要求，或者你有自己偏好的模型想长期用，配置这半天的投入很快就回本。</p>
 <h2>5 个可以直接照做的玩法</h2>
-<h3>玩法 1：写一条 SQL</h3>
-<p><strong>怎么做</strong>：说清表结构、字段含义、要什么结果；要求给出 SQL 并解释每个条件；在只读库上先跑一次。</p>
-<p><strong>产出</strong>：一条可用的查询　　<strong>耗时</strong>：约 8 分钟</p>
-<p><strong>适合</strong>：第一次用这个工具、想先跑通流程的人</p>
-<blockquote><p>涉及删除更新，先在事务里试</p></blockquote>
-<h3>玩法 2：生成并解释正则</h3>
-<p><strong>怎么做</strong>：给出要匹配与要排除的样例；要求给出正则并逐段解释；用边界样例测一遍。</p>
-<p><strong>产出</strong>：一条可维护的正则　　<strong>耗时</strong>：约 6 分钟</p>
-<p><strong>适合</strong>：本周就要交东西、需要一个能直接用的成品的人</p>
-<blockquote><p>正则容易过度匹配，边界样例必须测</p></blockquote>
-<h3>玩法 3：解释一条报错</h3>
-<p><strong>怎么做</strong>：贴完整堆栈，不要只贴最后一行；要求按「原因—影响—修法」回答；改完再跑确认。</p>
-<p><strong>产出</strong>：一个明确的修复方向　　<strong>耗时</strong>：约 8 分钟</p>
-<p><strong>适合</strong>：已经有固定需求、想把流程做成模板反复用的人</p>
-<blockquote><p>版本差异会导致答案不对，报上版本号</p></blockquote>
-<h3>玩法 4：写接口文档</h3>
-<p><strong>怎么做</strong>：贴入路由与参数定义；要求输出请求示例、响应示例、错误码；补上鉴权与限流说明。</p>
-<p><strong>产出</strong>：一份可直接给前端的文档　　<strong>耗时</strong>：约 15 分钟</p>
-<p><strong>适合</strong>：手里有现成素材、想快速验证效果值不值得付费的人</p>
-<blockquote><p>示例值要真实，别用 foo/bar</p></blockquote>
-<h3>玩法 5：做一个页面原型</h3>
-<p><strong>怎么做</strong>：描述信息层级与交互，不要描述颜色；要求先出结构再出样式；确认结构后再让它写代码。</p>
-<p><strong>产出</strong>：一个可点的原型　　<strong>耗时</strong>：约 25 分钟</p>
-<p><strong>适合</strong>：愿意多试一轮、想把这个工具用到上限的人</p>
-<blockquote><p>先结构后样式，反过来会反复改</p></blockquote>
+<h3>玩法 1：接本地模型做补全</h3>
+<p><strong>怎么做</strong>：在本机起一个本地模型服务，在插件里填好地址与模型名；只开行内补全，正常写一天代码看速度与建议质量。</p>
+<p><strong>产出</strong>：本地化的补全环境　　<strong>耗时</strong>：首次约 1 小时</p>
+<p><strong>适合谁</strong>：代码不能出内网的团队</p>
+<p>本地模型能力有限，复杂逻辑仍要靠自己，别指望它一次给出高质量实现。</p>
+<h3>玩法 2：按场景切换模型</h3>
+<p><strong>怎么做</strong>：把日常补全、代码解释、重构分成三档，分别绑定不同模型；用配置文件固定下来，避免每次手动切。</p>
+<p><strong>产出</strong>：分级的使用方案　　<strong>耗时</strong>：首次约 40 分钟</p>
+<p><strong>适合谁</strong>：用量较大、在意成本的人</p>
+<p>不同模型的上下文长度不同，切换后要重设窗口，否则会出现截断。</p>
+<h3>玩法 3：自定义规则与上下文</h3>
+<p><strong>怎么做</strong>：把团队规范写成规则文件，例如命名、注释、错误处理要求；让它每次生成都参考这些规则。</p>
+<p><strong>产出</strong>：贴合团队习惯的建议　　<strong>耗时</strong>：首次约 1 小时</p>
+<p><strong>适合谁</strong>：需要统一代码风格的团队</p>
+<p>规则写得太长会拖慢响应，只保留最关键的几条更实用。</p>
+<h3>玩法 4：私有化部署评估</h3>
+<p><strong>怎么做</strong>：在内网小范围试用，验证延迟与可用性；把运维成本与模型算力成本一起算清，再决定是否铺开。</p>
+<p><strong>产出</strong>：可落地的评估结论　　<strong>耗时</strong>：首次约半天</p>
+<p><strong>适合谁</strong>：有合规要求的技术负责人</p>
+<p>评估要把运维人力算进去，只算硬件成本往往会低估总投入。</p>
+<h3>玩法 5：二次开发与集成</h3>
+<p><strong>怎么做</strong>：基于开源代码改成团队专用版本，例如内嵌内部文档检索；改动保留在自有分支，便于升级。</p>
+<p><strong>产出</strong>：定制化的插件　　<strong>耗时</strong>：每个改动约 1 天</p>
+<p><strong>适合谁</strong>：有开发能力的技术团队</p>
+<p>自定义改得越多，后续跟随上游升级越麻烦，改动要有边界。</p>
 <h2>从哪个玩法开始</h2>
-<p>先用玩法 1 跑通一次完整流程，确认你能拿到可用结果；再挑一个你本周真要交的东西，用玩法 2 或 3 做一遍。剩下的别急着试——Continue 的核心能力是「VS Code / JetBrains 插件」，把这一件事做熟，比什么都试一遍有用。</p>
-<p>判断「跑通了」的标准很朴素：产出能直接给别人看、不用重做一半就算通；反复返工多半是描述或素材不到位。</p>
+<p>从玩法 1 开始：先把补全跑起来，确认响应速度和稳定性可接受，再考虑更复杂的能力。</p>
+<p>切模型、规则、私有化与二次开发对应玩法 2、3、4、5。软件免费但模型要花钱，建议先小额试跑，把真实用量摸清再放大。配置过程中把每次改动的参数记下来，出问题时能快速定位是模型、上下文还是规则设置的问题，比反复重装省事得多。如果团队多人使用，把配置存成共享文件统一维护，能省掉每个人各自试错的重复劳动。也要注意版本：插件更新后配置项可能改名，升级前先备份一份能用的配置。它的真正门槛不在安装，而在&quot;愿意花半天把模型和规则调顺&quot;，调顺之后体验其实很稳定。</p>
 <h2>哪些任务别指望它做</h2>
-<ul><li>要自己配环境</li><li>体验取决于所选模型</li><li>需要你签字负责的判断：合同条款、医疗建议、法律结论，它只能辅助</li><li>需要真实身份与资质的场景：官方申报、实名认证材料</li><li>你不愿意公开的内容：涉及客户隐私、未公开的商业数据，先脱敏</li></ul>
+<ul><li>装完即用、零配置上手</li><li>在弱模型上得到接近商业助手的效果</li><li>免费使用（模型调用与算力仍需成本）</li><li>替代团队做代码质量与安全把关</li><li>自动跟随上游升级而不产生冲突</li></ul>
 <h2>常见问题</h2>
-<p><strong>能完全离线吗？</strong></p>
-<p>接本地模型可以离线，效果取决于显卡与模型大小。</p>
-<p><strong>和 Copilot 比？</strong></p>
-<p>Continue 免费且可控，Copilot 开箱即用更强。</p>
-<p><strong>这 5 个玩法要付费才能做吗？</strong></p>
-<p>大部分玩法在免费额度内就能验证一次，是否要继续取决于你多快用完额度（当前为「开源免费，可接本地模型或自有 API」）。先用玩法 1 和玩法 2 各做一遍再决定，别一上手就买年付。</p>
+<p><strong>和 Cody、Tabnine、Aider 怎么选？</strong></p>
+<p>要开源可自定义并接本地模型可优先 Continue；要跨仓库检索看 Cody；要合规商业方案看 Tabnine；要在终端改代码看 Aider。</p>
+<p><strong>完全免费吗？</strong></p>
+<p>插件开源免费，模型与算力要自己承担，具体成本取决于所选模型。</p>
+<p><strong>配置难吗？</strong></p>
+<p>需要一点技术基础，文档偏技术，按官方示例走能少走弯路。</p>
 <h2>本文涉及的工具</h2>
-<ul><li><a href="../../tools/continue/">Continue 工具页与免费额度</a></li><li><a href="../../articles/tool-continue/">Continue 怎么用：从注册到第一份成果</a></li></ul>
+<ul><li><a href="/tools/continue/">Continue 工具页与配置方式</a></li><li><a href="/articles/tool-continue/">Continue 怎么用：接本地模型</a></li><li><a href="/tools/cody/">Sourcegraph Cody 工具页</a></li></ul>
 <h2>接着读这几篇</h2>
-<ul><li><a href="../../rankings/code/">编程开发排行榜</a>：同类工具座次与评分明细</li><li><a href="../../rankings/method/">评分方法与权重</a></li><li><a href="../../online/tool-finder/">AI 工具选择器</a></li><li><a href="../../articles/">全部玩法清单</a></li></ul>
+<ul><li><a href="/rankings/code/">AI 编程排行榜</a></li><li><a href="/articles/ai-tool-choose/">怎么挑第一个 AI 工具</a></li><li><a href="/articles/free-ai-tools/">免费 AI 工具清单</a></li></ul>
     </article>
 
     <div class="article-tools">
@@ -164,8 +165,8 @@
     </div>
 
     <nav class="prev-next" aria-label="上一篇下一篇">
-      <a href="../../articles/use-fastgpt/"><span>上一篇</span>普通人用 FastGPT 能做什么？5 个可以直接照做的玩法</a>
-      <a href="../../articles/use-autoglm/"><span>下一篇</span>普通人用 AutoGLM 能做什么？5 个可以直接照做的玩法</a>
+      <a href="../../articles/use-copilot/"><span>上一篇</span>普通人用 GitHub Copilot 能做什么？5 个可以直接照做的玩法</a>
+      <a href="../../articles/use-consensus/"><span>下一篇</span>普通人用 Consensus 能做什么？5 个可以直接照做的玩法</a>
     </nav>
 
     <div class="article-related">
