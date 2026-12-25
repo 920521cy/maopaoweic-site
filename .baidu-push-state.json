@@ -1,5 +1,5 @@
 {
-  "note": "2026-12-24 首次手动推送（10 条配额用尽）",
+  "note": "2026-12-25 定时任务推送 10 条（tools 段，配额用尽 remain=0）",
   "pushed": [
     "https://maopaoweic.top/",
     "https://maopaoweic.top/tools/",
@@ -10,7 +10,17 @@
     "https://maopaoweic.top/categories/",
     "https://maopaoweic.top/tags/",
     "https://maopaoweic.top/about/",
-    "https://maopaoweic.top/tools/doubao/"
+    "https://maopaoweic.top/tools/doubao/",
+    "https://maopaoweic.top/tools/deepseek/",
+    "https://maopaoweic.top/tools/kimi/",
+    "https://maopaoweic.top/tools/chatgpt/",
+    "https://maopaoweic.top/tools/claude/",
+    "https://maopaoweic.top/tools/metaso/",
+    "https://maopaoweic.top/tools/tiangong/",
+    "https://maopaoweic.top/tools/nami/",
+    "https://maopaoweic.top/tools/yuanbao/",
+    "https://maopaoweic.top/tools/perplexity/",
+    "https://maopaoweic.top/tools/jimeng/"
   ],
-  "updatedAt": "2026-12-24T22:44:22.1324321+08:00"
+  "updatedAt": "2026-12-25T20:29:08.4057123+08:00"
 }
