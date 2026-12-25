@@ -15,10 +15,24 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>普通人用通义万相能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-wanxiang/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-wanxiang/</guid>
+      <description>通义万相的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>普通人用天工AI能做什么？5 个可以直接照做的玩法</title>
       <link>https://maopaoweic.top/articles/use-tiangong/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/use-tiangong/</guid>
       <description>天工 AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用Stable Diffusion能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-stable-diffusion/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-stable-diffusion/</guid>
+      <description>Stable Diffusion 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -36,6 +50,13 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>普通人用Midjourney能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-midjourney/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-midjourney/</guid>
+      <description>Midjourney 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>普通人用秘塔AI搜索能做什么？5 个可以直接照做的玩法</title>
       <link>https://maopaoweic.top/articles/use-metaso/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/use-metaso/</guid>
@@ -50,6 +71,13 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>普通人用即梦AI能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-jimeng/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-jimeng/</guid>
+      <description>即梦 AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>普通人用豆包能做什么？5 个可以直接照做的玩法</title>
       <link>https://maopaoweic.top/articles/use-doubao/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/use-doubao/</guid>
@@ -61,6 +89,13 @@
       <link>https://maopaoweic.top/articles/use-deepseek/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/use-deepseek/</guid>
       <description>DeepSeek 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用DALL·E 3能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-dalle/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-dalle/</guid>
+      <description>DALL·E 3 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -320,41 +355,6 @@
       <link>https://maopaoweic.top/articles/tool-upscayl/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/tool-upscayl/</guid>
       <description>Upscayl 完整上手指南：模型怎么选、2 倍还是 4 倍怎么定、三种实战用法、适合谁、硬件要求、常见坑，以及和美图、Stable Diffusion 放大的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>UiPath怎么用：企业级RPA从试点流程开始</title>
-      <link>https://maopaoweic.top/articles/tool-uipath/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-uipath/</guid>
-      <description>UiPath 上手指南：为什么先挑规则明确的重复流程做试点、录制后异常分支怎么补、上线前日志与告警为什么不能省、票据与财务三种实战用法、授权费用、常见坑，以及和影刀的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Udio怎么用：先出30秒再续写成整首</title>
-      <link>https://maopaoweic.top/articles/tool-udio/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-udio/</guid>
-      <description>Udio 上手指南：为什么先试片段再续写、局部重混能救哪一段、分轨下载后怎么混音、BGM 与小样三种实战用法、免费档不可商用、常见坑，以及和 Suno 的差别。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>吐司 TusiArt 怎么用：先复现别人的参数，再改自己的</title>
-      <link>https://maopaoweic.top/articles/tool-tusiart/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-tusiart/</guid>
-      <description>吐司 TusiArt 完整上手指南：工作流怎么复现、种子与参数怎么固定、适合谁、上手前准备、分步操作、免费算力与购买、常见坑，以及和 LiblibAI、即梦的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>TurboScribe怎么用：批量转写并导出SRT</title>
-      <link>https://maopaoweic.top/articles/tool-turboscribe/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-turboscribe/</guid>
-      <description>TurboScribe 上手指南：134 种语言怎么选、批量队列怎么排、校对为什么不能省、会议与采访三种实战用法、免费每日 3 个文件 30 分钟限制、常见坑，以及和其他转写工具的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>TTSMaker怎么用：免费配音先试听三个音色</title>
-      <link>https://maopaoweic.top/articles/tool-ttsmaker/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-ttsmaker/</guid>
-      <description>TTSMaker 上手指南：为什么不用注册就能试听、长文分段合成的字数控制、下载后为什么要统一响度、课件与短视频旁白三种实战用法、单次字数限制、常见坑，以及和讯飞配音的对比。</description>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>

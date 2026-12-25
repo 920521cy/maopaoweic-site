@@ -1717,7 +1717,19 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://maopaoweic.top/articles/use-wanxiang/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://maopaoweic.top/articles/use-tiangong/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maopaoweic.top/articles/use-stable-diffusion/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -1735,6 +1747,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://maopaoweic.top/articles/use-midjourney/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://maopaoweic.top/articles/use-metaso/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
@@ -1747,6 +1765,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://maopaoweic.top/articles/use-jimeng/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://maopaoweic.top/articles/use-doubao/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
@@ -1754,6 +1778,12 @@
   </url>
   <url>
     <loc>https://maopaoweic.top/articles/use-deepseek/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maopaoweic.top/articles/use-dalle/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -3279,36 +3309,6 @@
   <url>
     <loc>https://maopaoweic.top/articles/tool-acestudio/</loc>
     <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maopaoweic.top/articles/use-wanxiang/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maopaoweic.top/articles/use-stable-diffusion/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maopaoweic.top/articles/use-midjourney/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maopaoweic.top/articles/use-jimeng/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maopaoweic.top/articles/use-dalle/</loc>
-    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
