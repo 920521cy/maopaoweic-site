@@ -113,6 +113,13 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>SeaArt 怎么用：没显卡也能跑 SD 工作流</title>
+      <link>https://maopaoweic.top/articles/tool-seaart/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-seaart/</guid>
+      <description>SeaArt 完整上手指南：工作流模板怎么跑、模型与 LoRA 怎么配、三种实战用法、点数与订阅、常见坑，以及和 LiblibAI、Civitai 的对比。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>remove.bg 怎么用：五秒抠完，再修一次边缘</title>
       <link>https://maopaoweic.top/articles/tool-remove-bg/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/tool-remove-bg/</guid>
@@ -124,6 +131,13 @@
       <link>https://maopaoweic.top/articles/tool-recraft/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/tool-recraft/</guid>
       <description>Recraft 完整上手指南：矢量图怎么生成并导出 SVG、风格锁定怎么保整套一致、三种实战用法、适合谁、成本、常见坑，以及和 FLUX、Ideogram 的对比。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Raphael AI 怎么用：先零成本摸清各家模型的风格</title>
+      <link>https://maopaoweic.top/articles/tool-raphael/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-raphael/</guid>
+      <description>Raphael AI 完整上手指南：多模型自动路由怎么用、水印与商用怎么处理、三种实战用法、免费与订阅、常见坑，以及和海艺、Leonardo 的对比。</description>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -211,6 +225,13 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Meshy 怎么用：出一句话，拿到能进引擎的 3D 模型</title>
+      <link>https://maopaoweic.top/articles/tool-meshy/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-meshy/</guid>
+      <description>Meshy 完整上手指南：文生与图生 3D 怎么选、重拓扑与贴图怎么用、三种实战用法、积分与订阅、常见坑，以及和 Tripo、混元3D 的对比。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>美图设计室怎么用：先抠图，再套商品图模板</title>
       <link>https://maopaoweic.top/articles/tool-meitu-design/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/tool-meitu-design/</guid>
@@ -236,6 +257,13 @@
       <link>https://maopaoweic.top/articles/tool-lmarena/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/tool-lmarena/</guid>
       <description>LMArena 完整上手指南：匿名对战怎么玩、排行榜怎么读、适合谁、上手前准备、分步操作、免费范围、常见坑，以及和 OpenRouter、Poe 的对比。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>京东羚珑 怎么用：一套素材铺开多个尺寸的商品图</title>
+      <link>https://maopaoweic.top/articles/tool-linglong/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-linglong/</guid>
+      <description>京东羚珑完整上手指南：批量抠图换背景怎么做、多尺寸适配怎么省人工、三种实战用法、免费额度与付费、常见坑，以及和 Pic Copilot、美图设计室的对比。</description>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -327,34 +355,6 @@
       <link>https://maopaoweic.top/articles/tool-hunyuan3d/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/tool-hunyuan3d/</guid>
       <description>腾讯混元3D 完整上手指南：图生 3D 怎么用、拓扑与 UV 怎么修、三种实战用法、免费次数与计费、常见坑，以及和 Meshy、Tripo 的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>HuggingChat 怎么用：不买显卡也能把开源模型试一遍</title>
-      <link>https://maopaoweic.top/articles/tool-huggingchat/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-huggingchat/</guid>
-      <description>HuggingChat 完整上手指南：开源模型怎么切换对比、选型后怎么看部署要求、适合谁、上手前准备、分步操作、免费额度、常见坑，以及和 Poe、Le Chat 的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>海艺AI 怎么用：国内直连、能自己搭工作流的出图站</title>
-      <link>https://maopaoweic.top/articles/tool-haiyi/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-haiyi/</guid>
-      <description>海艺AI 完整上手指南：模型与工作流怎么选、提示词与种子怎么调、三种实战用法、免费额度与会员、常见坑，以及和 LiblibAI、堆友的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Grok 怎么用：时效性问题找它，深度问题回原帖</title>
-      <link>https://maopaoweic.top/articles/tool-grok/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-grok/</guid>
-      <description>Grok 完整上手指南：实时推文检索怎么用、时效性问答怎么做、适合谁、上手前准备、分步操作、免费与订阅、常见坑，以及和 ChatGPT、Gemini 的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>智谱清言怎么用：先在线用顺手，再决定要不要自建</title>
-      <link>https://maopaoweic.top/articles/tool-glm/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-glm/</guid>
-      <description>智谱清言完整上手指南：网页版怎么用、开源权重怎么选、适合谁、上手前准备、分步操作、免费与付费边界、常见坑，以及和通义、DeepSeek 的对比。</description>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
