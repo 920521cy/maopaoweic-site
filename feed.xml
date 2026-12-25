@@ -8,6 +8,20 @@
     <lastBuildDate>Sat, 26 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://maopaoweic.top/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>普通人用 Zapier 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-zapier/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-zapier/</guid>
+      <description>Zapier 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用影刀 RPA 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-yingdao/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-yingdao/</guid>
+      <description>影刀 RPA 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>普通人用 Windsurf 能做什么？5 个可以直接照做的玩法</title>
       <link>https://maopaoweic.top/articles/use-windsurf/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/use-windsurf/</guid>
@@ -22,6 +36,13 @@
       <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>普通人用 n8n 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-n8n/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-n8n/</guid>
+      <description>n8n 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>普通人用通义灵码能做什么？5 个可以直接照做的玩法</title>
       <link>https://maopaoweic.top/articles/use-lingma/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/use-lingma/</guid>
@@ -29,10 +50,24 @@
       <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>普通人用 Dify 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-dify/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-dify/</guid>
+      <description>Dify 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>普通人用 Cursor 能做什么？5 个可以直接照做的玩法</title>
       <link>https://maopaoweic.top/articles/use-cursor/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/use-cursor/</guid>
       <description>Cursor 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用扣子 Coze 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-coze/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-coze/</guid>
+      <description>扣子 Coze 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
       <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -320,41 +355,6 @@
       <link>https://maopaoweic.top/articles/tool-yoo/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/tool-yoo/</guid>
       <description>YOO 简历上手指南：岗位类型与模板风格的对应、怎么压到一页、AI 润色改到什么程度、设计与市场岗三种实战用法、导出收费点、常见坑，以及和超级简历、职徒简历的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>影刀RPA怎么用：专治没有API的老系统</title>
-      <link>https://maopaoweic.top/articles/tool-yingdao/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-yingdao/</guid>
-      <description>影刀 RPA 上手指南：为什么先手动做一遍并计时、录制流程后为什么要加异常处理、界面改版为什么会让流程失效、财务录入与电商后台三种实战用法、免费版够用、常见坑，以及和 n8n 的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>文心一格 怎么用：中文写国风，比翻译英文提示词省事</title>
-      <link>https://maopaoweic.top/articles/tool-yige/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-yige/</guid>
-      <description>文心一格完整上手指南：中文提示词怎么写、国风与水墨怎么出、图生图怎么迭代构图、三种实战用法、每日免费次数、常见坑，以及和秒画、LiblibAI 的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>秘塔写作猫怎么用：把错别字和语病一次清掉</title>
-      <link>https://maopaoweic.top/articles/tool-xiezuocat/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-xiezuocat/</guid>
-      <description>秘塔写作猫上手指南：校对怎么跑、文体改写怎么用不出戏、一致性检查看什么、公文与新媒体三种实战用法、免费字数限制、常见坑，以及和讯飞写作、Grammarly 的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>小云雀AI怎么用：画布上排短剧分镜</title>
-      <link>https://maopaoweic.top/articles/tool-xiaoyunque/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-xiaoyunque/</guid>
-      <description>小云雀AI上手指南：剧本怎么让 Agent 拆镜、画布怎么拖拽调整、积分怎么省、AI 短剧与漫剧三种实战用法、非会员额度限制、常见坑，以及和 LibTV、即梦的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>小米 AI 眼镜 Pro 怎么用：戴着就把问题问出去</title>
-      <link>https://maopaoweic.top/articles/tool-xiaomi-ai-glasses-pro/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-xiaomi-ai-glasses-pro/</guid>
-      <description>小米 AI 眼镜 Pro 完整上手指南：视觉问答怎么触发、同声传译怎么用、第一人称拍摄怎么拍、适合谁、上手前准备、分步操作、买断与成本、常见坑，以及和手机的差别。</description>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
