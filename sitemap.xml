@@ -1711,6 +1711,12 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://maopaoweic.top/articles/tool-zhinao/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://maopaoweic.top/articles/tool-wenxin/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
@@ -1735,7 +1741,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://maopaoweic.top/articles/tool-spark/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maopaoweic.top/articles/tool-sensenova/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://maopaoweic.top/articles/tool-qwen/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maopaoweic.top/articles/tool-poe/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -1748,6 +1772,12 @@
   </url>
   <url>
     <loc>https://maopaoweic.top/articles/tool-midjourney/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maopaoweic.top/articles/tool-meta-ai/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -1766,6 +1796,12 @@
   </url>
   <url>
     <loc>https://maopaoweic.top/articles/tool-liblibai/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maopaoweic.top/articles/tool-lechat/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -1802,6 +1838,18 @@
   </url>
   <url>
     <loc>https://maopaoweic.top/articles/tool-ima/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maopaoweic.top/articles/tool-huggingchat/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maopaoweic.top/articles/tool-grok/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -1850,6 +1898,12 @@
   </url>
   <url>
     <loc>https://maopaoweic.top/articles/tool-chatgpt/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maopaoweic.top/articles/tool-character-ai/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -3757,12 +3811,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://maopaoweic.top/articles/tool-grok/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://maopaoweic.top/articles/use-uipath/</loc>
     <lastmod>2026-11-22</lastmod>
     <changefreq>weekly</changefreq>
@@ -4207,24 +4255,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://maopaoweic.top/articles/tool-poe/</loc>
-    <lastmod>2026-11-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maopaoweic.top/articles/tool-lechat/</loc>
-    <lastmod>2026-11-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maopaoweic.top/articles/tool-character-ai/</loc>
-    <lastmod>2026-11-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://maopaoweic.top/articles/use-linglong/</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -4255,30 +4285,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://maopaoweic.top/articles/tool-spark/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maopaoweic.top/articles/tool-sensenova/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maopaoweic.top/articles/tool-meta-ai/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maopaoweic.top/articles/tool-huggingchat/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://maopaoweic.top/articles/use-luobojl/</loc>
     <lastmod>2026-11-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -4304,12 +4310,6 @@
   </url>
   <url>
     <loc>https://maopaoweic.top/articles/use-lmarena/</loc>
-    <lastmod>2026-11-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maopaoweic.top/articles/tool-zhinao/</loc>
     <lastmod>2026-11-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
