@@ -8,6 +8,41 @@
     <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://maopaoweic.top/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>普通人用腾讯元宝能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-yuanbao/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-yuanbao/</guid>
+      <description>腾讯元宝的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用天工AI能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-tiangong/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-tiangong/</guid>
+      <description>天工 AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用Perplexity能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-perplexity/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-perplexity/</guid>
+      <description>Perplexity 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用纳米AI搜索能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-nami/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-nami/</guid>
+      <description>纳米 AI 搜索的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用秘塔AI搜索能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-metaso/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-metaso/</guid>
+      <description>秘塔 AI 搜索的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>普通人用Kimi能做什么？5 个可以直接照做的玩法</title>
       <link>https://maopaoweic.top/articles/use-kimi/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/use-kimi/</guid>
@@ -320,41 +355,6 @@
       <link>https://maopaoweic.top/articles/tool-ttsmaker/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/tool-ttsmaker/</guid>
       <description>TTSMaker 上手指南：为什么不用注册就能试听、长文分段合成的字数控制、下载后为什么要统一响度、课件与短视频旁白三种实战用法、单次字数限制、常见坑，以及和讯飞配音的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Tripo AI 怎么用：快出 3D 底稿，先把形体迭代起来</title>
-      <link>https://maopaoweic.top/articles/tool-tripo/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-tripo/</guid>
-      <description>Tripo AI 完整上手指南：文生与图生 3D 怎么选、导出格式怎么接、一键渲染视频怎么用、三种实战用法、积分与订阅、常见坑，以及和 Meshy、混元3D 的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Trae怎么用：一句话先跑出最小版本</title>
-      <link>https://maopaoweic.top/articles/tool-trae/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-trae/</guid>
-      <description>Trae 上手指南：为什么先跑最小版本、中文提问怎么写、每步跑一次预览的意义、小工具与脚本三种实战用法、免费为主但有额度、常见坑，以及和 Cursor 的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Tome怎么用：叙事型演示写给谁看</title>
-      <link>https://maopaoweic.top/articles/tool-tome/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-tome/</guid>
-      <description>Tome 上手指南：为什么先出六条大纲、标题句怎么改成结论、网页分享比 pptx 好在哪、融资与提案三种实战用法、免费额度与导出限制、常见坑，以及和 Gamma、AiPPT 的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>TME Studio怎么用：分轨与扒谱的免费工具</title>
-      <link>https://maopaoweic.top/articles/tool-tme-studio/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-tme-studio/</guid>
-      <description>TME Studio 上手指南：人声伴奏分离后怎么验残留、和弦识别的结果为什么要对照原曲、哼唱转旋律怎么用、翻唱伴奏与扒谱三种实战用法、免费但限次数、常见坑，以及和网易天音的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>通义听悟怎么用：一小时录音变成可检索纪要</title>
-      <link>https://maopaoweic.top/articles/tool-tingwu/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-tingwu/</guid>
-      <description>通义听悟上手指南：录音上传怎么设发言人、逐字稿怎么校对、纪要待办怎么提取、采访与课程三种实战用法、免费时长怎么算、常见坑，以及和腾讯会议 AI、飞书 AI 的对比。</description>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
