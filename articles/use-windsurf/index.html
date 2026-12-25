@@ -32,7 +32,7 @@
 <link rel="stylesheet" href="../../assets/v2/css/base.css">
 <link rel="stylesheet" href="../../assets/v2/css/components.css">
 <link rel="stylesheet" href="../../assets/v2/css/pages.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"普通人用 Windsurf 能做什么？5 个可以直接照做的玩法","description":"Windsurf 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。","datePublished":"2026-12-18","dateModified":"2026-12-18","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/use-windsurf/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"普通人用 Windsurf 能做什么？5 个可以直接照做的玩法","description":"Windsurf 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。","datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/use-windsurf/"}</script>
 </head>
 <body id="top">
 
@@ -84,7 +84,7 @@
     <p class="page-head__sub">Windsurf 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</p>
     <div class="row-article__meta article-meta">
       <a class="tag-type" href="../../articles/type/playbook/">玩法清单</a>
-      <span>2026 年 12 月 18 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>5 分钟读完</span>
+      <span>2026 年 12 月 26 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
     </div>
   </div>
 </div>
@@ -93,54 +93,53 @@
   <div class="wrap-wide wrap-read">
     <article class="prose">
       <h2>要点速览</h2>
-<ul><li><strong>一句话</strong>：Agent 式改代码，自动跑流程</li><li><strong>免费额度</strong>：免费档有每月请求限制</li><li><strong>付费方案</strong>：免费档 + 订阅</li><li><strong>支持平台</strong>：desktop</li><li><strong>适合</strong>：做重构与批量改造的人、想让 AI 自己跑测试的开发者、独立开发者</li></ul>
-<p>Windsurf 不是只能干一件事。Agent 式改代码，自动跑流程。5 个玩法，从最轻的开始：每个都告诉你做什么、得到什么、花多久。</p>
-<p><strong>动手之前</strong>：先给它明确的验收标准，例如「测试全绿」。账号和基础设置一次搞定，接下来 5 个玩法无需重复操作。</p>
+<ul><li><strong>一句话定位</strong>：强调 Agent 流程的编辑器，你说目标，它自己读文件、改代码、跑命令、看结果再修</li><li><strong>谁适合用</strong>：做重构和批量改造的人、想让 AI 自己跑测试的开发者、独立开发者</li><li><strong>免费范围</strong>：免费档有每月请求限制，重度使用需订阅</li><li><strong>上手门槛</strong>：会给它写清&quot;验收标准&quot;就能用，比普通聊天多一步要求</li><li><strong>最省事的玩法</strong>：先告诉它&quot;改到测试全绿为止&quot;，再让它自己跑</li></ul>
 <h2>为什么普通人值得试这个工具</h2>
-<p>它最值钱的地方不是「什么都能做」，而是这几点能力：Agent 自动多步执行；终端命令执行与回读；多文件协同编辑；上下文索引。对非专业用户，这是最实际的一点：先看到结果，再决定要不要为它花钱。</p>
-<p>第一次总是最慢的，做过两三次之后你会发现它比自己从零动手快得多。</p>
+<p>普通 AI 对话是你和它一来一回，你盯着它每一步。Windsurf 的思路是 Agent：你给它一个目标和一个验收标准，它自己读文件、改代码、跑命令、看结果，不行再修，直到满足条件。你更像是在交代任务，而不是手把手写代码。</p>
+<p>这对&quot;批量改造&quot;特别有用。比如把项目里所有旧写法换成新写法，涉及几十个文件，手动改既慢又容易漏。Windsurf 能自己扫、自己改、自己跑测试验证，你只需要在关键节点看一眼 diff。</p>
+<p>它改完会自己验证，这一点比很多工具都实在。你给的标准越清楚——&quot;测试全绿&quot;&quot;所有链接不 404&quot;——它就越能独立把活干完。缺点是免费额度偏紧，复杂任务偶尔会跑偏，需要你及时把它拉回来。</p>
 <h2>5 个可以直接照做的玩法</h2>
-<h3>玩法 1：写一条 SQL</h3>
-<p><strong>怎么做</strong>：说清表结构、字段含义、要什么结果；要求给出 SQL 并解释每个条件；在只读库上先跑一次。</p>
-<p><strong>产出</strong>：一条可用的查询　　<strong>耗时</strong>：约 8 分钟</p>
-<p><strong>适合</strong>：第一次用这个工具、想先跑通流程的人</p>
-<blockquote><p>涉及删除更新，先在事务里试</p></blockquote>
-<h3>玩法 2：生成并解释正则</h3>
-<p><strong>怎么做</strong>：给出要匹配与要排除的样例；要求给出正则并逐段解释；用边界样例测一遍。</p>
-<p><strong>产出</strong>：一条可维护的正则　　<strong>耗时</strong>：约 6 分钟</p>
-<p><strong>适合</strong>：本周就要交东西、需要一个能直接用的成品的人</p>
-<blockquote><p>正则容易过度匹配，边界样例必须测</p></blockquote>
-<h3>玩法 3：解释一条报错</h3>
-<p><strong>怎么做</strong>：贴完整堆栈，不要只贴最后一行；要求按「原因—影响—修法」回答；改完再跑确认。</p>
-<p><strong>产出</strong>：一个明确的修复方向　　<strong>耗时</strong>：约 8 分钟</p>
-<p><strong>适合</strong>：已经有固定需求、想把流程做成模板反复用的人</p>
-<blockquote><p>版本差异会导致答案不对，报上版本号</p></blockquote>
-<h3>玩法 4：写接口文档</h3>
-<p><strong>怎么做</strong>：贴入路由与参数定义；要求输出请求示例、响应示例、错误码；补上鉴权与限流说明。</p>
-<p><strong>产出</strong>：一份可直接给前端的文档　　<strong>耗时</strong>：约 15 分钟</p>
-<p><strong>适合</strong>：手里有现成素材、想快速验证效果值不值得付费的人</p>
-<blockquote><p>示例值要真实，别用 foo/bar</p></blockquote>
-<h3>玩法 5：做一个页面原型</h3>
-<p><strong>怎么做</strong>：描述信息层级与交互，不要描述颜色；要求先出结构再出样式；确认结构后再让它写代码。</p>
-<p><strong>产出</strong>：一个可点的原型　　<strong>耗时</strong>：约 25 分钟</p>
-<p><strong>适合</strong>：愿意多试一轮、想把这个工具用到上限的人</p>
-<blockquote><p>先结构后样式，反过来会反复改</p></blockquote>
+<h3>玩法 1：给它验收标准做重构</h3>
+<p><strong>怎么做</strong>：说清这次重构的目标和验收标准，比如&quot;把这个模块拆成三个小文件，所有测试必须保持通过&quot;，让它自己规划并执行。</p>
+<p><strong>产出</strong>：一次有边界、可验证的重构　　<strong>耗时</strong>：约 20 分钟</p>
+<p><strong>适合谁</strong>：想重构又怕改坏、项目有现成测试的人</p>
+<p>验收标准要具体，别只说&quot;改好一点&quot;，&quot;测试全绿&quot;这种能自动判断的标准最好用。</p>
+<h3>玩法 2：批量改多个文件的同类代码</h3>
+<p><strong>怎么做</strong>：描述要统一改的规则，比如&quot;把项目里所有用旧函数的地方换成新函数&quot;，让它先列出会动到哪些文件，确认后再批量执行。</p>
+<p><strong>产出</strong>：一次覆盖全局的批量改动　　<strong>耗时</strong>：约 15 分钟</p>
+<p><strong>适合谁</strong>：同样的改动要手动改几十个文件的人</p>
+<p>先让它列清单、你看一眼范围，再放它动手，避免它改到不该改的地方。</p>
+<h3>玩法 3：让它自己跑测试修到全绿</h3>
+<p><strong>怎么做</strong>：把一个&quot;测试失败&quot;的状态交给它，说&quot;目标是所有测试通过，改完自己跑，失败了继续修&quot;，让它循环到通过为止。</p>
+<p><strong>产出</strong>：一个测试全绿的代码状态　　<strong>耗时</strong>：约 15 分钟</p>
+<p><strong>适合谁</strong>：重构后冒出一堆失败测试、不想一个个手修的人</p>
+<p>给它限定尝试次数或时间，别让它无限循环下去，跑偏了要及时打断。</p>
+<h3>玩法 4：清理死代码和旧依赖</h3>
+<p><strong>怎么做</strong>：让它找出项目里没被引用的代码文件和过时的依赖，先给清单，你确认哪些确实不用，再让它删并跑测试验证。</p>
+<p><strong>产出</strong>：一份清理清单 + 一次安全的清理　　<strong>耗时</strong>：约 15 分钟</p>
+<p><strong>适合谁</strong>：项目越堆越乱、不确定哪些能删的人</p>
+<p>删除类操作一定要先看清单再确认，尤其是依赖，删错了项目直接跑不起来。</p>
+<h3>玩法 5：从零搭一个小项目</h3>
+<p><strong>怎么做</strong>：给它一个明确目标和验收标准，比如&quot;做一个能增删改查的待办应用，最后能跑起来、能正常添加和删除&quot;，让它自己搭骨架、装依赖、跑起来。</p>
+<p><strong>产出</strong>：一个能运行的小应用　　<strong>耗时</strong>：约 30 分钟</p>
+<p><strong>适合谁</strong>：想快速验证想法、又不想管搭建细节的人</p>
+<p>它自己装依赖、跑命令的时候盯着点，遇到网络或权限问题它可能卡住。</p>
 <h2>从哪个玩法开始</h2>
-<p>从玩法 1 开始，跑通后直接上玩法 2 做真活；一次试五个只会都停在半成品——Windsurf 的核心能力是「Agent 自动多步执行」，把这一件事做熟，比什么都试一遍有用。</p>
-<p>只要产出能过你自己的工作标准，这条流程就算立住了；过不了，先改输入再怪工具。</p>
+<p>先从玩法 1 开始，但前提是你的项目要有测试，否则它没东西可以验证。没有测试的话，改从玩法 5 起手，做一个从零的小项目，感受一下&quot;给目标 + 验收标准、它自己跑&quot;是什么节奏。</p>
+<p>核心就一条：目标越具体、验收越能自动判断，它越能独立干活。笼统地说&quot;帮我优化&quot;，它大概率会跑偏。</p>
 <h2>哪些任务别指望它做</h2>
-<ul><li>免费额度偏紧</li><li>复杂任务偶尔跑偏需人工拉回</li><li>需要你签字负责的判断：合同条款、医疗建议、法律结论，它只能辅助</li><li>需要真实身份与资质的场景：官方申报、实名认证材料</li><li>你不愿意公开的内容：涉及客户隐私、未公开的商业数据，先脱敏</li></ul>
+<ul><li>免费额度偏紧，连续跑大任务很快用完，重度使用要订阅</li><li>复杂任务偶尔会跑偏，连续改十几个文件时你得盯紧 diff</li><li>中文交互不如国内工具顺，界面和文档偏英文</li><li>涉及安全和权限的操作，它自己跑命令时更要留意，别让它越权</li><li>没有测试或验收标准的改动，它的&quot;自我验证&quot;等于没有，你得自己兜底</li></ul>
 <h2>常见问题</h2>
-<p><strong>和 Cursor 区别？</strong></p>
-<p>Windsurf 更偏 Agent 自动执行，Cursor 更偏编辑器内协作。</p>
-<p><strong>免费额度？</strong></p>
-<p>有每月请求限制，具体以官网为准。</p>
-<p><strong>这 5 个玩法要付费才能做吗？</strong></p>
-<p>先免费验证：额度为「免费档有每月请求限制」，做两三个玩法基本够。确认能替我省时间，再考虑付费档。</p>
+<p><strong>它和 Cursor 有什么区别？</strong></p>
+<p>Windsurf 更偏 Agent 自动执行多步任务，Cursor 更偏编辑器内协作改代码，看你要&quot;自己动手&quot;还是&quot;交给它跑&quot;。</p>
+<p><strong>免费额度有多少？</strong></p>
+<p>有每月请求限制，具体额度以官网为准，重度使用需要订阅。</p>
+<p><strong>国内能用吗？</strong></p>
+<p>需要海外网络条件，界面和文档也偏英文，中文用户上手成本略高。</p>
 <h2>本文涉及的工具</h2>
-<ul><li><a href="../../tools/windsurf/">Windsurf 工具页与免费额度</a></li><li><a href="../../articles/tool-windsurf/">Windsurf 怎么用：从注册到第一份成果</a></li></ul>
+<ul><li><a href="/tools/windsurf/">Windsurf 工具页与免费额度</a></li><li><a href="/articles/tool-windsurf/">Windsurf 怎么用：给它验收标准再放手</a></li><li><a href="/tools/cursor/">Cursor 工具页</a></li></ul>
 <h2>接着读这几篇</h2>
-<ul><li><a href="../../rankings/code/">编程开发排行榜</a>：同类工具座次与评分明细</li><li><a href="../../rankings/method/">评分方法与权重</a></li><li><a href="../../online/tool-finder/">AI 工具选择器</a></li><li><a href="../../articles/">全部玩法清单</a></li></ul>
+<ul><li><a href="/rankings/code/">编程开发排行榜</a></li><li><a href="/articles/ai-tool-choose/">怎么挑第一个 AI 工具</a></li><li><a href="/articles/free-ai-tools/">免费 AI 工具清单</a></li></ul>
     </article>
 
     <div class="article-tools">
@@ -164,35 +163,35 @@
     </div>
 
     <nav class="prev-next" aria-label="上一篇下一篇">
-      <a href="../../articles/vs-jimeng-canva/"><span>上一篇</span>即梦 AI 还是 Canva？按场景给结论</a>
+      <a href="../../articles/tool-acestudio/"><span>上一篇</span>ACE Studio怎么用：像调歌手一样调AI人声</a>
       <a href="../../articles/use-trae/"><span>下一篇</span>普通人用 Trae 能做什么？5 个可以直接照做的玩法</a>
     </nav>
 
     <div class="article-related">
       <p class="article-tools__t">相关教程</p>
       <div class="article-list">
-        <a class="row-article" href="../../articles/use-yuanbao/">
-  <div class="row-article__t">普通人用腾讯元宝能做什么？5 个可以直接照做的玩法</div>
-  <div class="row-article__d">腾讯元宝的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</div>
+        <a class="row-article" href="../../articles/use-trae/">
+  <div class="row-article__t">普通人用 Trae 能做什么？5 个可以直接照做的玩法</div>
+  <div class="row-article__d">Trae 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</div>
   <div class="row-article__meta">
     <span class="tag-type">玩法清单</span>
-    <span>2026 年 12 月 25 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>5 分钟读完</span>
+    <span>2026 年 12 月 26 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
   </div>
 </a>
-        <a class="row-article" href="../../articles/use-wps-ai/">
-  <div class="row-article__t">普通人用WPS AI能做什么？5 个可以直接照做的玩法</div>
-  <div class="row-article__d">WPS AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</div>
+        <a class="row-article" href="../../articles/use-lingma/">
+  <div class="row-article__t">普通人用通义灵码能做什么？5 个可以直接照做的玩法</div>
+  <div class="row-article__d">通义灵码的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</div>
   <div class="row-article__meta">
     <span class="tag-type">玩法清单</span>
-    <span>2026 年 12 月 25 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>4 分钟读完</span>
+    <span>2026 年 12 月 26 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
   </div>
 </a>
-        <a class="row-article" href="../../articles/use-wanxiang/">
-  <div class="row-article__t">普通人用通义万相能做什么？5 个可以直接照做的玩法</div>
-  <div class="row-article__d">通义万相的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</div>
+        <a class="row-article" href="../../articles/use-cursor/">
+  <div class="row-article__t">普通人用 Cursor 能做什么？5 个可以直接照做的玩法</div>
+  <div class="row-article__d">Cursor 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</div>
   <div class="row-article__meta">
     <span class="tag-type">玩法清单</span>
-    <span>2026 年 12 月 25 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>5 分钟读完</span>
+    <span>2026 年 12 月 26 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
   </div>
 </a>
       </div>

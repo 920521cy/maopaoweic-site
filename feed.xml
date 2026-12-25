@@ -5,8 +5,43 @@
     <link>https://maopaoweic.top/articles/</link>
     <description>AI 工具上手教程、玩法清单与选型对比，每篇都写清步骤、免费额度与容易踩的坑。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://maopaoweic.top/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>普通人用 Windsurf 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-windsurf/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-windsurf/</guid>
+      <description>Windsurf 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用 Trae 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-trae/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-trae/</guid>
+      <description>Trae 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用通义灵码能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-lingma/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-lingma/</guid>
+      <description>通义灵码的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用 Cursor 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-cursor/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-cursor/</guid>
+      <description>Cursor 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用 GitHub Copilot 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-copilot/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-copilot/</guid>
+      <description>GitHub Copilot 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>普通人用腾讯元宝能做什么？5 个可以直接照做的玩法</title>
       <link>https://maopaoweic.top/articles/use-yuanbao/</link>
@@ -320,41 +355,6 @@
       <link>https://maopaoweic.top/articles/tool-xiaomi-ai-glasses-pro/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/tool-xiaomi-ai-glasses-pro/</guid>
       <description>小米 AI 眼镜 Pro 完整上手指南：视觉问答怎么触发、同声传译怎么用、第一人称拍摄怎么拍、适合谁、上手前准备、分步操作、买断与成本、常见坑，以及和手机的差别。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>仙宫云怎么用：预装镜像开机就能出图</title>
-      <link>https://maopaoweic.top/articles/tool-xiangongyun/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-xiangongyun/</guid>
-      <description>仙宫云上手指南：镜像怎么选、按小时计费怎么控成本、作品为什么要先存持久盘、出图与视频三种实战用法、新用户 5 元体验金、常见坑，以及和 AutoDL 的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>小红书点点怎么用：只搜真实笔记的生活方式问答</title>
-      <link>https://maopaoweic.top/articles/tool-xhsdiandian/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-xhsdiandian/</guid>
-      <description>小红书点点上手指南：为什么生活问题要靠真实笔记、引用点回原笔记为什么必须看、问具体场景比问大道理有效、穿搭探店育儿三种实战用法、免费额度、常见坑，以及和纳米AI搜索的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>钉钉悟空怎么用：用人话调用企业内部系统</title>
-      <link>https://maopaoweic.top/articles/tool-wukongagent/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-wukongagent/</guid>
-      <description>钉钉悟空上手指南：为什么它强依赖钉钉生态、管理员开通与可见范围怎么配、权限边界为什么先在测试群验证、查数据走审批三种实战用法、免费开通、常见坑，以及和飞书AI的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>无界AI 怎么用：个人随意，真正价值在企业接入</title>
-      <link>https://maopaoweic.top/articles/tool-wujie/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-wujie/</guid>
-      <description>无界AI 完整上手指南：插件化工作流怎么搭、CLI 与接口怎么接进 OA 与 ERP、三种实战用法、报价与部署、常见坑，以及和海艺、Dify 的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>WPS AI怎么用：文档里直接就改，不用来回复制</title>
-      <link>https://maopaoweic.top/articles/tool-wps-ai/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-wps-ai/</guid>
-      <description>WPS AI 上手指南：改写指令怎么写才有用、一句话生成 PPT 怎么控制、表格公式与数据怎么问、公文与汇报三种实战用法、会员额度、常见坑，以及和飞书 AI、Gamma 的对比。</description>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>

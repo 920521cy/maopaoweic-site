@@ -32,7 +32,7 @@
 <link rel="stylesheet" href="../../assets/v2/css/base.css">
 <link rel="stylesheet" href="../../assets/v2/css/components.css">
 <link rel="stylesheet" href="../../assets/v2/css/pages.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"普通人用 Trae 能做什么？5 个可以直接照做的玩法","description":"Trae 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。","datePublished":"2026-12-18","dateModified":"2026-12-18","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/use-trae/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"普通人用 Trae 能做什么？5 个可以直接照做的玩法","description":"Trae 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。","datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/use-trae/"}</script>
 </head>
 <body id="top">
 
@@ -84,7 +84,7 @@
     <p class="page-head__sub">Trae 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</p>
     <div class="row-article__meta article-meta">
       <a class="tag-type" href="../../articles/type/playbook/">玩法清单</a>
-      <span>2026 年 12 月 18 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>5 分钟读完</span>
+      <span>2026 年 12 月 26 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
     </div>
   </div>
 </div>
@@ -93,54 +93,53 @@
   <div class="wrap-wide wrap-read">
     <article class="prose">
       <h2>要点速览</h2>
-<ul><li><strong>一句话</strong>：中文友好的 AI IDE，上手快</li><li><strong>免费额度</strong>：基础功能免费，高级模型按官网额度</li><li><strong>付费方案</strong>：免费为主</li><li><strong>支持平台</strong>：desktop</li><li><strong>适合</strong>：AI 编程新手、做小工具与脚本的人、国内网络环境的开发者</li></ul>
-<p>Trae 不是只能干一件事。中文友好的 AI IDE，上手快。这 5 个玩法覆盖了它最常用的场景，每个都写清了步骤、产出和要留意的点。</p>
-<p><strong>动手之前</strong>：新建项目，用一句话描述要做的功能。这一步是公共准备，做完之后 5 个玩法可以直接开始。</p>
+<ul><li><strong>一句话定位</strong>：字节跳动出的中文 AI 编辑器，中文提问理解好，国内直连，上手快</li><li><strong>谁适合用</strong>：AI 编程新手、做小工具和脚本的人、只用国内网络环境的开发者</li><li><strong>免费范围</strong>：基础功能免费，高级模型按官网额度</li><li><strong>上手门槛</strong>：会描述需求就行，界面和交互贴近国内用户习惯</li><li><strong>最省事的玩法</strong>：新建项目后一句话描述功能，让它先跑出最小版本</li></ul>
 <h2>为什么普通人值得试这个工具</h2>
-<p>它最值钱的地方不是「什么都能做」，而是这几点能力：项目级上下文；多文件编辑与预览；内置预览与调试；中文对话式开发。它的价值在于把专业工具的操作门槛换成了「把需求说清楚」，后者大多数人练两次就会。</p>
-<p>它的投入曲线是前陡后平：开头熟悉要花时间，之后同类任务越做越快。</p>
+<p>第一次用 AI 写代码的人，最怕的不是功能不够，而是&quot;不知道该怎么跟它说话、界面全是英文、还要先配网络&quot;。Trae 把这三样都绕开了：中文提问它理解得自然，界面是中文的，国内直连就能用。</p>
+<p>它内置了预览和调试，这对新手是实打实的帮助。你让它写一个网页，改完能立刻看到效果，不用自己再搭一套本地服务。这种&quot;改一句、看一眼&quot;的节奏，比写完一大段再统一调试更容易找到问题。</p>
+<p>它做小工具和脚本特别顺手。很多人想要的不是完整的软件，而是&quot;自动整理文件&quot;&quot;批量改文件名&quot;&quot;定时发提醒&quot;这种几十行的小脚本。Trae 很适合这种场景：描述清楚要做什么，它给代码，你在内置环境里跑一下就能用。</p>
 <h2>5 个可以直接照做的玩法</h2>
-<h3>玩法 1：重构一段函数</h3>
-<p><strong>怎么做</strong>：贴入函数并说明输入输出约束；要求保持行为不变、拆分职责；对比重构前后测试结果。</p>
-<p><strong>产出</strong>：一段更易读的代码　　<strong>耗时</strong>：约 20 分钟</p>
-<p><strong>适合</strong>：第一次用这个工具、想先跑通流程的人</p>
-<blockquote><p>没有测试就别重构，先补测试</p></blockquote>
-<h3>玩法 2：写一条 SQL</h3>
-<p><strong>怎么做</strong>：说清表结构、字段含义、要什么结果；要求给出 SQL 并解释每个条件；在只读库上先跑一次。</p>
-<p><strong>产出</strong>：一条可用的查询　　<strong>耗时</strong>：约 8 分钟</p>
-<p><strong>适合</strong>：本周就要交东西、需要一个能直接用的成品的人</p>
-<blockquote><p>涉及删除更新，先在事务里试</p></blockquote>
-<h3>玩法 3：生成并解释正则</h3>
-<p><strong>怎么做</strong>：给出要匹配与要排除的样例；要求给出正则并逐段解释；用边界样例测一遍。</p>
-<p><strong>产出</strong>：一条可维护的正则　　<strong>耗时</strong>：约 6 分钟</p>
-<p><strong>适合</strong>：已经有固定需求、想把流程做成模板反复用的人</p>
-<blockquote><p>正则容易过度匹配，边界样例必须测</p></blockquote>
-<h3>玩法 4：解释一条报错</h3>
-<p><strong>怎么做</strong>：贴完整堆栈，不要只贴最后一行；要求按「原因—影响—修法」回答；改完再跑确认。</p>
-<p><strong>产出</strong>：一个明确的修复方向　　<strong>耗时</strong>：约 8 分钟</p>
-<p><strong>适合</strong>：手里有现成素材、想快速验证效果值不值得付费的人</p>
-<blockquote><p>版本差异会导致答案不对，报上版本号</p></blockquote>
-<h3>玩法 5：写接口文档</h3>
-<p><strong>怎么做</strong>：贴入路由与参数定义；要求输出请求示例、响应示例、错误码；补上鉴权与限流说明。</p>
-<p><strong>产出</strong>：一份可直接给前端的文档　　<strong>耗时</strong>：约 15 分钟</p>
-<p><strong>适合</strong>：愿意多试一轮、想把这个工具用到上限的人</p>
-<blockquote><p>示例值要真实，别用 foo/bar</p></blockquote>
+<h3>玩法 1：一句话跑出最小版本</h3>
+<p><strong>怎么做</strong>：新建一个项目，用一句话说清要做什么，先让它只做核心功能的最小版本，能跑起来再继续加细节。</p>
+<p><strong>产出</strong>：一个能打开、能运行的基础版本　　<strong>耗时</strong>：约 20 分钟</p>
+<p><strong>适合谁</strong>：有想法但一直没动手的新手</p>
+<p>别一开始就提十个需求，先要一个能跑的最小版，跑通后再一个个加，这是最不容易翻车的路径。</p>
+<h3>玩法 2：用中文描述逐步加功能</h3>
+<p><strong>怎么做</strong>：在已经能跑的基础上，用口语化的中文提下一个需求，比如&quot;加一个删除按钮，删之前弹个确认&quot;，改完立刻预览看效果。</p>
+<p><strong>产出</strong>：一个逐步长起来的小工具　　<strong>耗时</strong>：每步约 5 分钟</p>
+<p><strong>适合谁</strong>：习惯用中文表达、不想背英文术语的人</p>
+<p>每次只加一个功能，改完看一遍预览，别一次堆三个需求，出错了你都不知道是哪句引起的。</p>
+<h3>玩法 3：写一个自动化小脚本</h3>
+<p><strong>怎么做</strong>：把你每天手动重复做的事描述清楚，比如&quot;把一个文件夹里的图片按日期重命名&quot;，让它写脚本，你在内置环境跑一遍验证结果。</p>
+<p><strong>产出</strong>：一个能省下重复劳动的脚本　　<strong>耗时</strong>：约 15 分钟</p>
+<p><strong>适合谁</strong>：每天都要做重复文件操作的人</p>
+<p>脚本涉及删除或移动文件时，先在小目录试跑，确认没问题再对真实文件用。</p>
+<h3>玩法 4：靠内置预览做调试</h3>
+<p><strong>怎么做</strong>：改动代码后，用内置预览直接看效果，哪里不对就选中相关代码问它&quot;为什么这里显示不对，怎么改&quot;。</p>
+<p><strong>产出</strong>：一个边改边看、当场修好的页面　　<strong>耗时</strong>：约 10 分钟</p>
+<p><strong>适合谁</strong>：做网页、小应用，靠肉眼判断效果的人</p>
+<p>预览只能看表现，逻辑错误还得配合报错信息一起判断，别只看画面正常就认为没问题。</p>
+<h3>玩法 5：拿项目上下文做多文件小改</h3>
+<p><strong>怎么做</strong>：在一个小项目里，让它&quot;把这个功能的提示文字统一改成更清楚的表述，并同步所有相关文件&quot;，改完预览确认。</p>
+<p><strong>产出</strong>：一次覆盖多处的统一改动　　<strong>耗时</strong>：约 8 分钟</p>
+<p><strong>适合谁</strong>：小项目里同样的文字或命名散落多处的人</p>
+<p>改完把涉及的关键页面都点一遍，确认没有漏改或误改。</p>
 <h2>从哪个玩法开始</h2>
-<p>第一次只做玩法 1，第二次挑玩法 2 或 3 对着真实任务做，其余留到以后——Trae 的核心能力是「项目级上下文」，把这一件事做熟，比什么都试一遍有用。</p>
-<p>跑通的标志是不用二次加工。如果每次都要补半天，问题通常在提示词和素材，而不在工具。</p>
+<p>从玩法 1 开始。先做一个最小版本的小工具，比如&quot;帮我做一个番茄钟网页&quot;，二十分钟出结果，你会立刻感受到 AI 写代码到底是怎么回事。</p>
+<p>跑通后接着玩玩法 2，养成&quot;一次只加一个功能、加完就看预览&quot;的习惯。等你手上有了一两个能用的脚本，再回头看玩法 3 的自动化，那是能把日常杂活交给电脑的真正开始。</p>
 <h2>哪些任务别指望它做</h2>
-<ul><li>复杂工程能力仍在追赶</li><li>生态与插件不如老牌 IDE</li><li>需要你签字负责的判断：合同条款、医疗建议、法律结论，它只能辅助</li><li>需要真实身份与资质的场景：官方申报、实名认证材料</li><li>你不愿意公开的内容：涉及客户隐私、未公开的商业数据，先脱敏</li></ul>
+<ul><li>超大工程的复杂改造，它的工程能力还在追赶老牌编辑器</li><li>生态和插件不如 VS Code 丰富，重度依赖特定插件的场景会受限</li><li>复杂业务逻辑生成的代码必须自己 review，不能直接上线</li><li>涉及安全、权限、数据的操作，生成后要人工确认</li><li>高级模型有额度限制，大量生成前先了解清楚用量规则</li></ul>
 <h2>常见问题</h2>
 <p><strong>适合专业开发吗？</strong></p>
-<p>日常功能开发够用，超大工程仍建议配合成熟 IDE。</p>
+<p>日常功能开发够用，超大工程仍建议配合成熟的 IDE 一起用。</p>
 <p><strong>要付费吗？</strong></p>
-<p>基础功能免费，高级模型额度按官网。</p>
-<p><strong>这 5 个玩法要付费才能做吗？</strong></p>
-<p>不一定。先用免费额度（基础功能免费，高级模型按官网额度）跑玩法 1 和 2，跑得动再谈订阅，年付尤其要慎重。</p>
+<p>基础功能免费，高级模型额度按官网说明，具体以官网为准。</p>
+<p><strong>它和通义灵码怎么选？</strong></p>
+<p>两个都国内直连、都适合新手。要一个完整的、带预览的中文 IDE 就选 Trae；只想在现有 VS Code 里加个代码助手，就选通义灵码。</p>
 <h2>本文涉及的工具</h2>
-<ul><li><a href="../../tools/trae/">Trae 工具页与免费额度</a></li><li><a href="../../articles/tool-trae/">Trae 怎么用：从注册到第一份成果</a></li></ul>
+<ul><li><a href="/tools/trae/">Trae 工具页与免费额度</a></li><li><a href="/articles/tool-trae/">Trae 怎么用：一句话先跑出最小版本</a></li><li><a href="/tools/lingma/">通义灵码工具页</a></li></ul>
 <h2>接着读这几篇</h2>
-<ul><li><a href="../../rankings/code/">编程开发排行榜</a>：同类工具座次与评分明细</li><li><a href="../../rankings/method/">评分方法与权重</a></li><li><a href="../../online/tool-finder/">AI 工具选择器</a></li><li><a href="../../articles/">全部玩法清单</a></li></ul>
+<ul><li><a href="/rankings/code/">编程开发排行榜</a></li><li><a href="/articles/ai-tool-choose/">怎么挑第一个 AI 工具</a></li><li><a href="/articles/free-ai-tools/">免费 AI 工具清单</a></li></ul>
     </article>
 
     <div class="article-tools">
@@ -171,28 +170,28 @@
     <div class="article-related">
       <p class="article-tools__t">相关教程</p>
       <div class="article-list">
-        <a class="row-article" href="../../articles/use-yuanbao/">
-  <div class="row-article__t">普通人用腾讯元宝能做什么？5 个可以直接照做的玩法</div>
-  <div class="row-article__d">腾讯元宝的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</div>
+        <a class="row-article" href="../../articles/use-windsurf/">
+  <div class="row-article__t">普通人用 Windsurf 能做什么？5 个可以直接照做的玩法</div>
+  <div class="row-article__d">Windsurf 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</div>
   <div class="row-article__meta">
     <span class="tag-type">玩法清单</span>
-    <span>2026 年 12 月 25 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>5 分钟读完</span>
+    <span>2026 年 12 月 26 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
   </div>
 </a>
-        <a class="row-article" href="../../articles/use-wps-ai/">
-  <div class="row-article__t">普通人用WPS AI能做什么？5 个可以直接照做的玩法</div>
-  <div class="row-article__d">WPS AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</div>
+        <a class="row-article" href="../../articles/use-lingma/">
+  <div class="row-article__t">普通人用通义灵码能做什么？5 个可以直接照做的玩法</div>
+  <div class="row-article__d">通义灵码的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</div>
   <div class="row-article__meta">
     <span class="tag-type">玩法清单</span>
-    <span>2026 年 12 月 25 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>4 分钟读完</span>
+    <span>2026 年 12 月 26 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
   </div>
 </a>
-        <a class="row-article" href="../../articles/use-wanxiang/">
-  <div class="row-article__t">普通人用通义万相能做什么？5 个可以直接照做的玩法</div>
-  <div class="row-article__d">通义万相的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</div>
+        <a class="row-article" href="../../articles/use-cursor/">
+  <div class="row-article__t">普通人用 Cursor 能做什么？5 个可以直接照做的玩法</div>
+  <div class="row-article__d">Cursor 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</div>
   <div class="row-article__meta">
     <span class="tag-type">玩法清单</span>
-    <span>2026 年 12 月 25 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>5 分钟读完</span>
+    <span>2026 年 12 月 26 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
   </div>
 </a>
       </div>

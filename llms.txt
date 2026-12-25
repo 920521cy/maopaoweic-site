@@ -292,6 +292,11 @@
 - [悟空](https://maopaoweic.top/tools/wukongagent/)：钉钉里的企业智能体（国内，有免费额度：基础智能体能力免费开通）
 
 ## 教程
+- [普通人用 Windsurf 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-windsurf/)：Windsurf 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 Trae 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-trae/)：Trae 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用通义灵码能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-lingma/)：通义灵码的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 Cursor 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-cursor/)：Cursor 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 GitHub Copilot 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-copilot/)：GitHub Copilot 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用腾讯元宝能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-yuanbao/)：腾讯元宝的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用WPS AI能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-wps-ai/)：WPS AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用通义万相能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-wanxiang/)：通义万相的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -610,11 +615,6 @@
 - [即梦 AI 还是 LiblibAI？按场景给结论](https://maopaoweic.top/articles/vs-jimeng-liblibai/)：即梦 AI 与 LiblibAI 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [即梦 AI 还是稿定设计？按场景给结论](https://maopaoweic.top/articles/vs-jimeng-gaoding/)：即梦 AI 与 稿定设计 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [即梦 AI 还是 Canva？按场景给结论](https://maopaoweic.top/articles/vs-jimeng-canva/)：即梦 AI 与 Canva 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
-- [普通人用 Windsurf 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-windsurf/)：Windsurf 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 Trae 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-trae/)：Trae 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用通义灵码能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-lingma/)：通义灵码的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 Cursor 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-cursor/)：Cursor 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 GitHub Copilot 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-copilot/)：GitHub Copilot 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [2026 年值得用的 6 个视频生成工具](https://maopaoweic.top/articles/roundup-video/)：按统一评分口径挑出的 6 个视频生成工具，每个写清解决什么问题、适合谁、免费额度，以及什么情况下别选它。
 - [提示词怎么写才有用：四段式模板](https://maopaoweic.top/articles/prompt-basics/)：不用背提示词技巧，记住「角色+任务+约束+格式」四段式，80% 的日常需求都能一次说清。
 - [腾讯智影还是快影？按场景给结论](https://maopaoweic.top/articles/vs-zhiying-kuaiclip/)：腾讯智影 与 快影 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
