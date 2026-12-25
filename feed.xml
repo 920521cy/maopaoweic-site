@@ -43,6 +43,20 @@
       <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>普通人用 Sora 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-sora/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-sora/</guid>
+      <description>Sora 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用 Recraft 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-recraft/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-recraft/</guid>
+      <description>Recraft 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>普通人用夸克能做什么？5 个可以直接照做的玩法</title>
       <link>https://maopaoweic.top/articles/use-quark-ai/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/use-quark-ai/</guid>
@@ -64,6 +78,13 @@
       <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>普通人用 Ideogram 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-ideogram/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-ideogram/</guid>
+      <description>Ideogram 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>普通人用智谱清言能做什么？5 个可以直接照做的玩法</title>
       <link>https://maopaoweic.top/articles/use-glm/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/use-glm/</guid>
@@ -82,6 +103,13 @@
       <link>https://maopaoweic.top/articles/use-gemini/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/use-gemini/</guid>
       <description>Gemini 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用 FLUX 能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-flux/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-flux/</guid>
+      <description>FLUX 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
       <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -110,6 +138,13 @@
       <link>https://maopaoweic.top/articles/use-copilot/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/use-copilot/</guid>
       <description>GitHub Copilot 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>普通人用 Copilot 网页版能做什么？5 个可以直接照做的玩法</title>
+      <link>https://maopaoweic.top/articles/use-bing-copilot/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/use-bing-copilot/</guid>
+      <description>Copilot 网页版的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
       <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -320,41 +355,6 @@
       <link>https://maopaoweic.top/articles/use-chatgpt/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/use-chatgpt/</guid>
       <description>ChatGPT 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>朱雀检测怎么用：查内容是不是AI写的</title>
-      <link>https://maopaoweic.top/articles/tool-zhuque/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-zhuque/</guid>
-      <description>腾讯朱雀 AI 检测上手指南：文本图片怎么检、可疑段落怎么复核、误判怎么处理、内容审核与论文自查三种实战用法、免费额度、常见坑，以及和 PaperYY、PaperXie 的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>腾讯智影怎么用：不用出镜，也能出稳定的口播视频</title>
-      <link>https://maopaoweic.top/articles/tool-zhiying/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-zhiying/</guid>
-      <description>腾讯智影完整上手指南：数字人播报怎么搭、文本转视频怎么用、音色与形象怎么统一、三种实战用法、免费与会员、常见坑，以及和 HeyGen、剪映的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>职徒简历怎么用：先跑一次诊断再改</title>
-      <link>https://maopaoweic.top/articles/tool-zhitu/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-zhitu/</guid>
-      <description>职徒简历上手指南：AI 诊断看哪几个维度、匹配度怎么分析、量化程度怎么补、投递无回音排查三种实战用法、免费诊断次数、常见坑，以及和超级简历、YOO 简历的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>360 智脑怎么用：把它定位成查证工具而不是创作工具</title>
-      <link>https://maopaoweic.top/articles/tool-zhinao/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-zhinao/</guid>
-      <description>360 智脑完整上手指南：带来源的问答怎么用、文档上传怎么试、适合谁、上手前准备、分步操作、免费与订阅、常见坑，以及和豆包、秘塔的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>职得AI简历怎么用：先过HR初筛这一关</title>
-      <link>https://maopaoweic.top/articles/tool-zdjianli/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-zdjianli/</guid>
-      <description>职得AI简历上手指南：JD 关键词匹配分怎么读、ATS 能被读到的关键词怎么补、按岗位重写技能栏、应届与转岗三种实战用法、免费一次怎么用最值、常见坑，以及和职徒简历、YOO 简历的对比。</description>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
