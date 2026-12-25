@@ -305,11 +305,13 @@
 - [普通人用 Udio 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-udio/)：Udio 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Trae 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-trae/)：Trae 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用腾讯文档 AI 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-tencent-docs/)：腾讯文档 AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 Synthesia 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-synthesia/)：Synthesia 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Sora 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-sora/)：Sora 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Recraft 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-recraft/)：Recraft 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用通义千问能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-qwen/)：通义千问的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用夸克能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-quark-ai/)：夸克的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 PixVerse 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-pixverse/)：PixVerse 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 PaperPass 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-paperpass/)：PaperPass 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Napkin 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-napkin/)：Napkin 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 n8n 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-n8n/)：n8n 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 MiniMax 语音能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-minimax-audio/)：MiniMax 语音的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -319,12 +321,15 @@
 - [普通人用 Langflow 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-langflow/)：Langflow 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用讯飞配音能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-iflytek-voice/)：讯飞配音的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Ideogram 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-ideogram/)：Ideogram 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 HeyGen 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-heygen/)：HeyGen 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Grok 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-grok/)：Grok 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 Grammarly 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-grammarly/)：Grammarly 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用智谱清言能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-glm/)：智谱清言的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Genspark 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-genspark/)：Genspark 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Gemini 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-gemini/)：Gemini 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 FLUX 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-flux/)：FLUX 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Dify 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-dify/)：Dify 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 D-ID 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-d-id/)：D-ID 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Cursor 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-cursor/)：Cursor 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用扣子 Coze 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-coze/)：扣子 Coze 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 GitHub Copilot 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-copilot/)：GitHub Copilot 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -716,11 +721,6 @@
 - [Dify 还是 FastGPT？按场景给结论](https://maopaoweic.top/articles/vs-dify-fastgpt/)：Dify 与 FastGPT 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [扣子 Coze 还是腾讯元器？按场景给结论](https://maopaoweic.top/articles/vs-coze-yuanqi/)：扣子 Coze 与 腾讯元器 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [扣子 Coze 还是 FastGPT？按场景给结论](https://maopaoweic.top/articles/vs-coze-fastgpt/)：扣子 Coze 与 FastGPT 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
-- [普通人用 Synthesia 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-synthesia/)：Synthesia 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 PaperPass 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-paperpass/)：PaperPass 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 HeyGen 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-heygen/)：HeyGen 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 Grammarly 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-grammarly/)：Grammarly 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 D-ID 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-d-id/)：D-ID 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用腾讯智影能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-zhiying/)：腾讯智影的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 remove.bg 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-remove-bg/)：remove.bg 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 PhotoRoom 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-photoroom/)：PhotoRoom 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
