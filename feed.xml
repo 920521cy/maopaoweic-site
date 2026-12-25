@@ -71,6 +71,13 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Stable Diffusion 怎么用：先按显存选模型，再谈可控性</title>
+      <link>https://maopaoweic.top/articles/tool-stable-diffusion/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-stable-diffusion/</guid>
+      <description>Stable Diffusion 完整上手指南：本地部署怎么起步、LoRA 与 ControlNet 怎么用、适合谁、上手前准备、分步操作、成本结构、常见坑，以及和即梦、FLUX 的对比。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>讯飞星火怎么用：先测语音识别，再谈其他</title>
       <link>https://maopaoweic.top/articles/tool-spark/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/tool-spark/</guid>
@@ -85,6 +92,13 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>remove.bg 怎么用：五秒抠完，再修一次边缘</title>
+      <link>https://maopaoweic.top/articles/tool-remove-bg/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-remove-bg/</guid>
+      <description>remove.bg 完整上手指南：一键去背景怎么用、发丝边缘怎么补、批量与 API 怎么接、适合谁、上手前准备、分步操作、免费与付费、常见坑，以及和佐糖、Photoroom 的对比。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>通义千问怎么用：从网页问答到本地部署的第一条路</title>
       <link>https://maopaoweic.top/articles/tool-qwen/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/tool-qwen/</guid>
@@ -96,6 +110,13 @@
       <link>https://maopaoweic.top/articles/tool-poe/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/tool-poe/</guid>
       <description>Poe 完整上手指南：多模型切换怎么用、Bot 市场怎么选、适合谁、上手前准备、分步操作、免费积分与订阅、常见坑，以及和 ChatGPT、Claude 的对比。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>佐糖怎么用：先把证件照和抠图解决掉</title>
+      <link>https://maopaoweic.top/articles/tool-picwish/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-picwish/</guid>
+      <description>佐糖完整上手指南：抠图与证件照怎么用、去水印与变清晰怎么用、适合谁、上手前准备、分步操作、免费与会员、常见坑，以及和 remove.bg、美图设计室的对比。</description>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -246,6 +267,20 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>FLUX 怎么用：先确认显存，再决定本地还是在线</title>
+      <link>https://maopaoweic.top/articles/tool-flux/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-flux/</guid>
+      <description>FLUX 完整上手指南：本地部署与在线服务怎么选、手部与文字为什么更稳、适合谁、上手前准备、分步操作、成本结构、常见坑，以及和 SD、Midjourney 的对比。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Adobe Firefly 怎么用：版权最干净的商用生成路径</title>
+      <link>https://maopaoweic.top/articles/tool-firefly/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-firefly/</guid>
+      <description>Adobe Firefly 完整上手指南：生成式填充怎么用、与 Photoshop 怎么配合、商用授权范围、适合谁、上手前准备、分步操作、点数与订阅、常见坑，以及和其他生图工具的对比。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>豆包怎么用：中文写作与日常问答的默认入口</title>
       <link>https://maopaoweic.top/articles/tool-doubao/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/tool-doubao/</guid>
@@ -321,41 +356,6 @@
       <guid isPermaLink="true">https://maopaoweic.top/articles/use-doubao/</guid>
       <description>豆包的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>普通人用 DeepSeek 能做什么？5 个可以直接照做的玩法</title>
-      <link>https://maopaoweic.top/articles/use-deepseek/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/use-deepseek/</guid>
-      <description>DeepSeek 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>普通人用 Claude 能做什么？5 个可以直接照做的玩法</title>
-      <link>https://maopaoweic.top/articles/use-claude/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/use-claude/</guid>
-      <description>Claude 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>普通人用 ChatGPT 能做什么？5 个可以直接照做的玩法</title>
-      <link>https://maopaoweic.top/articles/use-chatgpt/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/use-chatgpt/</guid>
-      <description>ChatGPT 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>普通人用腾讯元宝能做什么？5 个可以直接照做的玩法</title>
-      <link>https://maopaoweic.top/articles/use-yuanbao/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/use-yuanbao/</guid>
-      <description>腾讯元宝的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>普通人用天工 AI 能做什么？5 个可以直接照做的玩法</title>
-      <link>https://maopaoweic.top/articles/use-tiangong/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/use-tiangong/</guid>
-      <description>天工 AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
