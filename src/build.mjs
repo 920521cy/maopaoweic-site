@@ -120,6 +120,7 @@ const add = (path, html) => outputs.push({ path, html });
 add("index.html", core.home(ctx));
 add("tools/index.html", core.toolsIndex(ctx));
 for (const tool of tools) add(`tools/${tool.slug}/index.html`, core.toolDetail(ctx, tool));
+add("categories/index.html", core.categoriesIndex(ctx));
 for (const cat of cats) add(`categories/${cat.slug}/index.html`, core.categoryPage(ctx, cat));
 
 add("rankings/index.html", more.rankingsIndex(ctx));
@@ -206,6 +207,7 @@ const urls = [
   "",
   "tools/",
   ...tools.map((t) => `tools/${t.slug}/`),
+  "categories/",
   ...cats.map((c) => `categories/${c.slug}/`),
   "rankings/",
   "rankings/method/",

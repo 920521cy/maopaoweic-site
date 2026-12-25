@@ -71,17 +71,21 @@ if (daily > 0) {
     }
   }
   const done = new Set(state.pushed || []);
-  /* 首页与核心栏目页优先，其次分类页，再工具页，最后才是教程长尾 */
+  /* 首页与核心栏目页优先，其次分类页，再工具页，最后才是教程长尾。
+     注意：这里只能放真实存在的栏目索引页。教程区是 /articles/，没有 /guide/。 */
   const CORE = [
     "/",
     "/tools/",
-    "/guide/",
+    "/articles/",
     "/rankings/",
+    "/categories/",
     "/online/",
     "/cases/",
-    "/categories/",
+    "/topics/",
     "/tags/",
-    "/about/"
+    "/about/",
+    "/submit/",
+    "/service/"
   ];
   const rank = (u) => {
     const p = new URL(u).pathname;

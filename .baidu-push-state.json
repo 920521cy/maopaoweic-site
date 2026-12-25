@@ -1,13 +1,11 @@
 {
-  "note": "2026-12-25 定时任务推送 10 条（tools 段，配额用尽 remain=0）",
+  "note": "2026-12-25 剔除两个不存在的路径（/guide/ 未上线；/categories/ 当时 404，现已新建页面待重推）",
   "pushed": [
     "https://maopaoweic.top/",
     "https://maopaoweic.top/tools/",
-    "https://maopaoweic.top/guide/",
     "https://maopaoweic.top/rankings/",
     "https://maopaoweic.top/online/",
     "https://maopaoweic.top/cases/",
-    "https://maopaoweic.top/categories/",
     "https://maopaoweic.top/tags/",
     "https://maopaoweic.top/about/",
     "https://maopaoweic.top/tools/doubao/",
@@ -22,5 +20,5 @@
     "https://maopaoweic.top/tools/perplexity/",
     "https://maopaoweic.top/tools/jimeng/"
   ],
-  "updatedAt": "2026-12-25T20:29:08.4057123+08:00"
+  "updatedAt": "2026-12-25T20:40:28.6290106+08:00"
 }

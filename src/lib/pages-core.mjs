@@ -630,6 +630,73 @@ export const categoryPage = (ctx, cat) => {
   });
 };
 
+/* ------------------------------------------------------------- 分类总览 */
+export const categoriesIndex = (ctx) => {
+  const total = ctx.tools.length;
+  const blocks = ctx.cats
+    .map((cat, idx) => {
+      const list = ctx.byCat[cat.slug];
+      const top = [...list].sort((a, b) => totalScore(b.score) - totalScore(a.score)).slice(0, 3);
+      const rows = top.map((t, i) => rankRow(t, "../", i + 1, t.tagline)).join("\n");
+      return `
+<section class="section ${idx % 2 ? "section--soft" : "section--tight"}">
+  <div class="wrap-wide">
+    ${sectionHead(`${cat.name}（${list.length} 个）`, cat.intro, `../categories/${cat.slug}/`, `查看本类全部 ${list.length} 个`)}
+    <div class="chips">
+      ${cat.keywords.map((k) => `<span class="chip">${esc(k)}</span>`).join("")}
+    </div>
+    ${rankBoard("本类评分前 3", "综合评分按 5 项加权，权重与核验日期在排行榜方法页公开", rows)}
+  </div>
+</section>`;
+    })
+    .join("\n");
+
+  const body = `
+<div class="page-head">
+  <div class="wrap-wide">
+    ${crumbs([{ label: "首页", href: "../" }, { label: "AI 工具库", href: "../tools/" }, { label: "分类总览" }])}
+    <h1>AI 工具分类总览</h1>
+    <p class="page-head__sub">
+      ${total} 个工具按 8 类用途归好：对话写作、AI 搜索、图像、视频、音频、办公、编程、Agent 自动化。
+      先确定你要解决的是哪件事，再进对应的分类，比在几百个工具里翻链接快得多。
+    </p>
+  </div>
+</div>
+
+<section class="section section--tight">
+  <div class="wrap-wide">
+    ${sectionHead("先看哪一类", "每类都写了这类工具解决什么问题、普通人用得上哪几个。", "../tools/", "打开完整工具库")}
+    <div class="cat-grid">
+      ${ctx.cats.map((c) => catCard(c, "../", ctx.byCat[c.slug].length)).join("\n      ")}
+    </div>
+  </div>
+</section>
+${blocks}`;
+
+  return page(ctx, "categories/index.html", {
+    title: `AI 工具分类总览：8 类用途怎么选（${total} 个工具）`,
+    description: `把 ${total} 个 AI 工具按对话写作、AI 搜索、图像生成、视频生成、音频配音、办公效率、编程开发、Agent 自动化 8 类用途整理，每类给出代表工具、评分与完整清单。`,
+    active: "tools",
+    body,
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      name: "AI 工具分类总览",
+      url: `${SITE.domain}/categories/`,
+      description: `${total} 个 AI 工具，按 8 类用途分类整理。`,
+      mainEntity: {
+        "@type": "ItemList",
+        itemListElement: ctx.cats.map((c, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          name: `${c.name}（${ctx.byCat[c.slug].length} 个工具）`,
+          url: `${SITE.domain}/categories/${c.slug}/`
+        }))
+      }
+    }
+  });
+};
+
 /* --------------------------------------------------------------- 关于 */
 export const aboutPage = (ctx) => {
   const body = `
