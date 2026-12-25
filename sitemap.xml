@@ -1837,6 +1837,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://maopaoweic.top/articles/tool-tencent-meeting-ai/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://maopaoweic.top/articles/tool-synthesia/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
@@ -2312,6 +2318,12 @@
   </url>
   <url>
     <loc>https://maopaoweic.top/articles/tool-firefly/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maopaoweic.top/articles/tool-feishu-ai/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -3781,12 +3793,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://maopaoweic.top/articles/tool-feishu-ai/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://maopaoweic.top/articles/use-you/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -5019,12 +5025,6 @@
   <url>
     <loc>https://maopaoweic.top/articles/tool-beautiful-ai/</loc>
     <lastmod>2026-11-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maopaoweic.top/articles/tool-tencent-meeting-ai/</loc>
-    <lastmod>2026-11-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>

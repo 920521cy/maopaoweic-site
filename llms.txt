@@ -313,6 +313,7 @@
 - [Upscayl 怎么用：离线放大图片，不上传也能补细节](https://maopaoweic.top/articles/tool-upscayl/)：Upscayl 完整上手指南：模型怎么选、2 倍还是 4 倍怎么定、三种实战用法、适合谁、硬件要求、常见坑，以及和美图、Stable Diffusion 放大的对比。
 - [吐司 TusiArt 怎么用：先复现别人的参数，再改自己的](https://maopaoweic.top/articles/tool-tusiart/)：吐司 TusiArt 完整上手指南：工作流怎么复现、种子与参数怎么固定、适合谁、上手前准备、分步操作、免费算力与购买、常见坑，以及和 LiblibAI、即梦的对比。
 - [Tripo AI 怎么用：快出 3D 底稿，先把形体迭代起来](https://maopaoweic.top/articles/tool-tripo/)：Tripo AI 完整上手指南：文生与图生 3D 怎么选、导出格式怎么接、一键渲染视频怎么用、三种实战用法、积分与订阅、常见坑，以及和 Meshy、混元3D 的对比。
+- [腾讯会议AI怎么用：散会就有纪要和待办](https://maopaoweic.top/articles/tool-tencent-meeting-ai/)：腾讯会议 AI 小助手上手指南：会前怎么开权限、会后纪要怎么改、待办怎么落到任务工具、周会与跨部门对齐三种实战用法、会员限制、常见坑，以及和听悟、飞书 AI 的对比。
 - [Synthesia怎么用：把培训课件变成视频](https://maopaoweic.top/articles/tool-synthesia/)：Synthesia 上手指南：文档怎么改成口播稿、形象与品牌套件怎么配、多语言版本怎么出、企业培训三种实战用法、按年订阅成本怎么算、常见坑，以及和 HeyGen、智影的对比。
 - [阶跃AI 怎么用：先传图再提问，多模态是主场](https://maopaoweic.top/articles/tool-stepfun/)：阶跃AI 完整上手指南：多模态怎么用、兼容接口怎么接、适合谁、上手前准备、分步操作、免费与 API 额度、常见坑，以及和 LongCat、DeepSeek 的对比。
 - [Stable Diffusion 怎么用：先按显存选模型，再谈可控性](https://maopaoweic.top/articles/tool-stable-diffusion/)：Stable Diffusion 完整上手指南：本地部署怎么起步、LoRA 与 ControlNet 怎么用、适合谁、上手前准备、分步操作、成本结构、常见坑，以及和即梦、FLUX 的对比。
@@ -393,6 +394,7 @@
 - [FLUX 怎么用：先确认显存，再决定本地还是在线](https://maopaoweic.top/articles/tool-flux/)：FLUX 完整上手指南：本地部署与在线服务怎么选、手部与文字为什么更稳、适合谁、上手前准备、分步操作、成本结构、常见坑，以及和 SD、Midjourney 的对比。
 - [FlexClip怎么用：浏览器里把宣传片剪出来](https://maopaoweic.top/articles/tool-flexclip/)：FlexClip 上手指南：模板怎么套不撞脸、AI 配音与自动字幕怎么用、素材库版权怎么看、门店与社媒三种实战用法、免费版 720P 水印问题、常见坑，以及和 Kapwing、剪映的对比。
 - [Adobe Firefly 怎么用：版权最干净的商用生成路径](https://maopaoweic.top/articles/tool-firefly/)：Adobe Firefly 完整上手指南：生成式填充怎么用、与 Photoshop 怎么配合、商用授权范围、适合谁、上手前准备、分步操作、点数与订阅、常见坑，以及和其他生图工具的对比。
+- [飞书智能伙伴怎么用：会开完纪要就生成好](https://maopaoweic.top/articles/tool-feishu-ai/)：飞书智能伙伴上手指南：妙记录音到纪要的流程、群里怎么让它查资料、知识库怎么接进来、三种实战用法、版本权限限制、常见坑，以及和腾讯会议 AI、通义听悟的对比。
 - [ezgif怎么用：视频转GIF还能压到很小](https://maopaoweic.top/articles/tool-ezgif/)：ezgif 上手指南：视频怎么截成 GIF、帧率与尺寸怎么调、体积怎么压到平台上限以内、表情包与素材三种实战用法、免费范围、常见坑，以及和 Kapwing、FlexClip 的对比。
 - [堆友怎么用：电商美工的素材库加生图工具](https://maopaoweic.top/articles/tool-duiyou/)：堆友完整上手指南：可商用 3D 素材怎么用、文生图怎么调、模板怎么改成品牌色、适合谁、上手前准备、分步操作、免费额度与会员、常见坑，以及和 LiblibAI、海艺的对比。
 - [豆包怎么用：中文写作与日常问答的默认入口](https://maopaoweic.top/articles/tool-doubao/)：豆包完整上手指南：它为什么适合中文日常任务、适合谁、上手前准备、分步操作、免费范围、常见坑，以及和 DeepSeek、Kimi 的横向对比。
@@ -637,7 +639,6 @@
 - [普通人用 HuggingChat 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-huggingchat/)：HuggingChat 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [Gamma 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-gamma/)：Gamma（Gamma）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [Fish Audio 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-fish-audio/)：Fish Audio（Fish Audio）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
-- [飞书智能伙伴 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-feishu-ai/)：飞书智能伙伴（Feishu AI）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [普通人用 You.com 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-you/)：You.com 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Phind 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-phind/)：Phind 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Kagi 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-kagi/)：Kagi 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -844,7 +845,6 @@
 - [MindShow 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-mindshow/)：MindShow（MindShow）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [ChatPDF 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-chatpdf/)：ChatPDF（ChatPDF）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [Beautiful.ai 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-beautiful-ai/)：Beautiful.ai（Beautiful.ai）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
-- [腾讯会议 AI 小助手 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-tencent-meeting-ai/)：腾讯会议 AI 小助手（Tencent Meeting AI）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [Microsoft 365 Copilot 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-microsoft-copilot/)：Microsoft 365 Copilot（Microsoft 365 Copilot）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [钉钉 AI 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-dingtalk-ai/)：钉钉 AI（DingTalk AI）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [百度文库 AI 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-baidu-wenku-ai/)：百度文库 AI（Baidu Wenku AI）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
