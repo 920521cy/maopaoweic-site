@@ -46,8 +46,10 @@ const quotaVerdict = (tool) => {
   return `${head}${detail}${judge}建议先别急着付费——用免费档把真实任务完整做完 3 次，再判断卡你的是额度还是能力。`;
 };
 
+// 404 页会被 Cloudflare 在**任意**未匹配路径上返回，此时若用相对前缀，
+// 嵌套路径（如 /tools/xyz/）下样式和导航会全部二次 404。所以 404 强制用根前缀。
 const page = (ctx, relPath, opts) =>
-  renderPage({ ...opts, path: relPath, base: ctx.baseOf(relPath), cats: ctx.cats });
+  renderPage({ ...opts, path: relPath, base: opts.base ?? ctx.baseOf(relPath), cats: ctx.cats });
 
 /* ------------------------------------------------------------------ 首页 */
 export const home = (ctx) => {
@@ -1027,6 +1029,7 @@ export const notFound = (ctx) => {
     description: "该页面不存在，可从首页或工具库继续浏览。",
     active: "",
     body,
+    base: "/",
     noindex: true
   });
 };

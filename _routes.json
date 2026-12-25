@@ -20,7 +20,8 @@
     "/.gitignore",
     "/package.json",
     "/package-lock.json",
-    "/wrangler.toml"
+    "/wrangler.toml",
+    "/.baidu-push-state.json"
   ],
   "exclude": []
 }

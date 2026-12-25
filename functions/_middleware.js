@@ -34,7 +34,8 @@ const BLOCKED_FILES = [
   "/.gitignore",
   "/package.json",
   "/package-lock.json",
-  "/wrangler.toml"
+  "/wrangler.toml",
+  "/.baidu-push-state.json"
 ];
 
 const notFound = () =>
