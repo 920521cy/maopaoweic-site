@@ -43,6 +43,20 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Zapier怎么用：不碰服务器的跨应用自动化</title>
+      <link>https://maopaoweic.top/articles/tool-zapier/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-zapier/</guid>
+      <description>Zapier 上手指南：为什么非技术团队也能用、触发与动作怎么选、字段映射为什么要先用测试数据跑、表单与数据同步三种实战用法、按任务计费、常见坑，以及和 n8n 的对比。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>腾讯元器怎么用：把智能体挂进公众号和企微</title>
+      <link>https://maopaoweic.top/articles/tool-yuanqi/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-yuanqi/</guid>
+      <description>腾讯元器上手指南：为什么发布链路短是它的核心优势、先做只答固定问题的智能体、二十个真实问题怎么测、私域客服三种实战用法、免费创建、常见坑，以及和扣子的对比。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>腾讯元宝怎么用：查公众号一手观点</title>
       <link>https://maopaoweic.top/articles/tool-yuanbao/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/tool-yuanbao/</guid>
@@ -103,6 +117,13 @@
       <link>https://maopaoweic.top/articles/tool-xhsdiandian/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/tool-xhsdiandian/</guid>
       <description>小红书点点上手指南：为什么生活问题要靠真实笔记、引用点回原笔记为什么必须看、问具体场景比问大道理有效、穿搭探店育儿三种实战用法、免费额度、常见坑，以及和纳米AI搜索的对比。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>钉钉悟空怎么用：用人话调用企业内部系统</title>
+      <link>https://maopaoweic.top/articles/tool-wukongagent/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-wukongagent/</guid>
+      <description>钉钉悟空上手指南：为什么它强依赖钉钉生态、管理员开通与可见范围怎么配、权限边界为什么先在测试群验证、查数据走审批三种实战用法、免费开通、常见坑，以及和飞书AI的对比。</description>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -334,27 +355,6 @@
       <link>https://maopaoweic.top/articles/tool-suno/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/tool-suno/</guid>
       <description>Suno 上手指南：提示四要素怎么写、为什么先出 30 秒、中文咬字怎么判断、短视频配乐与定制小曲三种实战用法、免费次数与商用条款、常见坑，以及和 Udio、Mureka 的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>阶跃AI 怎么用：先传图再提问，多模态是主场</title>
-      <link>https://maopaoweic.top/articles/tool-stepfun/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-stepfun/</guid>
-      <description>阶跃AI 完整上手指南：多模态怎么用、兼容接口怎么接、适合谁、上手前准备、分步操作、免费与 API 额度、常见坑，以及和 LongCat、DeepSeek 的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Stable Diffusion 怎么用：先按显存选模型，再谈可控性</title>
-      <link>https://maopaoweic.top/articles/tool-stable-diffusion/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-stable-diffusion/</guid>
-      <description>Stable Diffusion 完整上手指南：本地部署怎么起步、LoRA 与 ControlNet 怎么用、适合谁、上手前准备、分步操作、成本结构、常见坑，以及和即梦、FLUX 的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>讯飞星火怎么用：先测语音识别，再谈其他</title>
-      <link>https://maopaoweic.top/articles/tool-spark/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-spark/</guid>
-      <description>讯飞星火完整上手指南：语音输入与合成怎么用、会议转写怎么做、适合谁、上手前准备、分步操作、免费与订阅、常见坑，以及和豆包、文心的对比。</description>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>

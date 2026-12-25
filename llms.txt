@@ -297,6 +297,8 @@
 - [职徒简历怎么用：先跑一次诊断再改](https://maopaoweic.top/articles/tool-zhitu/)：职徒简历上手指南：AI 诊断看哪几个维度、匹配度怎么分析、量化程度怎么补、投递无回音排查三种实战用法、免费诊断次数、常见坑，以及和超级简历、YOO 简历的对比。
 - [360 智脑怎么用：把它定位成查证工具而不是创作工具](https://maopaoweic.top/articles/tool-zhinao/)：360 智脑完整上手指南：带来源的问答怎么用、文档上传怎么试、适合谁、上手前准备、分步操作、免费与订阅、常见坑，以及和豆包、秘塔的对比。
 - [职得AI简历怎么用：先过HR初筛这一关](https://maopaoweic.top/articles/tool-zdjianli/)：职得AI简历上手指南：JD 关键词匹配分怎么读、ATS 能被读到的关键词怎么补、按岗位重写技能栏、应届与转岗三种实战用法、免费一次怎么用最值、常见坑，以及和职徒简历、YOO 简历的对比。
+- [Zapier怎么用：不碰服务器的跨应用自动化](https://maopaoweic.top/articles/tool-zapier/)：Zapier 上手指南：为什么非技术团队也能用、触发与动作怎么选、字段映射为什么要先用测试数据跑、表单与数据同步三种实战用法、按任务计费、常见坑，以及和 n8n 的对比。
+- [腾讯元器怎么用：把智能体挂进公众号和企微](https://maopaoweic.top/articles/tool-yuanqi/)：腾讯元器上手指南：为什么发布链路短是它的核心优势、先做只答固定问题的智能体、二十个真实问题怎么测、私域客服三种实战用法、免费创建、常见坑，以及和扣子的对比。
 - [腾讯元宝怎么用：查公众号一手观点](https://maopaoweic.top/articles/tool-yuanbao/)：腾讯元宝上手指南：为什么公众号内容别处查不到、提问怎么写才能指定公众号、来源标题为什么必须自己点开核对、选题与素材三种实战用法、免费使用、常见坑，以及和秘塔的对比。
 - [You.com怎么用：搜索与对话加代码执行在一个界面](https://maopaoweic.top/articles/tool-you/)：You.com 上手指南：来源限定模式为什么是核心、学术与代码模式怎么切、内置代码执行为什么省事、研究选题三种实战用法、免费额度偏紧、常见坑，以及和 Perplexity 的对比。
 - [YOO简历怎么用：一页纸排版和选模板](https://maopaoweic.top/articles/tool-yoo/)：YOO 简历上手指南：岗位类型与模板风格的对应、怎么压到一页、AI 润色改到什么程度、设计与市场岗三种实战用法、导出收费点、常见坑，以及和超级简历、职徒简历的对比。
@@ -306,6 +308,7 @@
 - [小米 AI 眼镜 Pro 怎么用：戴着就把问题问出去](https://maopaoweic.top/articles/tool-xiaomi-ai-glasses-pro/)：小米 AI 眼镜 Pro 完整上手指南：视觉问答怎么触发、同声传译怎么用、第一人称拍摄怎么拍、适合谁、上手前准备、分步操作、买断与成本、常见坑，以及和手机的差别。
 - [仙宫云怎么用：预装镜像开机就能出图](https://maopaoweic.top/articles/tool-xiangongyun/)：仙宫云上手指南：镜像怎么选、按小时计费怎么控成本、作品为什么要先存持久盘、出图与视频三种实战用法、新用户 5 元体验金、常见坑，以及和 AutoDL 的对比。
 - [小红书点点怎么用：只搜真实笔记的生活方式问答](https://maopaoweic.top/articles/tool-xhsdiandian/)：小红书点点上手指南：为什么生活问题要靠真实笔记、引用点回原笔记为什么必须看、问具体场景比问大道理有效、穿搭探店育儿三种实战用法、免费额度、常见坑，以及和纳米AI搜索的对比。
+- [钉钉悟空怎么用：用人话调用企业内部系统](https://maopaoweic.top/articles/tool-wukongagent/)：钉钉悟空上手指南：为什么它强依赖钉钉生态、管理员开通与可见范围怎么配、权限边界为什么先在测试群验证、查数据走审批三种实战用法、免费开通、常见坑，以及和飞书AI的对比。
 - [无界AI 怎么用：个人随意，真正价值在企业接入](https://maopaoweic.top/articles/tool-wujie/)：无界AI 完整上手指南：插件化工作流怎么搭、CLI 与接口怎么接进 OA 与 ERP、三种实战用法、报价与部署、常见坑，以及和海艺、Dify 的对比。
 - [WPS AI怎么用：文档里直接就改，不用来回复制](https://maopaoweic.top/articles/tool-wps-ai/)：WPS AI 上手指南：改写指令怎么写才有用、一句话生成 PPT 怎么控制、表格公式与数据怎么问、公文与汇报三种实战用法、会员额度、常见坑，以及和飞书 AI、Gamma 的对比。
 - [超级简历怎么用：把经历改到 HR 看得懂](https://maopaoweic.top/articles/tool-wondercv/)：超级简历上手指南：模板怎么按岗位选、AI 改写怎么补量化结果、按 JD 对齐关键词怎么做、应届与转行三种实战用法、会员限制、常见坑，以及和智图简历、YOO 简历的对比。
@@ -471,6 +474,7 @@
 - [Adobe Firefly 怎么用：版权最干净的商用生成路径](https://maopaoweic.top/articles/tool-firefly/)：Adobe Firefly 完整上手指南：生成式填充怎么用、与 Photoshop 怎么配合、商用授权范围、适合谁、上手前准备、分步操作、点数与订阅、常见坑，以及和其他生图工具的对比。
 - [Felo怎么用：中文搜海外资料，一键转大纲](https://maopaoweic.top/articles/tool-felo/)：Felo 上手指南：为什么中文提问效果在海外产品里少见、指定站点检索怎么用、检索结果转大纲直接当写作骨架、跨境选题三种实战用法、免费次数、常见坑，以及和秘塔的对比。
 - [飞书智能伙伴怎么用：会开完纪要就生成好](https://maopaoweic.top/articles/tool-feishu-ai/)：飞书智能伙伴上手指南：妙记录音到纪要的流程、群里怎么让它查资料、知识库怎么接进来、三种实战用法、版本权限限制、常见坑，以及和腾讯会议 AI、通义听悟的对比。
+- [FastGPT怎么用：中文知识库问答的开源方案](https://maopaoweic.top/articles/tool-fastgpt/)：FastGPT 上手指南：为什么先用云版传十份文档试质量、检索条数与相似度阈值怎么调、回答跑偏该改资料还是改参数、客服与内部知识库三种实战用法、开源免费、常见坑，以及和 Dify 的对比。
 - [fal.ai怎么用：一个接口调所有生成模型](https://maopaoweic.top/articles/tool-fal/)：fal.ai 上手指南：为什么先小批量压测成本、队列与 Webhook 异步调用怎么用、冷启动对延迟的影响、产品集成三种实战用法、按量计费无免费档、常见坑，以及和 OpenRouter 的对比。
 - [ezgif怎么用：视频转GIF还能压到很小](https://maopaoweic.top/articles/tool-ezgif/)：ezgif 上手指南：视频怎么截成 GIF、帧率与尺寸怎么调、体积怎么压到平台上限以内、表情包与素材三种实战用法、免费范围、常见坑，以及和 Kapwing、FlexClip 的对比。
 - [Exa怎么用：给Agent接一层语义搜索](https://maopaoweic.top/articles/tool-exa/)：Exa 上手指南：语义搜索和关键词搜索差在哪、为什么不能给普通用户当检索工具、域名与时间过滤怎么控成本、Agent 检索层三种实战用法、按调用量计费、常见坑，以及和 Perplexity 的对比。
@@ -516,6 +520,7 @@
 - [笔杆论文怎么用：开题报告这一关先过](https://maopaoweic.top/articles/tool-bigan/)：笔杆论文上手指南：开题报告怎么套结构、按章节续写指定字数怎么用、查重报告怎么对着改、开题与初稿三种实战用法、免费额度、常见坑，以及和 PaperXie、PaperYY 的对比。
 - [Beautiful.ai怎么用：让版式自己对齐](https://maopaoweic.top/articles/tool-beautiful-ai/)：Beautiful.ai 上手指南：智能版式怎么工作、企业模板为什么要先建、内容类型与版式的对应、汇报与提案三种实战用法、只有试用的成本、常见坑，以及和 Gamma、AiPPT 的对比。
 - [百小医怎么用：先把就诊信息整理清楚再去医院](https://maopaoweic.top/articles/tool-baixiaoying/)：百小医完整上手指南：症状问诊怎么描述、体检报告怎么解读、适合谁、上手前准备、分步操作、免费范围、常见坑，以及和通用助手的区别。
+- [阿里云百炼怎么用：企业落地的合规调用平台](https://maopaoweic.top/articles/tool-bailian/)：阿里云百炼上手指南：为什么企业项目常用它、最小调用怎么跑通、接知识库前为什么必须先整理文档、token 成本怎么控、客服与内部应用三种实战用法、免费额度、常见坑，以及和 Dify 的对比。
 - [百度文库AI怎么用：拿库里的范文当骨架](https://maopaoweic.top/articles/tool-baidu-wenku-ai/)：百度文库 AI 上手指南：怎么借现成文档结构、生成后怎么换成自己的数据、PPT 生成怎么用、报告与总结三种实战用法、免费导出限制、常见坑，以及和 WPS AI、讯飞写作的对比。
 - [百度AI搜索怎么用：查国内政策与地方信息最省事](https://maopaoweic.top/articles/tool-baidu-ai-search/)：百度 AI 搜索上手指南：为什么问题里要带地区与时间、政府官网来源怎么认、推广标识为什么直接跳过、政策与生活服务三种实战用法、完全免费、常见坑，以及和秘塔的对比。
 - [AutoDL怎么用：按秒租GPU，用完就关机](https://maopaoweic.top/articles/tool-autodl/)：AutoDL 上手指南：卡型与镜像怎么选、按秒计费为什么用完必须关机、数据持久化怎么挂、训练与出图三种实战用法、新用户 10 元体验金、常见坑，以及和仙宫云的对比。
@@ -754,7 +759,6 @@
 - [普通人用 Adobe Firefly 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-firefly/)：Adobe Firefly 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Civitai 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-civitai/)：Civitai 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Canva 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-canva/)：Canva 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [Zapier 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-zapier/)：Zapier（Zapier）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [影刀 RPA 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-yingdao/)：影刀 RPA（Yingdao）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [普通人用 SeaArt 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-seaart/)：SeaArt 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 NightCafe 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-nightcafe/)：NightCafe 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -887,17 +891,13 @@
 - [普通人用朱雀AI检测能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-zhuque/)：朱雀AI检测的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用职得AI简历能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-zdjianli/)：职得AI简历的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [UiPath 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-uipath/)：UiPath（UiPath）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
-- [FastGPT 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-fastgpt/)：FastGPT（FastGPT）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [AutoGLM 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-autoglm/)：AutoGLM（AutoGLM）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [RAGFlow 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-ragflow/)：RAGFlow（RAGFlow）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [Flowise 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-flowise/)：Flowise（Flowise）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
-- [阿里云百炼 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-bailian/)：阿里云百炼（Model Studio）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [Activepieces 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-activepieces/)：Activepieces（Activepieces）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
-- [腾讯元器 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-yuanqi/)：腾讯元器（Tencent Yuanqi）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [AutoGen 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-autogen/)：AutoGen（AutoGen）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [Landbase 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-landbase/)：Landbase（Landbase）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [LobsterAI 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-lobsterai/)：LobsterAI（LobsterAI）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
-- [悟空 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-wukongagent/)：悟空（Wukong）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 
 ## 标签（按使用条件与能力检索）
 - [中文优先](https://maopaoweic.top/tags/cn-first/)：中文表达自然、国内网络可直接访问，不需要额外准备。
