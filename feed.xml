@@ -253,6 +253,13 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>UiPath怎么用：企业级RPA从试点流程开始</title>
+      <link>https://maopaoweic.top/articles/tool-uipath/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-uipath/</guid>
+      <description>UiPath 上手指南：为什么先挑规则明确的重复流程做试点、录制后异常分支怎么补、上线前日志与告警为什么不能省、票据与财务三种实战用法、授权费用、常见坑，以及和影刀的对比。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Udio怎么用：先出30秒再续写成整首</title>
       <link>https://maopaoweic.top/articles/tool-udio/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/tool-udio/</guid>
@@ -348,13 +355,6 @@
       <link>https://maopaoweic.top/articles/tool-tabnine/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/tool-tabnine/</guid>
       <description>Tabnine 上手指南：私有部署与「不上传代码」意味着什么、接受率怎么评估、为什么不该指望它做重构、合规团队三种实战用法、订阅方案、常见坑，以及和 Copilot 的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Synthesia怎么用：把培训课件变成视频</title>
-      <link>https://maopaoweic.top/articles/tool-synthesia/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-synthesia/</guid>
-      <description>Synthesia 上手指南：文档怎么改成口播稿、形象与品牌套件怎么配、多语言版本怎么出、企业培训三种实战用法、按年订阅成本怎么算、常见坑，以及和 HeyGen、智影的对比。</description>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
