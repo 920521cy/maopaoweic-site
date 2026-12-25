@@ -296,12 +296,17 @@
 - [普通人用影刀 RPA 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-yingdao/)：影刀 RPA 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Windsurf 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-windsurf/)：Windsurf 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用文心一言能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-wenxin/)：文心一言的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 Veo 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-veo/)：Veo 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 Udio 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-udio/)：Udio 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Trae 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-trae/)：Trae 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Sora 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-sora/)：Sora 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Recraft 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-recraft/)：Recraft 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用夸克能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-quark-ai/)：夸克的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 PixVerse 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-pixverse/)：PixVerse 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 n8n 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-n8n/)：n8n 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 MiniMax 语音能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-minimax-audio/)：MiniMax 语音的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用通义灵码能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-lingma/)：通义灵码的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用讯飞配音能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-iflytek-voice/)：讯飞配音的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Ideogram 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-ideogram/)：Ideogram 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用智谱清言能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-glm/)：智谱清言的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Genspark 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-genspark/)：Genspark 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -667,11 +672,6 @@
 - [讯飞配音还是 Mureka？按场景给结论](https://maopaoweic.top/articles/vs-iflytek-voice-mureka/)：讯飞配音 与 Mureka 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [DeepL 还是腾讯会议 AI 小助手？按场景给结论](https://maopaoweic.top/articles/vs-deepl-tencent-meeting-ai/)：DeepL 与 腾讯会议 AI 小助手 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [DeepL 还是沉浸式翻译？按场景给结论](https://maopaoweic.top/articles/vs-deepl-immersive-translate/)：DeepL 与 沉浸式翻译 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
-- [普通人用 Veo 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-veo/)：Veo 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 Udio 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-udio/)：Udio 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 PixVerse 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-pixverse/)：PixVerse 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 MiniMax 语音能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-minimax-audio/)：MiniMax 语音的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用讯飞配音能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-iflytek-voice/)：讯飞配音的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [2026 年值得用的 6 个Agent 与自动化工具](https://maopaoweic.top/articles/roundup-agent/)：按统一评分口径挑出的 6 个Agent 与自动化工具，每个写清解决什么问题、适合谁、免费额度，以及什么情况下别选它。
 - [腾讯会议 AI 小助手还是飞书智能伙伴？按场景给结论](https://maopaoweic.top/articles/vs-tencent-meeting-ai-feishu-ai/)：腾讯会议 AI 小助手 与 飞书智能伙伴 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [通义灵码还是 v0？按场景给结论](https://maopaoweic.top/articles/vs-lingma-v0/)：通义灵码 与 v0 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
