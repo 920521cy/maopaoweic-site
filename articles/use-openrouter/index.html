@@ -84,7 +84,7 @@
     <p class="page-head__sub">OpenRouter 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</p>
     <div class="row-article__meta article-meta">
       <a class="tag-type" href="../../articles/type/playbook/">玩法清单</a>
-      <span>2026 年 11 月 9 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>3 分钟读完</span>
+      <span>2026 年 11 月 9 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>5 分钟读完</span>
     </div>
   </div>
 </div>
@@ -92,34 +92,53 @@
 <section class="section section--tight">
   <div class="wrap-wide wrap-read">
     <article class="prose">
-      <p>OpenRouter 不是只能干一件事。一个Key调七百个模型。下面这 5 个玩法都能当天做完，每个都写清怎么做、产出什么、大概花多久。</p>
+      <h2>要点速览</h2>
+<ul><li><strong>一句话</strong>：一个Key调七百个模型</li><li><strong>免费额度</strong>：25+ 免费模型，免费档每日 50 次请求</li><li><strong>付费方案</strong>：按 token 计费，可自加价转售</li><li><strong>支持平台</strong>：api / web</li><li><strong>适合</strong>：要灵活切换模型的开发者、做模型对比评测的团队</li></ul>
+<p>OpenRouter 不是只能干一件事。一个Key调七百个模型。下面这 5 个玩法都能当天做完，每个都写清怎么做、产出什么、大概花多久。</p>
 <p><strong>动手之前</strong>：注册拿 Key，选模型发请求。这一步只做一次，后面 5 个玩法都在同一个账号里完成。</p>
-<h2>玩法 1：重构一段函数</h2>
+<h2>为什么普通人值得试这个工具</h2>
+<p>它最值钱的地方不是「什么都能做」，而是这几点能力：统一 API 覆盖 700+ 模型；免费模型每日额度；价格、延迟、可用性可视化。对普通用户来说，这意味着你不必先学一套专业软件的操作，也不用为了一个一次性任务去买月费。</p>
+<p>从投入产出看，它属于那种「一次做好模板就能反复用」的工具：第一次花二十分钟跑通，后面每次只要改一段描述或换一份素材。</p>
+<h2>5 个可以直接照做的玩法</h2>
+<h3>玩法 1：重构一段函数</h3>
 <p><strong>怎么做</strong>：贴入函数并说明输入输出约束；要求保持行为不变、拆分职责；对比重构前后测试结果。</p>
 <p><strong>产出</strong>：一段更易读的代码　　<strong>耗时</strong>：约 20 分钟</p>
+<p><strong>适合</strong>：第一次用这个工具、想先跑通流程的人</p>
 <blockquote><p>没有测试就别重构，先补测试</p></blockquote>
-<h2>玩法 2：写一条 SQL</h2>
+<h3>玩法 2：写一条 SQL</h3>
 <p><strong>怎么做</strong>：说清表结构、字段含义、要什么结果；要求给出 SQL 并解释每个条件；在只读库上先跑一次。</p>
 <p><strong>产出</strong>：一条可用的查询　　<strong>耗时</strong>：约 8 分钟</p>
+<p><strong>适合</strong>：本周就要交东西、需要一个能直接用的成品的人</p>
 <blockquote><p>涉及删除更新，先在事务里试</p></blockquote>
-<h2>玩法 3：生成并解释正则</h2>
+<h3>玩法 3：生成并解释正则</h3>
 <p><strong>怎么做</strong>：给出要匹配与要排除的样例；要求给出正则并逐段解释；用边界样例测一遍。</p>
 <p><strong>产出</strong>：一条可维护的正则　　<strong>耗时</strong>：约 6 分钟</p>
+<p><strong>适合</strong>：已经有固定需求、想把流程做成模板反复用的人</p>
 <blockquote><p>正则容易过度匹配，边界样例必须测</p></blockquote>
-<h2>玩法 4：解释一条报错</h2>
+<h3>玩法 4：解释一条报错</h3>
 <p><strong>怎么做</strong>：贴完整堆栈，不要只贴最后一行；要求按「原因—影响—修法」回答；改完再跑确认。</p>
 <p><strong>产出</strong>：一个明确的修复方向　　<strong>耗时</strong>：约 8 分钟</p>
+<p><strong>适合</strong>：手里有现成素材、想快速验证效果值不值得付费的人</p>
 <blockquote><p>版本差异会导致答案不对，报上版本号</p></blockquote>
-<h2>玩法 5：写接口文档</h2>
+<h3>玩法 5：写接口文档</h3>
 <p><strong>怎么做</strong>：贴入路由与参数定义；要求输出请求示例、响应示例、错误码；补上鉴权与限流说明。</p>
 <p><strong>产出</strong>：一份可直接给前端的文档　　<strong>耗时</strong>：约 15 分钟</p>
+<p><strong>适合</strong>：愿意多试一轮、想把这个工具用到上限的人</p>
 <blockquote><p>示例值要真实，别用 foo/bar</p></blockquote>
-<h2>上手顺序建议</h2>
+<h2>从哪个玩法开始</h2>
 <p>先用玩法 1 跑通一次完整流程，确认你能拿到可用结果；再挑一个你本周真要交的东西，用玩法 2 或 3 做一遍。剩下的别急着试——OpenRouter 的核心能力是「统一 API 覆盖 700+ 模型」，把这一件事做熟，比什么都试一遍有用。</p>
-<h2>不该交给它的事</h2>
-<ul><li>需要你签字负责的判断：合同条款、医疗建议、法律结论，它只能辅助</li><li>需要真实身份与资质的场景：官方申报、实名认证材料</li><li>你不愿意公开的内容：涉及客户隐私、未公开的商业数据，先脱敏</li></ul>
-<h2>相关</h2>
-<ul><li><a href="../../tools/openrouter/">OpenRouter 工具页与免费额度</a></li><li><a href="../../articles/tool-openrouter/">OpenRouter 怎么用：从注册到第一份成果</a></li><li><a href="../../rankings/code/">编程开发排行榜</a></li></ul>
+<p>判断「跑通了」的标准很朴素：产出能直接给别人看、不用重做一半就算通；反复返工多半是描述或素材不到位。</p>
+<h2>哪些任务别指望它做</h2>
+<ul><li>部分模型有区域限制</li><li>免费档限速明显</li><li>需要你签字负责的判断：合同条款、医疗建议、法律结论，它只能辅助</li><li>需要真实身份与资质的场景：官方申报、实名认证材料</li><li>你不愿意公开的内容：涉及客户隐私、未公开的商业数据，先脱敏</li></ul>
+<h2>常见问题</h2>
+<p><strong>免费能用吗？</strong></p>
+<p>有 25 个以上免费模型，免费档每天约 50 次请求。</p>
+<p><strong>这 5 个玩法要付费才能做吗？</strong></p>
+<p>大部分玩法在免费额度内就能验证一次，是否要继续取决于你多快用完额度（当前为「25+ 免费模型，免费档每日 50 次请求」）。先用玩法 1 和玩法 2 各做一遍再决定，别一上手就买年付。</p>
+<h2>本文涉及的工具</h2>
+<ul><li><a href="../../tools/openrouter/">OpenRouter 工具页与免费额度</a></li><li><a href="../../articles/tool-openrouter/">OpenRouter 怎么用：从注册到第一份成果</a></li></ul>
+<h2>接着读这几篇</h2>
+<ul><li><a href="../../rankings/code/">编程开发排行榜</a>：同类工具座次与评分明细</li><li><a href="../../rankings/method/">评分方法与权重</a></li><li><a href="../../online/tool-finder/">AI 工具选择器</a></li><li><a href="../../articles/">全部玩法清单</a></li></ul>
     </article>
 
     <div class="article-tools">
@@ -155,7 +174,7 @@
   <div class="row-article__d">Kimi 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</div>
   <div class="row-article__meta">
     <span class="tag-type">玩法清单</span>
-    <span>2026 年 12 月 24 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>3 分钟读完</span>
+    <span>2026 年 12 月 24 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>5 分钟读完</span>
   </div>
 </a>
         <a class="row-article" href="../../articles/use-doubao/">
@@ -163,7 +182,7 @@
   <div class="row-article__d">豆包的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</div>
   <div class="row-article__meta">
     <span class="tag-type">玩法清单</span>
-    <span>2026 年 12 月 24 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>3 分钟读完</span>
+    <span>2026 年 12 月 24 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
   </div>
 </a>
         <a class="row-article" href="../../articles/use-deepseek/">
@@ -171,7 +190,7 @@
   <div class="row-article__d">DeepSeek 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</div>
   <div class="row-article__meta">
     <span class="tag-type">玩法清单</span>
-    <span>2026 年 12 月 24 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>3 分钟读完</span>
+    <span>2026 年 12 月 24 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>5 分钟读完</span>
   </div>
 </a>
       </div>

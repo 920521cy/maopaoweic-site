@@ -84,7 +84,7 @@
     <p class="page-head__sub">AutoGen 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</p>
     <div class="row-article__meta article-meta">
       <a class="tag-type" href="../../articles/type/playbook/">玩法清单</a>
-      <span>2026 年 11 月 21 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>3 分钟读完</span>
+      <span>2026 年 11 月 21 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>5 分钟读完</span>
     </div>
   </div>
 </div>
@@ -92,34 +92,55 @@
 <section class="section section--tight">
   <div class="wrap-wide wrap-read">
     <article class="prose">
-      <p>AutoGen 不是只能干一件事。用代码定义多个 AI 协作。下面这 5 个玩法都能当天做完，每个都写清怎么做、产出什么、大概花多久。</p>
-<p><strong>动手之前</strong>：先跑官方示例，理解角色与消息流。这一步只做一次，后面 5 个玩法都在同一个账号里完成。</p>
-<h2>玩法 1：做客服问答机器人</h2>
+      <h2>要点速览</h2>
+<ul><li><strong>一句话</strong>：用代码定义多个 AI 协作</li><li><strong>免费额度</strong>：开源框架免费，模型调用费用自理</li><li><strong>付费方案</strong>：免费（模型费用另计）</li><li><strong>支持平台</strong>：api</li><li><strong>适合</strong>：要做多智能体实验的开发者、研究 Agent 协作的团队、需要复杂任务分解的场景</li></ul>
+<p>AutoGen 不是只能干一件事。用代码定义多个 AI 协作。5 个玩法，从最轻的开始：每个都告诉你做什么、得到什么、花多久。</p>
+<p><strong>动手之前</strong>：先跑官方示例，理解角色与消息流。账号和基础设置一次搞定，接下来 5 个玩法无需重复操作。</p>
+<h2>为什么普通人值得试这个工具</h2>
+<p>它最值钱的地方不是「什么都能做」，而是这几点能力：多智能体对话编排；工具调用与代码执行；可接入多种模型；开源可改。对非专业用户，这是最实际的一点：先看到结果，再决定要不要为它花钱。</p>
+<p>第一次总是最慢的，做过两三次之后你会发现它比自己从零动手快得多。</p>
+<h2>5 个可以直接照做的玩法</h2>
+<h3>玩法 1：做客服问答机器人</h3>
 <p><strong>怎么做</strong>：整理 30 条真实问答做知识库；设置「不知道就说不知道」的兜底；用 20 个刁钻问题测一轮。</p>
 <p><strong>产出</strong>：一个能上线的答疑机器人　　<strong>耗时</strong>：约 60 分钟</p>
+<p><strong>适合</strong>：第一次用这个工具、想先跑通流程的人</p>
 <blockquote><p>兜底话术比知识库更重要，别让它瞎编</p></blockquote>
-<h2>玩法 2：定时抓取并汇总</h2>
+<h3>玩法 2：定时抓取并汇总</h3>
 <p><strong>怎么做</strong>：选一个固定信息源（RSS/网页）；设置每天定时触发；汇总成一条消息发到群里。</p>
 <p><strong>产出</strong>：一份每日自动简报　　<strong>耗时</strong>：约 30 分钟</p>
+<p><strong>适合</strong>：本周就要交东西、需要一个能直接用的成品的人</p>
 <blockquote><p>目标站点改版会让流程静默失败，要加失败告警</p></blockquote>
-<h2>玩法 3：批量生成内容并分发</h2>
+<h3>玩法 3：批量生成内容并分发</h3>
 <p><strong>怎么做</strong>：先做一条样板并确认风格；接表格做批量变量替换；分批发送，控制频率。</p>
 <p><strong>产出</strong>：一批风格统一的内容　　<strong>耗时</strong>：约 45 分钟</p>
+<p><strong>适合</strong>：已经有固定需求、想把流程做成模板反复用的人</p>
 <blockquote><p>批量发送容易被判垃圾信息，务必限速</p></blockquote>
-<h2>玩法 4：把审批流自动化</h2>
+<h3>玩法 4：把审批流自动化</h3>
 <p><strong>怎么做</strong>：画清审批节点与条件分支；接消息通知与抄送；用一条测试单据走完全流程。</p>
 <p><strong>产出</strong>：一条自动审批流　　<strong>耗时</strong>：约 50 分钟</p>
+<p><strong>适合</strong>：手里有现成素材、想快速验证效果值不值得付费的人</p>
 <blockquote><p>驳回分支最容易漏，要专门测</p></blockquote>
-<h2>玩法 5：搭一个内部知识库问答</h2>
+<h3>玩法 5：搭一个内部知识库问答</h3>
 <p><strong>怎么做</strong>：上传制度、手册、历史文档；设置回答必须带出处；让同事用真实问题试一周。</p>
 <p><strong>产出</strong>：一个内部查询入口　　<strong>耗时</strong>：约 90 分钟</p>
+<p><strong>适合</strong>：愿意多试一轮、想把这个工具用到上限的人</p>
 <blockquote><p>权限要按部门隔离，别把敏感文档全开放</p></blockquote>
-<h2>上手顺序建议</h2>
-<p>先用玩法 1 跑通一次完整流程，确认你能拿到可用结果；再挑一个你本周真要交的东西，用玩法 2 或 3 做一遍。剩下的别急着试——AutoGen 的核心能力是「多智能体对话编排」，把这一件事做熟，比什么都试一遍有用。</p>
-<h2>不该交给它的事</h2>
-<ul><li>需要你签字负责的判断：合同条款、医疗建议、法律结论，它只能辅助</li><li>需要真实身份与资质的场景：官方申报、实名认证材料</li><li>你不愿意公开的内容：涉及客户隐私、未公开的商业数据，先脱敏</li></ul>
-<h2>相关</h2>
-<ul><li><a href="../../tools/autogen/">AutoGen 工具页与免费额度</a></li><li><a href="../../articles/tool-autogen/">AutoGen 怎么用：从注册到第一份成果</a></li><li><a href="../../rankings/agent/">Agent 与自动化排行榜</a></li></ul>
+<h2>从哪个玩法开始</h2>
+<p>从玩法 1 开始，跑通后直接上玩法 2 做真活；一次试五个只会都停在半成品——AutoGen 的核心能力是「多智能体对话编排」，把这一件事做熟，比什么都试一遍有用。</p>
+<p>只要产出能过你自己的工作标准，这条流程就算立住了；过不了，先改输入再怪工具。</p>
+<h2>哪些任务别指望它做</h2>
+<ul><li>要写代码</li><li>调试成本高</li><li>需要你签字负责的判断：合同条款、医疗建议、法律结论，它只能辅助</li><li>需要真实身份与资质的场景：官方申报、实名认证材料</li><li>你不愿意公开的内容：涉及客户隐私、未公开的商业数据，先脱敏</li></ul>
+<h2>常见问题</h2>
+<p><strong>非开发者能用吗？</strong></p>
+<p>不能，需要 Python 基础，非技术建议用 Coze、Dify。</p>
+<p><strong>免费吗？</strong></p>
+<p>框架开源免费，模型调用按 API 计费。</p>
+<p><strong>这 5 个玩法要付费才能做吗？</strong></p>
+<p>先免费验证：额度为「开源框架免费，模型调用费用自理」，做两三个玩法基本够。确认能替我省时间，再考虑付费档。</p>
+<h2>本文涉及的工具</h2>
+<ul><li><a href="../../tools/autogen/">AutoGen 工具页与免费额度</a></li><li><a href="../../articles/tool-autogen/">AutoGen 怎么用：从注册到第一份成果</a></li></ul>
+<h2>接着读这几篇</h2>
+<ul><li><a href="../../rankings/agent/">Agent 与自动化排行榜</a>：同类工具座次与评分明细</li><li><a href="../../rankings/method/">评分方法与权重</a></li><li><a href="../../online/tool-finder/">AI 工具选择器</a></li><li><a href="../../articles/">全部玩法清单</a></li></ul>
     </article>
 
     <div class="article-tools">
@@ -155,7 +176,7 @@
   <div class="row-article__d">Kimi 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</div>
   <div class="row-article__meta">
     <span class="tag-type">玩法清单</span>
-    <span>2026 年 12 月 24 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>3 分钟读完</span>
+    <span>2026 年 12 月 24 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>5 分钟读完</span>
   </div>
 </a>
         <a class="row-article" href="../../articles/use-doubao/">
@@ -163,7 +184,7 @@
   <div class="row-article__d">豆包的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</div>
   <div class="row-article__meta">
     <span class="tag-type">玩法清单</span>
-    <span>2026 年 12 月 24 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>3 分钟读完</span>
+    <span>2026 年 12 月 24 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
   </div>
 </a>
         <a class="row-article" href="../../articles/use-deepseek/">
@@ -171,7 +192,7 @@
   <div class="row-article__d">DeepSeek 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</div>
   <div class="row-article__meta">
     <span class="tag-type">玩法清单</span>
-    <span>2026 年 12 月 24 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>3 分钟读完</span>
+    <span>2026 年 12 月 24 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>5 分钟读完</span>
   </div>
 </a>
       </div>
