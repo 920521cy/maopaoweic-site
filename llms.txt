@@ -310,6 +310,7 @@
 - [通义千问怎么用：从网页问答到本地部署的第一条路](https://maopaoweic.top/articles/tool-qwen/)：通义千问完整上手指南：长文档解析怎么用、开源权重怎么选、适合谁、上手前准备、分步操作、免费与付费边界、常见坑，以及和 DeepSeek、智谱的对比。
 - [Poe 怎么用：一个问题问遍几家模型](https://maopaoweic.top/articles/tool-poe/)：Poe 完整上手指南：多模型切换怎么用、Bot 市场怎么选、适合谁、上手前准备、分步操作、免费积分与订阅、常见坑，以及和 ChatGPT、Claude 的对比。
 - [佐糖怎么用：先把证件照和抠图解决掉](https://maopaoweic.top/articles/tool-picwish/)：佐糖完整上手指南：抠图与证件照怎么用、去水印与变清晰怎么用、适合谁、上手前准备、分步操作、免费与会员、常见坑，以及和 remove.bg、美图设计室的对比。
+- [Pic Copilot 怎么用：跨境卖家的图与文案一站做完](https://maopaoweic.top/articles/tool-piccopilot/)：Pic Copilot 完整上手指南：AI 模特试穿怎么用、多语言图文怎么批量出、Pcoins 怎么算、三种实战用法、常见坑，以及和绘蛙、WeShop 的对比。
 - [Pi 怎么用：让它追问，把一件没想清的事说透](https://maopaoweic.top/articles/tool-pi/)：Pi 完整上手指南：共情式对话怎么用、追问怎么引导、适合谁、上手前准备、分步操作、免费范围、常见坑，以及和通用助手的边界。
 - [PhotoRoom 怎么用：手机拍一张，就能出店铺主图](https://maopaoweic.top/articles/tool-photoroom/)：PhotoRoom 完整上手指南：抠图换场景怎么用、批量套模板怎么省时间、三种实战用法、适合谁、成本、常见坑，以及和 remove.bg、美图设计室的对比。
 - [NovelAI 怎么用：把设定写进记忆区，长篇才不崩](https://maopaoweic.top/articles/tool-novelai/)：NovelAI 完整上手指南：长篇设定记忆怎么用、生成参数怎么调、AI 配图怎么用、适合谁、上手前准备、分步操作、订阅成本、常见坑，以及和蛙蛙写作的对比。
@@ -326,12 +327,15 @@
 - [快影怎么用：手机上从素材到成片的一条直线](https://maopaoweic.top/articles/tool-kuaiclip/)：快影完整上手指南：模板怎么套、自动字幕怎么改、适合谁、上手前准备、分步操作、免费与会员边界、常见坑，以及和剪映、智影的分工。
 - [可灵 AI 怎么用：先出一张首帧，再让它动起来](https://maopaoweic.top/articles/tool-kling/)：可灵 AI 完整上手指南：文生视频与图生视频怎么选、提示词五段式怎么写、适合谁、上手前准备、分步操作、点数与会员怎么用、常见坑，以及和即梦、Vidu 的对比。
 - [Kimi 怎么用：把几十份资料压成一张表](https://maopaoweic.top/articles/tool-kimi/)：Kimi 完整上手指南：长文档阅读怎么用、适合谁、上手前准备、分步操作、免费范围、常见坑，以及和豆包、DeepSeek 的横向对比。
+- [jpgHD 怎么用：老照片的划痕、破损、黑白上色一次修](https://maopaoweic.top/articles/tool-jpghd/)：jpgHD 完整上手指南：修复类型怎么选、上色版本怎么挑、三种实战用法、免费尺寸限制、常见坑，以及和 Bigjpg、佐糖的对比。
 - [即梦 AI 怎么用：用中文提示词出第一张能用的图](https://maopaoweic.top/articles/tool-jimeng/)：即梦 AI 完整上手指南：中文提示词怎么写、适合谁、上手前准备、分步操作、积分与充值怎么用、常见坑，以及和 Midjourney 的横向对比。
 - [剪映怎么用：配音、字幕、剪辑在一个工程里做完](https://maopaoweic.top/articles/tool-jianying/)：剪映完整上手指南：口播视频怎么从录到出、字幕怎么对齐、适合谁、上手前准备、分步操作、免费与会员边界、常见坑，以及和快影、智影的分工。
 - [ima 怎么用：先把资料收进来，再让答案带出处](https://maopaoweic.top/articles/tool-ima/)：ima 完整上手指南：知识库怎么建、基于自有资料问答怎么用、适合谁、上手前准备、分步操作、免费空间与扩容、常见坑，以及和 Kimi、NotebookLM 的对比。
 - [绘蛙怎么用：不请模特也能拍出商品图](https://maopaoweic.top/articles/tool-ihuiwa/)：绘蛙完整上手指南：虚拟模特试穿怎么用、商品专属模型怎么保一致、种草文案怎么配、适合谁、上手前准备、分步操作、免费额度与付费、常见坑，以及和 WeShop、PicCopilot 的对比。
 - [Ideogram 怎么用：海报上的字终于能写对](https://maopaoweic.top/articles/tool-ideogram/)：Ideogram 完整上手指南：图上文字怎么写得准、三种典型实战用法、风格预设怎么选、适合谁、成本、常见坑，以及和 DALL·E 3、Recraft 的对比。
+- [腾讯混元3D 怎么用：文图出模型，省掉建模的第一步](https://maopaoweic.top/articles/tool-hunyuan3d/)：腾讯混元3D 完整上手指南：图生 3D 怎么用、拓扑与 UV 怎么修、三种实战用法、免费次数与计费、常见坑，以及和 Meshy、Tripo 的对比。
 - [HuggingChat 怎么用：不买显卡也能把开源模型试一遍](https://maopaoweic.top/articles/tool-huggingchat/)：HuggingChat 完整上手指南：开源模型怎么切换对比、选型后怎么看部署要求、适合谁、上手前准备、分步操作、免费额度、常见坑，以及和 Poe、Le Chat 的对比。
+- [海艺AI 怎么用：国内直连、能自己搭工作流的出图站](https://maopaoweic.top/articles/tool-haiyi/)：海艺AI 完整上手指南：模型与工作流怎么选、提示词与种子怎么调、三种实战用法、免费额度与会员、常见坑，以及和 LiblibAI、堆友的对比。
 - [Grok 怎么用：时效性问题找它，深度问题回原帖](https://maopaoweic.top/articles/tool-grok/)：Grok 完整上手指南：实时推文检索怎么用、时效性问答怎么做、适合谁、上手前准备、分步操作、免费与订阅、常见坑，以及和 ChatGPT、Gemini 的对比。
 - [智谱清言怎么用：先在线用顺手，再决定要不要自建](https://maopaoweic.top/articles/tool-glm/)：智谱清言完整上手指南：网页版怎么用、开源权重怎么选、适合谁、上手前准备、分步操作、免费与付费边界、常见坑，以及和通义、DeepSeek 的对比。
 - [Gemini 怎么用：把视频、PDF 和邮箱一起丢给它](https://maopaoweic.top/articles/tool-gemini/)：Gemini 完整上手指南：多模态怎么用、适合谁、上手前准备、分步操作、免费版与订阅怎么选、常见坑，以及和 ChatGPT、Claude 的横向对比。
@@ -349,6 +353,7 @@
 - [Chatbox 怎么用：带上自己的 Key 再谈统一入口](https://maopaoweic.top/articles/tool-chatbox/)：Chatbox 完整上手指南：自带 Key 怎么配、本地知识库怎么建、数据备份怎么做、适合谁、上手前准备、分步操作、免费算力与订阅、常见坑，以及和 Cherry Studio 的对比。
 - [Character.AI 怎么用：先聊十轮再决定要不要自建角色](https://maopaoweic.top/articles/tool-character-ai/)：Character.AI 完整上手指南：角色扮演怎么用、自建角色怎么写人设、适合谁、上手前准备、分步操作、免费与订阅、常见坑，以及和通用助手的边界。
 - [Canva 怎么用：不会设计也能交出成套物料](https://maopaoweic.top/articles/tool-canva/)：Canva 完整上手指南：模板与品牌套件怎么用、AI 功能能做什么、适合谁、上手前准备、分步操作、免费与订阅边界、常见坑，以及和稿定、美图设计室的对比。
+- [Bigjpg 怎么用：动漫插画放大，先用 2 倍别贪 4 倍](https://maopaoweic.top/articles/tool-bigjpg/)：Bigjpg 完整上手指南：动漫与照片模型怎么选、降噪强度怎么调、三种实战用法、免费额度与付费档、常见坑，以及和 Upscayl、佐糖的对比。
 - [百小医怎么用：先把就诊信息整理清楚再去医院](https://maopaoweic.top/articles/tool-baixiaoying/)：百小医完整上手指南：症状问诊怎么描述、体检报告怎么解读、适合谁、上手前准备、分步操作、免费范围、常见坑，以及和通用助手的区别。
 - [普通人用 Kimi 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-kimi/)：Kimi 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用豆包能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-doubao/)：豆包的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -838,7 +843,6 @@
 - [Google Antigravity 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-antigravity/)：Google Antigravity（Google Antigravity）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [ChatPPT 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-chatppt/)：ChatPPT（ChatPPT）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [蝉镜 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-chanjing/)：蝉镜（Chanjing）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
-- [Bigjpg 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-bigjpg/)：Bigjpg（Bigjpg）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [优云智算 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-compshare/)：优云智算（Compshare）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [Cleanup.pictures 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-cleanup/)：Cleanup.pictures（Cleanup.pictures）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [ChatTTS 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-chattts/)：ChatTTS（ChatTTS）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
@@ -850,13 +854,10 @@
 - [fal.ai 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-fal/)：fal.ai（fal.ai）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [鹤写AI 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-hexieai/)：鹤写AI（Hexie AI）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [HappyWan 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-happywan/)：HappyWan（HappyWan）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
-- [海艺AI 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-haiyi/)：海艺AI（Haiyi）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [光速写作 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-guangsu/)：光速写作（Guangsu Writer）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
-- [腾讯混元3D 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-hunyuan3d/)：腾讯混元3D（Hunyuan3D）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [绘影字幕 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-huiyingzimu/)：绘影字幕（Huiying Zimu）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [HI简历 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-hicv/)：HI简历（HI Resume）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [巨日禄 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-jurilu/)：巨日禄（Jurilu）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
-- [jpgHD 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-jpghd/)：jpgHD（jpgHD）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [即创 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-jichuang/)：即创（Jichuang）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [Landbase 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-landbase/)：Landbase（Landbase）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [来画 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-laihua/)：来画（Laihua）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
@@ -878,7 +879,6 @@
 - [OpenRouter 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-openrouter/)：OpenRouter（OpenRouter）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [Ollama 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-ollama/)：Ollama（Ollama）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [Qoder 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-qoder/)：Qoder（Qoder）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
-- [Pic Copilot 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-piccopilot/)：Pic Copilot（Pic Copilot）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [PaperYY 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-paperyy/)：PaperYY（PaperYY）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [万兴剧厂 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-reelmate/)：万兴剧厂（ReelMate）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
 - [Vocu悟声 怎么用：从注册到第一份成果的完整步骤](https://maopaoweic.top/articles/tool-reecho/)：Vocu悟声（Vocu）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。
