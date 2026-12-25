@@ -4,27 +4,27 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0B1220">
-<title>Codex 怎么用：从注册到第一份成果的完整步骤 · 冒泡维C</title>
-<meta name="description" content="Codex（OpenAI Codex）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。">
+<title>Codex怎么用：云端并行跑任务出PR · 冒泡维C</title>
+<meta name="description" content="Codex 上手指南：为什么任务要拆成一句话一个、云端沙箱与本地 CLI 怎么选、PR 为什么要跑测试再合、批量修 bug 三种实战用法、需付费、常见坑，以及和 Claude Code 的对比。">
 <meta name="robots" content="index,follow">
 
 <link rel="canonical" href="https://maopaoweic.top/articles/tool-codex-cli/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="冒泡维C">
-<meta property="og:title" content="Codex 怎么用：从注册到第一份成果的完整步骤 · 冒泡维C">
-<meta property="og:description" content="Codex（OpenAI Codex）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。">
+<meta property="og:title" content="Codex怎么用：云端并行跑任务出PR · 冒泡维C">
+<meta property="og:description" content="Codex 上手指南：为什么任务要拆成一句话一个、云端沙箱与本地 CLI 怎么选、PR 为什么要跑测试再合、批量修 bug 三种实战用法、需付费、常见坑，以及和 Claude Code 的对比。">
 <meta property="og:url" content="https://maopaoweic.top/articles/tool-codex-cli/">
 <meta property="og:image" content="https://maopaoweic.top/assets/og/guide.jpg">
 <meta property="og:image:secure_url" content="https://maopaoweic.top/assets/og/guide.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Codex 怎么用：从注册到第一份成果的完整步骤 · 冒泡维C">
+<meta property="og:image:alt" content="Codex怎么用：云端并行跑任务出PR · 冒泡维C">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Codex 怎么用：从注册到第一份成果的完整步骤 · 冒泡维C">
-<meta name="twitter:description" content="Codex（OpenAI Codex）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。">
+<meta name="twitter:title" content="Codex怎么用：云端并行跑任务出PR · 冒泡维C">
+<meta name="twitter:description" content="Codex 上手指南：为什么任务要拆成一句话一个、云端沙箱与本地 CLI 怎么选、PR 为什么要跑测试再合、批量修 bug 三种实战用法、需付费、常见坑，以及和 Claude Code 的对比。">
 <meta name="twitter:image" content="https://maopaoweic.top/assets/og/guide.jpg">
-<meta name="twitter:image:alt" content="Codex 怎么用：从注册到第一份成果的完整步骤 · 冒泡维C">
+<meta name="twitter:image:alt" content="Codex怎么用：云端并行跑任务出PR · 冒泡维C">
 <link rel="alternate" type="application/rss+xml" title="冒泡维C · 最新教程" href="https://maopaoweic.top/feed.xml">
 <link rel="icon" href="../../favicon-32x32.png" type="image/png">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
@@ -32,7 +32,7 @@
 <link rel="stylesheet" href="../../assets/v2/css/base.css">
 <link rel="stylesheet" href="../../assets/v2/css/components.css">
 <link rel="stylesheet" href="../../assets/v2/css/pages.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Codex 怎么用：从注册到第一份成果的完整步骤","description":"Codex（OpenAI Codex）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。","datePublished":"2026-11-25","dateModified":"2026-11-25","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/tool-codex-cli/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Codex怎么用：云端并行跑任务出PR","description":"Codex 上手指南：为什么任务要拆成一句话一个、云端沙箱与本地 CLI 怎么选、PR 为什么要跑测试再合、批量修 bug 三种实战用法、需付费、常见坑，以及和 Claude Code 的对比。","datePublished":"2026-12-25","dateModified":"2026-12-25","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/tool-codex-cli/"}</script>
 </head>
 <body id="top">
 
@@ -80,11 +80,11 @@
 <div class="page-head">
   <div class="wrap-wide wrap-read">
     <nav class="crumbs" aria-label="面包屑"><a href="../">首页</a><span class="sep">/</span><a href="../../articles/">上手教程</a><span class="sep">/</span><span>上手教程</span></nav>
-    <h1>Codex 怎么用：从注册到第一份成果的完整步骤</h1>
-    <p class="page-head__sub">Codex（OpenAI Codex）完整上手指南：定位与能力边界、适合人群、上手前准备、分步操作、免费额度与付费方案、常见坑、同类工具对比与常见问题。</p>
+    <h1>Codex怎么用：云端并行跑任务出PR</h1>
+    <p class="page-head__sub">Codex 上手指南：为什么任务要拆成一句话一个、云端沙箱与本地 CLI 怎么选、PR 为什么要跑测试再合、批量修 bug 三种实战用法、需付费、常见坑，以及和 Claude Code 的对比。</p>
     <div class="row-article__meta article-meta">
       <a class="tag-type" href="../../articles/type/guide/">上手教程</a>
-      <span>2026 年 11 月 25 日</span><span class="sep">·</span><span>上手教程</span><span class="sep">·</span><span>7 分钟读完</span>
+      <span>2026 年 12 月 25 日</span><span class="sep">·</span><span>上手教程</span><span class="sep">·</span><span>5 分钟读完</span>
     </div>
   </div>
 </div>
@@ -93,56 +93,47 @@
   <div class="wrap-wide wrap-read">
     <article class="prose">
       <h2>要点速览</h2>
-<ul><li><strong>定位</strong>：云端并行跑任务的编程代理</li><li><strong>归属</strong>：编程开发 · 海外工具 · 付费</li><li><strong>免费额度</strong>：无独立免费额度</li><li><strong>付费方案</strong>：随 ChatGPT 订阅或 API 计费</li><li><strong>支持平台</strong>：网页 / 桌面客户端 / API</li><li><strong>本站评分</strong>：综合 3.3 / 5，在 编程开发类 26 个工具里排第 19 位（<a href="../../rankings/method/">评分方法</a>）</li></ul>
+<ul><li><strong>一句话定位</strong>：OpenAI 的编程代理，能在云端沙箱并行跑多个任务：修 bug、写测试、开 PR</li><li><strong>谁适合</strong>：要并行处理多个小任务的团队、习惯 PR 流程的工程师、想把重复改动外包给 AI 的人</li><li><strong>上手门槛</strong>：中</li><li><strong>免费范围</strong>：无独立免费额度，随 ChatGPT 订阅或 API 计费</li><li><strong>最省事的用法</strong>：把任务拆成一句话一个的小需求提交，看它产出的 PR 跑测试再合</li></ul>
 <h2>Codex 是什么</h2>
-<p>OpenAI 的编程代理，可以在云端沙箱里并行跑多个任务：修 bug、写测试、开 PR。也能在本地 CLI 或 IDE 里用。</p>
-<p>一句话记住它：<strong>云端并行跑任务的编程代理</strong>。</p>
-<p>它属于编程开发这条线，背后是 OpenAI。从能力上看，主要是这几块：云端沙箱执行并产出 PR；多任务并行；本地 CLI 与 IDE 插件；可读仓库上下文做跨文件改动。把这几项当成它的主战场，跑题的需求换工具比硬调更快。</p>
-<p>本站给的综合分是 3.3 / 5，五个维度分别是：能力 5、中文 3、免费额度 1、上手难度 3、生态 4。这是我们按公开信息折算的分，供同类横向参考，不构成对工具能力的定论。</p>
+<p>它的形态和传统助手不同：主要在<strong>云端沙箱</strong>里跑，多个任务可以并行。</p>
+<p>这解决的是并行度问题。日常开发里大量任务是重复的小改动：批量改配置、补测试、修几处相同类型的 bug。这些串行做很慢，并行提交给它是另一种效率。</p>
+<p>它也支持本地 CLI 与 IDE 插件，但核心价值仍在「任务队列 + PR 产出」这条链路。</p>
 <h2>这个工具适合什么人用</h2>
-<p>适合这几类人：</p>
-<ul><li>要并行处理多个小任务的团队</li><li>习惯 PR 流程的工程师</li><li>想把重复改动外包给 AI 的人</li></ul>
-<p>不太适合的情况也要说清楚：需要付费。如果这一点正好卡在你的核心需求上，先别硬上，往下看「和同类工具比」那一节，换个更对症的。</p>
-<p>适合与否不看功能表，而看你的任务频率：高频就深耕，低频就当成应急备选。</p>
+<p><strong>适合</strong>。团队要并行处理大量小任务。习惯 PR 流程、有 CI 把关的工程师。想把重复改动外包出去、专注核心逻辑的人。</p>
+<p><strong>不太适合</strong>。复杂业务逻辑的判断与设计。没有 PR 与 CI 流程的项目，产出难把关。不愿付费的个人。</p>
 <h2>上手前要准备什么</h2>
-<ul><li><strong>账号与入口</strong>：打开浏览器就能用，不用装环境；需要下载客户端，注意系统版本与显卡要求；要先拿到 API Key，并把调用放进自己的程序里。</li><li><strong>网络</strong>：海外服务，国内访问可能需要稳定的国际网络，登录与支付环节最容易卡住。</li><li><strong>预算</strong>：这是付费型工具（随 ChatGPT 订阅或 API 计费），先确认能用试用额度验证效果，再决定是否投入。</li></ul>
-<p>先准备好能复现的最小环境和一个具体问题，别把整个项目丢进去让它自由发挥。</p>
+<ol><li><strong>GitHub 仓库</strong>：要能出 PR。</li><li><strong>CI 与测试</strong>：合并前必须有把关。</li><li><strong>任务清单</strong>：把大任务拆成一句话一个。</li><li><strong>付费方案</strong>：订阅或 API 计费。</li></ol>
 <h2>Codex 怎么用：完整操作步骤</h2>
-<p>第一次用，先只做一件小事，把流程跑通：让它解释你项目里一个看不懂的函数。下面按顺序走一遍。</p>
-<p><strong>第 1 步：在有 GitHub 仓库的项目里安装 CLI 或开启云端任务</strong></p>
-<p>这一步是整个流程里最容易被跳过的一环，做完再往下走。第一次不要追求效果，先确认能跑通、能看到结果。</p>
-<p><strong>第 2 步：把任务拆成一句话一个的小需求提交</strong></p>
-<p>这一步是整个流程里最容易被跳过的一环，做完再往下走。如果这一步的结果明显不对，先回头看上一步的输入，而不是在这里反复试。</p>
-<p><strong>第 3 步：看它产出的 PR，跑测试再合并</strong></p>
-<p>这一步是整个流程里最容易被跳过的一环，做完再往下走。拿到第一份结果后先别急着优化，判断「方向对不对」比「细节好不好」更重要。</p>
-<p>把这次的操作记下来（用什么输入、改了什么参数），下次复现能省一半时间。</p>
+<p><strong>第一步，在仓库里装上 CLI 或开启云端任务。</strong> 两种入口，按习惯选。</p>
+<p><strong>第二步，把任务拆成一句话一个的小需求。</strong> 「修复登录页在 Safari 上的样式错位」这种粒度。</p>
+<p><strong>第三步，并行提交多个任务。</strong> 注意任务之间不能互相冲突。</p>
+<p><strong>第四步，看它产出的 PR，跑测试。</strong> 不要盲合。</p>
+<p><strong>第五步，合并后复查影响面。</strong> 尤其是公共模块。</p>
+<h2>实战：三种典型用法</h2>
+<p><strong>用法一，批量修 bug。</strong> 五个同类问题一次提交，并行出五个 PR，省下串行修的时间。</p>
+<p><strong>用法二，补测试。</strong> 指定模块补覆盖率，产出 PR 由 CI 验证。</p>
+<p><strong>用法三，重复改动。</strong> 统一日志格式、替换旧 API，机械活交给它。</p>
 <h2>免费额度和付费方案怎么选</h2>
-<p>当前政策：免费额度是「无独立免费额度」，付费方案是「随 ChatGPT 订阅或 API 计费」。</p>
-<p>按使用强度分三种情况看：</p>
-<ul><li><strong>偶尔用</strong>（每周几次、每次几分钟）：免费额度基本够用，先别付费。这类工具真正的成本不是钱，是你重新熟悉界面的时间。</li><li><strong>稳定用</strong>（每天都会打开、单次处理内容较长）：免费档的速度、排队和导出限制会开始硌人，这时候付费买的是稳定性和时间。</li><li><strong>团队或商用</strong>：重点不在额度，而在授权范围、成员席位和数据归属，这三项要提前问清楚，别等做完图、发完稿才发现不能商用。</li></ul>
-<p>这类工具的价格调整很频繁，做长期预算时多留一点余量。本篇信息核验于 2026-12-22。</p>
+<p>无独立免费额度，随 ChatGPT 订阅或 API 计费，具体价格以官网为准。</p>
+<p>三个判断信号：一是<strong>任务量</strong>，小团队按订阅更省；二是<strong>CI 完善度</strong>，有把关才敢用它出 PR；三是<strong>并行价值</strong>，任务多才体现优势。</p>
+<p>成本建议：先用少量任务验证它产出 PR 的质量，再决定规模使用。</p>
 <h2>用这个工具容易踩哪些坑</h2>
-<ul><li>需要付费</li><li>复杂业务逻辑仍需人工把关</li><li>别让它一次改多个文件，改完先跑测试再继续下一步。</li><li>它给的接口和参数名会「看起来很对」，装包前先查官方文档确认存在。</li><li>让它先出改动计划再执行，比直接改代码更容易发现跑偏。</li></ul>
-<p>代码类工具的分水岭是上下文能读多少、能不能跑测试、改动是否可控。</p>
+<ul><li><strong>任务太大</strong>：一句话描述不清复杂需求。</li><li><strong>任务互相冲突</strong>：并行改同一文件，PR 打架。</li><li><strong>不看 PR 直接合</strong>：问题进主干。</li><li><strong>没有 CI</strong>：失去把关环节。</li><li><strong>复杂逻辑交给它</strong>：设计判断仍需人做。</li></ul>
 <h2>和同类工具比，它处在什么位置</h2>
-<p>在编程开发这条线上，Codex的综合分 3.3 排在 26 个工具的第 19 位。分数接近不代表可以互换，真正决定选择的是下面这几处差异。</p>
-<ul><li><strong>Claude Code</strong>（综合 3.1）：在终端里改整个仓库。免费额度：无免费额度，随订阅或 API 计费。${at(P.altLow, index)}</li><li><strong>GitHub Copilot</strong>（综合 4.0）：最成熟的代码补全方案。免费额度：提供有限免费额度，学生与开源维护者可申请免费。${at(P.altHigh, index)}</li></ul>
-<p>如果两个工具都够用，选上手更快的那个；工具的价值在于你多快能拿到结果。</p>
+<p>和 Claude Code 比：定位接近，Claude Code 更偏本地与交互，Codex 的云端并行更突出。</p>
+<p>和 Copilot 比：Copilot 在编辑器里补全协作，Codex 在云端跑任务出 PR。</p>
+<p>和 Cursor 比：Cursor 是编辑器内的整仓改造，Codex 是任务队列外包。</p>
+<p>一句话选法：<strong>要并行任务出 PR 选 Codex，要编辑器内改造选 Cursor，要日常补全选 Copilot。</strong></p>
 <h2>常见问题</h2>
-<p><strong>和 Copilot 区别？</strong></p>
-<p>Copilot 偏编辑器内补全，Codex 更像接一个能自己跑任务的实习生。</p>
-<p><strong>怎么收费？</strong></p>
-<p>随 ChatGPT 付费订阅或 API 用量计费，以官网为准。</p>
-<p><strong>Codex免费就能一直用吗？</strong></p>
-<p>当前免费政策是「无独立免费额度」，付费档为「随 ChatGPT 订阅或 API 计费」。额度和价格会调整，下单前以官网为准，本篇核验于 2026-12-22。</p>
-<p><strong>Codex支持哪些平台？</strong></p>
-<p>支持 网页 / 桌面客户端 / API。如果你要在团队里推广，先确认每位成员的设备和账号都能满足这个组合，再统一安排。</p>
+<p><strong>免费吗？</strong> 无独立免费额度，随订阅或 API 计费。</p>
+<p><strong>能并行吗？</strong> 支持云端并行跑多个任务。</p>
+<p><strong>要 GitHub 吗？</strong> 出 PR 需要仓库，本地 CLI 也可用。</p>
+<p><strong>适合复杂任务吗？</strong> 复杂设计仍需人工判断。</p>
+<p><strong>国内能用吗？</strong> 需要网络条件。</p>
 <h2>本文涉及的工具</h2>
-<ul><li><a href="../../tools/codex-cli/">Codex 工具页</a></li><li><a href="../../articles/use-codex-cli/">Codex 的 5 个玩法</a></li><li><a href="../../tools/claude-code/">Claude Code</a>：在终端里改整个仓库</li><li><a href="../../tools/copilot/">GitHub Copilot</a>：最成熟的代码补全方案</li></ul>
+<ul><li><a href="/tools/codex-cli/">Codex</a>：本文主角，云端代理</li><li><a href="/tools/cursor/">Cursor</a>：整仓改造</li><li><a href="/tools/copilot/">GitHub Copilot</a>：代码补全</li></ul>
 <h2>接着读这几篇</h2>
-<ul><li><a href="../../rankings/code/">编程开发排行榜</a>：同类工具的完整座次与评分明细</li><li><a href="../../rankings/method/">评分方法与权重</a>：分数怎么算，核验日期怎么看</li><li><a href="../../online/tool-finder/">AI 工具选择器</a>：不确定用哪个，按任务缩一遍范围</li><li><a href="../../articles/">全部上手教程</a>：按分类和类型筛</li></ul>
-<hr>
-<p>把常用的那套参数或提示词存成模板，下次直接改主体，能省掉大半重复劳动。</p>
+<ul><li><a href="/rankings/code/">编程工具榜单</a></li><li><a href="/articles/ai-tool-choose/">怎么挑第一个 AI 工具</a></li><li><a href="/articles/free-ai-tools/">免费 AI 工具清单</a></li></ul>
     </article>
 
     <div class="article-tools">
@@ -166,8 +157,8 @@
     </div>
 
     <nav class="prev-next" aria-label="上一篇下一篇">
-      <a href="../../articles/use-chatpdf/"><span>上一篇</span>普通人用 ChatPDF 能做什么？5 个可以直接照做的玩法</a>
-      <a href="../../articles/tool-claude-code/"><span>下一篇</span>Claude Code 怎么用：从注册到第一份成果的完整步骤</a>
+      <a href="../../articles/tool-cody/"><span>上一篇</span>Cody怎么用：先验证它能不能找到入口</a>
+      <a href="../../articles/tool-cleanup/"><span>下一篇</span>Cleanup.pictures 怎么用：涂一涂就去掉路人和水印</a>
     </nav>
 
     <div class="article-related">
