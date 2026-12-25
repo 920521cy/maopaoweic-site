@@ -18,6 +18,10 @@ Disallow: /payment
 Disallow: /payment.html
 Disallow: /order
 Disallow: /order.html
+Disallow: /products
+Disallow: /products.html
+Disallow: /product
+Disallow: /product.html
 Disallow: /messages
 Disallow: /messages.html
 Disallow: /random-canvas
