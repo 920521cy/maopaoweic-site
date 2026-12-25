@@ -32,7 +32,7 @@
 <link rel="stylesheet" href="../../assets/v2/css/base.css">
 <link rel="stylesheet" href="../../assets/v2/css/components.css">
 <link rel="stylesheet" href="../../assets/v2/css/pages.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"普通人用 Exa 能做什么？5 个可以直接照做的玩法","description":"Exa 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。","datePublished":"2026-12-02","dateModified":"2026-12-02","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/use-exa/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"普通人用 Exa 能做什么？5 个可以直接照做的玩法","description":"Exa 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。","datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/use-exa/"}</script>
 </head>
 <body id="top">
 
@@ -84,7 +84,7 @@
     <p class="page-head__sub">Exa 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</p>
     <div class="row-article__meta article-meta">
       <a class="tag-type" href="../../articles/type/playbook/">玩法清单</a>
-      <span>2026 年 12 月 2 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>5 分钟读完</span>
+      <span>2026 年 12 月 26 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
     </div>
   </div>
 </div>
@@ -93,54 +93,53 @@
   <div class="wrap-wide wrap-read">
     <article class="prose">
       <h2>要点速览</h2>
-<ul><li><strong>一句话</strong>：给 AI 用的语义搜索 API</li><li><strong>免费额度</strong>：注册含免费调用额度，超出按次计费</li><li><strong>付费方案</strong>：按调用量计费</li><li><strong>支持平台</strong>：web / api</li><li><strong>适合</strong>：给 Agent 接检索能力的开发者、需要按语义找相似网页的场景、做行业情报抓取的技术团队</li></ul>
-<p>Exa 不是只能干一件事。给 AI 用的语义搜索 API。下面 5 个玩法都是能在一次会话里做完的，产出物可以直接拿去用。</p>
-<p><strong>动手之前</strong>：注册拿 API Key，先用网页端试几条查询。先把入口跑通：后面 5 个玩法不用重新配置环境。</p>
+<ul><li><strong>一句话定位</strong>：面向开发者的语义搜索，用自然语言描述你需要什么样的网页，它按语义返回链接，常被用来给 Agent 做检索层</li><li><strong>谁适合用</strong>：给 Agent 接检索能力的开发者、需要按语义找相似网页的场景、做行业情报抓取的技术团队</li><li><strong>免费范围</strong>：注册含免费调用额度，超出按次计费，以官网为准</li><li><strong>上手门槛</strong>：主要价值在 API，不写代码的人用起来价值有限</li><li><strong>最省事的玩法</strong>：拿 API Key 先用网页端试几条查询，再在代码里接一个最小检索函数</li></ul>
 <h2>为什么普通人值得试这个工具</h2>
-<p>它最值钱的地方不是「什么都能做」，而是这几点能力：自然语言描述式检索；返回结构化网页内容；提供 API 与 SDK；支持按域名与时间过滤。这意味着门槛被压低了：不需要专业训练，也不需要长期订阅就能先验证效果。</p>
-<p>真正省钱的地方是复用——把第一次的流程存成模板，后面同类任务几乎零成本。</p>
+<p>关键词搜索的前提是你知道该搜什么词，可很多需求本身是模糊的：想要&quot;讲清楚小团队如何做年度复盘的博客&quot;，或者&quot;某类产品在早期融资阶段的经验总结&quot;，这些用关键词很难拼出来。Exa 让你直接用一句话描述想要的页面，按语义匹配返回结果，思路更接近人找资料的方式。</p>
+<p>对做 AI 应用的开发者，它更像一个可插拔的检索组件：返回结构化内容、支持域名和时间过滤、有干净的接口，接进 Agent 后能显著提升回答的依据质量，不必自己从零搭爬虫和索引。</p>
+<p>但它不是给普通用户设计的产品，网页端只是试手；中文网页覆盖一般，按量计费也需要控制成本。它属于&quot;给会写代码的人用的工具&quot;，不会代码的话，用现成的 AI 搜索产品更直接。</p>
 <h2>5 个可以直接照做的玩法</h2>
-<h3>玩法 1：找一篇论文的核心结论</h3>
-<p><strong>怎么做</strong>：用中文描述你要验证的问题；要求给出 3 篇相关文献及结论；按标题去数据库确认是否真实存在。</p>
-<p><strong>产出</strong>：三条可追溯的文献线索　　<strong>耗时</strong>：约 15 分钟</p>
-<p><strong>适合</strong>：第一次用这个工具、想先跑通流程的人</p>
-<blockquote><p>AI 会编造文献，标题与作者必须能查到</p></blockquote>
-<h3>玩法 2：核实一条传闻</h3>
-<p><strong>怎么做</strong>：把传闻原文贴进去，要求只找一手信源；让它列出「已证实/未证实/相反证据」；对相反证据单独看一遍。</p>
-<p><strong>产出</strong>：一份可信度判断　　<strong>耗时</strong>：约 10 分钟</p>
-<p><strong>适合</strong>：本周就要交东西、需要一个能直接用的成品的人</p>
-<blockquote><p>没有一手信源的，按未证实处理</p></blockquote>
-<h3>玩法 3：查政策原文而不是解读</h3>
-<p><strong>怎么做</strong>：写清政策名称、发文单位、年份；要求给出原文链接与关键条款；只引用原文，不引用二手解读。</p>
-<p><strong>产出</strong>：一段可以直接引用的条款　　<strong>耗时</strong>：约 12 分钟</p>
-<p><strong>适合</strong>：已经有固定需求、想把流程做成模板反复用的人</p>
-<blockquote><p>政策有修订版本，注意看是否现行有效</p></blockquote>
-<h3>玩法 4：做一张竞品功能对照表</h3>
-<p><strong>怎么做</strong>：列出你和 3 个竞品的名字；按功能模块拆成行，要求标「有/无/部分」；让它标出信息来源。</p>
-<p><strong>产出</strong>：一张能贴进方案的对照表　　<strong>耗时</strong>：约 18 分钟</p>
-<p><strong>适合</strong>：手里有现成素材、想快速验证效果值不值得付费的人</p>
-<blockquote><p>「部分支持」的判定最容易出错，逐个验证</p></blockquote>
-<h3>玩法 5：找本地能用的小众服务</h3>
-<p><strong>怎么做</strong>：把城市、预算、场景说清楚；要求给出 5 个候选并说明差异；打电话或看评价确认还在营业。</p>
-<p><strong>产出</strong>：一份可执行的候选清单　　<strong>耗时</strong>：约 12 分钟</p>
-<p><strong>适合</strong>：愿意多试一轮、想把这个工具用到上限的人</p>
-<blockquote><p>本地信息时效性差，必须二次确认</p></blockquote>
+<h3>玩法 1：语义找同类网页</h3>
+<p><strong>怎么做</strong>：用一句话描述目标页面，例如&quot;面向独立开发者的定价策略讨论&quot;，看返回结果是否命中主题；再逐步加限定词收窄，把满意的链接存下来做资料库。</p>
+<p><strong>产出</strong>：主题相关的网页清单　　<strong>耗时</strong>：约 30 分钟</p>
+<p><strong>适合谁</strong>：需要找参考案例的创作者和产品经理</p>
+<p>语义匹配会返回主题相近但质量参差的页面，需要自己筛选并核对来源。</p>
+<h3>玩法 2：给 Agent 接检索</h3>
+<p><strong>怎么做</strong>：写一个最小检索函数，输入用户问题和条数上限，调用接口拿回标题、链接和正文摘要；把结果拼进提示词，让模型基于真实来源回答并注明出处。</p>
+<p><strong>产出</strong>：带检索能力的助手　　<strong>耗时</strong>：约半天</p>
+<p><strong>适合谁</strong>：做 AI 应用的开发者</p>
+<p>检索结果可能含低质或过期页面，应在提示词里要求标注来源，并对落地页做可信度过滤。</p>
+<h3>玩法 3：行业情报定期抓取</h3>
+<p><strong>怎么做</strong>：把关注的域名和时间范围写进查询参数，定时跑一次并保存结果；对比两次结果的差异，找出新出现的公司、产品或政策动向。</p>
+<p><strong>产出</strong>：定期更新的情报清单　　<strong>耗时</strong>：首次约 2 小时</p>
+<p><strong>适合谁</strong>：做市场和竞争分析的团队</p>
+<p>抓取要遵守目标站点的使用条款和 robots 规则，不要把公开检索当成无限制采集。</p>
+<h3>玩法 4：成本可控的批量检索</h3>
+<p><strong>怎么做</strong>：给每次请求设条数上限，先用少量结果验证相关性再扩大；记录每次调用的消耗，把明显低效的查询模板改掉。</p>
+<p><strong>产出</strong>：可控成本的检索流程　　<strong>耗时</strong>：持续优化</p>
+<p><strong>适合谁</strong>：需要批量跑检索的技术团队</p>
+<p>按次计费容易在调试阶段烧掉额度，先在小样本上调通提示和参数。</p>
+<h3>玩法 5：研究资料的结构化整理</h3>
+<p><strong>怎么做</strong>：把返回的网页内容统一提取标题、作者、时间和核心观点，存成表格；用这套结构做文献式笔记，便于后续按主题检索和引用。</p>
+<p><strong>产出</strong>：结构化资料表　　<strong>耗时</strong>：约 1 小时</p>
+<p><strong>适合谁</strong>：做深度调研和写报告的人</p>
+<p>抓取到的正文可能不完整，引用前要打开原页面确认上下文。</p>
 <h2>从哪个玩法开始</h2>
-<p>别五个一起试。先玩法 1 打通，再用玩法 2 做一件真要交的活，剩下的等有需求再说——Exa 的核心能力是「自然语言描述式检索」，把这一件事做熟，比什么都试一遍有用。</p>
-<p>判断标准很直接：这份结果你敢直接交给同事吗？敢，就是跑通了；不敢，回去改输入。</p>
+<p>从玩法 1 开始最直接：用网页端试几条描述式查询，感受语义搜索和关键词搜索的差别，再决定要不要写代码接入。</p>
+<p>Agent 接入、情报抓取、成本控制和资料整理对应玩法 2、3、4、5。不写代码的话，直接用 Perplexity 这类产品更省事。调试阶段把每次请求的查询语句和返回条数记进日志，出现坏结果时可以立刻判断是描述不清还是结果本身质量差。给返回内容加一层去重和域名白名单，能减少重复页面和低质站点混进结果。同一批查询跑两次对比结果差异，也能看出索引更新是否及时。</p>
 <h2>哪些任务别指望它做</h2>
-<ul><li>不是给普通用户的产品</li><li>中文网页覆盖一般</li><li>需要你签字负责的判断：合同条款、医疗建议、法律结论，它只能辅助</li><li>需要真实身份与资质的场景：官方申报、实名认证材料</li><li>你不愿意公开的内容：涉及客户隐私、未公开的商业数据，先脱敏</li></ul>
+<ul><li>给不写代码的普通用户提供开箱即用的搜索体验</li><li>保证中文网页的召回质量与英文相当</li><li>免费无限调用，额度和计费以官网为准</li><li>替代完整爬虫系统处理大规模采集</li><li>自动判断页面内容的真实性和时效性</li></ul>
 <h2>常见问题</h2>
 <p><strong>普通用户能用吗？</strong></p>
 <p>有网页端可以试，但主要价值在 API；不写代码的话用 Perplexity 更直接。</p>
 <p><strong>中文效果如何？</strong></p>
-<p>英文网页效果最好，中文站点的语义召回中等。</p>
-<p><strong>这 5 个玩法要付费才能做吗？</strong></p>
-<p>免费额度是「注册含免费调用额度，超出按次计费」，够你把玩法 1、2 各验证一次。验证通过再考虑付费，别先买后用。</p>
+<p>英文网页效果最好，中文站点的语义召回中等，重要中文资料建议配合国内搜索。</p>
+<p><strong>和 Perplexity、Kagi、Bing Copilot 怎么选？</strong></p>
+<p>要接 API 做检索层可优先 Exa；要现成 AI 答案可看 Perplexity；要干净的传统搜索结果看 Kagi；已在微软生态可对比 Bing Copilot。</p>
 <h2>本文涉及的工具</h2>
-<ul><li><a href="../../tools/exa/">Exa 工具页与免费额度</a></li><li><a href="../../articles/tool-exa/">Exa 怎么用：从注册到第一份成果</a></li></ul>
+<ul><li><a href="/tools/exa/">Exa 工具页与调用额度</a></li><li><a href="/articles/tool-exa/">Exa 怎么用：语义检索 API</a></li><li><a href="/tools/perplexity/">Perplexity 工具页</a></li></ul>
 <h2>接着读这几篇</h2>
-<ul><li><a href="../../rankings/search/">AI 搜索排行榜</a>：同类工具座次与评分明细</li><li><a href="../../rankings/method/">评分方法与权重</a></li><li><a href="../../online/tool-finder/">AI 工具选择器</a></li><li><a href="../../articles/">全部玩法清单</a></li></ul>
+<ul><li><a href="/rankings/search/">AI 搜索排行榜</a></li><li><a href="/articles/ai-tool-choose/">怎么挑第一个 AI 工具</a></li><li><a href="/articles/free-ai-tools/">免费 AI 工具清单</a></li></ul>
     </article>
 
     <div class="article-tools">
@@ -164,8 +163,8 @@
     </div>
 
     <nav class="prev-next" aria-label="上一篇下一篇">
-      <a href="../../articles/use-kagi/"><span>上一篇</span>普通人用 Kagi 能做什么？5 个可以直接照做的玩法</a>
-      <a href="../../articles/use-huggingchat/"><span>下一篇</span>普通人用 HuggingChat 能做什么？5 个可以直接照做的玩法</a>
+      <a href="../../articles/use-felo/"><span>上一篇</span>普通人用 Felo 能做什么？5 个可以直接照做的玩法</a>
+      <a href="../../articles/use-dify/"><span>下一篇</span>普通人用 Dify 能做什么？5 个可以直接照做的玩法</a>
     </nav>
 
     <div class="article-related">
