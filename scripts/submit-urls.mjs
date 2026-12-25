@@ -56,8 +56,9 @@ if (!urls.length) {
 
 console.log(`待推送 ${urls.length} 个 URL`);
 
-/* 每日轮转：优先栏目页，再教程；已推过的跳过 */
-const STATE_PATH = join(root, ".baidu-push-state.json");
+/* 每日轮转：优先栏目页，再教程；已推过的跳过。
+   状态文件放在 scripts/ 下：该目录被 _routes.json + 中间件整体挡掉，不会被当静态资源公开。 */
+const STATE_PATH = join(root, "scripts", ".baidu-push-state.json");
 const daily = has("--baidu-daily") ? Number(valueOf("--daily-count") || 10) : 0;
 
 let queue = urls;
