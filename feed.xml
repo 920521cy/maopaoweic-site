@@ -57,6 +57,13 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Upscayl 怎么用：离线放大图片，不上传也能补细节</title>
+      <link>https://maopaoweic.top/articles/tool-upscayl/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-upscayl/</guid>
+      <description>Upscayl 完整上手指南：模型怎么选、2 倍还是 4 倍怎么定、三种实战用法、适合谁、硬件要求、常见坑，以及和美图、Stable Diffusion 放大的对比。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>吐司 TusiArt 怎么用：先复现别人的参数，再改自己的</title>
       <link>https://maopaoweic.top/articles/tool-tusiart/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/tool-tusiart/</guid>
@@ -99,6 +106,13 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Recraft 怎么用：能出 SVG 矢量图，才谈得上进设计流程</title>
+      <link>https://maopaoweic.top/articles/tool-recraft/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-recraft/</guid>
+      <description>Recraft 完整上手指南：矢量图怎么生成并导出 SVG、风格锁定怎么保整套一致、三种实战用法、适合谁、成本、常见坑，以及和 FLUX、Ideogram 的对比。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>通义千问怎么用：从网页问答到本地部署的第一条路</title>
       <link>https://maopaoweic.top/articles/tool-qwen/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/tool-qwen/</guid>
@@ -124,6 +138,13 @@
       <link>https://maopaoweic.top/articles/tool-pi/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/tool-pi/</guid>
       <description>Pi 完整上手指南：共情式对话怎么用、追问怎么引导、适合谁、上手前准备、分步操作、免费范围、常见坑，以及和通用助手的边界。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>PhotoRoom 怎么用：手机拍一张，就能出店铺主图</title>
+      <link>https://maopaoweic.top/articles/tool-photoroom/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-photoroom/</guid>
+      <description>PhotoRoom 完整上手指南：抠图换场景怎么用、批量套模板怎么省时间、三种实战用法、适合谁、成本、常见坑，以及和 remove.bg、美图设计室的对比。</description>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -253,6 +274,13 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Ideogram 怎么用：海报上的字终于能写对</title>
+      <link>https://maopaoweic.top/articles/tool-ideogram/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-ideogram/</guid>
+      <description>Ideogram 完整上手指南：图上文字怎么写得准、三种典型实战用法、风格预设怎么选、适合谁、成本、常见坑，以及和 DALL·E 3、Recraft 的对比。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>HuggingChat 怎么用：不买显卡也能把开源模型试一遍</title>
       <link>https://maopaoweic.top/articles/tool-huggingchat/</link>
       <guid isPermaLink="true">https://maopaoweic.top/articles/tool-huggingchat/</guid>
@@ -323,38 +351,10 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Cora by Canva 怎么用：让设计 Agent 先读懂你在做什么</title>
-      <link>https://maopaoweic.top/articles/tool-cora-by-canva/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-cora-by-canva/</guid>
-      <description>Cora by Canva 完整上手指南：设计上下文怎么用、文案与版式怎么让它给方案、适合谁、上手前准备、分步操作、订阅与额度、常见坑，以及和 Canva 自带模板、美图设计室的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Claude 怎么用：一份长文从头改到尾不出戏</title>
-      <link>https://maopaoweic.top/articles/tool-claude/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-claude/</guid>
-      <description>Claude 完整上手指南：长文写作与代码审阅怎么用、适合谁、上手前准备、分步操作、免费档与订阅怎么选、常见坑，以及和 ChatGPT 的横向对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Cherry Studio 怎么用：一个窗口切换多家模型</title>
-      <link>https://maopaoweic.top/articles/tool-cherrystudio/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-cherrystudio/</guid>
-      <description>Cherry Studio 完整上手指南：多模型客户端怎么配、本地知识库怎么建、适合谁、上手前准备、分步操作、免费与 Key 成本、常见坑，以及和 Chatbox、OpenRouter 的对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ChatGPT 怎么用：从零到第一份可用成果的完整步骤</title>
-      <link>https://maopaoweic.top/articles/tool-chatgpt/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-chatgpt/</guid>
-      <description>ChatGPT 完整上手指南：强在哪、适合谁、上手前准备、分步操作、免费档与订阅怎么选、国内使用的坑，以及和 Claude、DeepSeek 的横向对比。</description>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Chatbox 怎么用：带上自己的 Key 再谈统一入口</title>
-      <link>https://maopaoweic.top/articles/tool-chatbox/</link>
-      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-chatbox/</guid>
-      <description>Chatbox 完整上手指南：自带 Key 怎么配、本地知识库怎么建、数据备份怎么做、适合谁、上手前准备、分步操作、免费算力与订阅、常见坑，以及和 Cherry Studio 的对比。</description>
+      <title>DALL·E 3 怎么用：会听人话的绘图能力，适合把想法说清的人</title>
+      <link>https://maopaoweic.top/articles/tool-dalle/</link>
+      <guid isPermaLink="true">https://maopaoweic.top/articles/tool-dalle/</guid>
+      <description>DALL·E 3 完整上手指南：在 ChatGPT 里怎么出图、怎么用一句话改图、三种典型实战用法、适合谁、成本、常见坑，以及和 Midjourney、即梦的对比。</description>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
