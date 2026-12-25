@@ -317,6 +317,7 @@
 - [普通人用腾讯文档 AI 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-tencent-docs/)：腾讯文档 AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Synthesia 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-synthesia/)：Synthesia 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用讯飞星火能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-spark/)：讯飞星火的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 Soundraw 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-soundraw/)：Soundraw 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Sora 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-sora/)：Sora 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用商汤商量能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-sensenova/)：商汤商量的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 SeaArt 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-seaart/)：SeaArt 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -326,6 +327,7 @@
 - [普通人用通义千问能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-qwen/)：通义千问的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用夸克能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-quark-ai/)：夸克的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Poe 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-poe/)：Poe 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 PlayHT 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-playht/)：PlayHT 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Playground 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-playground/)：Playground 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 PixVerse 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-pixverse/)：PixVerse 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Pi 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-pi/)：Pi 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -339,6 +341,7 @@
 - [普通人用 NightCafe 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-nightcafe/)：NightCafe 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Napkin 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-napkin/)：Napkin 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 n8n 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-n8n/)：n8n 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 Murf AI 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-murf/)：Murf AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Mureka 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-mureka/)：Mureka 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 MiniMax 语音能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-minimax-audio/)：MiniMax 语音的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Meta AI 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-meta-ai/)：Meta AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -353,6 +356,7 @@
 - [普通人用 Leonardo.Ai 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-leonardo/)：Leonardo.Ai 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Le Chat 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-lechat/)：Le Chat 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Langflow 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-langflow/)：Langflow 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 LANDR 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-landr/)：LANDR 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用快影能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-kuaiclip/)：快影的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Krea 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-krea/)：Krea 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Kapwing 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-kapwing/)：Kapwing 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -396,6 +400,7 @@
 - [普通人用必剪能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-bijian/)：必剪的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用百度 AI 搜索能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-baidu-ai-search/)：百度 AI 搜索的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 AiPPT 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-aippt/)：AiPPT 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 Adobe Podcast 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-adobe-podcast/)：Adobe Podcast 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 ACE Studio 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-acestudio/)：ACE Studio 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用腾讯元宝能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-yuanbao/)：腾讯元宝的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用WPS AI能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-wps-ai/)：WPS AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -781,11 +786,6 @@
 - [Dify 还是 FastGPT？按场景给结论](https://maopaoweic.top/articles/vs-dify-fastgpt/)：Dify 与 FastGPT 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [扣子 Coze 还是腾讯元器？按场景给结论](https://maopaoweic.top/articles/vs-coze-yuanqi/)：扣子 Coze 与 腾讯元器 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [扣子 Coze 还是 FastGPT？按场景给结论](https://maopaoweic.top/articles/vs-coze-fastgpt/)：扣子 Coze 与 FastGPT 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
-- [普通人用 Soundraw 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-soundraw/)：Soundraw 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 PlayHT 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-playht/)：PlayHT 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 Murf AI 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-murf/)：Murf AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 LANDR 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-landr/)：LANDR 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 Adobe Podcast 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-adobe-podcast/)：Adobe Podcast 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Tome 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-tome/)：Tome 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 TME Studio 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-tme-studio/)：TME Studio 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用网易天音能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-tianyin/)：网易天音的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
