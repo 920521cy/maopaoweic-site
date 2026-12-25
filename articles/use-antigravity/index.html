@@ -32,7 +32,7 @@
 <link rel="stylesheet" href="../../assets/v2/css/base.css">
 <link rel="stylesheet" href="../../assets/v2/css/components.css">
 <link rel="stylesheet" href="../../assets/v2/css/pages.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"普通人用 Google Antigravity 能做什么？5 个可以直接照做的玩法","description":"Google Antigravity 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。","datePublished":"2026-11-20","dateModified":"2026-11-20","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/use-antigravity/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"普通人用 Google Antigravity 能做什么？5 个可以直接照做的玩法","description":"Google Antigravity 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。","datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/use-antigravity/"}</script>
 </head>
 <body id="top">
 
@@ -84,7 +84,7 @@
     <p class="page-head__sub">Google Antigravity 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</p>
     <div class="row-article__meta article-meta">
       <a class="tag-type" href="../../articles/type/playbook/">玩法清单</a>
-      <span>2026 年 11 月 20 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>5 分钟读完</span>
+      <span>2026 年 12 月 26 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>7 分钟读完</span>
     </div>
   </div>
 </div>
@@ -93,52 +93,56 @@
   <div class="wrap-wide wrap-read">
     <article class="prose">
       <h2>要点速览</h2>
-<ul><li><strong>一句话</strong>：Gemini 驱动的智能体编程台</li><li><strong>免费额度</strong>：个人档免费，含每周刷新的智能体配额</li><li><strong>付费方案</strong>：企业档按席位付费</li><li><strong>支持平台</strong>：desktop / ide / api</li><li><strong>适合</strong>：用 AI 承接开发任务的工程师、想在 IDE 之外跑 Agent 的团队</li></ul>
-<p>Google Antigravity 不是只能干一件事。Gemini 驱动的智能体编程台。下面 5 个玩法都是能在一次会话里做完的，产出物可以直接拿去用。</p>
-<p><strong>动手之前</strong>：安装桌面端并登录 Google 账号。先把入口跑通：后面 5 个玩法不用重新配置环境。</p>
+<ul><li>三个入口：桌面应用、IDE 扩展、命令行，另有 Python SDK。</li><li>由 Gemini 驱动，能自己规划多步任务、改代码、跑验证。</li><li>个人档免费，含每周刷新的智能体配额，够做日常练习。</li><li>国内访问需要网络条件，中文资料偏少。</li><li>它擅长&quot;按目标自己推进&quot;，不擅长&quot;只说一句模糊需求&quot;。</li></ul>
 <h2>为什么普通人值得试这个工具</h2>
-<p>它最值钱的地方不是「什么都能做」，而是这几点能力：桌面应用 + IDE 插件 + CLI 三种入口；由 Gemini 驱动，支持多步任务规划；开放 Python SDK 便于二次集成。这意味着门槛被压低了：不需要专业训练，也不需要长期订阅就能先验证效果。</p>
-<p>真正省钱的地方是复用——把第一次的流程存成模板，后面同类任务几乎零成本。</p>
+<p>过去一年里，编程类工具的分野已经很清楚了：一类帮你写当前这一行，一类帮你完成整件事。前者是补全，后者是智能体。Antigravity 属于后者，你给它一个目标，它自己拆步骤、改多个文件、跑测试，中途不需要你每一步都点头。</p>
+<p>这件事对非专业开发者的意义比对程序员更大。程序员用一个智能体的收益是省时间，因为他本来就会做；只懂业务、不太会写代码的人用智能体，收益是能做成原本做不成的事。一个想了很久的小工具，过去卡在&quot;我不会写&quot;，现在可能只卡在&quot;我说不清楚要什么&quot;，而后一道门槛降了很多。</p>
+<p>它的三入口设计也挺实用。IDE 扩展适合你已经有工程、只想让它进来改；桌面应用适合从零开始、边看画面边指挥；命令行适合批处理和放进脚本。</p>
+<p>限制要说在前面：生态新，中文资料少，遇到问题很难搜到现成答案；国内访问还需要网络条件。所以它更适合愿意自己摸索、能读英文文档的人。</p>
 <h2>5 个可以直接照做的玩法</h2>
-<h3>玩法 1：写一条 SQL</h3>
-<p><strong>怎么做</strong>：说清表结构、字段含义、要什么结果；要求给出 SQL 并解释每个条件；在只读库上先跑一次。</p>
-<p><strong>产出</strong>：一条可用的查询　　<strong>耗时</strong>：约 8 分钟</p>
-<p><strong>适合</strong>：第一次用这个工具、想先跑通流程的人</p>
-<blockquote><p>涉及删除更新，先在事务里试</p></blockquote>
-<h3>玩法 2：生成并解释正则</h3>
-<p><strong>怎么做</strong>：给出要匹配与要排除的样例；要求给出正则并逐段解释；用边界样例测一遍。</p>
-<p><strong>产出</strong>：一条可维护的正则　　<strong>耗时</strong>：约 6 分钟</p>
-<p><strong>适合</strong>：本周就要交东西、需要一个能直接用的成品的人</p>
-<blockquote><p>正则容易过度匹配，边界样例必须测</p></blockquote>
-<h3>玩法 3：解释一条报错</h3>
-<p><strong>怎么做</strong>：贴完整堆栈，不要只贴最后一行；要求按「原因—影响—修法」回答；改完再跑确认。</p>
-<p><strong>产出</strong>：一个明确的修复方向　　<strong>耗时</strong>：约 8 分钟</p>
-<p><strong>适合</strong>：已经有固定需求、想把流程做成模板反复用的人</p>
-<blockquote><p>版本差异会导致答案不对，报上版本号</p></blockquote>
-<h3>玩法 4：写接口文档</h3>
-<p><strong>怎么做</strong>：贴入路由与参数定义；要求输出请求示例、响应示例、错误码；补上鉴权与限流说明。</p>
-<p><strong>产出</strong>：一份可直接给前端的文档　　<strong>耗时</strong>：约 15 分钟</p>
-<p><strong>适合</strong>：手里有现成素材、想快速验证效果值不值得付费的人</p>
-<blockquote><p>示例值要真实，别用 foo/bar</p></blockquote>
-<h3>玩法 5：做一个页面原型</h3>
-<p><strong>怎么做</strong>：描述信息层级与交互，不要描述颜色；要求先出结构再出样式；确认结构后再让它写代码。</p>
-<p><strong>产出</strong>：一个可点的原型　　<strong>耗时</strong>：约 25 分钟</p>
-<p><strong>适合</strong>：愿意多试一轮、想把这个工具用到上限的人</p>
-<blockquote><p>先结构后样式，反过来会反复改</p></blockquote>
+<h3>玩法一：让它给一个老项目补测试</h3>
+<p><strong>怎么做</strong>：在 IDE 扩展里打开你的仓库，先把测试命令告诉它，再说清&quot;为每个导出函数写一个单元测试，先跑通现有用例再补新的&quot;，让它先跑一遍现有测试确认基线。</p>
+<p><strong>产出</strong>：一套能跑通的单元测试，附覆盖率变化。</p>
+<p><strong>耗时</strong>：小项目半小时，中等项目两小时以上。</p>
+<p><strong>适合谁</strong>：接手的代码没有测试、又不敢改的人。</p>
+<p>风险提示：它写的测试可能只是让代码通过，关键断言要自己看一遍。</p>
+<h3>玩法二：从零做一个自己用的小工具</h3>
+<p><strong>怎么做</strong>：先用一句话说清工具干什么，再补三条具体输入输出，比如&quot;输入一个 CSV，输出按月份汇总的表格&quot;。让它先给实现计划，你确认后再说动手。</p>
+<p><strong>产出</strong>：一个能本地跑起来的小工具，含说明文件。</p>
+<p><strong>耗时</strong>：两小时到半天，取决于需求写得清不清楚。</p>
+<p><strong>适合谁</strong>：有明确需求、但没有开发能力的小团队。</p>
+<p>风险提示：先把需求写在纸上再交给它，边做边改需求最容易失控。</p>
+<h3>玩法三：批量整理一批杂乱文件</h3>
+<p><strong>怎么做</strong>：在命令行入口写清目录、文件类型、要做什么归类，让它写脚本并先在十份样本上试跑，确认改名和移动规则没错，再放开全量。</p>
+<p><strong>产出</strong>：一个可重复使用的整理脚本。</p>
+<p><strong>耗时</strong>：半小时到一小时。</p>
+<p><strong>适合谁</strong>：手里有几百个命名混乱的素材文件、靠手工改到手疼的人。</p>
+<p>风险提示：涉及删除或覆盖的操作，先复制一份备份，别让脚本直接动原件。</p>
+<h3>玩法四：把一段报错追到根因</h3>
+<p><strong>怎么做</strong>：把完整堆栈、复现步骤、相关文件路径一次给全，让它先复述问题、再提三个可能原因、再逐个验证。别只贴一行报错。</p>
+<p><strong>产出</strong>：定位结论加修复补丁。</p>
+<p><strong>耗时</strong>：二十分钟到一小时。</p>
+<p><strong>适合谁</strong>：被一个偶发报错卡了半天、又看不懂日志的人。</p>
+<p>风险提示：它可能只改掉症状，修完要重跑复现场景确认。</p>
+<h3>玩法五：给自己的脚本加一层命令行界面</h3>
+<p><strong>怎么做</strong>：把已有脚本交给它，说明你希望有哪些参数、默认值是什么、出错时提示什么，让它加上参数解析和帮助信息。</p>
+<p><strong>产出</strong>：一个可以带参数运行、带帮助说明的脚本。</p>
+<p><strong>耗时</strong>：半小时。</p>
+<p><strong>适合谁</strong>：写了不少脚本、每次都要翻代码改路径的人。</p>
+<p>风险提示：参数校验要它写清楚，否则错参数会静默跑出错误结果。</p>
 <h2>从哪个玩法开始</h2>
-<p>别五个一起试。先玩法 1 打通，再用玩法 2 做一件真要交的活，剩下的等有需求再说——Google Antigravity 的核心能力是「桌面应用 + IDE 插件 + CLI 三种入口」，把这一件事做熟，比什么都试一遍有用。</p>
-<p>判断标准很直接：这份结果你敢直接交给同事吗？敢，就是跑通了；不敢，回去改输入。</p>
+<p>最推荐的起点是玩法五。给已有脚本加参数边界清楚、风险低、见效快，半小时就能判断它靠不靠谱，也不会因为改坏了整个工程而受挫。</p>
+<p>第二个该做的是玩法三。文件整理重复度高、判断标准明确，正好适合交给智能体，出错损失也有限。等这两条走顺，再去碰玩法一和玩法二这类涉及核心代码的任务。</p>
 <h2>哪些任务别指望它做</h2>
-<ul><li>国内访问需要网络条件</li><li>生态较新，中文资料少</li><li>需要你签字负责的判断：合同条款、医疗建议、法律结论，它只能辅助</li><li>需要真实身份与资质的场景：官方申报、实名认证材料</li><li>你不愿意公开的内容：涉及客户隐私、未公开的商业数据，先脱敏</li></ul>
+<ul><li>需要严格合规审查的生产代码上线，人工评审不能省。</li><li>完全模糊的需求，比如&quot;帮我做个网站&quot;，它只能给你一个平庸的默认方案。</li><li>涉及真实用户数据迁移的操作，出错代价高，不适合让它自己拿主意。</li><li>需要长期维护的复杂系统设计，架构判断仍要靠人。</li><li>替代你理解代码，它能改，但你能不能维护是另一回事。</li></ul>
 <h2>常见问题</h2>
-<p><strong>国内能直接用吗？</strong></p>
-<p>需要能访问 Google 服务的网络环境。</p>
-<p><strong>这 5 个玩法要付费才能做吗？</strong></p>
-<p>免费额度是「个人档免费，含每周刷新的智能体配额」，够你把玩法 1、2 各验证一次。验证通过再考虑付费，别先买后用。</p>
+<p><strong>问：国内能直接用吗？</strong><br>必需。访问需要网络条件，这是现实限制，具体可用性以本地网络为准；额度规则以官网为准。</p>
+<p><strong>问：三个入口要装几个？</strong><br>不必都装。已有工程在跑的人用 IDE 扩展最省事；从零开始的人用桌面应用更直观；要放进自动化流程才用命令行。Python SDK 给做二次集成的人，普通使用用不上。</p>
+<p><strong>问：和 Cursor、Claude Code 怎么选？</strong><br>要 Gemini 生态、有图形界面边看边指挥，选 Antigravity；要成熟编辑器体验和海量社区资料，Cursor 更稳；要纯终端里轻量快速跑，Claude Code 更合适。</p>
 <h2>本文涉及的工具</h2>
-<ul><li><a href="../../tools/antigravity/">Google Antigravity 工具页与免费额度</a></li><li><a href="../../articles/tool-antigravity/">Google Antigravity 怎么用：从注册到第一份成果</a></li></ul>
+<ul><li><a href="/tools/antigravity/">Google Antigravity</a>：本篇主角，智能体式开发平台。</li><li><a href="/articles/tool-antigravity/">Google Antigravity 上手教程</a>：三个入口怎么装、怎么用。</li><li><a href="/tools/cursor/">Cursor</a>：更成熟的编辑器式对照选择。</li></ul>
 <h2>接着读这几篇</h2>
-<ul><li><a href="../../rankings/code/">编程开发排行榜</a>：同类工具座次与评分明细</li><li><a href="../../rankings/method/">评分方法与权重</a></li><li><a href="../../online/tool-finder/">AI 工具选择器</a></li><li><a href="../../articles/">全部玩法清单</a></li></ul>
+<ul><li><a href="/rankings/code/">编程开发工具排行</a>：同类工具横向对比。</li><li><a href="/articles/ai-tool-choose/">怎么挑一个真正适合自己的 AI 工具</a>：先定场景再选工具。</li><li><a href="/articles/free-ai-tools/">不花钱也能用的 AI 工具清单</a>：免费档能撑到什么程度。</li></ul>
     </article>
 
     <div class="article-tools">
@@ -163,7 +167,7 @@
 
     <nav class="prev-next" aria-label="上一篇下一篇">
       <a href="../../articles/use-autodl/"><span>上一篇</span>普通人用 AutoDL 能做什么？5 个可以直接照做的玩法</a>
-      <a href="../../articles/use-aipptgo/"><span>下一篇</span>普通人用博思AIPPT 能做什么？5 个可以直接照做的玩法</a>
+      <a href="../../articles/use-amazon-q/"><span>下一篇</span>普通人用 Amazon Q Developer 能做什么？5 个可以直接照做的玩法</a>
     </nav>
 
     <div class="article-related">
