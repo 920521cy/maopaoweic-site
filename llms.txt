@@ -295,9 +295,14 @@
 - [普通人用 Zapier 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-zapier/)：Zapier 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用影刀 RPA 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-yingdao/)：影刀 RPA 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Windsurf 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-windsurf/)：Windsurf 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用文心一言能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-wenxin/)：文心一言的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Trae 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-trae/)：Trae 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用夸克能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-quark-ai/)：夸克的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 n8n 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-n8n/)：n8n 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用通义灵码能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-lingma/)：通义灵码的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用智谱清言能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-glm/)：智谱清言的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 Genspark 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-genspark/)：Genspark 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 Gemini 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-gemini/)：Gemini 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Dify 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-dify/)：Dify 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Cursor 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-cursor/)：Cursor 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用扣子 Coze 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-coze/)：扣子 Coze 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -639,11 +644,6 @@
 - [快影还是 HeyGen？按场景给结论](https://maopaoweic.top/articles/vs-kuaiclip-heygen/)：快影 与 HeyGen 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [可灵 AI 还是 PixVerse？按场景给结论](https://maopaoweic.top/articles/vs-kling-pixverse/)：可灵 AI 与 PixVerse 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [可灵 AI 还是 HeyGen？按场景给结论](https://maopaoweic.top/articles/vs-kling-heygen/)：可灵 AI 与 HeyGen 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
-- [普通人用文心一言能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-wenxin/)：文心一言的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用夸克能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-quark-ai/)：夸克的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用智谱清言能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-glm/)：智谱清言的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 Genspark 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-genspark/)：Genspark 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 Gemini 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-gemini/)：Gemini 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [2026 年值得用的 6 个办公效率工具](https://maopaoweic.top/articles/roundup-office/)：按统一评分口径挑出的 6 个办公效率工具，每个写清解决什么问题、适合谁、免费额度，以及什么情况下别选它。
 - [魔音工坊还是 Mureka？按场景给结论](https://maopaoweic.top/articles/vs-moyin-mureka/)：魔音工坊 与 Mureka 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [魔音工坊还是 MiniMax 语音？按场景给结论](https://maopaoweic.top/articles/vs-moyin-minimax-audio/)：魔音工坊 与 MiniMax 语音 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
