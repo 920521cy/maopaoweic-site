@@ -8,6 +8,15 @@
   X-Permitted-Cross-Domain-Policies: none
   Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-kPkCXfz9dD1OjU/673ebFkpfEHYmbEfCWLXE7wz2pTQ=' https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
 
+/assets/*
+  Cache-Control: public, max-age=3600, must-revalidate
+
+/assets/v2/data/*
+  Cache-Control: public, max-age=300, must-revalidate
+
+/assets/og/*
+  Cache-Control: public, max-age=604800, must-revalidate
+
 /admin
   Cache-Control: no-store
   X-Robots-Tag: noindex, nofollow, noarchive

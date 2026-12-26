@@ -221,16 +221,24 @@ const COMMON = `(function () {
   if (copyBtn) {
     copyBtn.addEventListener("click", function () {
       var text = out.innerText;
-      var done = function () { copyBtn.textContent = "已复制"; setTimeout(function () { copyBtn.textContent = "复制结果"; }, 1500); };
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(done);
-      } else {
+      var reset = function () { setTimeout(function () { copyBtn.textContent = "复制结果"; }, 1800); };
+      var done = function () { copyBtn.textContent = "已复制"; reset(); };
+      var fail = function () { copyBtn.textContent = "复制失败，请手动选择"; reset(); };
+      var fallback = function () {
         var ta = document.createElement("textarea");
+        var ok = false;
         ta.value = text;
+        ta.setAttribute("readonly", "");
         document.body.appendChild(ta);
         ta.select();
-        try { document.execCommand("copy"); done(); } catch (e) {}
+        try { ok = document.execCommand("copy"); } catch (e) {}
         document.body.removeChild(ta);
+        if (ok) done(); else fail();
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(fallback);
+      } else {
+        fallback();
       }
     });
   }
@@ -248,6 +256,8 @@ export const finderJs = (tools) => {
     r: t.region,
     p: t.pricing,
     e: t.score.ease,
+    h: t.score.chinese,
+    f: t.score.free,
     q: t.freeQuota,
     g: t.tagline,
     v: Math.round((t.score.capability * 0.3 + t.score.chinese * 0.25 + t.score.free * 0.2 + t.score.ease * 0.15 + t.score.ecosystem * 0.1) * 10) / 10
@@ -273,7 +283,9 @@ export const finderJs = (tools) => {
     if (!picked.length) picked = pool.filter(function (t) { return !(net === "cn" && t.r !== "cn"); });
     if (!picked.length) picked = pool;
 
-    picked.sort(function (a, b) { return b.v - a.v; });
+    picked.sort(function (a, b) {
+      return b.v - a.v || b.h - a.h || b.f - a.f || b.e - a.e || a.n.localeCompare(b.n, "zh");
+    });
     var top = picked.slice(0, 3);
 
     out.innerHTML = "";
@@ -393,7 +405,8 @@ export const TOOL_JS = {
     var ratio = getVal("f-ratio");
     if (!plot) { setOut("先写一句剧情：谁 + 遇到什么 + 结果。"); return; }
     var shots = [];
-    var per = Math.max(2, Math.round(dur / shotCount));
+    var baseDuration = Math.floor(dur / shotCount);
+    var extraSeconds = dur % shotCount;
     var units = beats(plot);
     var pattern = [
       ["全景", "交代环境与时间，让观众知道在哪"],
@@ -413,19 +426,19 @@ export const TOOL_JS = {
       var beat = units[Math.min(i, units.length - 1)];
       shots.push({
         no: i + 1,
+        duration: baseDuration + (i < extraSeconds ? 1 : 0),
         size: p[0],
         desc: (i === 0 ? "场景：" + (scene || "按剧情设定") + "。" : "") + p[1] + "。" + (beat ? "对应剧情：" + beat + "。" : ""),
         line: i === 0 ? "字幕：故事开始" : i === shotCount - 1 ? "字幕：收尾一句态度" : ""
       });
     }
 
-    var total = per * shotCount;
     var lines = [];
-    lines.push("分镜表 · " + style + " · " + ratio + " · 计划 " + shotCount + " 镜 / 每镜约 " + per + " 秒（合计 " + total + " 秒）");
+    lines.push("分镜表 · " + style + " · " + ratio + " · 计划 " + shotCount + " 镜 / 合计 " + dur + " 秒");
     lines.push("主角设定：" + (hero || "按剧情补写年龄、穿着、状态"));
     lines.push("");
     shots.forEach(function (s) {
-      lines.push("镜 " + s.no + "｜" + s.size + "｜约 " + per + " 秒");
+      lines.push("镜 " + s.no + "｜" + s.size + "｜" + s.duration + " 秒");
       lines.push("画面：" + s.desc);
       lines.push("台词/字幕：" + (s.line || "（无，靠画面推进）"));
       lines.push("");

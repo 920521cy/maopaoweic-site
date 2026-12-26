@@ -1,7 +1,7 @@
 // 核心页面：首页 / 工具库 / 工具详情 / 分类 / 搜索 / 关于 / 404 / 服务
 import { renderPage } from "./layout.mjs";
 import { mascotSvg, mascotSmall } from "./mascot.mjs";
-import { SITE, esc, cnDate, totalScore, scoreBar, WEIGHTS, WEIGHT_LABEL } from "./config.mjs";
+import { SITE, esc, cnDate, totalScore, compareTools, scoreBar, WEIGHTS, WEIGHT_LABEL } from "./config.mjs";
 import {
   toolCard,
   catCard,
@@ -58,7 +58,7 @@ export const home = (ctx) => {
     .filter(Boolean);
   const chatRank = ctx.tools
     .filter((t) => t.category === "chat")
-    .sort((a, b) => totalScore(b.score) - totalScore(a.score));
+    .sort(compareTools);
   const latest = [...ctx.articles].sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 5);
   const online = ctx.onlineTools.slice(0, 3);
 
@@ -88,7 +88,7 @@ export const home = (ctx) => {
       <div class="stat"><b>${ctx.tools.length}</b><span>收录工具</span></div>
       <div class="stat"><b>${ctx.cats.length}</b><span>工具分类</span></div>
       <div class="stat"><b>${ctx.articles.length}</b><span>上手教程</span></div>
-      <div class="stat"><b data-fresh-count>${ctx.freshCount}</b><span>近 7 天更新</span></div>
+      <div class="stat"><b data-fresh-count>${ctx.freshCount}</b><span>近 7 天发布</span></div>
     </div>
 
     <div class="hero__actions">
@@ -196,7 +196,7 @@ export const home = (ctx) => {
 
 <section class="section">
   <div class="wrap-wide">
-    ${sectionHead("实操案例", "完整还原一次真实任务：原始流程、AI 工作流、操作步骤和实际效果。", "cases/", "全部案例")}
+    ${sectionHead("实操案例", "用典型任务拆清 AI 工作流：原始流程、接入方式、操作步骤和预期产出。", "cases/", "全部案例")}
     <div class="card-grid">
       ${ctx.cases
         .slice(0, 3)
@@ -275,7 +275,17 @@ export const home = (ctx) => {
 };
 
 /* --------------------------------------------------------------- 工具库 */
-const filterBar = (ctx, current = {}) => `<form class="filterbar" action="../tools/" method="get" data-tool-filter>
+const filterBar = (ctx, current = {}) => {
+  const hrefOf = (overrides = {}) => {
+    const state = { q: "", region: "", free: "", ...current, ...overrides };
+    const params = new URLSearchParams();
+    for (const key of ["q", "region", "free"]) {
+      if (state[key]) params.set(key, state[key]);
+    }
+    const query = params.toString();
+    return query ? `?${query}` : "./";
+  };
+  return `<form class="filterbar" action="../tools/" method="get" data-tool-filter>
   <div class="filterbar__row">
     <label class="filterbar__search">
       <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
@@ -293,13 +303,14 @@ const filterBar = (ctx, current = {}) => `<form class="filterbar" action="../too
   </div>
   <div class="filterbar__row filterbar__row--sub">
     <div class="filterbar__chips">
-      <a class="chip chip--solid${current.region === "cn" ? " is-active" : ""}" href="?region=cn">国内</a>
-      <a class="chip chip--solid${current.region === "global" ? " is-active" : ""}" href="?region=global">国外</a>
-      <a class="chip chip--solid${current.free === "1" ? " is-active" : ""}" href="?free=1">有免费额度</a>
+      <a class="chip chip--solid${current.region === "cn" ? " is-active" : ""}" data-filter-param="region" data-filter-value="cn" href="${esc(hrefOf({ region: current.region === "cn" ? "" : "cn" }))}">国内</a>
+      <a class="chip chip--solid${current.region === "global" ? " is-active" : ""}" data-filter-param="region" data-filter-value="global" href="${esc(hrefOf({ region: current.region === "global" ? "" : "global" }))}">国外</a>
+      <a class="chip chip--solid${current.free === "1" ? " is-active" : ""}" data-filter-param="free" data-filter-value="1" href="${esc(hrefOf({ free: current.free === "1" ? "" : "1" }))}">免费 / 免费+付费</a>
     </div>
-    <span class="filterbar__hint">共 ${ctx.tools.length} 个工具 · 每周核验一次</span>
+    <span class="filterbar__hint" data-filter-count>共 ${ctx.tools.length} 个工具 · 信息标注核验日期</span>
   </div>
 </form>`;
+};
 
 export const toolsIndex = (ctx) => {
   const body = `
@@ -361,9 +372,7 @@ export const toolDetail = (ctx, tool) => {
   const related = ctx.articles.filter((a) => (a.relatedTools || []).includes(tool.slug)).slice(0, 4);
   const sameCat = ctx.byCat[tool.category].filter((t) => t.slug !== tool.slug).slice(0, 3);
   // 同类工具座次：按综合评分排序，给工具页与榜单页之间建立交叉链接
-  const ranked = [...ctx.byCat[tool.category]].sort(
-    (a, b) => totalScore(b.score) - totalScore(a.score) || a.name.localeCompare(b.name, "zh")
-  );
+  const ranked = [...ctx.byCat[tool.category]].sort(compareTools);
   const pos = ranked.findIndex((t) => t.slug === tool.slug) + 1;
   const board = ranked.slice(0, 5);
 
@@ -564,15 +573,11 @@ export const toolDetail = (ctx, tool) => {
           operatingSystem: "Web",
           url: tool.url,
           description: tool.tagline,
-          offers: tool.pricing === "paid"
-            ? { "@type": "Offer", price: "0", priceCurrency: "CNY", description: tool.price }
-            : { "@type": "Offer", price: "0", priceCurrency: "CNY", description: tool.freeQuota },
-          aggregateRating: {
-            "@type": "AggregateRating",
-            ratingValue: score.toFixed(1),
-            bestRating: "5",
-            ratingCount: 1
-          },
+          // 只有确实存在免费入口时才声明 0 元 Offer；付费工具不写虚假价格。
+          ...(tool.pricing === "paid"
+            ? {}
+            : { offers: { "@type": "Offer", price: "0", priceCurrency: "CNY", description: tool.freeQuota } }),
+          // 页面展示的是站方编辑评分，不是用户聚合评价，不输出 AggregateRating。
           publisher: { "@type": "Organization", name: "冒泡维C" }
         },
         {
@@ -752,14 +757,14 @@ export const aboutPage = (ctx) => {
       <ul>
         <li>官方站点、官方定价页与官方文档（价格、免费额度、功能边界以此为准）</li>
         <li>官方更新日志与应用商店说明（版本变化、地区可用性）</li>
-        <li>本人实际注册使用记录（上手步骤、界面路径、常见卡点）</li>
+        <li>可复核的操作路径与界面说明（用于整理上手步骤和常见卡点）</li>
         <li>公开评测与社区反馈（仅作为体验参考，不作为价格依据）</li>
       </ul>
       <p>凡是无法确认的数字，页面里会直接写「以官网为准」，不做估算。</p>
 
       <h2 id="update">信息更新规则</h2>
       <ul>
-        <li>全站工具信息每周核对一次，核验日期显示在工具详情页的「关键信息」里</li>
+        <li>全站工具信息定期核对，核验日期显示在工具详情页的「关键信息」里</li>
         <li>价格、免费额度发生变化时，先改详情页，再改排行榜分数</li>
         <li>连续两次核验发现功能下线或站点无法访问，工具会被移出榜单并标注原因</li>
         <li>教程类内容随产品版本更新，正文会写清适用的版本或时间范围</li>
@@ -791,7 +796,7 @@ export const aboutPage = (ctx) => {
       <p>
         本站为个人整理，与任何 AI 产品官方无关，不代表其立场。工具的价格、免费额度、功能与可用性均由第三方决定，
         可能随时变化，本站不构成购买建议。使用第三方工具产生的数据、费用与合规责任由使用者自行承担。
-        站内教程与案例为个人实践记录，效果因场景而异。
+        站内教程为个人整理，案例为流程示例；实际耗时与效果因任务、素材和熟练度而异。
       </p>
 
       <h2 id="privacy">隐私说明</h2>
@@ -850,7 +855,7 @@ export const submitPage = (ctx) => {
     },
     {
       q: "什么样的工具不会被收录？",
-      a: "官网打不开、只是导航跳板或镜像站、没有可用的免费额度、功能违反中国大陆法律法规，以及纯套壳没有实际能力的页面，都不收录。"
+      a: "官网长期无法打开、只是导航跳板或镜像站、价格与免费范围完全不透明、功能违反中国大陆法律法规，以及纯套壳没有实际能力的页面，都不收录。"
     }
   ];
   const body = `
@@ -868,7 +873,7 @@ export const submitPage = (ctx) => {
       <h2 id="standard">收录标准</h2>
       <ul>
         <li>产品真实可用，官网能正常访问，不是镜像站或导航跳板</li>
-        <li>有免费额度或免费试用，价格信息在官网公开可查</li>
+        <li>收费方式与免费范围在官网公开可查；无长期免费档的需明确标注</li>
         <li>面向普通用户或创作者，功能不违反中国大陆法律法规</li>
         <li>能说清「它解决什么问题」，而不是又一个通用对话框</li>
       </ul>

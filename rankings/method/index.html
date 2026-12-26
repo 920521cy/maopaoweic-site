@@ -89,7 +89,7 @@
   <div class="wrap-wide wrap-read">
     <div class="prose">
       <h2>五个维度与权重</h2>
-      <p>每个工具在五个维度上打 1–5 分，按权重加权后除以 5，得到 1–5 的总分。权重不在单次打分里调整，避免「为了让某个工具进前三而改权重」。</p>
+      <p>每个工具在五个维度上打 1–5 分，按权重加权求和并保留一位小数，得到 1–5 的总分。权重不在单次打分里调整，避免「为了让某个工具进前三而改权重」。</p>
       <div class="table-wrap">
         <table>
           <thead><tr><th>维度</th><th>权重</th><th>看什么</th></tr></thead>
@@ -110,7 +110,7 @@
 
       <h2>核验与更新</h2>
       <ul>
-        <li>每周核对一次价格、免费额度与可用性，核验日期写在榜单头部</li>
+        <li>定期核对价格、免费额度与可用性，实际核验日期写在榜单头部</li>
         <li>官方调价或功能下线后，先更新工具详情页，再调整分数</li>
         <li>连续两次核验无法访问的工具，从榜单移除并在此页记录原因</li>
       </ul>
@@ -124,6 +124,7 @@
       <h2>复算示例</h2>
       <p>以榜首工具为例：能力 5、中文 5、免费 5、上手 5、生态 4，则总分为
         (5×0.30 + 5×0.25 + 5×0.20 + 5×0.15 + 4×0.10) = 4.9。榜单显示值保留一位小数。</p>
+      <p>总分相同时，依次比较中文可用性、免费额度、上手难度；仍相同时按工具名称排序，保证各页面名次一致。</p>
     </div>
   </div>
 </section>
@@ -138,7 +139,7 @@
           <span>冒泡维C</span>
         </a>
         <p class="footer-desc">AI 工具导航与实践平台。收录国内外主流 AI 工具，每个都写清定位、上手步骤、免费额度与替代方案。</p>
-        <p class="footer-desc footer-desc--last">工具信息每周核验，价格与额度以官网为准。</p>
+        <p class="footer-desc footer-desc--last">工具信息标注核验日期，价格与额度以官网为准。</p>
       </div>
 
       <div class="footer-col">
@@ -179,7 +180,7 @@
 </footer>
 
 <div class="drawer-backdrop" data-drawer-backdrop></div>
-<aside class="drawer" data-drawer aria-hidden="true" aria-label="移动端菜单">
+<aside class="drawer" data-drawer aria-hidden="true" aria-label="移动端菜单" role="dialog" aria-modal="true" inert>
   <div class="drawer__head">
     <span class="drawer__title">菜单</span>
     <button class="icon-btn drawer__close" type="button" aria-label="关闭菜单" data-drawer-close>

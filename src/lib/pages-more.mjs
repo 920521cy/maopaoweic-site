@@ -1,6 +1,6 @@
 // 内容页：教程 / 排行榜 / 专题 / 案例 / 在线工具
 import { renderPage } from "./layout.mjs";
-import { SITE, esc, cnDate, totalScore, scoreBar, WEIGHTS, WEIGHT_LABEL, PRICING_LABEL, baseOf, TYPE_LABEL } from "./config.mjs";
+import { SITE, esc, cnDate, totalScore, compareTools, scoreBar, WEIGHTS, WEIGHT_LABEL, PRICING_LABEL, baseOf, TYPE_LABEL } from "./config.mjs";
 import {
   toolCard,
   articleRow,
@@ -64,13 +64,16 @@ export const articlesIndex = (ctx) => {
       const b = baseOf(rel);
       const items = list.slice((p - 1) * PAGE_SIZE, p * PAGE_SIZE);
       const meta = typeKey ? TYPE_META[typeKey] : null;
+      const listDescription = meta
+        ? `${meta.sub} 共 ${list.length} 篇，覆盖国内与海外主流 AI 工具。`
+        : `冒泡维C 的 AI 上手教程共 ${list.length} 篇：提示词写法、工具选择、豆包与 DeepSeek 实操、绘图与视频、Excel 与会议纪要，每篇都给出可直接照做的步骤。`;
       const dirHref = typeKey ? `${b}articles/type/${typeKey}/` : `${b}articles/`;
       const body = `
 <div class="page-head">
   <div class="wrap-wide">
     ${crumbs([{ label: "首页", href: b }, { label: "上手教程", href: `${b}articles/` }, ...(meta ? [{ label: meta.name }] : [])])}
     <h1>${meta ? meta.name : "上手教程"}</h1>
-    <p class="page-head__sub">${meta ? meta.sub : "一篇讲透一件事：怎么提问、怎么选工具、每个工具的第一步怎么走。全部基于实际使用过程，不写空话。"}</p>
+    <p class="page-head__sub">${meta ? meta.sub : "一篇讲透一件事：怎么提问、怎么选工具、每个工具的第一步怎么走。围绕可复核的操作路径整理，不写空话。"}</p>
     ${p > 1 ? `<p class="page-head__pageno">第 ${p} 页 / 共 ${pages} 页</p>` : ""}
     ${chips(b, typeKey || "")}
   </div>
@@ -94,9 +97,7 @@ export const articlesIndex = (ctx) => {
                 ? meta.title
                 : "AI 上手教程：从提示词到具体工具"
               : `${meta ? meta.name : "AI 上手教程"}（第 ${p} 页）`,
-          description: meta
-            ? `${meta.sub} 共 ${list.length} 篇，覆盖国内与海外主流 AI 工具。`
-            : "冒泡维C 的 AI 上手教程：提示词写法、工具选择、豆包与 DeepSeek 实操、绘图与视频、Excel 与会议纪要，每篇都给出可直接照做的步骤。",
+          description: p === 1 ? listDescription : `${listDescription} 当前为第 ${p} 页。`,
           active: "articles",
           body,
           noindex: p > 1
@@ -116,8 +117,17 @@ export const articlesIndex = (ctx) => {
 /* ------------------------------------------------------------- 教程详情 */
 export const articleDetail = (ctx, article) => {
   const related = ctx.articles
-    .filter((a) => a.slug !== article.slug && (a.category === article.category || a.tags.some((t) => article.tags.includes(t))))
-    .slice(0, 3);
+    .filter((a) => a.slug !== article.slug)
+    .map((a) => {
+      const sharedTools = (a.relatedTools || []).filter((s) => (article.relatedTools || []).includes(s)).length;
+      const genericTags = new Set(["基础入门", "上手教程", "玩法清单"]);
+      const sharedTags = a.tags.filter((t) => !genericTags.has(t) && article.tags.includes(t)).length;
+      return { article: a, score: sharedTools * 100 + sharedTags * 10 + (a.category === article.category ? 1 : 0) };
+    })
+    .filter((x) => x.score > 0)
+    .sort((a, b) => b.score - a.score || (a.article.date < b.article.date ? 1 : -1))
+    .slice(0, 3)
+    .map((x) => x.article);
   const tools = (article.relatedTools || []).map((s) => ctx.toolMap[s]).filter(Boolean);
   const ordered = [...ctx.articles].sort((a, b) => (a.date < b.date ? -1 : 1));
   const idx = ordered.findIndex((a) => a.slug === article.slug);
@@ -127,7 +137,7 @@ export const articleDetail = (ctx, article) => {
   const body = `
 <div class="page-head">
   <div class="wrap-wide wrap-read">
-    ${crumbs([{ label: "首页", href: "../" }, { label: "上手教程", href: "../../articles/" }, { label: article.category }])}
+    ${crumbs([{ label: "首页", href: "../../" }, { label: "上手教程", href: "../../articles/" }, { label: article.category }])}
     <h1>${esc(article.title)}</h1>
     <p class="page-head__sub">${esc(article.description)}</p>
     <div class="row-article__meta article-meta">
@@ -286,14 +296,14 @@ ${
 
 /* ------------------------------------------------------------- 排行榜 */
 const rankTools = (ctx, categorySlug) =>
-  ctx.byCat[categorySlug].slice().sort((a, b) => totalScore(b.score) - totalScore(a.score));
+  ctx.byCat[categorySlug].slice().sort(compareTools);
 
 /** 榜单工具列表：分类榜取整类，细分场景榜取指定工具集合 */
 const rankingTools = (ctx, ranking) => {
   const list = ranking.tools
     ? ranking.tools.map((s) => ctx.toolMap[s]).filter(Boolean)
     : ctx.byCat[ranking.category] || [];
-  return list.slice().sort((a, b) => totalScore(b.score) - totalScore(a.score));
+  return list.slice().sort(compareTools);
 };
 
 const rankingLabel = (ctx, ranking) =>
@@ -381,7 +391,7 @@ export const rankingMethod = (ctx) => {
   <div class="wrap-wide wrap-read">
     <div class="prose">
       <h2>五个维度与权重</h2>
-      <p>每个工具在五个维度上打 1–5 分，按权重加权后除以 5，得到 1–5 的总分。权重不在单次打分里调整，避免「为了让某个工具进前三而改权重」。</p>
+      <p>每个工具在五个维度上打 1–5 分，按权重加权求和并保留一位小数，得到 1–5 的总分。权重不在单次打分里调整，避免「为了让某个工具进前三而改权重」。</p>
       <div class="table-wrap">
         <table>
           <thead><tr><th>维度</th><th>权重</th><th>看什么</th></tr></thead>
@@ -402,7 +412,7 @@ export const rankingMethod = (ctx) => {
 
       <h2>核验与更新</h2>
       <ul>
-        <li>每周核对一次价格、免费额度与可用性，核验日期写在榜单头部</li>
+        <li>定期核对价格、免费额度与可用性，实际核验日期写在榜单头部</li>
         <li>官方调价或功能下线后，先更新工具详情页，再调整分数</li>
         <li>连续两次核验无法访问的工具，从榜单移除并在此页记录原因</li>
       </ul>
@@ -416,6 +426,7 @@ export const rankingMethod = (ctx) => {
       <h2>复算示例</h2>
       <p>以榜首工具为例：能力 5、中文 5、免费 5、上手 5、生态 4，则总分为
         (5×0.30 + 5×0.25 + 5×0.20 + 5×0.15 + 4×0.10) = 4.9。榜单显示值保留一位小数。</p>
+      <p>总分相同时，依次比较中文可用性、免费额度、上手难度；仍相同时按工具名称排序，保证各页面名次一致。</p>
     </div>
   </div>
 </section>`;
@@ -441,7 +452,7 @@ export const rankingDetail = (ctx, ranking) => {
     },
     {
       q: `${ranking.name}是怎么排的，多久更新一次？`,
-      a: `按能力 30%、中文可用性 25%、免费额度 20%、上手难度 15%、生态完整度 10% 加权算总分，只依据公开信息，不接收付费排名。每月复核一次，本页最近一次复核是 ${ranking.verifiedAt}。`
+      a: `按能力 30%、中文可用性 25%、免费额度 20%、上手难度 15%、生态完整度 10% 加权算总分，只依据公开信息，不接收付费排名。本页最近一次复核是 ${ranking.verifiedAt}，后续复核日期以页面更新为准。`
     },
     {
       q: `新手应该直接从第一名开始用吗？`,
@@ -489,7 +500,7 @@ export const rankingDetail = (ctx, ranking) => {
   <div class="wrap-read">
     <h2>这份榜单怎么来的</h2>
     <p class="prose-p">
-      本榜只依据公开信息排序，<strong>不接收付费排名</strong>。同名次由加权总分决定，权重固定为能力 30%、中文可用性 25%、免费额度 20%、上手难度 15%、生态完整度 10%，
+      本榜只依据公开信息排序，<strong>不接收付费排名</strong>。名次由加权总分决定，权重固定为能力 30%、中文可用性 25%、免费额度 20%、上手难度 15%、生态完整度 10%，
       完整口径与复算方式见<a href="../../rankings/method/">评分方法</a>。工具的价格与额度会变，本页信息核验于 ${ranking.verifiedAt}，使用前请以官网为准。
     </p>
     <h2>常见问题</h2>
@@ -679,8 +690,8 @@ export const casesIndex = (ctx) => {
 <div class="page-head">
   <div class="wrap-wide">
     ${crumbs([{ label: "首页", href: "../" }, { label: "实操案例" }])}
-    <h1>实操案例</h1>
-    <p class="page-head__sub">每个案例都写四件事：原来怎么做、AI 怎么接进来、具体几步、做完省了多少时间。没做过的不写。</p>
+    <h1>AI 工作流案例</h1>
+    <p class="page-head__sub">每个案例都写四件事：传统流程、AI 怎么接进来、具体几步、预期产出。以下均为流程示例，耗时与效果需用你的真实任务验证。</p>
     <div class="chips">
       <span class="chip is-active">全部 ${ctx.cases.length}</span>
       ${scenes.map((s) => `<span class="chip">${esc(s)}</span>`).join("\n      ")}
@@ -699,8 +710,8 @@ export const casesIndex = (ctx) => {
 </section>`;
 
   return page(ctx, "cases/index.html", {
-    title: "AI 实操案例：文案、封面、短片、报表、客服与资料整理",
-    description: "六类真实任务的 AI 工作流：朋友圈文案、文章封面、30 秒短片、周报汇总、客服问答库、访谈资料整理。每个案例写清原始流程、操作步骤、实际效果与踩坑提示。",
+    title: "AI 工作流案例：文案、封面、短片、报表、客服与资料整理",
+    description: "六类典型任务的 AI 工作流示例：朋友圈文案、文章封面、30 秒短片、周报汇总、客服问答库、访谈资料整理。写清传统流程、接入步骤、预期产出与避坑提示。",
     active: "cases",
     body
   });
@@ -721,6 +732,7 @@ export const caseDetail = (ctx, item) => {
       <span class="chip">${esc(item.timeSaved)}</span>
       ${tools.map((t) => `<a class="chip" href="../../tools/${t.slug}/">${esc(t.name)}</a>`).join("")}
     </div>
+    <p class="page-note">本页为流程示例，不是实测报告；预期产出与效率目标不构成效果承诺。</p>
   </div>
 </div>
 
@@ -731,7 +743,7 @@ export const caseDetail = (ctx, item) => {
       <p class="case-block__v">${esc(item.goal)}</p>
     </div>
     <div class="case-block case-block--before">
-      <p class="case-block__k">原来怎么做</p>
+      <p class="case-block__k">传统方式（示例）</p>
       <p class="case-block__v">${esc(item.before)}</p>
     </div>
 
@@ -743,12 +755,12 @@ export const caseDetail = (ctx, item) => {
     </ol>
 
     <div class="case-block case-block--result">
-      <p class="case-block__k">实际效果</p>
+      <p class="case-block__k">预期产出</p>
       <p class="case-block__v">${esc(item.result)}</p>
       <p class="case-block__meta">${esc(item.timeSaved)}</p>
     </div>
 
-    <h2>踩过的坑</h2>
+    <h2>容易踩的坑</h2>
     <ul class="tick-list">
       ${item.tips.map((t) => `<li>${esc(t)}</li>`).join("\n      ")}
     </ul>

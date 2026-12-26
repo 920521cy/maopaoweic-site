@@ -48,6 +48,15 @@ export const totalScore = (score) =>
     Object.keys(WEIGHTS).reduce((sum, key) => sum + (score[key] || 0) * WEIGHTS[key], 0) * 10
   ) / 10;
 
+// 全站统一榜单次序：总分 → 中文可用性 → 免费额度 → 上手难度 → 名称。
+// 名称只用于保证完全同分时构建稳定，不改变评分口径。
+export const compareTools = (a, b) =>
+  totalScore(b.score) - totalScore(a.score) ||
+  b.score.chinese - a.score.chinese ||
+  b.score.free - a.score.free ||
+  b.score.ease - a.score.ease ||
+  a.name.localeCompare(b.name, "zh");
+
 /** 评分条宽度百分比 */
 export const scoreBar = (score) => Math.max(4, Math.round((totalScore(score) / 5) * 100));
 

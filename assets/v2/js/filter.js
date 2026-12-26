@@ -1,54 +1,91 @@
-/* filter.js — 工具库筛选（无依赖，纯前端过滤已渲染的卡片） */
+/* 工具库筛选：URL 可分享、后退可恢复；关键词、地区与免费条件可组合 */
 (function () {
   "use strict";
-
+  var form = document.querySelector("[data-tool-filter]");
   var grid = document.querySelector("[data-tool-grid]");
-  var emptyBox = document.querySelector("[data-filter-empty]");
-  var searchInput = document.querySelector(".filterbar__search input");
-  var counter = document.querySelector(".filterbar__hint");
-  if (!grid) return;
-
+  if (!form || !grid) return;
+  var input = form.querySelector('input[name="q"]');
   var cards = Array.prototype.slice.call(grid.querySelectorAll("[data-tool]"));
-  var params = new URLSearchParams(window.location.search);
-  var state = {
-    q: (params.get("q") || "").trim().toLowerCase(),
-    region: params.get("region") || "",
-    free: params.get("free") || ""
-  };
+  var chips = Array.prototype.slice.call(form.querySelectorAll("[data-filter-param]"));
+  var empty = document.querySelector("[data-filter-empty]");
+  var count = form.querySelector("[data-filter-count]");
+  var state = { q: "", region: "", free: "" };
 
-  if (searchInput && state.q) searchInput.value = params.get("q");
-
-  function match(card) {
-    if (state.region && card.getAttribute("data-region") !== state.region) return false;
-    if (state.free === "1" && card.getAttribute("data-price") === "paid") return false;
-    if (state.q) {
-      var text = (card.getAttribute("data-name") || "") + " " + (card.getAttribute("data-cat-name") || "");
-      if (text.toLowerCase().indexOf(state.q) === -1) return false;
-    }
-    return true;
+  function readUrl() {
+    var p = new URLSearchParams(window.location.search);
+    state.q = p.get("q") || "";
+    state.region = p.get("region") || "";
+    state.free = p.get("free") || "";
+    if (["cn", "global"].indexOf(state.region) === -1) state.region = "";
+    if (state.free !== "1") state.free = "";
   }
 
-  function paint() {
+  function queryOf(next) {
+    var p = new URLSearchParams();
+    if (next.q.trim()) p.set("q", next.q.trim());
+    if (next.region) p.set("region", next.region);
+    if (next.free) p.set("free", next.free);
+    var q = p.toString();
+    return q ? "?" + q : "./";
+  }
+
+  function apply(updateUrl) {
+    var q = state.q.trim().toLowerCase();
     var visible = 0;
     cards.forEach(function (card) {
-      var hit = match(card);
-      card.hidden = !hit;
-      if (hit) visible += 1;
+      var name = (card.dataset.name || "").toLowerCase();
+      var matchQ = !q || name.indexOf(q) !== -1;
+      var matchR = !state.region || card.dataset.region === state.region;
+      // 免费筛选与卡片口径一致：免费或免费+付费；纯付费不混入。
+      var matchF = !state.free || card.dataset.price !== "paid";
+      var show = matchQ && matchR && matchF;
+      card.style.display = show ? "" : "none";
+      if (show) visible += 1;
     });
-    if (emptyBox) emptyBox.hidden = visible !== 0;
-    if (counter) counter.textContent = (state.q || state.region || state.free) ? "匹配到 " + visible + " 个工具" : "共 " + cards.length + " 个工具 · 每周核验一次";
+
+    chips.forEach(function (chip) {
+      var key = chip.dataset.filterParam;
+      var value = chip.dataset.filterValue;
+      chip.classList.toggle("is-active", state[key] === value);
+      var next = { q: state.q, region: state.region, free: state.free };
+      next[key] = state[key] === value ? "" : value;
+      chip.setAttribute("href", queryOf(next));
+    });
+
+    if (empty) empty.hidden = visible !== 0;
+    grid.hidden = visible === 0;
+    if (count) {
+      if (q || state.region || state.free) {
+        count.textContent = "显示 " + visible + " / " + cards.length + " 个工具 · 信息标注核验日期";
+      } else {
+        count.textContent = "共 " + cards.length + " 个工具 · 信息标注核验日期";
+      }
+    }
+    if (updateUrl && window.history && window.history.replaceState) {
+      window.history.replaceState(null, "", queryOf(state));
+    }
   }
 
-  if (searchInput) {
-    searchInput.addEventListener("input", function () {
-      state.q = searchInput.value.trim().toLowerCase();
-      paint();
+  if (input) {
+    input.addEventListener("input", function () {
+      state.q = input.value;
+      apply(true);
     });
   }
 
-  document.querySelectorAll("[data-tool-grid] .card-tool").forEach(function (card) {
-    card.hidden = false;
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    if (input) state.q = input.value;
+    apply(true);
   });
 
-  paint();
+  window.addEventListener("popstate", function () {
+    readUrl();
+    if (input) input.value = state.q;
+    apply(false);
+  });
+
+  readUrl();
+  if (input) input.value = state.q;
+  apply(false);
 })();

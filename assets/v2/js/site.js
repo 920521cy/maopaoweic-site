@@ -11,13 +11,22 @@
   var openBtn = document.querySelector("[data-drawer-open]");
   var closeBtn = document.querySelector("[data-drawer-close]");
 
+  function setBackgroundInert(value) {
+    var main = document.querySelector("main");
+    var footer = document.querySelector(".site-footer");
+    if (main) main.inert = value;
+    if (footer) footer.inert = value;
+  }
+
   function setDrawer(open) {
-    if (!drawer) return;
+    if (!drawer || drawer.classList.contains("is-open") === open) return;
     drawer.classList.toggle("is-open", open);
     if (backdrop) backdrop.classList.toggle("is-open", open);
     drawer.setAttribute("aria-hidden", open ? "false" : "true");
+    if (open) drawer.removeAttribute("inert"); else drawer.setAttribute("inert", "");
     if (openBtn) openBtn.setAttribute("aria-expanded", open ? "true" : "false");
     document.documentElement.style.overflow = open ? "hidden" : "";
+    setBackgroundInert(open);
     if (open && closeBtn) closeBtn.focus();
     if (!open && openBtn) openBtn.focus();
   }
@@ -26,7 +35,26 @@
   if (closeBtn) closeBtn.addEventListener("click", function () { setDrawer(false); });
   if (backdrop) backdrop.addEventListener("click", function () { setDrawer(false); });
   document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape" && drawer && drawer.classList.contains("is-open")) setDrawer(false);
+    if (!drawer || !drawer.classList.contains("is-open")) return;
+    if (e.key === "Escape") {
+      e.preventDefault();
+      setDrawer(false);
+      return;
+    }
+    if (e.key !== "Tab") return;
+    var focusable = Array.prototype.slice.call(
+      drawer.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), [tabindex]:not([tabindex="-1"])')
+    );
+    if (!focusable.length) return;
+    var first = focusable[0];
+    var last = focusable[focusable.length - 1];
+    if (e.shiftKey && (document.activeElement === first || !drawer.contains(document.activeElement))) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && (document.activeElement === last || !drawer.contains(document.activeElement))) {
+      e.preventDefault();
+      first.focus();
+    }
   });
   window.addEventListener("resize", function () {
     if (window.innerWidth > 960 && drawer && drawer.classList.contains("is-open")) setDrawer(false);
@@ -87,6 +115,10 @@
         btn.textContent = "已复制";
         setTimeout(function () { btn.textContent = old; }, 1600);
       };
+      var failed = function () {
+        btn.textContent = "复制失败";
+        setTimeout(function () { btn.textContent = old; }, 1600);
+      };
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(text).then(done).catch(fallback);
       } else {
@@ -100,7 +132,9 @@
         ta.style.left = "-9999px";
         document.body.appendChild(ta);
         ta.select();
-        try { document.execCommand("copy"); done(); } catch (err) { btn.textContent = "复制失败"; }
+        var copied = false;
+        try { copied = document.execCommand("copy"); } catch (err) {}
+        if (copied) done(); else failed();
         document.body.removeChild(ta);
       }
     });
@@ -110,10 +144,10 @@
   var y = document.querySelector("[data-year]");
   if (y) y.textContent = new Date().getFullYear();
 
-  /* ---------------- 近 7 天更新（运行时按文章日期表计算） ---------------- */
+  /* ---------------- 近 7 天发布（运行时按文章日期表计算） ---------------- */
   var fresh = document.querySelector("[data-fresh-count]");
   if (fresh && window.fetch) {
-    fetch("assets/v2/data/article-dates.json")
+    fetch("/assets/v2/data/article-dates.json")
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (data) {
         if (!data || !data.dates) return;

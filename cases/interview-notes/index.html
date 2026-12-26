@@ -84,9 +84,10 @@
     <h1>20 份访谈录音，整理成一页结论</h1>
     <p class="page-head__sub">访谈整理的关键是「先转写、再编码、后归纳」，跳过中间步骤直接让 AI 总结，得到的一定是漂亮废话。</p>
     <div class="chips">
-      <span class="chip">从 7 天压到 2 天</span>
+      <span class="chip">流程目标：减少手工听写</span>
       <a class="chip" href="../../tools/tingwu/">通义听悟</a><a class="chip" href="../../tools/kimi/">Kimi</a><a class="chip" href="../../tools/deepseek/">DeepSeek</a>
     </div>
+    <p class="page-note">本页为流程示例，不是实测报告；预期产出与效率目标不构成效果承诺。</p>
   </div>
 </div>
 
@@ -97,8 +98,8 @@
       <p class="case-block__v">把 20 份用户访谈整理成 3 条核心痛点与对应证据。</p>
     </div>
     <div class="case-block case-block--before">
-      <p class="case-block__k">原来怎么做</p>
-      <p class="case-block__v">20 份录音手工听写要一周，最后还说不清共性。</p>
+      <p class="case-block__k">传统方式（示例）</p>
+      <p class="case-block__v">逐份手工听写和归纳工作量大，最后还容易遗漏原话证据。</p>
     </div>
 
     <h2>AI 工作流</h2>
@@ -110,12 +111,12 @@
     </ol>
 
     <div class="case-block case-block--result">
-      <p class="case-block__k">实际效果</p>
-      <p class="case-block__v">2 天完成 20 份访谈整理，输出 3 条痛点 + 12 条证据，直接进产品评审。</p>
-      <p class="case-block__meta">从 7 天压到 2 天</p>
+      <p class="case-block__k">预期产出</p>
+      <p class="case-block__v">形成按痛点聚类的结论与对应原话证据，便于人工复核后进入产品评审。</p>
+      <p class="case-block__meta">流程目标：减少手工听写</p>
     </div>
 
-    <h2>踩过的坑</h2>
+    <h2>容易踩的坑</h2>
     <ul class="tick-list">
       <li>不要一次喂 20 份让它总结，会丢细节</li>
       <li>要求引用原话，防止模型自己编观点</li>
@@ -183,22 +184,22 @@
       <a class="card-sum" href="../../cases/copywriting/">
   <span class="badge badge--brand">文案写作</span>
   <span class="card-sum__t">把一份产品卖点，写成 5 条能发的朋友圈文案</span>
-  <span class="card-sum__d">不用等灵感：先让 AI 出 10 条，再自己挑 3 条改。关键是给它素材和禁忌，而不是只给一句「写个文案」。</span>
-  <span class="card-sum__m">从 2.5 小时压到 20 分钟</span>
+  <span class="card-sum__d">不用等灵感：先让 AI 出 10 条，再自己挑 5 条改。关键是给它素材和禁忌，而不是只给一句「写个文案」。</span>
+  <span class="card-sum__m">流程目标：减少重复构思</span>
   <span class="card-sum__cta">看完整流程 →</span>
 </a>
       <a class="card-sum" href="../../cases/cover-image/">
   <span class="badge badge--brand">图片制作</span>
   <span class="card-sum__t">给一篇文章配一张能用的封面图</span>
   <span class="card-sum__d">封面图的难点不是画得好，是留出标题位置、比例适配、风格统一。思路是先用一句话定构图，再迭代细节。</span>
-  <span class="card-sum__m">从找图 40 分钟压到 10 分钟</span>
+  <span class="card-sum__m">流程目标：减少反复找图</span>
   <span class="card-sum__cta">看完整流程 →</span>
 </a>
       <a class="card-sum" href="../../cases/short-video/">
   <span class="badge badge--brand">视频制作</span>
   <span class="card-sum__t">30 秒产品短片：从分镜到成片</span>
   <span class="card-sum__d">先用分镜把节奏定死，再逐镜生成素材，最后统一配音与字幕。顺序错了会反复返工。</span>
-  <span class="card-sum__m">从 2 天压到半天</span>
+  <span class="card-sum__m">流程目标：减少无效生成</span>
   <span class="card-sum__cta">看完整流程 →</span>
 </a>
     </div>
@@ -215,7 +216,7 @@
           <span>冒泡维C</span>
         </a>
         <p class="footer-desc">AI 工具导航与实践平台。收录国内外主流 AI 工具，每个都写清定位、上手步骤、免费额度与替代方案。</p>
-        <p class="footer-desc footer-desc--last">工具信息每周核验，价格与额度以官网为准。</p>
+        <p class="footer-desc footer-desc--last">工具信息标注核验日期，价格与额度以官网为准。</p>
       </div>
 
       <div class="footer-col">
@@ -256,7 +257,7 @@
 </footer>
 
 <div class="drawer-backdrop" data-drawer-backdrop></div>
-<aside class="drawer" data-drawer aria-hidden="true" aria-label="移动端菜单">
+<aside class="drawer" data-drawer aria-hidden="true" aria-label="移动端菜单" role="dialog" aria-modal="true" inert>
   <div class="drawer__head">
     <span class="drawer__title">菜单</span>
     <button class="icon-btn drawer__close" type="button" aria-label="关闭菜单" data-drawer-close>

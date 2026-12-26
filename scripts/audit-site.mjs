@@ -3,6 +3,7 @@ import { createHash } from "node:crypto";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { dirname, extname, join, relative, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
+import { compareTools } from "../src/lib/config.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const failures = [];
@@ -24,6 +25,9 @@ const walk = (directory) => readdirSync(directory, { withFileTypes: true }).flat
 });
 
 const files = walk(root);
+const tools = JSON.parse(readFileSync(join(root, "src", "data", "tools.json"), "utf8"));
+const rankings = JSON.parse(readFileSync(join(root, "src", "data", "rankings.json"), "utf8"));
+const toolMap = new Map(tools.map((tool) => [tool.slug, tool]));
 const htmlFiles = files.filter((file) => extname(file).toLowerCase() === ".html");
 const jsFiles = files.filter((file) => [".js", ".mjs"].includes(extname(file).toLowerCase()));
 const textFiles = files.filter((file) => [".html", ".css", ".js", ".mjs", ".md", ".txt", ".sql", ".xml"].includes(extname(file).toLowerCase()));
@@ -62,6 +66,12 @@ for (const file of htmlFiles) {
 
   if (duplicateIds.length) {
     fail(`${fileLabel}: 重复 id ${duplicateIds.join(", ")}`);
+  }
+
+  const crumbs = source.match(/<nav class="crumbs"[\s\S]*?<\/nav>/)?.[0] || "";
+  const homeCrumb = crumbs.match(/<a href="([^"]+)">首页<\/a>/);
+  if (homeCrumb && new URL(homeCrumb[1], `https://maopaoweic.top/${fileLabel}`).pathname !== "/") {
+    fail(`${fileLabel}: 面包屑「首页」实际指向 ${homeCrumb[1]}，不是站点首页`);
   }
 
   for (const match of source.matchAll(/<(?:a|link|script|img)\b[^>]*?\b(?:href|src)\s*=\s*["']([^"']+)["'][^>]*>/gi)) {
@@ -119,6 +129,21 @@ for (const file of htmlFiles) {
   for (const match of inlineScripts) {
     if (!/type\s*=\s*["']application\/ld\+json["']/i.test(match[1])) {
       fail(`${fileLabel}: 存在非 JSON-LD 内联脚本`);
+      continue;
+    }
+    try {
+      const data = JSON.parse(match[2]);
+      const nodes = data["@graph"] || [data];
+      const software = nodes.find((node) => node["@type"] === "SoftwareApplication");
+      if (software?.aggregateRating) {
+        fail(`${fileLabel}: 站方编辑评分不得伪装成用户 AggregateRating`);
+      }
+      const tool = fileLabel.startsWith("tools/") ? toolMap.get(fileLabel.split(/[\\/]/)[1]) : null;
+      if (tool?.pricing === "paid" && software?.offers?.price === "0") {
+        fail(`${fileLabel}: 纯付费工具不得声明 0 元 Offer`);
+      }
+    } catch {
+      fail(`${fileLabel}: JSON-LD 不是合法 JSON`);
     }
   }
 }
@@ -175,7 +200,37 @@ for (const path of ["/admin", "/login", "/register", "/dashboard", "/payment", "
   if (!robots.includes(`Disallow: ${path}`)) fail(`robots.txt: 缺少 ${path} 禁止收录规则`);
 }
 if (!jsonLd || !headersConfig.includes(`sha256-${jsonLdHash}`)) fail("_headers: JSON-LD CSP hash 缺失或已过期");
+if (!/\/assets\/\*[\s\S]*?Cache-Control: public, max-age=3600, must-revalidate/.test(headersConfig)) {
+  fail("_headers: 静态资源缓存规则缺失");
+}
+if (!/\/assets\/v2\/data\/\*[\s\S]*?Cache-Control: public, max-age=300, must-revalidate/.test(headersConfig)) {
+  fail("_headers: 搜索与日期数据短缓存规则缺失");
+}
 pass("首页定位、联系方式与 SEO 基线已检查");
+
+for (const ranking of rankings) {
+  const expected = (ranking.tools
+    ? ranking.tools.map((slug) => toolMap.get(slug)).filter(Boolean)
+    : tools.filter((tool) => tool.category === ranking.category)
+  ).slice().sort(compareTools).map((tool) => tool.slug);
+  const pagePath = join(root, "rankings", ranking.slug, "index.html");
+  const pageSource = readFileSync(pagePath, "utf8");
+  const actual = [...pageSource.matchAll(/<a class="rank-row[^"]*" href="[^"]*tools\/([^/]+)\//g)].map((match) => match[1]);
+  if (JSON.stringify(actual) !== JSON.stringify(expected)) {
+    fail(`rankings/${ranking.slug}/: 榜单顺序不符合公开的总分与同分规则`);
+  }
+}
+
+const sitemapUrls = [...sitemap.matchAll(/<url>([\s\S]*?)<\/url>/g)].map((match) => ({
+  loc: match[1].match(/<loc>([^<]+)/)?.[1] || "",
+  lastmod: match[1].match(/<lastmod>([^<]+)/)?.[1] || ""
+}));
+if (new Set(sitemapUrls.map((url) => url.loc)).size !== sitemapUrls.length) fail("sitemap.xml: 存在重复 URL");
+for (const path of ["online/", "cases/", "about/", "service/"]) {
+  const entry = sitemapUrls.find((url) => url.loc === `https://maopaoweic.top/${path}`);
+  if (entry?.lastmod) fail(`sitemap.xml: ${path} 缺少真实内容日期时不应伪造 lastmod`);
+}
+pass(`扩展语义、结构化数据与榜单顺序已检查（${rankings.length} 个榜单）`);
 
 const scriptSource = readFileSync(join(root, "script.js"), "utf8");
 const styleSource = readFileSync(join(root, "style.css"), "utf8");

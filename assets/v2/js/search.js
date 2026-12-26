@@ -66,18 +66,22 @@
       return;
     }
 
-    status.textContent = "找到 " + hits.length + " 条结果，按相关度排序。";
-
     var groups = {};
+    var totals = {};
     hits.forEach(function (x) {
       var type = x.item.t;
+      totals[type] = (totals[type] || 0) + 1;
       if (!groups[type]) groups[type] = [];
       if (groups[type].length < 6) groups[type].push(x.item);
     });
 
+    var limited = Object.keys(totals).some(function (type) { return totals[type] > 6; });
+    status.textContent = "找到 " + hits.length + " 条结果，按相关度排序。" + (limited ? " 每组最多显示 6 条，可输入更具体的关键词缩小范围。" : "");
+
     ORDER.forEach(function (type) {
       if (!groups[type]) return;
-      results.appendChild(el("p", "search-group__t", GROUP_TITLE[type] + " · " + groups[type].length));
+      var label = totals[type] > 6 ? "显示 6 / " + totals[type] : String(totals[type]);
+      results.appendChild(el("p", "search-group__t", GROUP_TITLE[type] + " · " + label));
       groups[type].forEach(function (item) {
         var a = el("a", "search-hit");
         a.href = "../" + item.u;
@@ -88,11 +92,37 @@
     });
   }
 
+  function syncUrl(q) {
+    if (!window.history || !window.history.replaceState) return;
+    var url = window.location.pathname + (q ? "?q=" + encodeURIComponent(q) : "");
+    window.history.replaceState(null, "", url);
+  }
+
   var timer = null;
   input.addEventListener("input", function () {
     clearTimeout(timer);
     var value = input.value.trim();
-    timer = setTimeout(function () { render(value); }, 120);
+    timer = setTimeout(function () {
+      syncUrl(value);
+      render(value);
+    }, 120);
+  });
+
+  var form = input.closest("form");
+  if (form) {
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      clearTimeout(timer);
+      var value = input.value.trim();
+      syncUrl(value);
+      render(value);
+    });
+  }
+
+  window.addEventListener("popstate", function () {
+    var value = (new URLSearchParams(window.location.search).get("q") || "").trim();
+    input.value = value;
+    render(value);
   });
 
   fetch("../assets/v2/data/search-index.json")
@@ -102,9 +132,10 @@
     })
     .then(function (json) {
       data = json;
-      if (initial) {
-        input.value = initial;
-        render(initial);
+      if (initial && !input.value.trim()) input.value = initial;
+      var current = input.value.trim();
+      if (current) {
+        render(current);
       } else {
         status.textContent = "输入关键词开始搜索，也可以点下面的常用词。";
       }

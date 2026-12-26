@@ -32,7 +32,7 @@
 <link rel="stylesheet" href="../../assets/v2/css/base.css">
 <link rel="stylesheet" href="../../assets/v2/css/components.css">
 <link rel="stylesheet" href="../../assets/v2/css/pages.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"n8n","alternateName":"n8n","applicationCategory":"Agent 与自动化","operatingSystem":"Web","url":"https://n8n.io/","description":"把 API 和服务串成自动流水线","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","description":"开源版自部署免费，云端版按执行次数计费"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.2","bestRating":"5","ratingCount":1},"publisher":{"@type":"Organization","name":"冒泡维C"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://maopaoweic.top/"},{"@type":"ListItem","position":2,"name":"AI 工具库","item":"https://maopaoweic.top/tools/"},{"@type":"ListItem","position":3,"name":"Agent 与自动化","item":"https://maopaoweic.top/categories/agent/"},{"@type":"ListItem","position":4,"name":"n8n","item":"https://maopaoweic.top/tools/n8n/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"和 Zapier 区别？","acceptedAnswer":{"@type":"Answer","text":"n8n 开源可自部署、节点更自由；Zapier 更省心但要按任务付费。"}},{"@type":"Question","name":"要服务器吗？","acceptedAnswer":{"@type":"Answer","text":"自部署需要；也可先用云端版。"}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"n8n","alternateName":"n8n","applicationCategory":"Agent 与自动化","operatingSystem":"Web","url":"https://n8n.io/","description":"把 API 和服务串成自动流水线","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","description":"开源版自部署免费，云端版按执行次数计费"},"publisher":{"@type":"Organization","name":"冒泡维C"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://maopaoweic.top/"},{"@type":"ListItem","position":2,"name":"AI 工具库","item":"https://maopaoweic.top/tools/"},{"@type":"ListItem","position":3,"name":"Agent 与自动化","item":"https://maopaoweic.top/categories/agent/"},{"@type":"ListItem","position":4,"name":"n8n","item":"https://maopaoweic.top/tools/n8n/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"和 Zapier 区别？","acceptedAnswer":{"@type":"Answer","text":"n8n 开源可自部署、节点更自由；Zapier 更省心但要按任务付费。"}},{"@type":"Question","name":"要服务器吗？","acceptedAnswer":{"@type":"Answer","text":"自部署需要；也可先用云端版。"}}]}]}</script>
 </head>
 <body id="top">
 
@@ -181,19 +181,19 @@
       <h2>同类工具已排好座次</h2>
       <p class="prose-p">Agent 与自动化类共 20 个工具按综合评分排序，n8n 当前第 4 位。评分口径与核验日期见 <a href="../../rankings/method/">评分方法</a>，榜单不接收付费排名。</p>
       <div class="alt-list">
-        <a class="card-line" href="../coze/">
-          <span class="card-line__icon" aria-hidden="true">1</span>
-          <span class="card-line__body">
-            <span class="card-line__t">扣子 Coze</span>
-            <span class="card-line__d">综合 4.6 · 零代码搭一个能干活的机器人</span>
-          </span>
-          <span class="card-line__arrow" aria-hidden="true">→</span>
-        </a>
         <a class="card-line" href="../dify/">
-          <span class="card-line__icon" aria-hidden="true">2</span>
+          <span class="card-line__icon" aria-hidden="true">1</span>
           <span class="card-line__body">
             <span class="card-line__t">Dify</span>
             <span class="card-line__d">综合 4.6 · 能私有化的 LLM 应用平台</span>
+          </span>
+          <span class="card-line__arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="card-line" href="../coze/">
+          <span class="card-line__icon" aria-hidden="true">2</span>
+          <span class="card-line__body">
+            <span class="card-line__t">扣子 Coze</span>
+            <span class="card-line__d">综合 4.6 · 零代码搭一个能干活的机器人</span>
           </span>
           <span class="card-line__arrow" aria-hidden="true">→</span>
         </a>
@@ -304,7 +304,7 @@
           <span>冒泡维C</span>
         </a>
         <p class="footer-desc">AI 工具导航与实践平台。收录国内外主流 AI 工具，每个都写清定位、上手步骤、免费额度与替代方案。</p>
-        <p class="footer-desc footer-desc--last">工具信息每周核验，价格与额度以官网为准。</p>
+        <p class="footer-desc footer-desc--last">工具信息标注核验日期，价格与额度以官网为准。</p>
       </div>
 
       <div class="footer-col">
@@ -345,7 +345,7 @@
 </footer>
 
 <div class="drawer-backdrop" data-drawer-backdrop></div>
-<aside class="drawer" data-drawer aria-hidden="true" aria-label="移动端菜单">
+<aside class="drawer" data-drawer aria-hidden="true" aria-label="移动端菜单" role="dialog" aria-modal="true" inert>
   <div class="drawer__head">
     <span class="drawer__title">菜单</span>
     <button class="icon-btn drawer__close" type="button" aria-label="关闭菜单" data-drawer-close>

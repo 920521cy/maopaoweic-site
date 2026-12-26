@@ -13,16 +13,24 @@
   if (copyBtn) {
     copyBtn.addEventListener("click", function () {
       var text = out.innerText;
-      var done = function () { copyBtn.textContent = "已复制"; setTimeout(function () { copyBtn.textContent = "复制结果"; }, 1500); };
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(done);
-      } else {
+      var reset = function () { setTimeout(function () { copyBtn.textContent = "复制结果"; }, 1800); };
+      var done = function () { copyBtn.textContent = "已复制"; reset(); };
+      var fail = function () { copyBtn.textContent = "复制失败，请手动选择"; reset(); };
+      var fallback = function () {
         var ta = document.createElement("textarea");
+        var ok = false;
         ta.value = text;
+        ta.setAttribute("readonly", "");
         document.body.appendChild(ta);
         ta.select();
-        try { document.execCommand("copy"); done(); } catch (e) {}
+        try { ok = document.execCommand("copy"); } catch (e) {}
         document.body.removeChild(ta);
+        if (ok) done(); else fail();
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(fallback);
+      } else {
+        fallback();
       }
     });
   }

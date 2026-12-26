@@ -154,13 +154,14 @@
   background: #fff;
   z-index: calc(var(--z-drawer) + 1);
   transform: translateX(102%);
+  visibility: hidden;
   transition: transform var(--t-base);
   display: flex;
   flex-direction: column;
   box-shadow: var(--shadow-pop);
   overflow-y: auto;
 }
-.drawer.is-open { transform: translateX(0); }
+.drawer.is-open { transform: translateX(0); visibility: visible; }
 .drawer__head {
   display: flex;
   align-items: center;

@@ -233,16 +233,27 @@ const priority = (u) => (u === "" ? "1.0" : u.split("/").length <= 2 ? "0.9" : "
 const toolBySlug = new Map(tools.map((t) => [t.slug, t]));
 const articleBySlug = new Map(articles.map((a) => [a.slug, a]));
 const rankingBySlug = new Map(rankings.map((r) => [r.slug, r]));
+const latest = (dates) => dates.filter(Boolean).sort().at(-1) || "";
+const latestToolDate = latest(tools.map((t) => t.verifiedAt));
+const latestArticleDate = latest(articles.map((a) => a.date));
+const latestRankingDate = latest(rankings.map((r) => r.verifiedAt));
 const lastmodOf = (u) => {
   const parts = u.replace(/\/$/, "").split("/");
   if (parts[0] === "tools" && toolBySlug.has(parts[1])) return toolBySlug.get(parts[1]).verifiedAt;
   if (parts[0] === "articles" && articleBySlug.has(parts[1])) return articleBySlug.get(parts[1]).date;
   if (parts[0] === "rankings" && rankingBySlug.has(parts[1])) return rankingBySlug.get(parts[1]).verifiedAt;
   if (parts[0] === "categories" && parts[1]) {
-    const dates = tools.filter((t) => t.category === parts[1]).map((t) => t.verifiedAt).sort();
-    if (dates.length) return dates[dates.length - 1];
+    return latest(tools.filter((t) => t.category === parts[1]).map((t) => t.verifiedAt));
   }
-  return today;
+  if (parts[0] === "tags" && parts[1]) {
+    return latest(tools.filter((t) => (t.tags || []).includes(parts[1])).map((t) => t.verifiedAt));
+  }
+  if (u === "") return latest([latestToolDate, latestArticleDate, latestRankingDate]);
+  if (["tools/", "categories/", "tags/"].includes(u)) return latestToolDate;
+  if (u === "articles/") return latestArticleDate;
+  if (u === "rankings/") return latestRankingDate;
+  // 没有可验证内容日期的页面不伪造 lastmod。
+  return "";
 };
 
 write(
@@ -250,14 +261,15 @@ write(
   `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls
-  .map(
-    (u) => `  <url>
+  .map((u) => {
+    const lastmod = lastmodOf(u);
+    return `  <url>
     <loc>${SITE.domain}/${u}</loc>
-    <lastmod>${lastmodOf(u)}</lastmod>
+    ${lastmod ? `<lastmod>${lastmod}</lastmod>` : ""}
     <changefreq>${u === "" ? "daily" : "weekly"}</changefreq>
     <priority>${priority(u)}</priority>
-  </url>`
-  )
+  </url>`;
+  })
   .join("\n")}
 </urlset>
 `
