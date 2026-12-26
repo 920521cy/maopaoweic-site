@@ -340,12 +340,17 @@
 - [普通人用 PlayHT 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-playht/)：PlayHT 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Playground 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-playground/)：Playground 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 PixVerse 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-pixverse/)：PixVerse 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 Pic Copilot 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-piccopilot/)：Pic Copilot 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Pi 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-pi/)：Pi 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 PhotoRoom 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-photoroom/)：PhotoRoom 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Phind 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-phind/)：Phind 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 PaperYY 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-paperyy/)：PaperYY 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 PaperXie 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-paperxie/)：PaperXie 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 PaperPass 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-paperpass/)：PaperPass 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 Paperpal 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-paperpal/)：Paperpal 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Otter 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-otter/)：Otter 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 OpusClip 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-opusclip/)：OpusClip 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用 OpenRouter 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-openrouter/)：OpenRouter 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Ollama 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-ollama/)：Ollama 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 NovelAI 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-novelai/)：NovelAI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Notta 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-notta/)：Notta 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -871,11 +876,6 @@
 - [Dify 还是 FastGPT？按场景给结论](https://maopaoweic.top/articles/vs-dify-fastgpt/)：Dify 与 FastGPT 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [扣子 Coze 还是腾讯元器？按场景给结论](https://maopaoweic.top/articles/vs-coze-yuanqi/)：扣子 Coze 与 腾讯元器 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [扣子 Coze 还是 FastGPT？按场景给结论](https://maopaoweic.top/articles/vs-coze-fastgpt/)：扣子 Coze 与 FastGPT 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
-- [普通人用 Pic Copilot 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-piccopilot/)：Pic Copilot 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 PaperYY 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-paperyy/)：PaperYY 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 PaperXie 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-paperxie/)：PaperXie 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 Paperpal 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-paperpal/)：Paperpal 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用 OpenRouter 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-openrouter/)：OpenRouter 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Vocu悟声能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-reecho/)：Vocu悟声的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 Raphael AI 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-raphael/)：Raphael AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 QuillBot 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-quillbot/)：QuillBot 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。

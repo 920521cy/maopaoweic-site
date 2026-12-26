@@ -32,7 +32,7 @@
 <link rel="stylesheet" href="../../assets/v2/css/base.css">
 <link rel="stylesheet" href="../../assets/v2/css/components.css">
 <link rel="stylesheet" href="../../assets/v2/css/pages.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"普通人用 OpenRouter 能做什么？5 个可以直接照做的玩法","description":"OpenRouter 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。","datePublished":"2026-11-09","dateModified":"2026-11-09","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/use-openrouter/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"普通人用 OpenRouter 能做什么？5 个可以直接照做的玩法","description":"OpenRouter 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。","datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/use-openrouter/"}</script>
 </head>
 <body id="top">
 
@@ -84,7 +84,7 @@
     <p class="page-head__sub">OpenRouter 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</p>
     <div class="row-article__meta article-meta">
       <a class="tag-type" href="../../articles/type/playbook/">玩法清单</a>
-      <span>2026 年 11 月 9 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>5 分钟读完</span>
+      <span>2026 年 12 月 26 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
     </div>
   </div>
 </div>
@@ -93,52 +93,58 @@
   <div class="wrap-wide wrap-read">
     <article class="prose">
       <h2>要点速览</h2>
-<ul><li><strong>一句话</strong>：一个Key调七百个模型</li><li><strong>免费额度</strong>：25+ 免费模型，免费档每日 50 次请求</li><li><strong>付费方案</strong>：按 token 计费，可自加价转售</li><li><strong>支持平台</strong>：api / web</li><li><strong>适合</strong>：要灵活切换模型的开发者、做模型对比评测的团队</li></ul>
-<p>OpenRouter 不是只能干一件事。一个Key调七百个模型。下面这 5 个玩法都能当天做完，每个都写清怎么做、产出什么、大概花多久。</p>
-<p><strong>动手之前</strong>：注册拿 Key，选模型发请求。这一步只做一次，后面 5 个玩法都在同一个账号里完成。</p>
+<ul><li>一个 Key 打通七百多个模型，不用挨家注册。</li><li>免费模型有二十多个，免费档每天五十次请求。</li><li>同一段提示词换模型跑，输出差别一眼能看出来。</li><li>每个模型的价格与延迟都能看到，选型有依据。</li><li>部分模型有区域限制，免费档限速明显。</li></ul>
 <h2>为什么普通人值得试这个工具</h2>
-<p>它最值钱的地方不是「什么都能做」，而是这几点能力：统一 API 覆盖 700+ 模型；免费模型每日额度；价格、延迟、可用性可视化。对普通用户来说，这意味着你不必先学一套专业软件的操作，也不用为了一个一次性任务去买月费。</p>
-<p>从投入产出看，它属于那种「一次做好模板就能反复用」的工具：第一次花二十分钟跑通，后面每次只要改一段描述或换一份素材。</p>
+<p>想比较两个模型，最笨的办法是两家都注册、都充值、都写一套调用代码。折腾半天，结论可能只是&quot;差不多&quot;。</p>
+<p>OpenRouter 把这些合并成一层。一个接口、一个 Key，模型名一换就换供应商，同一段提示词跑五遍，输出差异摆在一张表上，好坏不再靠感觉。</p>
+<p>第二层价值是信息透明。每个模型的单价、响应延迟、最近可用性都列在页面上，选型不用靠别人推荐，自己看数据就能判断。做小工具的人尤其吃这套，成本可算，才敢定价。</p>
+<p>它还有个隐性好处：思路隔离。同一件事分别让两个不同厂家的模型做，分歧点往往就是这件事真正难的地方。把分歧挑出来看，比追着一个模型反复追问更容易想清楚。这也是很多人拿它当&quot;第二意见&quot;的原因。</p>
+<p>入门门槛也不算高：注册后用网页端就能试，不必先写代码。等你确认哪个模型顺手，再决定要不要接进自己的程序，弯路少很多。</p>
+<p>短板要认：部分模型有区域限制，某些供应商从国内直接调用会失败；免费档限速明显，做压力测试会卡。所以它适合比价与试验，不适合把它当成生产环境的唯一入口。</p>
 <h2>5 个可以直接照做的玩法</h2>
-<h3>玩法 1：重构一段函数</h3>
-<p><strong>怎么做</strong>：贴入函数并说明输入输出约束；要求保持行为不变、拆分职责；对比重构前后测试结果。</p>
-<p><strong>产出</strong>：一段更易读的代码　　<strong>耗时</strong>：约 20 分钟</p>
-<p><strong>适合</strong>：第一次用这个工具、想先跑通流程的人</p>
-<blockquote><p>没有测试就别重构，先补测试</p></blockquote>
-<h3>玩法 2：写一条 SQL</h3>
-<p><strong>怎么做</strong>：说清表结构、字段含义、要什么结果；要求给出 SQL 并解释每个条件；在只读库上先跑一次。</p>
-<p><strong>产出</strong>：一条可用的查询　　<strong>耗时</strong>：约 8 分钟</p>
-<p><strong>适合</strong>：本周就要交东西、需要一个能直接用的成品的人</p>
-<blockquote><p>涉及删除更新，先在事务里试</p></blockquote>
-<h3>玩法 3：生成并解释正则</h3>
-<p><strong>怎么做</strong>：给出要匹配与要排除的样例；要求给出正则并逐段解释；用边界样例测一遍。</p>
-<p><strong>产出</strong>：一条可维护的正则　　<strong>耗时</strong>：约 6 分钟</p>
-<p><strong>适合</strong>：已经有固定需求、想把流程做成模板反复用的人</p>
-<blockquote><p>正则容易过度匹配，边界样例必须测</p></blockquote>
-<h3>玩法 4：解释一条报错</h3>
-<p><strong>怎么做</strong>：贴完整堆栈，不要只贴最后一行；要求按「原因—影响—修法」回答；改完再跑确认。</p>
-<p><strong>产出</strong>：一个明确的修复方向　　<strong>耗时</strong>：约 8 分钟</p>
-<p><strong>适合</strong>：手里有现成素材、想快速验证效果值不值得付费的人</p>
-<blockquote><p>版本差异会导致答案不对，报上版本号</p></blockquote>
-<h3>玩法 5：写接口文档</h3>
-<p><strong>怎么做</strong>：贴入路由与参数定义；要求输出请求示例、响应示例、错误码；补上鉴权与限流说明。</p>
-<p><strong>产出</strong>：一份可直接给前端的文档　　<strong>耗时</strong>：约 15 分钟</p>
-<p><strong>适合</strong>：愿意多试一轮、想把这个工具用到上限的人</p>
-<blockquote><p>示例值要真实，别用 foo/bar</p></blockquote>
+<h3>玩法一：用同一段提示词横向比五个模型</h3>
+<p><strong>怎么做</strong>：挑一段你真实会用到的任务提示词，别用&quot;你好&quot;这种测试句；同一输入分别请求五个模型，把输出贴进一张表；从准确性、语气、长度三项打分，别只看谁写得漂亮。</p>
+<p><strong>产出</strong>：一张模型对比表。</p>
+<p><strong>耗时</strong>：四十分钟。</p>
+<p><strong>适合谁</strong>：要在几个模型里选一个长期用的人。</p>
+<p>风险提示：单次输出有随机性，同模型最好跑两遍再下结论。</p>
+<h3>玩法二：用免费模型搭一个零成本小工具</h3>
+<p><strong>怎么做</strong>：先把功能压到最小，比如只做一个标题生成器；选免费档里延迟低的模型，别贪大参数；加一层失败重试，免费档偶尔会拒；每天请求量控制在额度内。</p>
+<p><strong>产出</strong>：一个不花钱的自用工具。</p>
+<p><strong>耗时</strong>：两小时。</p>
+<p><strong>适合谁</strong>：想练手、又不想先充钱的人。</p>
+<p>风险提示：免费额度随时可能调整，别把公开服务建在上面。</p>
+<h3>玩法三：给自己的程序做多模型兜底</h3>
+<p><strong>怎么做</strong>：主模型失败时自动切到备用模型；两类模型的输出格式先统一成同一套字段；在日志里记下每次切换，方便事后算哪家更稳。</p>
+<p><strong>产出</strong>：一条不容易断的调用链。</p>
+<p><strong>耗时</strong>：半天。</p>
+<p><strong>适合谁</strong>：做过线上小项目、吃过单点故障亏的人。</p>
+<p>风险提示：不同模型对同一提示词的服从度不同，兜底后要复测格式。</p>
+<h3>玩法四：给团队做一份模型选型报告</h3>
+<p><strong>怎么做</strong>：按场景分三组：写文案、做总结、答专业问题；每组三个候选，各跑十条真实样本；把成本、延迟、合格率做成表，给出场景级推荐。</p>
+<p><strong>产出</strong>：一份能直接拍板的报告。</p>
+<p><strong>耗时</strong>：三小时。</p>
+<p><strong>适合谁</strong>：要给团队定工具、要写采购建议的人。</p>
+<p>风险提示：样本要来自真实业务，造出来的题目测不出实际问题。</p>
+<h3>玩法五：用它观察价格变化，控制长期成本</h3>
+<p><strong>怎么做</strong>：每月固定一天记录常用模型的单价；把上月账单按模型拆开，看哪个最费钱；对高价模型只保留必要场景，其余换性价比款。</p>
+<p><strong>产出</strong>：一份成本台账。</p>
+<p><strong>耗时</strong>：每月半小时。</p>
+<p><strong>适合谁</strong>：调用量大、账单开始变重的人。</p>
+<p>风险提示：价格页面会调整，记录要带日期，别拿旧价做新预算。</p>
 <h2>从哪个玩法开始</h2>
-<p>先用玩法 1 跑通一次完整流程，确认你能拿到可用结果；再挑一个你本周真要交的东西，用玩法 2 或 3 做一遍。剩下的别急着试——OpenRouter 的核心能力是「统一 API 覆盖 700+ 模型」，把这一件事做熟，比什么都试一遍有用。</p>
-<p>判断「跑通了」的标准很朴素：产出能直接给别人看、不用重做一半就算通；反复返工多半是描述或素材不到位。</p>
+<p>先做玩法一。把手上真实的提示词跑一遍，你会立刻知道贵模型贵在哪、便宜模型差在哪。</p>
+<p>第二个做玩法二。用一个零成本的小工具跑通全流程，接口、Key、重试都摸熟了，再谈上线。</p>
 <h2>哪些任务别指望它做</h2>
-<ul><li>部分模型有区域限制</li><li>免费档限速明显</li><li>需要你签字负责的判断：合同条款、医疗建议、法律结论，它只能辅助</li><li>需要真实身份与资质的场景：官方申报、实名认证材料</li><li>你不愿意公开的内容：涉及客户隐私、未公开的商业数据，先脱敏</li></ul>
+<ul><li>开箱即用的对话界面。</li><li>在国内网络环境下稳定访问全部模型。</li><li>替你做模型能力的最终判断。</li><li>无限量的免费调用。</li><li>数据合规层面的兜底担保。</li></ul>
 <h2>常见问题</h2>
-<p><strong>免费能用吗？</strong></p>
-<p>有 25 个以上免费模型，免费档每天约 50 次请求。</p>
-<p><strong>这 5 个玩法要付费才能做吗？</strong></p>
-<p>大部分玩法在免费额度内就能验证一次，是否要继续取决于你多快用完额度（当前为「25+ 免费模型，免费档每日 50 次请求」）。先用玩法 1 和玩法 2 各做一遍再决定，别一上手就买年付。</p>
+<p><strong>问：一定要绑卡吗？</strong><br>免费模型可直接用，付费模型需充值，具体规则以官网为准。</p>
+<p><strong>问：免费档够日常用吗？</strong><br>每天五十次请求，做个人试验够，做产品不够，具体额度以官网为准。</p>
+<p><strong>问：和 Poe、fal.ai 怎么选？</strong><br>要统一接口与横向比价，OpenRouter 最直接；要现成的对话界面和订阅制，Poe 更省事；要做图像与视频类模型调用，fal.ai 更专。</p>
 <h2>本文涉及的工具</h2>
-<ul><li><a href="../../tools/openrouter/">OpenRouter 工具页与免费额度</a></li><li><a href="../../articles/tool-openrouter/">OpenRouter 怎么用：从注册到第一份成果</a></li></ul>
+<ul><li><a href="/tools/openrouter/">OpenRouter</a>：多模型统一入口，本篇主角。</li><li><a href="/articles/tool-openrouter/">OpenRouter 上手教程</a>：从建 Key 到比价的完整流程。</li><li><a href="/tools/poe/">Poe</a>：现成对话界面的对照选择。</li></ul>
 <h2>接着读这几篇</h2>
-<ul><li><a href="../../rankings/code/">编程开发排行榜</a>：同类工具座次与评分明细</li><li><a href="../../rankings/method/">评分方法与权重</a></li><li><a href="../../online/tool-finder/">AI 工具选择器</a></li><li><a href="../../articles/">全部玩法清单</a></li></ul>
+<ul><li><a href="/rankings/code/">编程开发工具排行</a>：同类工具横向对比。</li><li><a href="/articles/ai-tool-choose/">怎么挑一个真正适合自己的 AI 工具</a>：先定场景再选工具。</li><li><a href="/articles/free-ai-tools/">不花钱也能用的 AI 工具清单</a>：免费档能撑到什么程度。</li></ul>
     </article>
 
     <div class="article-tools">
@@ -162,8 +168,8 @@
     </div>
 
     <nav class="prev-next" aria-label="上一篇下一篇">
-      <a href="../../articles/use-paperpal/"><span>上一篇</span>普通人用 Paperpal 能做什么？5 个可以直接照做的玩法</a>
-      <a href="../../articles/vs-yuanqi-fastgpt/"><span>下一篇</span>腾讯元器还是 FastGPT？按场景给结论</a>
+      <a href="../../articles/use-opusclip/"><span>上一篇</span>普通人用 OpusClip 能做什么？5 个可以直接照做的玩法</a>
+      <a href="../../articles/use-ollama/"><span>下一篇</span>普通人用 Ollama 能做什么？5 个可以直接照做的玩法</a>
     </nav>
 
     <div class="article-related">
