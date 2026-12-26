@@ -2035,6 +2035,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://maopaoweic.top/articles/use-ollama/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://maopaoweic.top/articles/use-novelai/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
@@ -2047,6 +2053,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://maopaoweic.top/articles/use-notebooklm/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://maopaoweic.top/articles/use-nightcafe/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
@@ -2054,6 +2066,12 @@
   </url>
   <url>
     <loc>https://maopaoweic.top/articles/use-napkin/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maopaoweic.top/articles/use-nadouai/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2096,6 +2114,18 @@
   </url>
   <url>
     <loc>https://maopaoweic.top/articles/use-microsoft-copilot/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maopaoweic.top/articles/use-miaohua/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://maopaoweic.top/articles/use-mianshiya/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -5151,36 +5181,6 @@
   <url>
     <loc>https://maopaoweic.top/articles/vs-coze-fastgpt/</loc>
     <lastmod>2026-12-11</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maopaoweic.top/articles/use-ollama/</loc>
-    <lastmod>2026-11-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maopaoweic.top/articles/use-notebooklm/</loc>
-    <lastmod>2026-11-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maopaoweic.top/articles/use-nadouai/</loc>
-    <lastmod>2026-11-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maopaoweic.top/articles/use-miaohua/</loc>
-    <lastmod>2026-11-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://maopaoweic.top/articles/use-mianshiya/</loc>
-    <lastmod>2026-11-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>

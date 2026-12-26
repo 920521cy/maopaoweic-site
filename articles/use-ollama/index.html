@@ -32,7 +32,7 @@
 <link rel="stylesheet" href="../../assets/v2/css/base.css">
 <link rel="stylesheet" href="../../assets/v2/css/components.css">
 <link rel="stylesheet" href="../../assets/v2/css/pages.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"普通人用 Ollama 能做什么？5 个可以直接照做的玩法","description":"Ollama 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。","datePublished":"2026-11-10","dateModified":"2026-11-10","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/use-ollama/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"普通人用 Ollama 能做什么？5 个可以直接照做的玩法","description":"Ollama 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。","datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"zh-CN","author":{"@type":"Organization","name":"冒泡维C"},"publisher":{"@type":"Organization","name":"冒泡维C"},"mainEntityOfPage":"https://maopaoweic.top/articles/use-ollama/"}</script>
 </head>
 <body id="top">
 
@@ -84,7 +84,7 @@
     <p class="page-head__sub">Ollama 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</p>
     <div class="row-article__meta article-meta">
       <a class="tag-type" href="../../articles/type/playbook/">玩法清单</a>
-      <span>2026 年 11 月 10 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>5 分钟读完</span>
+      <span>2026 年 12 月 26 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
     </div>
   </div>
 </div>
@@ -93,52 +93,58 @@
   <div class="wrap-wide wrap-read">
     <article class="prose">
       <h2>要点速览</h2>
-<ul><li><strong>一句话</strong>：一条命令跑本地大模型</li><li><strong>免费额度</strong>：本地运行免费无限制</li><li><strong>付费方案</strong>：云端模型按 token 计费</li><li><strong>支持平台</strong>：desktop / api / self-host</li><li><strong>适合</strong>：要离线跑模型的开发者、在意数据不出本机的技术人</li></ul>
-<p>Ollama 不是只能干一件事。一条命令跑本地大模型。5 个玩法，从最轻的开始：每个都告诉你做什么、得到什么、花多久。</p>
-<p><strong>动手之前</strong>：安装后 ollama run 模型名。账号和基础设置一次搞定，接下来 5 个玩法无需重复操作。</p>
+<ul><li>装好之后一行命令就能拉下模型并跑起来。</li><li>没有独立显卡也能跑小模型，量化版本对低配友好。</li><li>接口兼容主流云服务的格式，自己写的程序能直接换成本地。</li><li>本地运行免费，没有次数与额度限制。</li><li>速度取决于显卡，小模型的能力与云端差距明显。</li></ul>
 <h2>为什么普通人值得试这个工具</h2>
-<p>它最值钱的地方不是「什么都能做」，而是这几点能力：一行命令拉取与运行模型；兼容 OpenAI 接口，便于替换；支持量化模型，低配也能跑。对非专业用户，这是最实际的一点：先看到结果，再决定要不要为它花钱。</p>
-<p>第一次总是最慢的，做过两三次之后你会发现它比自己从零动手快得多。</p>
+<p>用云端模型有两个绕不过去的顾虑：一是资料上传，合同、病历、内部文档，很多人不愿意往外发；二是费用，用得多了账单不好看。</p>
+<p>Ollama 把模型搬到你自己机器上。装完后一条命令拉下来，本地跑，资料不出硬盘，也没有按次计费这回事。对处理敏感文本的人来说，这一条就够了。</p>
+<p>第二层价值是接口兼容。你原来写好的程序调用云端接口，把地址一换就接本地模型，代码几乎不用改。想做离线版本、想省钱做压力测试，都是这个路径。</p>
+<p>本地部署还有一个长期好处：模型、提示词、数据都在自己手上，换服务商不用重新迁移，也不担心某天接口涨价或下线。对要做长期项目的个人和小团队，这种确定性值钱。</p>
+<p>另一个变化在心理上。云端按次计费时，你会下意识省着用，一个问题反复斟酌才敢发。本地没有这种心理成本，试错变便宜，反而更愿意做实验。</p>
+<p>短板要认：速度取决于显卡，机器一般时一次回答要等几秒到几十秒；小模型的能力与云端有明显差距，复杂推理容易糊。所以它适合日常轻量问答与离线场景，不适合拿来做高质量长文写作。</p>
 <h2>5 个可以直接照做的玩法</h2>
-<h3>玩法 1：定位一个 bug</h3>
-<p><strong>怎么做</strong>：给出报错全文、复现步骤、相关代码；要求先列 3 个可能原因再逐个验证；只改它验证通过的那个。</p>
-<p><strong>产出</strong>：一个修复补丁　　<strong>耗时</strong>：约 25 分钟</p>
-<p><strong>适合</strong>：第一次用这个工具、想先跑通流程的人</p>
-<blockquote><p>别让它一次改十个文件，改动越小越好回滚</p></blockquote>
-<h3>玩法 2：重构一段函数</h3>
-<p><strong>怎么做</strong>：贴入函数并说明输入输出约束；要求保持行为不变、拆分职责；对比重构前后测试结果。</p>
-<p><strong>产出</strong>：一段更易读的代码　　<strong>耗时</strong>：约 20 分钟</p>
-<p><strong>适合</strong>：本周就要交东西、需要一个能直接用的成品的人</p>
-<blockquote><p>没有测试就别重构，先补测试</p></blockquote>
-<h3>玩法 3：写一条 SQL</h3>
-<p><strong>怎么做</strong>：说清表结构、字段含义、要什么结果；要求给出 SQL 并解释每个条件；在只读库上先跑一次。</p>
-<p><strong>产出</strong>：一条可用的查询　　<strong>耗时</strong>：约 8 分钟</p>
-<p><strong>适合</strong>：已经有固定需求、想把流程做成模板反复用的人</p>
-<blockquote><p>涉及删除更新，先在事务里试</p></blockquote>
-<h3>玩法 4：生成并解释正则</h3>
-<p><strong>怎么做</strong>：给出要匹配与要排除的样例；要求给出正则并逐段解释；用边界样例测一遍。</p>
-<p><strong>产出</strong>：一条可维护的正则　　<strong>耗时</strong>：约 6 分钟</p>
-<p><strong>适合</strong>：手里有现成素材、想快速验证效果值不值得付费的人</p>
-<blockquote><p>正则容易过度匹配，边界样例必须测</p></blockquote>
-<h3>玩法 5：解释一条报错</h3>
-<p><strong>怎么做</strong>：贴完整堆栈，不要只贴最后一行；要求按「原因—影响—修法」回答；改完再跑确认。</p>
-<p><strong>产出</strong>：一个明确的修复方向　　<strong>耗时</strong>：约 8 分钟</p>
-<p><strong>适合</strong>：愿意多试一轮、想把这个工具用到上限的人</p>
-<blockquote><p>版本差异会导致答案不对，报上版本号</p></blockquote>
+<h3>玩法一：本地跑一个小模型做日常问答</h3>
+<p><strong>怎么做</strong>：先装客户端，再选一个参数量小的量化模型；第一次拉取会下载几个 G，耐心等；跑通后先用它做翻译、改写这类轻任务，摸清速度。</p>
+<p><strong>产出</strong>：一个可离线使用的问答工具。</p>
+<p><strong>耗时</strong>：首次二十分钟。</p>
+<p><strong>适合谁</strong>：不想把资料上传、又常用 AI 的人。</p>
+<p>风险提示：回答质量与小模型上限有关，别指望它写长报告。</p>
+<h3>玩法二：把自己的程序接到本地模型</h3>
+<p><strong>怎么做</strong>：把接口地址改成本机端口，模型名换成本地名字；先跑一个最简单的请求验证连通；超时时间调长一点，本地推理比云端慢。</p>
+<p><strong>产出</strong>：一个不依赖云端的功能。</p>
+<p><strong>耗时</strong>：半小时。</p>
+<p><strong>适合谁</strong>：写小工具、做内部系统的人。</p>
+<p>风险提示：并发一高就排队，别把多人共用系统直接接上去。</p>
+<h3>玩法三：在低配机上把量化模型跑起来</h3>
+<p><strong>怎么做</strong>：先看显存与内存，选对应量化档位；显存放不下就分到内存，速度会降；跑通后用同一段文本测两次，记录耗时做参考。</p>
+<p><strong>产出</strong>：一台能跑模型的老机器。</p>
+<p><strong>耗时</strong>：四十分钟。</p>
+<p><strong>适合谁</strong>：机器配置一般、又想本地跑的人。</p>
+<p>风险提示：内存吃满会让整台机器卡住，别同时开太多程序。</p>
+<h3>玩法四：做内部资料的离线问答</h3>
+<p><strong>怎么做</strong>：把资料切成小段建索引，检索后再交给本地模型；先只放几十份文档验证效果；答案里标出引用段落，方便核对。</p>
+<p><strong>产出</strong>：一套内网可用的问答。</p>
+<p><strong>耗时</strong>：半天。</p>
+<p><strong>适合谁</strong>：单位内部资料不能出网的岗位。</p>
+<p>风险提示：检索质量决定回答质量，切分方式要反复调。</p>
+<h3>玩法五：用脚本批量处理文本</h3>
+<p><strong>怎么做</strong>：把要处理的文本按行读入，逐条请求本地接口；写好失败重试与断点续跑；先跑十条看输出格式对不对，再放全量。</p>
+<p><strong>产出</strong>：一批处理好的文本。</p>
+<p><strong>耗时</strong>：按量而定。</p>
+<p><strong>适合谁</strong>：要做清洗、归类、摘要的开发者。</p>
+<p>风险提示：批量跑会长时间占满显卡，别在办公时间做。</p>
 <h2>从哪个玩法开始</h2>
-<p>从玩法 1 开始，跑通后直接上玩法 2 做真活；一次试五个只会都停在半成品——Ollama 的核心能力是「一行命令拉取与运行模型」，把这一件事做熟，比什么都试一遍有用。</p>
-<p>只要产出能过你自己的工作标准，这条流程就算立住了；过不了，先改输入再怪工具。</p>
+<p>先做玩法一。装好跑通，你对速度与质量有直观感受，后面所有判断都基于这个体感。</p>
+<p>第二个做玩法二。接口一换，你原来写的功能立刻多了一个离线版本，投入产出比最高，也最能看出它的稳定性。</p>
 <h2>哪些任务别指望它做</h2>
-<ul><li>本地速度取决于显卡</li><li>小模型能力与云端差距明显</li><li>需要你签字负责的判断：合同条款、医疗建议、法律结论，它只能辅助</li><li>需要真实身份与资质的场景：官方申报、实名认证材料</li><li>你不愿意公开的内容：涉及客户隐私、未公开的商业数据，先脱敏</li></ul>
+<ul><li>高质量的长文写作与复杂推理。</li><li>多人高并发共用。</li><li>需要联网检索实时信息。</li><li>手机端的完整部署体验。</li><li>替代云端模型的所有场景，它只是补充。</li></ul>
 <h2>常见问题</h2>
-<p><strong>没有独立显卡能跑吗？</strong></p>
-<p>能跑小参数模型，速度慢，体验受限。</p>
-<p><strong>这 5 个玩法要付费才能做吗？</strong></p>
-<p>先免费验证：额度为「本地运行免费无限制」，做两三个玩法基本够。确认能替我省时间，再考虑付费档。</p>
+<p><strong>问：真的完全免费吗？</strong><br>本地运行免费且不限次数，成本体现在电费与硬件上，具体版本与模型以官网为准。</p>
+<p><strong>问：必须有好显卡吗？</strong><br>不一定。小参数模型与量化版本在普通机器上也能跑，只是速度慢，做轻量问答完全够用。</p>
+<p><strong>问：和 Chatbox AI、Cherry Studio 怎么选？</strong><br>要命令行起服务、给程序调接口，Ollama 更专业；要在桌面端直接对话用本地模型，Chatbox 更好上手；要管理多个模型与会话，Cherry Studio 更完整。</p>
 <h2>本文涉及的工具</h2>
-<ul><li><a href="../../tools/ollama/">Ollama 工具页与免费额度</a></li><li><a href="../../articles/tool-ollama/">Ollama 怎么用：从注册到第一份成果</a></li></ul>
+<ul><li><a href="/tools/ollama/">Ollama</a>：本地模型运行，本篇主角。</li><li><a href="/articles/tool-ollama/">Ollama 上手教程</a>：从安装到接入的完整流程。</li><li><a href="/tools/chatbox/">Chatbox AI</a>：桌面对话界面的对照选择。</li></ul>
 <h2>接着读这几篇</h2>
-<ul><li><a href="../../rankings/code/">编程开发排行榜</a>：同类工具座次与评分明细</li><li><a href="../../rankings/method/">评分方法与权重</a></li><li><a href="../../online/tool-finder/">AI 工具选择器</a></li><li><a href="../../articles/">全部玩法清单</a></li></ul>
+<ul><li><a href="/rankings/code/">编程开发工具排行</a>：同类工具横向对比。</li><li><a href="/articles/ai-tool-choose/">怎么挑一个真正适合自己的 AI 工具</a>：先定场景再选工具。</li><li><a href="/articles/free-ai-tools/">不花钱也能用的 AI 工具清单</a>：免费档能撑到什么程度。</li></ul>
     </article>
 
     <div class="article-tools">
@@ -162,8 +168,8 @@
     </div>
 
     <nav class="prev-next" aria-label="上一篇下一篇">
-      <a href="../../articles/use-openrouter/"><span>上一篇</span>普通人用 OpenRouter 能做什么？5 个可以直接照做的玩法</a>
-      <a href="../../articles/use-notebooklm/"><span>下一篇</span>普通人用 NotebookLM 能做什么？5 个可以直接照做的玩法</a>
+      <a href="../../articles/use-opusclip/"><span>上一篇</span>普通人用 OpusClip 能做什么？5 个可以直接照做的玩法</a>
+      <a href="../../articles/use-novelai/"><span>下一篇</span>普通人用 NovelAI 能做什么？5 个可以直接照做的玩法</a>
     </nav>
 
     <div class="article-related">
