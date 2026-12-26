@@ -300,7 +300,12 @@
 - [普通人用 You.com 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-you/)：You.com 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用 YOO 简历能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-yoo/)：YOO 简历的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用影刀 RPA 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-yingdao/)：影刀 RPA 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用文心一格能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-yige/)：文心一格的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用秘塔写作猫能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-xiezuocat/)：秘塔写作猫的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用小云雀AI 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-xiaoyunque/)：小云雀AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用小米 AI 眼镜 Pro 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-xiaomi-ai-glasses-pro/)：小米 AI 眼镜 Pro 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用仙宫云能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-xiangongyun/)：仙宫云的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
+- [普通人用小红书点点能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-xhsdiandian/)：小红书点点的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用悟空能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-wukongagent/)：悟空的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用无界AI 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-wujie/)：无界AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用超级简历能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-wondercv/)：超级简历的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
@@ -891,11 +896,6 @@
 - [Dify 还是 FastGPT？按场景给结论](https://maopaoweic.top/articles/vs-dify-fastgpt/)：Dify 与 FastGPT 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [扣子 Coze 还是腾讯元器？按场景给结论](https://maopaoweic.top/articles/vs-coze-yuanqi/)：扣子 Coze 与 腾讯元器 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [扣子 Coze 还是 FastGPT？按场景给结论](https://maopaoweic.top/articles/vs-coze-fastgpt/)：扣子 Coze 与 FastGPT 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
-- [普通人用文心一格能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-yige/)：文心一格的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用小云雀AI 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-xiaoyunque/)：小云雀AI 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用小米 AI 眼镜 Pro 能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-xiaomi-ai-glasses-pro/)：小米 AI 眼镜 Pro 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用仙宫云能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-xiangongyun/)：仙宫云的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
-- [普通人用小红书点点能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-xhsdiandian/)：小红书点点的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用朱雀AI检测能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-zhuque/)：朱雀AI检测的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 - [普通人用职得AI简历能做什么？5 个可以直接照做的玩法](https://maopaoweic.top/articles/use-zdjianli/)：职得AI简历的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。
 
