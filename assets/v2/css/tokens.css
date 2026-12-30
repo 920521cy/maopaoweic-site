@@ -23,6 +23,15 @@
   --bg-soft: #F7F8FA;
   --bg-tint: #FFF7F1;
 
+  /* ---------- 面与实体（供明暗切换） ---------- */
+  --surface: #FFFFFF;        /* 卡片、输入框、面板的底 */
+  --surface-2: #FAFBFC;      /* 次级底：表头、条纹 */
+  --ink-solid: #0B1220;      /* 深色实体：主按钮面、代码块、深色面板 */
+  --ink-solid-hover: #16233B;
+  --on-brand: #FFFFFF;       /* 品牌色块上的字 */
+  --line-strong: #D8DEE8;    /* 比 --line 更实的描边 */
+  --muted-2: #8A93A2;        /* 三级文字：占位符、辅助说明 */
+
   /* ---------- 语义 ---------- */
   --link: #0B57D0;
   --link-hover: #0842A0;

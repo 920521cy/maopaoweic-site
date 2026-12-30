@@ -164,11 +164,11 @@ export function renderPage({
   const ogAlt = section === "home" ? "冒泡维C · AI 工具导航与实践平台" : fullTitle;
 
   return `<!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="${isApp ? "#15171d" : "#0B1220"}">
+<meta name="theme-color" content="#15171d">
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(description)}">
 ${noindex ? '<meta name="robots" content="noindex,follow">' : '<meta name="robots" content="index,follow">'}
@@ -197,6 +197,7 @@ ${path === "index.html" ? '<meta name="baidu-site-verification" content="codeva-
 <link rel="stylesheet" href="${base}assets/v2/css/base.css">
 <link rel="stylesheet" href="${base}assets/v2/css/components.css">
 <link rel="stylesheet" href="${base}assets/v2/css/pages.css">
+<link rel="stylesheet" href="${base}assets/v2/css/theme-dark.css">
 ${isApp ? `<link rel="stylesheet" href="${base}assets/v2/css/app.css">\n` : ""}${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>` : ""}
 </head>
 <body id="top"${isApp ? ' class="app-body"' : bodyClass ? ` class="${bodyClass}"` : ""}>

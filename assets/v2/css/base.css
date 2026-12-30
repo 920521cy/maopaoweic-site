@@ -171,7 +171,7 @@ pre code { background: none; border: 0; padding: 0; }
   left: var(--s-4);
   top: -60px;
   z-index: 999;
-  background: var(--ink);
+  background: var(--ink-solid);
   color: #fff;
   padding: 10px 16px;
   border-radius: var(--r-md);
@@ -183,7 +183,7 @@ pre code { background: none; border: 0; padding: 0; }
    演示页专用（正式页面不使用）
    ========================================================================== */
 .demo-bar {
-  background: var(--ink);
+  background: var(--ink-solid);
   color: rgba(255, 255, 255, 0.82);
   font-size: var(--fs-meta);
 }
@@ -247,16 +247,16 @@ pre code { background: none; border: 0; padding: 0; }
     #FAFBFC 20px
   );
 }
-.frame--white { background: #fff; }
+.frame--white { background: var(--surface); }
 .frame__label {
   display: block;
   font-family: var(--font-mono);
   font-size: 11.5px;
   letter-spacing: 0.02em;
-  color: #8A93A2;
+  color: var(--muted-2);
   margin-bottom: var(--s-3);
   padding-bottom: var(--s-2);
-  border-bottom: 1px dashed #E2E7EF;
+  border-bottom: 1px dashed var(--line-strong);
 }
 .frame + .frame { margin-top: var(--s-5); }
 
@@ -283,7 +283,7 @@ pre code { background: none; border: 0; padding: 0; }
   border: 1px solid var(--line);
   border-radius: var(--r-card);
   overflow: hidden;
-  background: #fff;
+  background: var(--surface);
 }
 .token__swatch { height: 58px; }
 .token__body { padding: 10px 12px; }

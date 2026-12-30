@@ -6,8 +6,10 @@
 - 技术栈：纯 HTML / CSS / 原生 JavaScript；`src/build.mjs` 零依赖生成页面
 - 页面规模：1040 个生成页面（252 个工具详情、分类总览 + 8 个分类、606 篇教程、5 个在线工具、19 个榜单 + 评分方法、4 个专题、6 个案例、24 个标签页、提交收录页）
 - 覆盖对标站：`myaizhinan.com` 的 170 个工具已 100% 覆盖（153 个同名 + 17 个别名映射到本站既有页），sitemap 937 条
-- 设计系统：`assets/v2/css/{tokens,base,components,pages}.css`，品牌橙 `#F97316` + 墨黑 `#0B1220`
-- 工作台皮肤：`assets/v2/css/app.css`（暗色 `#15171d` + 金色 `#f5af38`，只在 `body.app-body` 生效，不影响亮色内页），交互在 `assets/v2/js/app-shell.js`；改版计划见 `docs/REBRAND-PLAN.md`
+- 设计系统：`assets/v2/css/{tokens,base,components,pages}.css`，令牌层可整体定明暗，**默认暗色**
+- 全局暗色：`assets/v2/css/theme-dark.css`（底 `#15171d` / 面 `#1a1a1a` / 描边 `#2a2f38` / 强调金 `#f5af38`），1042 个设计系统页面全部接入；13 个旧壳页面（登录、支付、后台、旧 `style.css` 页）自带配色，不受影响
+- 可切换令牌：`--surface`、`--surface-2`、`--ink-solid`、`--ink-solid-hover`、`--on-brand`、`--line-strong`、`--muted-2`；样式表不再写死白底/深底（审计会查）
+- 工作台皮肤：`assets/v2/css/app.css`，只在 `body.app-body` 生效，交互在 `assets/v2/js/app-shell.js`；改版计划与进度见 `docs/REBRAND-PLAN.md`
 - 吉祥物：「VC 泡」（`src/lib/mascot.mjs`，内联 SVG，无外部图片依赖）
 - 微信：`Lg101369`
 - 交易：由外部自动发货平台处理
