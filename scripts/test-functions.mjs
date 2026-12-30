@@ -54,6 +54,13 @@ const { onRequest: orders } = await importNamespace("../functions/api/orders.js"
 const { onRequest: orderDetail } = await importNamespace("../functions/api/orders/[id].js");
 const { onRequest: products } = await importNamespace("../functions/api/products.js");
 const { onRequest: productDetail } = await importNamespace("../functions/api/products/[slug].js");
+const { onRequest: registerUser } = await importNamespace("../functions/api/auth/register.js");
+const { onRequest: loginUser } = await importNamespace("../functions/api/auth/login.js");
+const { onRequest: logoutUser } = await importNamespace("../functions/api/auth/logout.js");
+const { onRequest: currentUser } = await importNamespace("../functions/api/auth/me.js");
+const { onRequest: pointsLedgerApi } = await importNamespace("../functions/api/points/ledger.js");
+const { onRequest: redeemCode } = await importNamespace("../functions/api/redeem.js");
+const { onRequest: adminPointsCodes } = await importNamespace("../functions/api/admin/points-codes.js");
 const { json } = await importNamespace("../functions/shared/api-response.js");
 
 const PAY_URL = "https://pay.ldxp.cn/shop/TYZ9LG9R";
@@ -62,7 +69,7 @@ const ADMIN_KEY = "runtime-test-key";
 const readJson = async (response) => JSON.parse(await response.text());
 const request = (path, options = {}) => new Request(`https://example.test${path}`, options);
 
-const createDb = ({ allResults = [], firstResult = null, error = null } = {}) => {
+const createDb = ({ allResults = [], firstResult = null, error = null, runChanges = 1 } = {}) => {
   const calls = [];
   const db = {
     calls,
@@ -88,10 +95,14 @@ const createDb = ({ allResults = [], firstResult = null, error = null } = {}) =>
         },
         async run() {
           call.operation = "run";
-          return { success: true };
+          return { success: true, meta: { changes: runChanges } };
         }
       };
       return statement;
+    },
+    async batch(statements) {
+      calls.push({ sql: "BATCH", bindings: [], operation: "batch", size: statements.length });
+      return statements.map(() => ({ success: true }));
     }
   };
 
@@ -472,6 +483,276 @@ for (const handler of [adminMarkPaid, adminReserveCard, adminShipOrder]) {
   assert.ok(insertCall, "Draft creation should execute an INSERT");
   assert.equal(insertCall.bindings[10], "draft");
   assert.equal(insertCall.bindings[5], 19);
+}
+
+/* ---------------- 第 7 批：账号、会话与积分 ---------------- */
+const authShared = await importNamespace("../functions/shared/auth.js");
+const JSON_HEADERS = { "Content-Type": "application/json" };
+
+{
+  const formPost = await registerUser({
+    request: request("/api/auth/register", {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: "email=a@b.com"
+    }),
+    env: { DB: createDbTrap() }
+  });
+  assert.equal(formPost.status, 415);
+
+  const crossSite = await registerUser({
+    request: request("/api/auth/register", {
+      method: "POST",
+      headers: { ...JSON_HEADERS, Origin: "https://evil.example" },
+      body: "{}"
+    }),
+    env: { DB: createDbTrap() }
+  });
+  assert.equal(crossSite.status, 403);
+
+  const wrongMethod = await registerUser({ request: request("/api/auth/register"), env: {} });
+  assert.equal(wrongMethod.status, 405);
+}
+
+{
+  const db = createDb({ firstResult: null });
+  const invalidEmail = await registerUser({
+    request: request("/api/auth/register", {
+      method: "POST",
+      headers: JSON_HEADERS,
+      body: JSON.stringify({ email: "not-an-email", password: "abc12345" })
+    }),
+    env: { DB: db }
+  });
+  assert.equal(invalidEmail.status, 400);
+
+  const weak = await registerUser({
+    request: request("/api/auth/register", {
+      method: "POST",
+      headers: JSON_HEADERS,
+      body: JSON.stringify({ email: "a@b.com", password: "12345678" })
+    }),
+    env: { DB: db }
+  });
+  assert.equal(weak.status, 400);
+
+  const taken = await registerUser({
+    request: request("/api/auth/register", {
+      method: "POST",
+      headers: JSON_HEADERS,
+      body: JSON.stringify({ email: "a@b.com", password: "abc12345" })
+    }),
+    env: { DB: createDb({ firstResult: { id: "u_1" } }) }
+  });
+  assert.equal(taken.status, 409);
+}
+
+{
+  const db = createDb({ firstResult: null });
+  const response = await registerUser({
+    request: request("/api/auth/register", {
+      method: "POST",
+      headers: JSON_HEADERS,
+      body: JSON.stringify({ email: "New@Example.com", password: "abc12345", nickname: "阿伟" })
+    }),
+    env: { DB: db }
+  });
+  const body = await assertStatus(response, 200);
+  const cookie = response.headers.get("set-cookie") || "";
+
+  assert.equal(body.user.email, "new@example.com", "邮箱应统一小写后入库");
+  assert.equal(body.user.points, 0);
+  assert.match(cookie, /mpvc_session=/);
+  assert.match(cookie, /HttpOnly/);
+  assert.match(cookie, /SameSite=Lax/);
+  assert.match(cookie, /Secure/);
+
+  const insert = db.calls.find((call) => /INSERT INTO users/.test(call.sql));
+  assert.ok(insert, "注册应写入 users");
+  assert.doesNotMatch(String(insert.bindings[3]), /abc12345/, "库里不能存明文密码");
+  assert.match(String(insert.bindings[3]), /^pbkdf2\$/);
+  assert.ok(db.calls.some((call) => /INSERT INTO sessions/.test(call.sql)), "注册后应直接建会话");
+}
+
+{
+  const stored = await authShared.hashPassword("abc12345");
+  const baseRow = {
+    id: "u_1",
+    email: "a@b.com",
+    nickname: null,
+    password_hash: stored,
+    points: 10,
+    status: "active",
+    failed_count: 0,
+    locked_until: null
+  };
+  const login = (password, row, db) => loginUser({
+    request: request("/api/auth/login", {
+      method: "POST",
+      headers: JSON_HEADERS,
+      body: JSON.stringify({ email: "a@b.com", password })
+    }),
+    env: { DB: db || createDb({ firstResult: row }) }
+  });
+
+  const okResponse = await login("abc12345", baseRow);
+  const okBody = await assertStatus(okResponse, 200);
+  assert.equal(okBody.user.points, 10);
+  assert.match(okResponse.headers.get("set-cookie") || "", /mpvc_session=/);
+
+  const wrongDb = createDb({ firstResult: baseRow });
+  const wrong = await login("abc99999", baseRow, wrongDb);
+  assert.equal(wrong.status, 401);
+  const failUpdate = wrongDb.calls.find((call) => /UPDATE users SET failed_count/.test(call.sql));
+  assert.ok(failUpdate, "登录失败要累计次数");
+  assert.equal(failUpdate.bindings[0], 1);
+
+  const locked = await login("abc12345", {
+    ...baseRow,
+    failed_count: 8,
+    locked_until: new Date(Date.now() + 600000).toISOString()
+  });
+  assert.equal(locked.status, 429);
+
+  const missing = await login("abc12345", null, createDb({ firstResult: null }));
+  assert.equal(missing.status, 401);
+  const leaked = await missing.text();
+  assert.doesNotMatch(leaked, /邮箱不存在|未注册/, "不能泄露邮箱是否已注册");
+}
+
+{
+  const anonymous = await currentUser({ request: request("/api/auth/me"), env: { DB: createDbTrap() } });
+  const anonymousBody = await assertStatus(anonymous, 200);
+  assert.equal(anonymousBody.user, null);
+
+  const sessionRow = {
+    session_id: "s_1",
+    expires_at: new Date(Date.now() + 86400000).toISOString(),
+    user_id: "u_1",
+    email: "a@b.com",
+    nickname: null,
+    points: 7,
+    status: "active"
+  };
+  const logged = await currentUser({
+    request: request("/api/auth/me", { headers: { Cookie: `mpvc_session=${"x".repeat(43)}` } }),
+    env: { DB: createDb({ firstResult: sessionRow }) }
+  });
+  const loggedBody = await assertStatus(logged, 200);
+  assert.equal(loggedBody.user.points, 7);
+
+  const expired = await currentUser({
+    request: request("/api/auth/me", { headers: { Cookie: `mpvc_session=${"y".repeat(43)}` } }),
+    env: { DB: createDb({ firstResult: { ...sessionRow, expires_at: "2000-01-01T00:00:00.000Z" } }) }
+  });
+  const expiredBody = await assertStatus(expired, 200);
+  assert.equal(expiredBody.user, null, "过期会话按未登录处理");
+}
+
+{
+  const ledgerDenied = await pointsLedgerApi({ request: request("/api/points/ledger"), env: { DB: createDbTrap() } });
+  assert.equal(ledgerDenied.status, 401);
+
+  const redeemDenied = await redeemCode({
+    request: request("/api/redeem", { method: "POST", headers: JSON_HEADERS, body: "{}" }),
+    env: { DB: createDbTrap() }
+  });
+  assert.equal(redeemDenied.status, 401);
+
+  const logout = await logoutUser({
+    request: request("/api/auth/logout", { method: "POST", headers: JSON_HEADERS, body: "{}" }),
+    env: { DB: createDbTrap() }
+  });
+  const logoutBody = await assertStatus(logout, 200);
+  assert.equal(logoutBody.ok, true);
+  assert.match(logout.headers.get("set-cookie") || "", /Max-Age=0/);
+}
+
+{
+  const sessionRow = {
+    session_id: "s_1",
+    expires_at: new Date(Date.now() + 86400000).toISOString(),
+    user_id: "u_1",
+    email: "a@b.com",
+    nickname: null,
+    points: 0,
+    status: "active"
+  };
+  const cookie = { Cookie: `mpvc_session=${"z".repeat(43)}` };
+  const firstResult = (call) => {
+    if (/FROM sessions/.test(call.sql)) return sessionRow;
+    if (/FROM points_codes/.test(call.sql)) return { id: "pc_1", points: 50, status: "available" };
+    if (/FROM users/.test(call.sql)) return { points: 50 };
+    return null;
+  };
+  const redeem = (db, code) => redeemCode({
+    request: request("/api/redeem", {
+      method: "POST",
+      headers: { ...JSON_HEADERS, ...cookie },
+      body: JSON.stringify({ code })
+    }),
+    env: { DB: db }
+  });
+
+  const db = createDb({ firstResult });
+  const body = await assertStatus(await redeem(db, "mpvc-abcd-efgh-jklm"), 200);
+  assert.equal(body.added, 50);
+  assert.equal(body.balance, 50);
+
+  const claim = db.calls.find((call) => /UPDATE points_codes/.test(call.sql) && /status = 'available'/.test(call.sql));
+  assert.ok(claim, "卡密必须带 status='available' 条件抢占");
+  assert.ok(db.calls.some((call) => call.operation === "batch" && call.size === 2), "加积分与写流水应同批执行");
+
+  const used = await redeem(createDb({ firstResult, runChanges: 0 }), "mpvc-abcd-efgh-jklm");
+  assert.equal(used.status, 409, "抢占失败要按已使用返回");
+
+  const badFormat = await redeem(createDb({ firstResult }), "123");
+  assert.equal(badFormat.status, 400);
+}
+
+{
+  const noKey = await adminPointsCodes({
+    request: request("/api/admin/points-codes", { method: "GET" }),
+    env: { ADMIN_API_KEY: ADMIN_KEY, DB: createDbTrap() }
+  });
+  assert.equal(noKey.status, 401);
+
+  const stats = await adminPointsCodes({
+    request: request("/api/admin/points-codes", { method: "GET", headers: { "x-admin-key": ADMIN_KEY } }),
+    env: { ADMIN_API_KEY: ADMIN_KEY, DB: createDb({ firstResult: { available: 3, used: 2, total: 5 } }) }
+  });
+  const statsBody = await assertStatus(stats, 200);
+  assert.equal(statsBody.available, 3);
+  assert.equal(statsBody.total, 5);
+
+  const badCount = await adminPointsCodes({
+    request: request("/api/admin/points-codes", {
+      method: "POST",
+      headers: { ...JSON_HEADERS, "x-admin-key": ADMIN_KEY },
+      body: JSON.stringify({ count: 0, points: 10 })
+    }),
+    env: { ADMIN_API_KEY: ADMIN_KEY, DB: createDb() }
+  });
+  assert.equal(badCount.status, 400);
+
+  const db = createDb();
+  const created = await adminPointsCodes({
+    request: request("/api/admin/points-codes", {
+      method: "POST",
+      headers: { ...JSON_HEADERS, "x-admin-key": ADMIN_KEY },
+      body: JSON.stringify({ count: 2, points: 10, batch: "test" })
+    }),
+    env: { ADMIN_API_KEY: ADMIN_KEY, DB: db }
+  });
+  const createdBody = await assertStatus(created, 200);
+  assert.equal(createdBody.count, 2);
+  assert.equal(createdBody.codes.length, 2);
+  for (const code of createdBody.codes) {
+    assert.match(code, /^MPVC-[A-Z0-9]{4}-[A-Z0-9]{4}-[A-Z0-9]{4}$/);
+  }
+  const batchCall = db.calls.find((call) => call.operation === "batch");
+  assert.ok(batchCall, "生成卡密应一次性批量写入");
+  assert.equal(batchCall.size, 2);
 }
 
 console.log("Functions runtime tests passed.");

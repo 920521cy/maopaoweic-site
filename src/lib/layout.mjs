@@ -110,6 +110,7 @@ const footer = (base, cats) => `<footer class="site-footer">
         <h4>关于</h4>
         <a href="${base}about/">关于本站</a>
         <a href="${base}submit/">提交收录</a>
+        <a href="${base}account/">账号与积分</a>
         <a href="${base}rankings/method/">评分方法</a>
         <a href="${base}about/#sources">内容来源</a>
         <a href="${base}about/#disclaimer">免责声明</a>
@@ -140,6 +141,8 @@ export function renderPage({
   cats = [],
   bodyClass = "",
   script = "",
+  scripts = [],
+  extraCss = [],
   shell = "site"
 }) {
   // 工作台外壳：暗色 + 独立侧栏，不套站点导航与页脚
@@ -198,7 +201,7 @@ ${path === "index.html" ? '<meta name="baidu-site-verification" content="codeva-
 <link rel="stylesheet" href="${base}assets/v2/css/components.css">
 <link rel="stylesheet" href="${base}assets/v2/css/pages.css">
 <link rel="stylesheet" href="${base}assets/v2/css/theme-dark.css">
-${isApp ? `<link rel="stylesheet" href="${base}assets/v2/css/app.css">\n` : ""}${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>` : ""}
+${extraCss.map((item) => `<link rel="stylesheet" href="${base}${item}">`).join("\n")}${extraCss.length ? "\n" : ""}${isApp ? `<link rel="stylesheet" href="${base}assets/v2/css/app.css">\n` : ""}${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>` : ""}
 </head>
 <body id="top"${isApp ? ' class="app-body"' : bodyClass ? ` class="${bodyClass}"` : ""}>
 
@@ -214,7 +217,7 @@ ${footer(base, cats)}
 
 ${drawer(base, active, cats)}`}
 
-${isApp ? "" : `<script src="${base}assets/v2/js/site.js" defer></script>`}${script ? `\n<script src="${base}${script}" defer></script>` : ""}
+${isApp ? "" : `<script src="${base}assets/v2/js/site.js" defer></script>`}${[script, ...scripts].filter(Boolean).map((item) => `\n<script src="${base}${item}" defer></script>`).join("")}
 </body>
 </html>
 `;

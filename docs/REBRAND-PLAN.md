@@ -121,3 +121,11 @@
 4. `maopaoweic.top` 备案状态（涉及生成式 AI 相关表述能否上线）
 
 默认方案（你不回就按这个做）：邮箱+密码 + 后台批量生成卡密 + 只做卡密不接支付。
+
+### 第 7 批 · 账号与积分 ✅（2026-12-30）
+- 迁移 `migrations/0004_users_points.sql`：`users` / `sessions` / `points_ledger` / `points_codes`，配惰性建表兜底
+- 接口：`/api/auth/{register,login,logout,me}`、`/api/points/ledger`、`/api/redeem`、`/api/admin/points-codes`、`/api/account-status`
+- 安全：PBKDF2-HMAC-SHA256 210k、会话只存 token 的 SHA-256、`HttpOnly; Secure; SameSite=Lax` Cookie、写请求只收 JSON + 同源 Origin、登录失败 8 次锁 15 分钟、卡密抢占带 `status='available'` 条件、加积分与写流水同 batch
+- 页面：`/account/`（登录/注册/兑换/流水，noindex + no-store，不进 sitemap）与 robots 屏蔽
+- 工作台顶栏改为真实余额，未登录显示「登录 / 注册」
+- 测试：`scripts/test-functions.mjs` 覆盖跨站拒绝、弱密码、重复注册、锁定、过期会话、越权、卡密抢占失败、后台生成卡密，全部通过

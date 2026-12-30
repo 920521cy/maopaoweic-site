@@ -71,3 +71,56 @@ ADMIN_API_KEY=change-me-in-cloudflare
 ```
 
 这里的值只是示例，不要提交或公开真实后台口令。配置完成后需要重新部署 Pages，新的环境变量才会在 Functions 中生效。
+
+## 6. 账号与积分模块（2026-12-30 起）
+
+第 7 批新增 4 张表，迁移文件为 `migrations/0004_users_points.sql`：
+
+- `users`：邮箱、PBKDF2 派生后的密码、积分余额、登录失败计数与锁定时间
+- `sessions`：会话（只存 token 的 SHA-256，不存明文 token）
+- `points_ledger`：积分流水，每次变动一条，含变动后余额
+- `points_codes`：积分卡密，只存 SHA-256 与后 6 位掩码
+
+**不需要手工执行 SQL**：`functions/shared/auth.js` 里有惰性建表（`CREATE TABLE IF NOT EXISTS`），
+每个 Functions 实例首次调用时会自动补齐。也可以显式触发一次：
+
+```text
+GET https://maopaoweic.top/api/account-status
+```
+
+预期返回 `{"ok":true,"ready":true,"missing":[]}`；`missing` 非空说明建表失败，需要到 D1 控制台手工执行迁移文件。
+
+### 生成卡密（后台接口，需要 ADMIN_API_KEY）
+
+```bash
+curl -X POST https://maopaoweic.top/api/admin/points-codes \
+  -H "content-type: application/json" \
+  -H "x-admin-key: <你的 ADMIN_API_KEY>" \
+  -d '{"count":10,"points":100,"batch":"2026-12-30"}'
+```
+
+返回体里的 `codes` 是**唯一一次**能看到明文的地方，服务端只留哈希，丢了只能作废重发。
+
+查库存：
+
+```text
+GET https://maopaoweic.top/api/admin/points-codes
+```
+
+### 账号接口一览
+
+| 方法 | 路径 | 说明 |
+|---|---|---|
+| POST | `/api/auth/register` | 邮箱 + 密码注册，成功后直接下发会话 Cookie |
+| POST | `/api/auth/login` | 登录，连续失败 8 次锁 15 分钟 |
+| POST | `/api/auth/logout` | 退出并清 Cookie |
+| GET | `/api/auth/me` | 当前用户；未登录返回 `user: null` |
+| GET | `/api/points/ledger` | 最近 20 条积分流水（需登录） |
+| POST | `/api/redeem` | 卡密兑换积分（需登录） |
+
+### 账号模块的约束
+
+- 只接受 `Content-Type: application/json`，并要求同源 `Origin`，跨站表单拿不到接口；
+- 会话 Cookie 为 `HttpOnly; Secure; SameSite=Lax`，有效期 30 天；
+- 密码不入库明文，PBKDF2-HMAC-SHA256 210000 轮；
+- 积分**暂无可消耗入口**（本站不代跑模型），页面上明确写了这一点，不虚构「生成额度」。

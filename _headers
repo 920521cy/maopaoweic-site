@@ -73,6 +73,23 @@
   Cache-Control: no-store
   X-Robots-Tag: noindex, nofollow, noarchive
 
+/account
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, nofollow, noarchive
+
+/account/*
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, nofollow, noarchive
+
+/api/auth/*
+  Cache-Control: no-store
+
+/api/points/*
+  Cache-Control: no-store
+
+/api/redeem
+  Cache-Control: no-store
+
 /product
   Cache-Control: no-store
   X-Robots-Tag: noindex, nofollow, noarchive

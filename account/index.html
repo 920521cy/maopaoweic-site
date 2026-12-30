@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#15171d">
+<title>账号与积分 · 冒泡维C</title>
+<meta name="description" content="注册账号、用卡密兑换积分并查看积分流水。本站不代跑模型，积分暂无消耗入口。">
+<meta name="robots" content="noindex,follow">
+
+<link rel="canonical" href="https://maopaoweic.top/account/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="冒泡维C">
+<meta property="og:title" content="账号与积分 · 冒泡维C">
+<meta property="og:description" content="注册账号、用卡密兑换积分并查看积分流水。本站不代跑模型，积分暂无消耗入口。">
+<meta property="og:url" content="https://maopaoweic.top/account/">
+<meta property="og:image" content="https://maopaoweic.top/assets/og/home.jpg">
+<meta property="og:image:secure_url" content="https://maopaoweic.top/assets/og/home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="账号与积分 · 冒泡维C">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="账号与积分 · 冒泡维C">
+<meta name="twitter:description" content="注册账号、用卡密兑换积分并查看积分流水。本站不代跑模型，积分暂无消耗入口。">
+<meta name="twitter:image" content="https://maopaoweic.top/assets/og/home.jpg">
+<meta name="twitter:image:alt" content="账号与积分 · 冒泡维C">
+<link rel="alternate" type="application/rss+xml" title="冒泡维C · 最新教程" href="https://maopaoweic.top/feed.xml">
+<link rel="icon" href="../favicon-32x32.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/v2/css/tokens.css">
+<link rel="stylesheet" href="../assets/v2/css/base.css">
+<link rel="stylesheet" href="../assets/v2/css/components.css">
+<link rel="stylesheet" href="../assets/v2/css/pages.css">
+<link rel="stylesheet" href="../assets/v2/css/theme-dark.css">
+<link rel="stylesheet" href="../assets/v2/css/account.css">
+
+</head>
+<body id="top">
+
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../" aria-label="冒泡维C 首页">
+      <span class="brand__mark" aria-hidden="true">VC</span>
+      <span>冒泡维C
+        <span class="brand__sub">AI 工具导航与实践平台</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="主导航">
+      <a href="../">首页</a>
+      <a href="../workspace/">工作台</a>
+      <a href="../tools/">工具库</a>
+      <a href="../online/">在线工具</a>
+      <a href="../articles/">教程</a>
+      <a href="../rankings/">排行榜</a>
+      <a href="../topics/">专题</a>
+      <a href="../cases/">案例</a>
+      <a href="../about/">关于</a>
+    </nav>
+
+    <div class="header-tools">
+      <form class="header-search" action="../search/" method="get" role="search">
+        <svg class="header-search__icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M13.5 13.5 17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <input class="header-search__input" type="search" name="q" placeholder="搜索工具 / 教程" aria-label="站内搜索">
+      </form>
+      <button class="icon-btn menu-btn" type="button" aria-label="打开菜单" aria-expanded="false" data-drawer-open>
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="acct">
+      <div class="acct-wrap">
+        <header class="acct-head">
+          <p class="acct-kicker">账号与积分</p>
+          <h1>登录后，积分和流水都留在账户里</h1>
+          <p class="acct-lead">现在只做两件事：注册一个账号、用卡密兑换积分。生成能力还没接，所以积分暂时花不出去，这一点写在下面的说明里。</p>
+        </header>
+
+        <div class="acct-grid">
+          <section class="acct-card" data-auth-card>
+          <div class="acct-tabs" role="tablist" aria-label="登录或注册">
+            <button class="acct-tab is-active" type="button" role="tab" aria-selected="true" data-tab="login">登录</button>
+            <button class="acct-tab" type="button" role="tab" aria-selected="false" data-tab="register">注册</button>
+          </div>
+
+          <form class="acct-form" data-form="login" novalidate>
+            <label class="acct-field">
+              <span>邮箱</span>
+              <input type="email" name="email" autocomplete="email" inputmode="email" required>
+            </label>
+            <label class="acct-field">
+              <span>密码</span>
+              <input type="password" name="password" autocomplete="current-password" required>
+            </label>
+            <button class="btn btn--brand acct-submit" type="submit">登录</button>
+          </form>
+
+          <form class="acct-form" data-form="register" novalidate hidden>
+            <label class="acct-field">
+              <span>邮箱</span>
+              <input type="email" name="email" autocomplete="email" inputmode="email" required>
+            </label>
+            <label class="acct-field">
+              <span>昵称（可选）</span>
+              <input type="text" name="nickname" maxlength="20" autocomplete="nickname">
+            </label>
+            <label class="acct-field">
+              <span>密码（8 位以上，含字母和数字）</span>
+              <input type="password" name="password" autocomplete="new-password" minlength="8" required>
+            </label>
+            <button class="btn btn--brand acct-submit" type="submit">注册并登录</button>
+          </form>
+
+          <p class="acct-msg" data-msg role="status" aria-live="polite"></p>
+        </section>
+          <section class="acct-card" data-member hidden>
+          <div class="acct-member">
+            <p class="acct-member__mail" data-member-email></p>
+            <p class="acct-member__points"><b data-balance>0</b><span>积分</span></p>
+            <button class="acct-logout" type="button" data-logout>退出登录</button>
+          </div>
+
+          <form class="acct-form" data-form="redeem" novalidate>
+            <label class="acct-field">
+              <span>兑换卡密</span>
+              <input type="text" name="code" placeholder="MPVC-XXXX-XXXX-XXXX" autocomplete="off" spellcheck="false" required>
+            </label>
+            <button class="btn btn--brand acct-submit" type="submit">兑换积分</button>
+          </form>
+
+          <h2 class="acct-h2">积分流水</h2>
+          <ul class="acct-ledger" data-ledger>
+            <li class="acct-ledger__empty">还没有记录。兑换卡密后，每一笔都会记在这里。</li>
+          </ul>
+          <p class="acct-msg" data-msg role="status" aria-live="polite"></p>
+        </section>
+          <section class="acct-card acct-card--note">
+          <h2 class="acct-h2">积分现在能做什么</h2>
+          <p>说清楚：这个站点目前<strong>不代跑任何模型</strong>，所以积分<strong>暂时没有消耗入口</strong>。现在能做的事只有两件：用卡密把积分存进账户、在流水里看到每一笔出入。</p>
+          <p>积分不会过期，也没有有效期。等生成能力真的接上 API，第一批会用积分的地方会在这里写明单价，不写猜的数字。</p>
+          <p>卡密由站长人工发放，不通过本站支付：微信 <b>Lg101369</b>。任何要你先付款给陌生人的「代充积分」都不是本站。</p>
+          <p class="acct-card__fine">账号仅用于保存积分与流水；本站不收集手机号，不发营销邮件，密码经 PBKDF2 派生后存储，服务端不保存明文。</p>
+        </section>
+        </div>
+      </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap-wide">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../">
+          <span class="brand__mark" aria-hidden="true">VC</span>
+          <span>冒泡维C</span>
+        </a>
+        <p class="footer-desc">AI 工具导航与实践平台。收录国内外主流 AI 工具，每个都写清定位、上手步骤、免费额度与替代方案。</p>
+        <p class="footer-desc footer-desc--last">工具信息标注核验日期，价格与额度以官网为准。</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>找工具</h4>
+        <a href="../tools/">全部工具</a>
+        <a href="../tags/">按标签找</a>
+        <a href="../categories/chat/">对话与写作</a>
+        <a href="../categories/search/">AI 搜索</a>
+        <a href="../categories/image/">图像生成</a>
+        <a href="../categories/video/">视频生成</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>学 AI</h4>
+        <a href="../articles/">上手教程</a>
+        <a href="../rankings/">排行榜</a>
+        <a href="../topics/">AI 专题</a>
+        <a href="../cases/">实操案例</a>
+        <a href="../online/">在线工具</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>关于</h4>
+        <a href="../about/">关于本站</a>
+        <a href="../submit/">提交收录</a>
+        <a href="../account/">账号与积分</a>
+        <a href="../rankings/method/">评分方法</a>
+        <a href="../about/#sources">内容来源</a>
+        <a href="../about/#disclaimer">免责声明</a>
+        <a href="../about/#contact">联系我</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> maopaoweic.top　·　冒泡维C · AI 工具导航与实践平台</span>
+      <span>本站为个人整理，非任何 AI 产品官方站点　·　<a href="../service/">服务说明</a>　·　<a href="../about/#privacy">隐私说明</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="drawer-backdrop" data-drawer-backdrop></div>
+<aside class="drawer" data-drawer aria-hidden="true" aria-label="移动端菜单" role="dialog" aria-modal="true" inert>
+  <div class="drawer__head">
+    <span class="drawer__title">菜单</span>
+    <button class="icon-btn drawer__close" type="button" aria-label="关闭菜单" data-drawer-close>
+      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+  <form class="drawer__search" action="../search/" method="get" role="search">
+    <input type="search" name="q" placeholder="搜索工具 / 教程" aria-label="站内搜索">
+  </form>
+  <nav class="drawer__nav">
+      <a href="../">首页 <span class="arrow">›</span></a>
+      <a href="../workspace/">工作台 <span class="arrow">›</span></a>
+      <a href="../tools/">工具库 <span class="arrow">›</span></a>
+      <a href="../online/">在线工具 <span class="arrow">›</span></a>
+      <a href="../articles/">教程 <span class="arrow">›</span></a>
+      <a href="../rankings/">排行榜 <span class="arrow">›</span></a>
+      <a href="../topics/">专题 <span class="arrow">›</span></a>
+      <a href="../cases/">案例 <span class="arrow">›</span></a>
+      <a href="../about/">关于 <span class="arrow">›</span></a>
+  </nav>
+  <div class="drawer__cats">
+    <a href="../categories/chat/">对话与写作</a><a href="../categories/search/">AI 搜索</a><a href="../categories/image/">图像生成</a><a href="../categories/video/">视频生成</a><a href="../categories/audio/">音频与配音</a><a href="../categories/office/">办公效率</a><a href="../categories/code/">编程开发</a><a href="../categories/agent/">Agent 与自动化</a>
+  </div>
+  <div class="drawer__foot">服务咨询：微信 Lg101369</div>
+</aside>
+
+<script src="../assets/v2/js/site.js" defer></script>
+<script src="../assets/v2/js/account.js" defer></script>
+</body>
+</html>

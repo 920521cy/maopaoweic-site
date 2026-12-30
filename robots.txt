@@ -26,6 +26,8 @@ Disallow: /messages
 Disallow: /messages.html
 Disallow: /random-canvas
 Disallow: /random-canvas.html
+Disallow: /account
+Disallow: /account/
 
 # 说明：内部资料目录（/docs/、/scripts/、/src/、/migrations/ 等）已在
 # functions/_middleware.js 统一返回 404，因此不在此处 Disallow。

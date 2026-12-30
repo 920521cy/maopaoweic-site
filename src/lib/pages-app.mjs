@@ -59,7 +59,7 @@ const topbar = () => `<header class="app-top">
           <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
         </button>
         <div class="app-top__right">
-          <span class="app-points" title="账号与积分在第二批接入"><b>0.00</b> 积分</span>
+          <a class="app-points" href="../account/" data-app-account aria-label="账号与积分"><b data-app-points>0</b><span data-app-points-unit> 积分</span></a>
           <button class="app-top__btn" type="button" data-locked="积分商城">积分商城</button>
           <button class="app-top__btn" type="button" data-locked="会员">会员</button>
           <button class="app-top__btn" type="button" data-locked="通知">通知</button>
@@ -150,7 +150,7 @@ ${cases
   )
   .join("\n")}
       </div>
-      <p class="app-tip"><b>先说清楚一件事：</b>这个工作台负责把想法整理成提示词、把参考素材列成清单，生成仍然在工具官网完成。账号、积分与卡密在第二批接入；模型能力要接入 API 才会真的出图出视频。</p>`;
+      <p class="app-tip"><b>先说清楚一件事：</b>这个工作台负责把想法整理成提示词、把参考素材列成清单，生成仍然在工具官网完成。账号与积分已可用——用邮箱注册，凭卡密兑换积分，积分暂时没有消耗入口；模型能力要接入 API 才会真的出图出视频。</p>`;
 
 const tabbar = () => `<nav class="app-tabbar" aria-label="移动端导航">
         <a href="./" aria-current="page"><i aria-hidden="true">⌂</i>工作台</a>
@@ -189,6 +189,7 @@ export function workspace(ctx) {
     active: "workspace",
     shell: "app",
     body,
-    script: "assets/v2/js/app-shell.js"
+    script: "assets/v2/js/app-shell.js",
+    scripts: ["assets/v2/js/app-account.js"]
   });
 }
