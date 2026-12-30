@@ -11,6 +11,7 @@ import * as core from "./lib/pages-core.mjs";
 import * as more from "./lib/pages-more.mjs";
 import * as app from "./lib/pages-app.mjs";
 import * as account from "./lib/pages-account.mjs";
+import * as legal from "./lib/pages-legal.mjs";
 import { ONLINE, finderJs, TOOL_JS } from "./lib/online.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -147,6 +148,7 @@ for (const t of ONLINE) add(`online/${t.slug}/index.html`, more.onlineDetail(ctx
 add("about/index.html", core.aboutPage(ctx));
 add("workspace/index.html", app.workspace(ctx));
 add("account/index.html", account.account(ctx));
+add("terms/index.html", legal.termsPage(ctx));
 add("submit/index.html", core.submitPage(ctx));
 add("search/index.html", core.searchPage(ctx));
 add("404.html", core.notFound(ctx));
@@ -228,6 +230,7 @@ const urls = [
   ...cases.map((c) => `cases/${c.slug}/`),
   "workspace/",
   "about/",
+  "terms/",
   "submit/",
   "service/"
 ];

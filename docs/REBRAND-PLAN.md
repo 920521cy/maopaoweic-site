@@ -129,3 +129,9 @@
 - 页面：`/account/`（登录/注册/兑换/流水，noindex + no-store，不进 sitemap）与 robots 屏蔽
 - 工作台顶栏改为真实余额，未登录显示「登录 / 注册」
 - 测试：`scripts/test-functions.mjs` 覆盖跨站拒绝、弱密码、重复注册、锁定、过期会话、越权、卡密抢占失败、后台生成卡密，全部通过
+
+### 第 8 批 · 合规条款 ✅ / 在线支付 ⏸（2026-12-30）
+- 新增 `/terms/` 使用条款与隐私政策：账号范围、Cookie、积分与卡密规则、收集清单、删除方式、免责与适用法律；进 sitemap，页脚与关于页均加入口
+- 修正关于页旧表述「本站不要求注册、不收集账号信息」——现在有可选账号，改为「浏览不需要注册；唯一例外是你主动注册的账号」
+- 在线支付未做：没有微信/支付宝商户号，无法接真实收款。当前发卡链路为「站长人工收款 → 后台批量生成卡密 → 用户自助兑换」
+- 上线后发现并修复一个真 bug：`PBKDF2 210000 轮` 在 Cloudflare Workers 上直接抛 `Pbkdf2 failed: iteration counts above 100000 are not supported`，导致 `/api/auth/login`、`/api/auth/register` 全 500；改为平台上限 100000 轮，并加临时诊断端点实测 hash/verify/insert/session/ledger/兑换全链路通过后删除该端点
