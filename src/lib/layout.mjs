@@ -3,6 +3,7 @@ import { SITE, esc } from "./config.mjs";
 
 const NAV = [
   { key: "home", label: "首页", href: "" },
+  { key: "workspace", label: "工作台", href: "workspace/" },
   { key: "tools", label: "工具库", href: "tools/" },
   { key: "online", label: "在线工具", href: "online/" },
   { key: "articles", label: "教程", href: "articles/" },
@@ -138,8 +139,11 @@ export function renderPage({
   noindex = false,
   cats = [],
   bodyClass = "",
-  script = ""
+  script = "",
+  shell = "site"
 }) {
+  // 工作台外壳：暗色 + 独立侧栏，不套站点导航与页脚
+  const isApp = shell === "app";
   const url = path === "index.html" ? "" : path.replace(/index\.html$/, "");
   const canonicalUrl = `${SITE.domain}/${url}`;
   const fullTitle = title.includes("冒泡维C") ? title : `${title} · 冒泡维C`;
@@ -164,7 +168,7 @@ export function renderPage({
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0B1220">
+<meta name="theme-color" content="${isApp ? "#15171d" : "#0B1220"}">
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(description)}">
 ${noindex ? '<meta name="robots" content="noindex,follow">' : '<meta name="robots" content="index,follow">'}
@@ -193,13 +197,13 @@ ${path === "index.html" ? '<meta name="baidu-site-verification" content="codeva-
 <link rel="stylesheet" href="${base}assets/v2/css/base.css">
 <link rel="stylesheet" href="${base}assets/v2/css/components.css">
 <link rel="stylesheet" href="${base}assets/v2/css/pages.css">
-${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>` : ""}
+${isApp ? `<link rel="stylesheet" href="${base}assets/v2/css/app.css">\n` : ""}${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>` : ""}
 </head>
-<body id="top"${bodyClass ? ` class="${bodyClass}"` : ""}>
+<body id="top"${isApp ? ' class="app-body"' : bodyClass ? ` class="${bodyClass}"` : ""}>
 
 <a class="skip-link" href="#main">跳到主要内容</a>
 
-${header(base, active)}
+${isApp ? body : `${header(base, active)}
 
 <main id="main">
 ${body}
@@ -207,9 +211,9 @@ ${body}
 
 ${footer(base, cats)}
 
-${drawer(base, active, cats)}
+${drawer(base, active, cats)}`}
 
-<script src="${base}assets/v2/js/site.js" defer></script>${script ? `\n<script src="${base}${script}" defer></script>` : ""}
+${isApp ? "" : `<script src="${base}assets/v2/js/site.js" defer></script>`}${script ? `\n<script src="${base}${script}" defer></script>` : ""}
 </body>
 </html>
 `;

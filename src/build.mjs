@@ -9,6 +9,7 @@ import { SITE, baseOf, readingTime } from "./lib/config.mjs";
 import { parseArticle, renderMarkdown } from "./lib/md.mjs";
 import * as core from "./lib/pages-core.mjs";
 import * as more from "./lib/pages-more.mjs";
+import * as app from "./lib/pages-app.mjs";
 import { ONLINE, finderJs, TOOL_JS } from "./lib/online.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -143,6 +144,7 @@ add("online/index.html", more.onlineIndex(ctx));
 for (const t of ONLINE) add(`online/${t.slug}/index.html`, more.onlineDetail(ctx, t));
 
 add("about/index.html", core.aboutPage(ctx));
+add("workspace/index.html", app.workspace(ctx));
 add("submit/index.html", core.submitPage(ctx));
 add("search/index.html", core.searchPage(ctx));
 add("404.html", core.notFound(ctx));
@@ -222,6 +224,7 @@ const urls = [
   ...topics.map((t) => `topics/${t.slug}/`),
   "cases/",
   ...cases.map((c) => `cases/${c.slug}/`),
+  "workspace/",
   "about/",
   "submit/",
   "service/"
