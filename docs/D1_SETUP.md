@@ -122,5 +122,5 @@ GET https://maopaoweic.top/api/admin/points-codes
 
 - 只接受 `Content-Type: application/json`，并要求同源 `Origin`，跨站表单拿不到接口；
 - 会话 Cookie 为 `HttpOnly; Secure; SameSite=Lax`，有效期 30 天；
-- 密码不入库明文，PBKDF2-HMAC-SHA256 210000 轮；
+- 密码不入库明文，PBKDF2-HMAC-SHA256 100000 轮（Cloudflare Workers 的 WebCrypto 对 PBKDF2 轮数有 100000 硬上限，超过会直接抛 `Pbkdf2 failed`，因此取平台允许的最大值）；
 - 积分**暂无可消耗入口**（本站不代跑模型），页面上明确写了这一点，不虚构「生成额度」。
