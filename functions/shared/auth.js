@@ -2,14 +2,17 @@
  * 账号基础件：口令派生、会话、Cookie、写请求守卫、返回结构
  *
  * 设计取舍：
- * - 口令用 PBKDF2-HMAC-SHA256 210000 轮，符合 OWASP 2023 建议下限的 210k；
+ * - 口令用 PBKDF2-HMAC-SHA256 100000 轮。Cloudflare Workers 的 WebCrypto 对 PBKDF2
+ *   轮数有硬上限（超过 100000 直接抛 Pbkdf2 failed），所以取平台允许的最大值；
  * - 会话表只存 token 的 SHA-256，数据库泄露也拿不到可用 token；
  * - Cookie 用 HttpOnly + Secure + SameSite=Lax，配合 Origin 校验挡 CSRF；
  * - 登录失败计数与锁定放在 users 表，避免额外一张表也要清理。
  */
 import { json } from "./api-response.js";
 
-const PBKDF2_ITERATIONS = 210000;
+const PBKDF2_ITERATIONS = 100000;
+// Workers 的 deriveBits 上限就是 100000，高于此值的历史记录一律判为不可用
+const PBKDF2_MAX_ITERATIONS = 100000;
 const SESSION_COOKIE = "mpvc_session";
 const SESSION_TTL_MS = 30 * 24 * 60 * 60 * 1000;
 const MAX_FAILED = 8;
@@ -55,7 +58,7 @@ export const verifyPassword = async (password, stored) => {
 
   const iterations = Number(parts[1]);
 
-  if (!Number.isInteger(iterations) || iterations < 10000 || iterations > 1000000) {
+  if (!Number.isInteger(iterations) || iterations < 10000 || iterations > PBKDF2_MAX_ITERATIONS) {
     return false;
   }
 
