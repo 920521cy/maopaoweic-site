@@ -11,6 +11,7 @@ import {
   PLATFORM_LABEL,
   priceBadge
 } from "./config.mjs";
+import { coverSrc } from "./covers.mjs";
 
 export const typeLabel = (type) => TYPE_LABEL[type] || "教程";
 export const platformText = (list = []) => list.map((p) => PLATFORM_LABEL[p] || p).join(" / ");
@@ -27,21 +28,37 @@ export const priceTag = (pricing) => {
   return `<span class="badge ${b.cls}">${b.text}</span>`;
 };
 
-/** 工具卡片 */
-export const toolCard = (tool, base, catName, index = 0) => `<a class="card-tool" href="${base}tools/${tool.slug}/" data-tool data-cat="${tool.category}" data-region="${tool.region}" data-price="${tool.pricing}" data-name="${esc(tool.name)} ${esc(tool.en)} ${esc(tool.tagline)}" data-cat-name="${esc(catName)}">
-  <span class="card-tool__top">
-    <span class="tile ${tileClass(index)}" aria-hidden="true">${esc(tool.name.slice(0, 1))}</span>
-    <span>
-      <span class="card-tool__name">${esc(tool.name)}</span>
-      <span class="card-tool__en">${esc(tool.en)}</span>
-    </span>
+/** 封面色系：按分类取主色，按 slug 哈希取同色系深浅，保证整墙不重复 */
+const hashOf = (text) => {
+  let h = 0;
+  for (let i = 0; i < text.length; i += 1) h = (h * 31 + text.charCodeAt(i)) % 9973;
+  return h;
+};
+
+export const coverClass = (category, slug) => {
+  const variant = ["", " cov--v2", " cov--v3", " cov--v4"][hashOf(slug) % 4];
+  return `cov--${category}${variant}`;
+};
+
+/** 工具卡片：封面 + 名称 + 定位，站内所有工具列表共用这一种形态 */
+export const toolCard = (tool, base, catName, index = 0) => {
+  const img = coverSrc(tool.slug, base);
+  const art = img
+    ? `<img class="cover-card__img" src="${img}" alt="${esc(tool.name)} 封面插画" width="768" height="1024" loading="lazy" decoding="async">`
+    : `<span class="cover-card__glyph" aria-hidden="true">${esc(tool.name.slice(0, 1))}</span>`;
+  return `<a class="cover-card ${coverClass(tool.category, tool.slug)}" href="${base}tools/${tool.slug}/" data-tool data-cat="${tool.category}" data-region="${tool.region}" data-price="${tool.pricing}" data-name="${esc(tool.name)} ${esc(tool.en)} ${esc(tool.tagline)}" data-cat-name="${esc(catName)}">
+  <span class="cover-card__art">
+    ${art}
+    <span class="cover-card__cat">${esc(catName)}</span>
+    <span class="cover-card__score">${totalScore(tool.score).toFixed(1)}</span>
+    <span class="cover-card__name">${esc(tool.name)}</span>
   </span>
-  <span class="card-tool__desc">${esc(tool.tagline)}</span>
-  <span class="card-tool__foot">
-    ${regionBadge(tool.region)}
-    <span class="card-tool__cat">${esc(catName)} · ${PRICING_LABEL[tool.pricing]}</span>
+  <span class="cover-card__body">
+    <span class="cover-card__desc">${esc(tool.tagline)}</span>
+    <span class="cover-card__meta"><b>${PRICING_LABEL[tool.pricing]}</b> · ${REGION_LABEL[tool.region]}</span>
   </span>
 </a>`;
+};
 
 /** 分类卡片 */
 export const catCard = (cat, base, count) => `<a class="cat-card" href="${base}categories/${cat.slug}/">

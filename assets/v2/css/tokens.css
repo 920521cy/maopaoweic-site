@@ -1,40 +1,42 @@
 /* ==========================================================================
    冒泡维C · AI 工具导航与实践平台
    tokens.css — P0 设计令牌（唯一真源，禁止在组件里写死颜色/字号）
-   v0.1 · 2026-12-22
+   v0.2 · 2027-01-01：整站换成「左侧导航 + 卡片墙」形态，浅色底 + 蓝紫主色
    ========================================================================== */
 
 :root {
   /* ---------- 品牌 ---------- */
-  --brand: #F97316;          /* 维C橙：强调、激活、重点数字 */
-  --brand-600: #C2410C;      /* 橙底上的小字、徽章文字（对比度 ≥4.5:1） */
-  --brand-700: #9A3412;
-  --brand-soft: #FFF1E8;     /* 品牌浅底：徽章、选中态 */
-  --brand-line: #FDBA74;     /* 品牌浅边 */
+  --brand: #4C5BF2;          /* 主色：按钮、激活、链接 */
+  --brand-600: #3A47D8;      /* 悬停 / 主色上的小字 */
+  --brand-700: #2C36AE;
+  --brand-soft: #EDEFFF;     /* 品牌浅底：选中态、徽章 */
+  --brand-line: #C9CEFB;     /* 品牌浅边 */
+  --warm: #FF6B3D;           /* 暖橙：只给 logo 标记与「热门」点缀 */
 
   /* ---------- 中性 ---------- */
-  --ink: #0B1220;            /* 标题 / 深色底 / 主按钮 */
-  --ink-2: #1F2937;          /* 正文 */
-  --ink-3: #48505E;          /* 次级正文 */
-  --muted: #5B6473;          /* 描述、meta */
-  --line: #E5E7EB;           /* 边框 */
-  --line-soft: #F1F3F6;      /* 分隔线、表头 */
-  --bg: #FFFFFF;
-  --bg-soft: #F7F8FA;
-  --bg-tint: #FFF7F1;
-
-  /* ---------- 面与实体（供明暗切换） ---------- */
-  --surface: #FFFFFF;        /* 卡片、输入框、面板的底 */
-  --surface-2: #FAFBFC;      /* 次级底：表头、条纹 */
-  --ink-solid: #0B1220;      /* 深色实体：主按钮面、代码块、深色面板 */
-  --ink-solid-hover: #16233B;
-  --on-brand: #FFFFFF;       /* 品牌色块上的字 */
-  --line-strong: #D8DEE8;    /* 比 --line 更实的描边 */
+  --ink: #0B0F19;            /* 标题 / 深色按钮面 */
+  --ink-2: #1B2230;          /* 正文 */
+  --ink-3: #3E4757;          /* 次级正文 */
+  --muted: #6B7686;          /* 描述、meta */
+  --line: #E6E9EF;           /* 边框 */
+  --line-soft: #F0F2F6;      /* 分隔线、表头 */
+  --line-strong: #D5DAE3;    /* 更实的描边 */
+  --bg: #F5F6F8;             /* 页面底 */
+  --bg-soft: #F0F2F6;        /* 区块底 */
+  --bg-tint: #F7F8FB;
   --muted-2: #8A93A2;        /* 三级文字：占位符、辅助说明 */
 
+  /* ---------- 面与实体 ---------- */
+  --surface: #FFFFFF;        /* 卡片、输入框、面板 */
+  --surface-2: #FAFBFD;      /* 次级底 */
+  --ink-solid: #0E1116;      /* 深色实体：主按钮面、代码块 */
+  --ink-solid-hover: #1D242E;
+  --on-brand: #FFFFFF;       /* 主色块上的字 */
+  --hot: #FF4D4F;            /* 热门 / 上新标记 */
+
   /* ---------- 语义 ---------- */
-  --link: #0B57D0;
-  --link-hover: #0842A0;
+  --link: #2F3FD4;
+  --link-hover: #1E2CA8;
   --ok: #0F7B4F;
   --ok-soft: #EAF6F0;
   --ok-line: #CFE9DD;
@@ -43,21 +45,21 @@
   --warn-line: #F0D3AC;
 
   /* ---------- 字号阶梯 ---------- */
-  --fs-display: 44px;
-  --fs-h1: 34px;
-  --fs-h2: 24px;
-  --fs-h3: 18px;
-  --fs-lead: 17px;
-  --fs-body: 16px;
-  --fs-sm: 14px;
-  --fs-meta: 13px;
-  --fs-micro: 12px;
+  --fs-display: 46px;
+  --fs-h1: 32px;
+  --fs-h2: 23px;
+  --fs-h3: 17px;
+  --fs-lead: 16px;
+  --fs-body: 15.5px;
+  --fs-sm: 13.5px;
+  --fs-meta: 12.5px;
+  --fs-micro: 11.5px;
 
-  --lh-tight: 1.25;
+  --lh-tight: 1.2;
   --lh-title: 1.35;
   --lh-body: 1.75;
 
-  --ls-tight: -0.6px;
+  --ls-tight: -0.8px;
   --ls-title: -0.3px;
 
   /* ---------- 间距 ---------- */
@@ -73,25 +75,27 @@
   --s-18: 72px;
 
   /* ---------- 宽度 ---------- */
-  --w-wide: 1120px;   /* 列表 / 首页 / 卡片网格 */
-  --w-read: 760px;    /* 文章正文 / 工具详情 */
-  --w-form: 960px;    /* 在线工具 */
+  --w-wide: 1200px;   /* 内容区最大宽 */
+  --w-read: 760px;    /* 正文 */
+  --w-form: 960px;
+  --rail-w: 224px;    /* 左侧导航条宽度 */
+  --gutter: 28px;     /* 内容区内边距 */
   --pad-x: 20px;
-  --pad-x-mobile: 16px;
+  --pad-x-mobile: 14px;
 
   /* ---------- 形状 ---------- */
-  --r-xs: 4px;
-  --r-sm: 6px;
-  --r-md: 8px;
-  --r-card: 10px;
+  --r-xs: 6px;
+  --r-sm: 8px;
+  --r-md: 10px;
+  --r-card: 14px;
+  --r-panel: 18px;
   --r-chip: 999px;
-  --r-panel: 16px;
 
   /* ---------- 阴影 / 焦点 ---------- */
-  --shadow-hover: 0 2px 12px rgba(16, 24, 40, 0.06);
-  --shadow-card: 0 1px 2px rgba(16, 24, 40, 0.04);
-  --shadow-pop: 0 20px 48px rgba(16, 24, 40, 0.16);
-  --shadow-brand: 0 8px 22px rgba(249, 115, 22, 0.28);
+  --shadow-card: 0 1px 2px rgba(11, 15, 25, 0.04);
+  --shadow-hover: 0 10px 26px rgba(11, 15, 25, 0.09);
+  --shadow-pop: 0 24px 60px rgba(11, 15, 25, 0.18);
+  --shadow-brand: 0 10px 24px rgba(76, 91, 242, 0.28);
 
   /* ---------- 动效 ---------- */
   --t-fast: 0.15s ease;
@@ -111,12 +115,13 @@
 /* 移动端字号降档：只在字号层收口，不改组件 */
 @media (max-width: 720px) {
   :root {
-    --fs-display: 28px;
-    --fs-h1: 26px;
-    --fs-h2: 20px;
-    --fs-h3: 17px;
-    --fs-lead: 16px;
-    --fs-body: 15.5px;
+    --fs-display: 30px;
+    --fs-h1: 25px;
+    --fs-h2: 19px;
+    --fs-h3: 16px;
+    --fs-lead: 15px;
+    --fs-body: 15px;
+    --gutter: 14px;
     --pad-x: var(--pad-x-mobile);
   }
 }

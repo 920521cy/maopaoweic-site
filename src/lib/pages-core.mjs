@@ -1,5 +1,7 @@
 // 核心页面：首页 / 工具库 / 工具详情 / 分类 / 搜索 / 关于 / 404 / 服务
 import { renderPage } from "./layout.mjs";
+import { homeHero, homeWall } from "./home-hero.mjs";
+import { coverSrc } from "./covers.mjs";
 import { mascotSvg, mascotSmall } from "./mascot.mjs";
 import { SITE, esc, cnDate, totalScore, compareTools, scoreBar, WEIGHTS, WEIGHT_LABEL } from "./config.mjs";
 import {
@@ -63,46 +65,7 @@ export const home = (ctx) => {
   const online = ctx.onlineTools.slice(0, 3);
 
   const body = `
-<section class="hero" id="home">
-  <div class="wrap-wide hero__inner">
-    <div class="hero__copy">
-    <p class="eyebrow">AI 工具导航 · 2026</p>
-    <h1>国内外 <span class="nowrap">AI 工具</span>，<em>讲清楚怎么用</em><br>普通人也能上手</h1>
-    <p class="hero__sub">
-      收录 ${ctx.tools.length} 个主流 AI 工具，每个都写清定位、上手步骤、免费额度和真实适用场景。
-      不堆链接，只回答四个问题：它是什么、适合谁、第一步怎么走、免费额度够不够。
-    </p>
-
-    <form class="searchbox searchbox--hero" action="search/" method="get" role="search">
-      <div class="searchbox__field">
-        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
-          <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.7"/>
-          <path d="M13.5 13.5 17 17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
-        </svg>
-        <input class="searchbox__input" type="search" name="q" placeholder="搜索工具、教程或问题" aria-label="站内搜索">
-        <button class="searchbox__btn" type="submit">搜索</button>
-      </div>
-    </form>
-
-    <div class="hero__stats">
-      <div class="stat"><b>${ctx.tools.length}</b><span>收录工具</span></div>
-      <div class="stat"><b>${ctx.cats.length}</b><span>工具分类</span></div>
-      <div class="stat"><b>${ctx.articles.length}</b><span>上手教程</span></div>
-      <div class="stat"><b data-fresh-count>${ctx.freshCount}</b><span>近 7 天发布</span></div>
-    </div>
-
-    <div class="hero__actions">
-      <a class="btn btn--brand" href="tools/">浏览工具库</a>
-      <a class="btn btn--on-dark" href="rankings/">查看排行榜</a>
-    </div>
-    <p class="hero__meta">所有价格与免费额度均标注核验日期，以官网为准。</p>
-    </div>
-    <div class="hero__art">
-      ${mascotSvg()}
-      <p class="hero__art-tip">VC 泡 · 本站吉祥物</p>
-    </div>
-  </div>
-</section>
+${homeHero(ctx)}
 
 <section class="section section--tight">
   <div class="wrap-wide">
@@ -136,11 +99,13 @@ export const home = (ctx) => {
 <section class="section">
   <div class="wrap-wide">
     ${sectionHead("推荐 AI 工具", "每个都写了适合谁、免费额度、上手第一步和替代方案。", "tools/", `查看全部 ${ctx.tools.length} 个`)}
-    <div class="card-grid card-grid--tools">
+    <div class="grid5">
       ${pick.map((t, i) => toolCard(t, "", ctx.catMap[t.category].name, i)).join("\n      ")}
     </div>
   </div>
 </section>
+
+${homeWall(ctx)}
 
 <section class="section section--soft">
   <div class="wrap-wide">
@@ -328,7 +293,7 @@ export const toolsIndex = (ctx) => {
 <section class="section section--tight">
   <div class="wrap-wide">
     ${filterBar(ctx)}
-    <div class="card-grid card-grid--tools" data-tool-grid>
+    <div class="wall" data-tool-grid>
       ${ctx.tools.map((t, i) => toolCard(t, "../", ctx.catMap[t.category].name, i)).join("\n      ")}
     </div>
     <div class="empty" data-filter-empty hidden>
@@ -375,6 +340,7 @@ export const toolDetail = (ctx, tool) => {
   const ranked = [...ctx.byCat[tool.category]].sort(compareTools);
   const pos = ranked.findIndex((t) => t.slug === tool.slug) + 1;
   const board = ranked.slice(0, 5);
+  const cover = coverSrc(tool.slug, "../../");
 
   const body = `
 <div class="page-head">
@@ -386,7 +352,7 @@ export const toolDetail = (ctx, tool) => {
       { label: tool.name }
     ])}
     <div class="detail-head">
-      <span class="tile tile--1 detail-head__tile" aria-hidden="true">${esc(tool.name.slice(0, 1))}</span>
+      ${cover ? `<img class="detail-head__cover" src="${cover}" alt="${esc(tool.name)} 封面插画" width="768" height="1024" loading="lazy" decoding="async">` : `<span class="tile tile--1 detail-head__tile" aria-hidden="true">${esc(tool.name.slice(0, 1))}</span>`}
       <div class="detail-head__main">
         <h1>${esc(tool.name)} <span class="detail-head__en">${esc(tool.en)}</span></h1>
         <p class="detail-head__tag">${esc(tool.tagline)}</p>

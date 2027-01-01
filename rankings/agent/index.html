@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-theme="dark">
+<html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#15171d">
+<meta name="theme-color" content="#F5F6F8">
 <title>Agent 自动化排行榜（2026-12-22 复核） · 冒泡维C</title>
 <meta name="description" content="能不能真的把重复流程跑起来，以及维护成本有多高。 评分口径：能力 30%、中文 25%、免费额度 20%、上手 15%、生态 10%，共 20 款，复核日期 2026-12-22。">
 <meta name="robots" content="index,follow">
@@ -32,50 +32,69 @@
 <link rel="stylesheet" href="../../assets/v2/css/base.css">
 <link rel="stylesheet" href="../../assets/v2/css/components.css">
 <link rel="stylesheet" href="../../assets/v2/css/pages.css">
-<link rel="stylesheet" href="../../assets/v2/css/theme-dark.css">
+<link rel="stylesheet" href="../../assets/v2/css/shell.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ItemList","name":"Agent 自动化排行榜","url":"https://maopaoweic.top/rankings/agent/","itemListElement":[{"@type":"ListItem","position":1,"name":"Dify","url":"https://maopaoweic.top/tools/dify/"},{"@type":"ListItem","position":2,"name":"扣子 Coze","url":"https://maopaoweic.top/tools/coze/"},{"@type":"ListItem","position":3,"name":"腾讯元器","url":"https://maopaoweic.top/tools/yuanqi/"},{"@type":"ListItem","position":4,"name":"n8n","url":"https://maopaoweic.top/tools/n8n/"},{"@type":"ListItem","position":5,"name":"FastGPT","url":"https://maopaoweic.top/tools/fastgpt/"},{"@type":"ListItem","position":6,"name":"悟空","url":"https://maopaoweic.top/tools/wukongagent/"},{"@type":"ListItem","position":7,"name":"LobsterAI","url":"https://maopaoweic.top/tools/lobsterai/"},{"@type":"ListItem","position":8,"name":"阿里云百炼","url":"https://maopaoweic.top/tools/bailian/"},{"@type":"ListItem","position":9,"name":"RAGFlow","url":"https://maopaoweic.top/tools/ragflow/"},{"@type":"ListItem","position":10,"name":"Manus","url":"https://maopaoweic.top/tools/manus/"},{"@type":"ListItem","position":11,"name":"影刀 RPA","url":"https://maopaoweic.top/tools/yingdao/"},{"@type":"ListItem","position":12,"name":"AutoGLM","url":"https://maopaoweic.top/tools/autoglm/"},{"@type":"ListItem","position":13,"name":"AutoGen","url":"https://maopaoweic.top/tools/autogen/"},{"@type":"ListItem","position":14,"name":"Langflow","url":"https://maopaoweic.top/tools/langflow/"},{"@type":"ListItem","position":15,"name":"Make","url":"https://maopaoweic.top/tools/make/"},{"@type":"ListItem","position":16,"name":"Zapier","url":"https://maopaoweic.top/tools/zapier/"},{"@type":"ListItem","position":17,"name":"Flowise","url":"https://maopaoweic.top/tools/flowise/"},{"@type":"ListItem","position":18,"name":"UiPath","url":"https://maopaoweic.top/tools/uipath/"},{"@type":"ListItem","position":19,"name":"Activepieces","url":"https://maopaoweic.top/tools/activepieces/"},{"@type":"ListItem","position":20,"name":"Landbase","url":"https://maopaoweic.top/tools/landbase/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Agent 与自动化里哪些工具可以免费用？","acceptedAnswer":{"@type":"Answer","text":"本榜 20 款工具中有 18 款标出了免费额度（完全免费或免费+付费双档）。每款的具体额度、次数限制与付费价格写在各工具详情页，付费前请以官网为准。"}},{"@type":"Question","name":"Agent 自动化排行榜是怎么排的，多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"按能力 30%、中文可用性 25%、免费额度 20%、上手难度 15%、生态完整度 10% 加权算总分，只依据公开信息，不接收付费排名。本页最近一次复核是 2026-12-22，后续复核日期以页面更新为准。"}},{"@type":"Question","name":"新手应该直接从第一名开始用吗？","acceptedAnswer":{"@type":"Answer","text":"不一定。榜单衡量的是综合体验，不是你的具体任务。Dify（能私有化的 LLM 应用平台）适合大多数人的日常场景；如果你的需求是特定任务，建议先用工具选择器按用途缩范围，再看这几个候选的分数与理由。"}}]}]}</script>
 </head>
 <body id="top">
 
 <a class="skip-link" href="#main">跳到主要内容</a>
 
-<header class="site-header">
-  <div class="header-inner">
-    <a class="brand" href="../../" aria-label="冒泡维C 首页">
-      <span class="brand__mark" aria-hidden="true">VC</span>
-      <span>冒泡维C
-        <span class="brand__sub">AI 工具导航与实践平台</span>
+<div class="shell">
+<aside class="rail">
+  <a class="rail__brand" href="../../" aria-label="冒泡维C 首页">
+    <span class="rail__mark" aria-hidden="true">VC</span>
+    <span class="rail__name">冒泡维C<span class="rail__sub">AI 工具导航与实践</span></span>
+  </a>
+
+  <nav class="rail__nav" aria-label="主导航">
+    <a href="../../"><svg class="rail__ico" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5 10 3l7 6.5V17a1 1 0 0 1-1 1h-4v-5H8v5H4a1 1 0 0 1-1-1z"/></svg><span>首页</span></a>
+    <a href="../../workspace/"><svg class="rail__ico" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="6" height="6" rx="1.4"/><rect x="11" y="3.5" width="6" height="6" rx="1.4"/><rect x="3" y="11.5" width="6" height="5" rx="1.4"/><rect x="11" y="11.5" width="6" height="5" rx="1.4"/></svg><span>工作台</span></a>
+    <a href="../../tools/"><svg class="rail__ico" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7.5 10 4l7 3.5v5L10 16l-7-3.5z"/><path d="M3 7.5 10 11l7-3.5M10 11v5"/></svg><span>工具库</span></a>
+    <a href="../../categories/"><svg class="rail__ico" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 5.5h13M3.5 10h13M3.5 14.5h8"/></svg><span>分类</span></a>
+    <a href="../../articles/"><svg class="rail__ico" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3.5h8l4 4v13H4z"/><path d="M12 3.5v4h4"/><path d="M7 12h6M7 15.5h4"/></svg><span>教程</span></a>
+    <a href="../../rankings/" class="is-active" aria-current="page"><svg class="rail__ico" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17V9M10 17V4M16 17v-5"/><path d="M3 17h14"/></svg><span>排行榜</span></a>
+    <a href="../../online/"><svg class="rail__ico" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3 5 11h4l-1 6 7-8h-4z"/></svg><span>在线工具</span></a>
+    <a href="../../cases/"><svg class="rail__ico" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="14" height="12" rx="2"/><path d="M3 9h14M7 4v5"/></svg><span>案例</span></a>
+    <a href="../../topics/"><svg class="rail__ico" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h6l7 7-6 6-7-7z"/><circle cx="8.5" cy="8.5" r="1.2"/></svg><span>专题</span></a>
+    <a href="../../about/"><svg class="rail__ico" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5 10 3l7 6.5V17a1 1 0 0 1-1 1h-4v-5H8v5H4a1 1 0 0 1-1-1z"/></svg><span>关于本站</span></a>
+  </nav>
+
+  <div class="rail__foot">
+    <a class="rail__acct" href="../../account/">
+      <span class="rail__acct-ico" aria-hidden="true"><svg class="rail__ico" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="7" r="3"/><path d="M3.5 17c1.2-3 3.6-4.5 6.5-4.5s5.3 1.5 6.5 4.5"/></svg></span>
+      <span>
+        <span class="rail__acct-t">登录 / 注册</span>
+        <span class="rail__acct-d">积分与流水都在账户里</span>
       </span>
     </a>
-
-    <nav class="nav" aria-label="主导航">
-      <a href="../../">首页</a>
-      <a href="../../workspace/">工作台</a>
-      <a href="../../tools/">工具库</a>
-      <a href="../../online/">在线工具</a>
-      <a href="../../articles/">教程</a>
-      <a href="../../rankings/" class="is-active" aria-current="page">排行榜</a>
-      <a href="../../topics/">专题</a>
-      <a href="../../cases/">案例</a>
-      <a href="../../about/">关于</a>
-    </nav>
-
-    <div class="header-tools">
-      <form class="header-search" action="../../search/" method="get" role="search">
-        <svg class="header-search__icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-          <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.6"/>
-          <path d="M13.5 13.5 17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-        </svg>
-        <input class="header-search__input" type="search" name="q" placeholder="搜索工具 / 教程" aria-label="站内搜索">
-      </form>
-      <button class="icon-btn menu-btn" type="button" aria-label="打开菜单" aria-expanded="false" data-drawer-open>
-        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
-          <path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
-        </svg>
-      </button>
+    <div class="rail__fine">
+      <a href="../../submit/">提交收录</a>
+      <a href="../../terms/">使用条款</a>
+      <a href="../../about/#contact">微信 Lg101369</a>
     </div>
   </div>
-</header>
+</aside>
+<div class="shell__main">
+<div class="topbar">
+  <button class="icon-btn topbar__menu" type="button" aria-label="打开菜单" aria-expanded="false" data-drawer-open>
+    <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+      <path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+    </svg>
+  </button>
+
+  <form class="topbar__search" action="../../search/" method="get" role="search">
+    <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+      <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M13.5 13.5 17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </svg>
+    <input type="search" name="q" placeholder="搜索工具、教程或问题" aria-label="站内搜索">
+  </form>
+
+  <div class="topbar__act">
+    <a class="pill" href="../../articles/">教程</a>
+    <a class="pill pill--dark" href="../../tools/">浏览工具库</a>
+  </div>
+</div>
 
 <main id="main">
 
@@ -292,284 +311,244 @@
   <a class="more" href="../../categories/agent/">进入分类页 →</a>
 </div>
     <div class="card-grid">
-      <a class="card-tool" href="../../tools/dify/" data-tool data-cat="agent" data-region="cn" data-price="freemium" data-name="Dify Dify 能私有化的 LLM 应用平台" data-cat-name="Agent 与自动化">
-  <span class="card-tool__top">
-    <span class="tile tile--1" aria-hidden="true">D</span>
-    <span>
-      <span class="card-tool__name">Dify</span>
-      <span class="card-tool__en">Dify</span>
-    </span>
+      <a class="cover-card cov--agent cov--v4" href="../../tools/dify/" data-tool data-cat="agent" data-region="cn" data-price="freemium" data-name="Dify Dify 能私有化的 LLM 应用平台" data-cat-name="Agent 与自动化">
+  <span class="cover-card__art">
+    <span class="cover-card__glyph" aria-hidden="true">D</span>
+    <span class="cover-card__cat">Agent 与自动化</span>
+    <span class="cover-card__score">4.6</span>
+    <span class="cover-card__name">Dify</span>
   </span>
-  <span class="card-tool__desc">能私有化的 LLM 应用平台</span>
-  <span class="card-tool__foot">
-    <span class="badge badge--cn">国内</span>
-    <span class="card-tool__cat">Agent 与自动化 · 免费 + 付费</span>
+  <span class="cover-card__body">
+    <span class="cover-card__desc">能私有化的 LLM 应用平台</span>
+    <span class="cover-card__meta"><b>免费 + 付费</b> · 国内</span>
   </span>
 </a>
-      <a class="card-tool" href="../../tools/coze/" data-tool data-cat="agent" data-region="cn" data-price="freemium" data-name="扣子 Coze Coze 零代码搭一个能干活的机器人" data-cat-name="Agent 与自动化">
-  <span class="card-tool__top">
-    <span class="tile tile--2" aria-hidden="true">扣</span>
-    <span>
-      <span class="card-tool__name">扣子 Coze</span>
-      <span class="card-tool__en">Coze</span>
-    </span>
+      <a class="cover-card cov--agent cov--v2" href="../../tools/coze/" data-tool data-cat="agent" data-region="cn" data-price="freemium" data-name="扣子 Coze Coze 零代码搭一个能干活的机器人" data-cat-name="Agent 与自动化">
+  <span class="cover-card__art">
+    <span class="cover-card__glyph" aria-hidden="true">扣</span>
+    <span class="cover-card__cat">Agent 与自动化</span>
+    <span class="cover-card__score">4.6</span>
+    <span class="cover-card__name">扣子 Coze</span>
   </span>
-  <span class="card-tool__desc">零代码搭一个能干活的机器人</span>
-  <span class="card-tool__foot">
-    <span class="badge badge--cn">国内</span>
-    <span class="card-tool__cat">Agent 与自动化 · 免费 + 付费</span>
+  <span class="cover-card__body">
+    <span class="cover-card__desc">零代码搭一个能干活的机器人</span>
+    <span class="cover-card__meta"><b>免费 + 付费</b> · 国内</span>
   </span>
 </a>
-      <a class="card-tool" href="../../tools/yuanqi/" data-tool data-cat="agent" data-region="cn" data-price="freemium" data-name="腾讯元器 Tencent Yuanqi 把智能体发布到微信生态" data-cat-name="Agent 与自动化">
-  <span class="card-tool__top">
-    <span class="tile tile--3" aria-hidden="true">腾</span>
-    <span>
-      <span class="card-tool__name">腾讯元器</span>
-      <span class="card-tool__en">Tencent Yuanqi</span>
-    </span>
+      <a class="cover-card cov--agent" href="../../tools/yuanqi/" data-tool data-cat="agent" data-region="cn" data-price="freemium" data-name="腾讯元器 Tencent Yuanqi 把智能体发布到微信生态" data-cat-name="Agent 与自动化">
+  <span class="cover-card__art">
+    <span class="cover-card__glyph" aria-hidden="true">腾</span>
+    <span class="cover-card__cat">Agent 与自动化</span>
+    <span class="cover-card__score">4.3</span>
+    <span class="cover-card__name">腾讯元器</span>
   </span>
-  <span class="card-tool__desc">把智能体发布到微信生态</span>
-  <span class="card-tool__foot">
-    <span class="badge badge--cn">国内</span>
-    <span class="card-tool__cat">Agent 与自动化 · 免费 + 付费</span>
+  <span class="cover-card__body">
+    <span class="cover-card__desc">把智能体发布到微信生态</span>
+    <span class="cover-card__meta"><b>免费 + 付费</b> · 国内</span>
   </span>
 </a>
-      <a class="card-tool" href="../../tools/n8n/" data-tool data-cat="agent" data-region="global" data-price="freemium" data-name="n8n n8n 把 API 和服务串成自动流水线" data-cat-name="Agent 与自动化">
-  <span class="card-tool__top">
-    <span class="tile tile--4" aria-hidden="true">n</span>
-    <span>
-      <span class="card-tool__name">n8n</span>
-      <span class="card-tool__en">n8n</span>
-    </span>
+      <a class="cover-card cov--agent cov--v3" href="../../tools/n8n/" data-tool data-cat="agent" data-region="global" data-price="freemium" data-name="n8n n8n 把 API 和服务串成自动流水线" data-cat-name="Agent 与自动化">
+  <span class="cover-card__art">
+    <span class="cover-card__glyph" aria-hidden="true">n</span>
+    <span class="cover-card__cat">Agent 与自动化</span>
+    <span class="cover-card__score">4.2</span>
+    <span class="cover-card__name">n8n</span>
   </span>
-  <span class="card-tool__desc">把 API 和服务串成自动流水线</span>
-  <span class="card-tool__foot">
-    <span class="badge badge--intl">国外</span>
-    <span class="card-tool__cat">Agent 与自动化 · 免费 + 付费</span>
+  <span class="cover-card__body">
+    <span class="cover-card__desc">把 API 和服务串成自动流水线</span>
+    <span class="cover-card__meta"><b>免费 + 付费</b> · 国外</span>
   </span>
 </a>
-      <a class="card-tool" href="../../tools/fastgpt/" data-tool data-cat="agent" data-region="cn" data-price="freemium" data-name="FastGPT FastGPT 中文知识库问答的开源方案" data-cat-name="Agent 与自动化">
-  <span class="card-tool__top">
-    <span class="tile tile--5" aria-hidden="true">F</span>
-    <span>
-      <span class="card-tool__name">FastGPT</span>
-      <span class="card-tool__en">FastGPT</span>
-    </span>
+      <a class="cover-card cov--agent cov--v2" href="../../tools/fastgpt/" data-tool data-cat="agent" data-region="cn" data-price="freemium" data-name="FastGPT FastGPT 中文知识库问答的开源方案" data-cat-name="Agent 与自动化">
+  <span class="cover-card__art">
+    <span class="cover-card__glyph" aria-hidden="true">F</span>
+    <span class="cover-card__cat">Agent 与自动化</span>
+    <span class="cover-card__score">4.1</span>
+    <span class="cover-card__name">FastGPT</span>
   </span>
-  <span class="card-tool__desc">中文知识库问答的开源方案</span>
-  <span class="card-tool__foot">
-    <span class="badge badge--cn">国内</span>
-    <span class="card-tool__cat">Agent 与自动化 · 免费 + 付费</span>
+  <span class="cover-card__body">
+    <span class="cover-card__desc">中文知识库问答的开源方案</span>
+    <span class="cover-card__meta"><b>免费 + 付费</b> · 国内</span>
   </span>
 </a>
-      <a class="card-tool" href="../../tools/wukongagent/" data-tool data-cat="agent" data-region="cn" data-price="freemium" data-name="悟空 Wukong 钉钉里的企业智能体" data-cat-name="Agent 与自动化">
-  <span class="card-tool__top">
-    <span class="tile tile--6" aria-hidden="true">悟</span>
-    <span>
-      <span class="card-tool__name">悟空</span>
-      <span class="card-tool__en">Wukong</span>
-    </span>
+      <a class="cover-card cov--agent cov--v4" href="../../tools/wukongagent/" data-tool data-cat="agent" data-region="cn" data-price="freemium" data-name="悟空 Wukong 钉钉里的企业智能体" data-cat-name="Agent 与自动化">
+  <span class="cover-card__art">
+    <span class="cover-card__glyph" aria-hidden="true">悟</span>
+    <span class="cover-card__cat">Agent 与自动化</span>
+    <span class="cover-card__score">4.0</span>
+    <span class="cover-card__name">悟空</span>
   </span>
-  <span class="card-tool__desc">钉钉里的企业智能体</span>
-  <span class="card-tool__foot">
-    <span class="badge badge--cn">国内</span>
-    <span class="card-tool__cat">Agent 与自动化 · 免费 + 付费</span>
+  <span class="cover-card__body">
+    <span class="cover-card__desc">钉钉里的企业智能体</span>
+    <span class="cover-card__meta"><b>免费 + 付费</b> · 国内</span>
   </span>
 </a>
-      <a class="card-tool" href="../../tools/lobsterai/" data-tool data-cat="agent" data-region="cn" data-price="freemium" data-name="LobsterAI LobsterAI 数据不出本机的办公Agent" data-cat-name="Agent 与自动化">
-  <span class="card-tool__top">
-    <span class="tile tile--1" aria-hidden="true">L</span>
-    <span>
-      <span class="card-tool__name">LobsterAI</span>
-      <span class="card-tool__en">LobsterAI</span>
-    </span>
+      <a class="cover-card cov--agent" href="../../tools/lobsterai/" data-tool data-cat="agent" data-region="cn" data-price="freemium" data-name="LobsterAI LobsterAI 数据不出本机的办公Agent" data-cat-name="Agent 与自动化">
+  <span class="cover-card__art">
+    <span class="cover-card__glyph" aria-hidden="true">L</span>
+    <span class="cover-card__cat">Agent 与自动化</span>
+    <span class="cover-card__score">4.0</span>
+    <span class="cover-card__name">LobsterAI</span>
   </span>
-  <span class="card-tool__desc">数据不出本机的办公Agent</span>
-  <span class="card-tool__foot">
-    <span class="badge badge--cn">国内</span>
-    <span class="card-tool__cat">Agent 与自动化 · 免费 + 付费</span>
+  <span class="cover-card__body">
+    <span class="cover-card__desc">数据不出本机的办公Agent</span>
+    <span class="cover-card__meta"><b>免费 + 付费</b> · 国内</span>
   </span>
 </a>
-      <a class="card-tool" href="../../tools/bailian/" data-tool data-cat="agent" data-region="cn" data-price="freemium" data-name="阿里云百炼 Model Studio 国内做企业 AI 应用最省事的平台" data-cat-name="Agent 与自动化">
-  <span class="card-tool__top">
-    <span class="tile tile--2" aria-hidden="true">阿</span>
-    <span>
-      <span class="card-tool__name">阿里云百炼</span>
-      <span class="card-tool__en">Model Studio</span>
-    </span>
+      <a class="cover-card cov--agent cov--v4" href="../../tools/bailian/" data-tool data-cat="agent" data-region="cn" data-price="freemium" data-name="阿里云百炼 Model Studio 国内做企业 AI 应用最省事的平台" data-cat-name="Agent 与自动化">
+  <span class="cover-card__art">
+    <span class="cover-card__glyph" aria-hidden="true">阿</span>
+    <span class="cover-card__cat">Agent 与自动化</span>
+    <span class="cover-card__score">4.0</span>
+    <span class="cover-card__name">阿里云百炼</span>
   </span>
-  <span class="card-tool__desc">国内做企业 AI 应用最省事的平台</span>
-  <span class="card-tool__foot">
-    <span class="badge badge--cn">国内</span>
-    <span class="card-tool__cat">Agent 与自动化 · 免费 + 付费</span>
+  <span class="cover-card__body">
+    <span class="cover-card__desc">国内做企业 AI 应用最省事的平台</span>
+    <span class="cover-card__meta"><b>免费 + 付费</b> · 国内</span>
   </span>
 </a>
-      <a class="card-tool" href="../../tools/ragflow/" data-tool data-cat="agent" data-region="cn" data-price="free" data-name="RAGFlow RAGFlow 把复杂 PDF 啃干净的检索底座" data-cat-name="Agent 与自动化">
-  <span class="card-tool__top">
-    <span class="tile tile--3" aria-hidden="true">R</span>
-    <span>
-      <span class="card-tool__name">RAGFlow</span>
-      <span class="card-tool__en">RAGFlow</span>
-    </span>
+      <a class="cover-card cov--agent cov--v2" href="../../tools/ragflow/" data-tool data-cat="agent" data-region="cn" data-price="free" data-name="RAGFlow RAGFlow 把复杂 PDF 啃干净的检索底座" data-cat-name="Agent 与自动化">
+  <span class="cover-card__art">
+    <span class="cover-card__glyph" aria-hidden="true">R</span>
+    <span class="cover-card__cat">Agent 与自动化</span>
+    <span class="cover-card__score">3.9</span>
+    <span class="cover-card__name">RAGFlow</span>
   </span>
-  <span class="card-tool__desc">把复杂 PDF 啃干净的检索底座</span>
-  <span class="card-tool__foot">
-    <span class="badge badge--cn">国内</span>
-    <span class="card-tool__cat">Agent 与自动化 · 免费</span>
+  <span class="cover-card__body">
+    <span class="cover-card__desc">把复杂 PDF 啃干净的检索底座</span>
+    <span class="cover-card__meta"><b>免费</b> · 国内</span>
   </span>
 </a>
-      <a class="card-tool" href="../../tools/manus/" data-tool data-cat="agent" data-region="global" data-price="paid" data-name="Manus Manus 给它一个任务，它自己开电脑干" data-cat-name="Agent 与自动化">
-  <span class="card-tool__top">
-    <span class="tile tile--4" aria-hidden="true">M</span>
-    <span>
-      <span class="card-tool__name">Manus</span>
-      <span class="card-tool__en">Manus</span>
-    </span>
+      <a class="cover-card cov--agent cov--v3" href="../../tools/manus/" data-tool data-cat="agent" data-region="global" data-price="paid" data-name="Manus Manus 给它一个任务，它自己开电脑干" data-cat-name="Agent 与自动化">
+  <span class="cover-card__art">
+    <span class="cover-card__glyph" aria-hidden="true">M</span>
+    <span class="cover-card__cat">Agent 与自动化</span>
+    <span class="cover-card__score">3.9</span>
+    <span class="cover-card__name">Manus</span>
   </span>
-  <span class="card-tool__desc">给它一个任务，它自己开电脑干</span>
-  <span class="card-tool__foot">
-    <span class="badge badge--intl">国外</span>
-    <span class="card-tool__cat">Agent 与自动化 · 付费</span>
+  <span class="cover-card__body">
+    <span class="cover-card__desc">给它一个任务，它自己开电脑干</span>
+    <span class="cover-card__meta"><b>付费</b> · 国外</span>
   </span>
 </a>
-      <a class="card-tool" href="../../tools/yingdao/" data-tool data-cat="agent" data-region="cn" data-price="freemium" data-name="影刀 RPA Yingdao 模拟人操作软件，专治没有 API 的系统" data-cat-name="Agent 与自动化">
-  <span class="card-tool__top">
-    <span class="tile tile--5" aria-hidden="true">影</span>
-    <span>
-      <span class="card-tool__name">影刀 RPA</span>
-      <span class="card-tool__en">Yingdao</span>
-    </span>
+      <a class="cover-card cov--agent cov--v3" href="../../tools/yingdao/" data-tool data-cat="agent" data-region="cn" data-price="freemium" data-name="影刀 RPA Yingdao 模拟人操作软件，专治没有 API 的系统" data-cat-name="Agent 与自动化">
+  <span class="cover-card__art">
+    <span class="cover-card__glyph" aria-hidden="true">影</span>
+    <span class="cover-card__cat">Agent 与自动化</span>
+    <span class="cover-card__score">3.8</span>
+    <span class="cover-card__name">影刀 RPA</span>
   </span>
-  <span class="card-tool__desc">模拟人操作软件，专治没有 API 的系统</span>
-  <span class="card-tool__foot">
-    <span class="badge badge--cn">国内</span>
-    <span class="card-tool__cat">Agent 与自动化 · 免费 + 付费</span>
+  <span class="cover-card__body">
+    <span class="cover-card__desc">模拟人操作软件，专治没有 API 的系统</span>
+    <span class="cover-card__meta"><b>免费 + 付费</b> · 国内</span>
   </span>
 </a>
-      <a class="card-tool" href="../../tools/autoglm/" data-tool data-cat="agent" data-region="cn" data-price="freemium" data-name="AutoGLM AutoGLM 让 AI 自己点手机和网页" data-cat-name="Agent 与自动化">
-  <span class="card-tool__top">
-    <span class="tile tile--6" aria-hidden="true">A</span>
-    <span>
-      <span class="card-tool__name">AutoGLM</span>
-      <span class="card-tool__en">AutoGLM</span>
-    </span>
+      <a class="cover-card cov--agent cov--v3" href="../../tools/autoglm/" data-tool data-cat="agent" data-region="cn" data-price="freemium" data-name="AutoGLM AutoGLM 让 AI 自己点手机和网页" data-cat-name="Agent 与自动化">
+  <span class="cover-card__art">
+    <span class="cover-card__glyph" aria-hidden="true">A</span>
+    <span class="cover-card__cat">Agent 与自动化</span>
+    <span class="cover-card__score">3.8</span>
+    <span class="cover-card__name">AutoGLM</span>
   </span>
-  <span class="card-tool__desc">让 AI 自己点手机和网页</span>
-  <span class="card-tool__foot">
-    <span class="badge badge--cn">国内</span>
-    <span class="card-tool__cat">Agent 与自动化 · 免费 + 付费</span>
+  <span class="cover-card__body">
+    <span class="cover-card__desc">让 AI 自己点手机和网页</span>
+    <span class="cover-card__meta"><b>免费 + 付费</b> · 国内</span>
   </span>
 </a>
-      <a class="card-tool" href="../../tools/autogen/" data-tool data-cat="agent" data-region="global" data-price="free" data-name="AutoGen AutoGen 用代码定义多个 AI 协作" data-cat-name="Agent 与自动化">
-  <span class="card-tool__top">
-    <span class="tile tile--1" aria-hidden="true">A</span>
-    <span>
-      <span class="card-tool__name">AutoGen</span>
-      <span class="card-tool__en">AutoGen</span>
-    </span>
+      <a class="cover-card cov--agent cov--v3" href="../../tools/autogen/" data-tool data-cat="agent" data-region="global" data-price="free" data-name="AutoGen AutoGen 用代码定义多个 AI 协作" data-cat-name="Agent 与自动化">
+  <span class="cover-card__art">
+    <span class="cover-card__glyph" aria-hidden="true">A</span>
+    <span class="cover-card__cat">Agent 与自动化</span>
+    <span class="cover-card__score">3.8</span>
+    <span class="cover-card__name">AutoGen</span>
   </span>
-  <span class="card-tool__desc">用代码定义多个 AI 协作</span>
-  <span class="card-tool__foot">
-    <span class="badge badge--intl">国外</span>
-    <span class="card-tool__cat">Agent 与自动化 · 免费</span>
+  <span class="cover-card__body">
+    <span class="cover-card__desc">用代码定义多个 AI 协作</span>
+    <span class="cover-card__meta"><b>免费</b> · 国外</span>
   </span>
 </a>
-      <a class="card-tool" href="../../tools/langflow/" data-tool data-cat="agent" data-region="global" data-price="free" data-name="Langflow Langflow 开源的可视化 Agent 搭建器" data-cat-name="Agent 与自动化">
-  <span class="card-tool__top">
-    <span class="tile tile--2" aria-hidden="true">L</span>
-    <span>
-      <span class="card-tool__name">Langflow</span>
-      <span class="card-tool__en">Langflow</span>
-    </span>
+      <a class="cover-card cov--agent cov--v2" href="../../tools/langflow/" data-tool data-cat="agent" data-region="global" data-price="free" data-name="Langflow Langflow 开源的可视化 Agent 搭建器" data-cat-name="Agent 与自动化">
+  <span class="cover-card__art">
+    <span class="cover-card__glyph" aria-hidden="true">L</span>
+    <span class="cover-card__cat">Agent 与自动化</span>
+    <span class="cover-card__score">3.7</span>
+    <span class="cover-card__name">Langflow</span>
   </span>
-  <span class="card-tool__desc">开源的可视化 Agent 搭建器</span>
-  <span class="card-tool__foot">
-    <span class="badge badge--intl">国外</span>
-    <span class="card-tool__cat">Agent 与自动化 · 免费</span>
+  <span class="cover-card__body">
+    <span class="cover-card__desc">开源的可视化 Agent 搭建器</span>
+    <span class="cover-card__meta"><b>免费</b> · 国外</span>
   </span>
 </a>
-      <a class="card-tool" href="../../tools/make/" data-tool data-cat="agent" data-region="global" data-price="freemium" data-name="Make Make 可视化串联几百个应用" data-cat-name="Agent 与自动化">
-  <span class="card-tool__top">
-    <span class="tile tile--3" aria-hidden="true">M</span>
-    <span>
-      <span class="card-tool__name">Make</span>
-      <span class="card-tool__en">Make</span>
-    </span>
+      <a class="cover-card cov--agent cov--v4" href="../../tools/make/" data-tool data-cat="agent" data-region="global" data-price="freemium" data-name="Make Make 可视化串联几百个应用" data-cat-name="Agent 与自动化">
+  <span class="cover-card__art">
+    <span class="cover-card__glyph" aria-hidden="true">M</span>
+    <span class="cover-card__cat">Agent 与自动化</span>
+    <span class="cover-card__score">3.7</span>
+    <span class="cover-card__name">Make</span>
   </span>
-  <span class="card-tool__desc">可视化串联几百个应用</span>
-  <span class="card-tool__foot">
-    <span class="badge badge--intl">国外</span>
-    <span class="card-tool__cat">Agent 与自动化 · 免费 + 付费</span>
+  <span class="cover-card__body">
+    <span class="cover-card__desc">可视化串联几百个应用</span>
+    <span class="cover-card__meta"><b>免费 + 付费</b> · 国外</span>
   </span>
 </a>
-      <a class="card-tool" href="../../tools/zapier/" data-tool data-cat="agent" data-region="global" data-price="freemium" data-name="Zapier Zapier 最省心的跨应用自动化" data-cat-name="Agent 与自动化">
-  <span class="card-tool__top">
-    <span class="tile tile--4" aria-hidden="true">Z</span>
-    <span>
-      <span class="card-tool__name">Zapier</span>
-      <span class="card-tool__en">Zapier</span>
-    </span>
+      <a class="cover-card cov--agent cov--v2" href="../../tools/zapier/" data-tool data-cat="agent" data-region="global" data-price="freemium" data-name="Zapier Zapier 最省心的跨应用自动化" data-cat-name="Agent 与自动化">
+  <span class="cover-card__art">
+    <span class="cover-card__glyph" aria-hidden="true">Z</span>
+    <span class="cover-card__cat">Agent 与自动化</span>
+    <span class="cover-card__score">3.6</span>
+    <span class="cover-card__name">Zapier</span>
   </span>
-  <span class="card-tool__desc">最省心的跨应用自动化</span>
-  <span class="card-tool__foot">
-    <span class="badge badge--intl">国外</span>
-    <span class="card-tool__cat">Agent 与自动化 · 免费 + 付费</span>
+  <span class="cover-card__body">
+    <span class="cover-card__desc">最省心的跨应用自动化</span>
+    <span class="cover-card__meta"><b>免费 + 付费</b> · 国外</span>
   </span>
 </a>
-      <a class="card-tool" href="../../tools/flowise/" data-tool data-cat="agent" data-region="global" data-price="free" data-name="Flowise Flowise 拖拽搭一个 AI 流程" data-cat-name="Agent 与自动化">
-  <span class="card-tool__top">
-    <span class="tile tile--5" aria-hidden="true">F</span>
-    <span>
-      <span class="card-tool__name">Flowise</span>
-      <span class="card-tool__en">Flowise</span>
-    </span>
+      <a class="cover-card cov--agent cov--v4" href="../../tools/flowise/" data-tool data-cat="agent" data-region="global" data-price="free" data-name="Flowise Flowise 拖拽搭一个 AI 流程" data-cat-name="Agent 与自动化">
+  <span class="cover-card__art">
+    <span class="cover-card__glyph" aria-hidden="true">F</span>
+    <span class="cover-card__cat">Agent 与自动化</span>
+    <span class="cover-card__score">3.5</span>
+    <span class="cover-card__name">Flowise</span>
   </span>
-  <span class="card-tool__desc">拖拽搭一个 AI 流程</span>
-  <span class="card-tool__foot">
-    <span class="badge badge--intl">国外</span>
-    <span class="card-tool__cat">Agent 与自动化 · 免费</span>
+  <span class="cover-card__body">
+    <span class="cover-card__desc">拖拽搭一个 AI 流程</span>
+    <span class="cover-card__meta"><b>免费</b> · 国外</span>
   </span>
 </a>
-      <a class="card-tool" href="../../tools/uipath/" data-tool data-cat="agent" data-region="global" data-price="paid" data-name="UiPath UiPath 企业级 RPA 的事实标准" data-cat-name="Agent 与自动化">
-  <span class="card-tool__top">
-    <span class="tile tile--6" aria-hidden="true">U</span>
-    <span>
-      <span class="card-tool__name">UiPath</span>
-      <span class="card-tool__en">UiPath</span>
-    </span>
+      <a class="cover-card cov--agent cov--v3" href="../../tools/uipath/" data-tool data-cat="agent" data-region="global" data-price="paid" data-name="UiPath UiPath 企业级 RPA 的事实标准" data-cat-name="Agent 与自动化">
+  <span class="cover-card__art">
+    <span class="cover-card__glyph" aria-hidden="true">U</span>
+    <span class="cover-card__cat">Agent 与自动化</span>
+    <span class="cover-card__score">3.5</span>
+    <span class="cover-card__name">UiPath</span>
   </span>
-  <span class="card-tool__desc">企业级 RPA 的事实标准</span>
-  <span class="card-tool__foot">
-    <span class="badge badge--intl">国外</span>
-    <span class="card-tool__cat">Agent 与自动化 · 付费</span>
+  <span class="cover-card__body">
+    <span class="cover-card__desc">企业级 RPA 的事实标准</span>
+    <span class="cover-card__meta"><b>付费</b> · 国外</span>
   </span>
 </a>
-      <a class="card-tool" href="../../tools/activepieces/" data-tool data-cat="agent" data-region="global" data-price="freemium" data-name="Activepieces Activepieces 开源版 Zapier，可自己部署" data-cat-name="Agent 与自动化">
-  <span class="card-tool__top">
-    <span class="tile tile--1" aria-hidden="true">A</span>
-    <span>
-      <span class="card-tool__name">Activepieces</span>
-      <span class="card-tool__en">Activepieces</span>
-    </span>
+      <a class="cover-card cov--agent cov--v2" href="../../tools/activepieces/" data-tool data-cat="agent" data-region="global" data-price="freemium" data-name="Activepieces Activepieces 开源版 Zapier，可自己部署" data-cat-name="Agent 与自动化">
+  <span class="cover-card__art">
+    <span class="cover-card__glyph" aria-hidden="true">A</span>
+    <span class="cover-card__cat">Agent 与自动化</span>
+    <span class="cover-card__score">3.0</span>
+    <span class="cover-card__name">Activepieces</span>
   </span>
-  <span class="card-tool__desc">开源版 Zapier，可自己部署</span>
-  <span class="card-tool__foot">
-    <span class="badge badge--intl">国外</span>
-    <span class="card-tool__cat">Agent 与自动化 · 免费 + 付费</span>
+  <span class="cover-card__body">
+    <span class="cover-card__desc">开源版 Zapier，可自己部署</span>
+    <span class="cover-card__meta"><b>免费 + 付费</b> · 国外</span>
   </span>
 </a>
-      <a class="card-tool" href="../../tools/landbase/" data-tool data-cat="agent" data-region="global" data-price="freemium" data-name="Landbase Landbase 自动找客户并验证邮箱" data-cat-name="Agent 与自动化">
-  <span class="card-tool__top">
-    <span class="tile tile--2" aria-hidden="true">L</span>
-    <span>
-      <span class="card-tool__name">Landbase</span>
-      <span class="card-tool__en">Landbase</span>
-    </span>
+      <a class="cover-card cov--agent" href="../../tools/landbase/" data-tool data-cat="agent" data-region="global" data-price="freemium" data-name="Landbase Landbase 自动找客户并验证邮箱" data-cat-name="Agent 与自动化">
+  <span class="cover-card__art">
+    <span class="cover-card__glyph" aria-hidden="true">L</span>
+    <span class="cover-card__cat">Agent 与自动化</span>
+    <span class="cover-card__score">3.0</span>
+    <span class="cover-card__name">Landbase</span>
   </span>
-  <span class="card-tool__desc">自动找客户并验证邮箱</span>
-  <span class="card-tool__foot">
-    <span class="badge badge--intl">国外</span>
-    <span class="card-tool__cat">Agent 与自动化 · 免费 + 付费</span>
+  <span class="cover-card__body">
+    <span class="cover-card__desc">自动找客户并验证邮箱</span>
+    <span class="cover-card__meta"><b>免费 + 付费</b> · 国外</span>
   </span>
 </a>
     </div>
@@ -647,11 +626,13 @@
     </div>
 
     <div class="footer-bottom">
-      <span>© <span data-year>2026</span> maopaoweic.top　·　冒泡维C · AI 工具导航与实践平台</span>
-      <span>本站为个人整理，非任何 AI 产品官方站点　·　<a href="../../service/">服务说明</a>　·　<a href="../../about/#privacy">隐私说明</a></span>
+      <span>© <span data-year>2027</span> maopaoweic.top　·　冒泡维C · AI 工具导航与实践平台</span>
+      <span>本站为个人整理，非任何 AI 产品官方站点　·　<a href="../../service/">服务说明</a>　·　<a href="../../terms/">使用条款</a></span>
     </div>
   </div>
 </footer>
+</div>
+</div>
 
 <div class="drawer-backdrop" data-drawer-backdrop></div>
 <aside class="drawer" data-drawer aria-hidden="true" aria-label="移动端菜单" role="dialog" aria-modal="true" inert>
@@ -670,12 +651,13 @@
       <a href="../../">首页 <span class="arrow">›</span></a>
       <a href="../../workspace/">工作台 <span class="arrow">›</span></a>
       <a href="../../tools/">工具库 <span class="arrow">›</span></a>
-      <a href="../../online/">在线工具 <span class="arrow">›</span></a>
+      <a href="../../categories/">分类 <span class="arrow">›</span></a>
       <a href="../../articles/">教程 <span class="arrow">›</span></a>
       <a href="../../rankings/" class="is-active" aria-current="page">排行榜 <span class="arrow">›</span></a>
-      <a href="../../topics/">专题 <span class="arrow">›</span></a>
+      <a href="../../online/">在线工具 <span class="arrow">›</span></a>
       <a href="../../cases/">案例 <span class="arrow">›</span></a>
-      <a href="../../about/">关于 <span class="arrow">›</span></a>
+      <a href="../../topics/">专题 <span class="arrow">›</span></a>
+      <a href="../../account/">账号与积分 <span class="arrow">›</span></a>
   </nav>
   <div class="drawer__cats">
     <a href="../../categories/chat/">对话与写作</a><a href="../../categories/search/">AI 搜索</a><a href="../../categories/image/">图像生成</a><a href="../../categories/video/">视频生成</a><a href="../../categories/audio/">音频与配音</a><a href="../../categories/office/">办公效率</a><a href="../../categories/code/">编程开发</a><a href="../../categories/agent/">Agent 与自动化</a>

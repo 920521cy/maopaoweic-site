@@ -308,46 +308,42 @@ for (const paymentAsset of readdirSync(join(root, "assets", "payment"))) {
 }
 pass("敏感模式与关键文件检查完成");
 
-// ---- 暗色主题一致性：令牌齐全、每页外链与 data-theme、theme-color 同步 ----
+// ---- 浅色主题一致性：旧暗色皮肤已弃用，每页必须挂新外壳样式 ----
 const themeDarkCss = join(root, "assets", "v2", "css", "theme-dark.css");
-if (!existsSync(themeDarkCss)) {
-  fail("assets/v2/css/theme-dark.css: 文件缺失");
-} else {
-  const themeSource = readFileSync(themeDarkCss, "utf8");
-  for (const marker of ['--brand: #f5af38', '--bg: #15171d', '--surface: #1a1a1a', '--ink-solid:']) {
-    if (!themeSource.includes(marker)) fail(`theme-dark.css: 缺少关键覆盖 ${marker}`);
-  }
+if (existsSync(themeDarkCss)) {
+  fail("assets/v2/css/theme-dark.css: 旧暗色皮肤应已删除，禁止残留");
 }
+
+const shellCss = join(root, "assets", "v2", "css", "shell.css");
+if (!existsSync(shellCss)) fail("assets/v2/css/shell.css: 文件缺失");
 
 const tokensSource = readFileSync(join(root, "assets", "v2", "css", "tokens.css"), "utf8");
-for (const token of ["--surface:", "--surface-2:", "--ink-solid:", "--ink-solid-hover:", "--on-brand:", "--line-strong:", "--muted-2:"]) {
-  if (!tokensSource.includes(token)) fail(`tokens.css: 缺少可切换令牌 ${token}`);
+for (const token of ["--brand: #4C5BF2", "--bg: #F5F6F8", "--surface: #FFFFFF", "--rail-w:", "--hot:"]) {
+  if (!tokensSource.includes(token)) fail(`tokens.css: 缺少浅色主题令牌 ${token}`);
 }
 
-// 样式表里不允许再出现写死的白底/深底，否则切暗色时会漏
-for (const cssName of ["base.css", "components.css", "pages.css"]) {
+for (const cssName of ["base.css", "components.css", "pages.css", "shell.css"]) {
   const cssSource = readFileSync(join(root, "assets", "v2", "css", cssName), "utf8");
-  const hardCoded = cssSource.match(/background:\s*#(?:fff|ffffff|fcfdfe|fafbfc|0b1220|16233b)\b/gi);
-  if (hardCoded) fail(`${cssName}: 仍有 ${hardCoded.length} 处写死的底色，应改用 --surface / --ink-solid 令牌`);
+  const stale = cssSource.match(/background:\s*#(?:15171d|1a1a1a|0e1116|0b1220)\b/gi);
+  if (stale) fail(`${cssName}: 仍有 ${stale.length} 处旧暗色底，应改用令牌`);
 }
 
-let darkPages = 0;
+let lightPages = 0;
 const legacyPages = [];
 for (const file of htmlFiles) {
   const source = readFileSync(file, "utf8");
   const label = normalizePath(file);
-  // 老壳页面（登录、支付、后台、旧 style.css 页面）不走设计系统，自带配色，单独统计
   if (!/assets\/v2\/css\/tokens\.css/.test(source)) {
     legacyPages.push(label);
     continue;
   }
-  if (!/<html[^>]*data-theme="dark"/.test(source)) fail(`${label}: html 缺少 data-theme="dark"`);
-  if (!/theme-dark\.css/.test(source)) fail(`${label}: 未引入 theme-dark.css`);
-  if (!/<meta name="theme-color" content="#15171d">/.test(source)) fail(`${label}: theme-color 未同步为 #15171d`);
-  darkPages += 1;
+  if (/data-theme="dark"/.test(source)) fail(`${label}: 仍带旧暗色 data-theme`);
+  if (/theme-dark\.css/.test(source)) fail(`${label}: 仍引入已删除的 theme-dark.css`);
+  if (!/assets\/v2\/css\/shell\.css/.test(source)) fail(`${label}: 未引入 shell.css`);
+  if (!/<meta name="theme-color" content="#F5F6F8">/.test(source)) fail(`${label}: theme-color 未同步为 #F5F6F8`);
+  lightPages += 1;
 }
-pass(`暗色主题一致性已检查（${darkPages} 个设计系统页面 · 令牌与外链同步；${legacyPages.length} 个旧壳页面自带配色）`);
-
+pass(`浅色外壳一致性已检查（${lightPages} 个设计系统页面 · 令牌与 shell.css 同步；${legacyPages.length} 个旧壳页面自带配色）`);
 
 if (!failures.length) {
   console.log("Production audit passed.");
