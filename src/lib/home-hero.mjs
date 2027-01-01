@@ -81,7 +81,7 @@ const wallPick = (ctx, count) => {
 export const homeWall = (ctx) => `<section class="band band--flush" id="discover">
   <div class="band__head">
     <h2 class="band__title">发现</h2>
-    <span class="band__flag">往下还有 ${ctx.freshCount} 个</span>
+    <span class="band__flag">${ctx.cats.length} 类各挑 1 个</span>
     <a class="band__more" href="tools/">全部 ${ctx.tools.length} 个 →</a>
   </div>
 
