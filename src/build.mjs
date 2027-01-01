@@ -219,6 +219,7 @@ const urls = [
   "rankings/method/",
   ...rankings.map((r) => `rankings/${r.slug}/`),
   "articles/",
+  ...["basics", "guide", "playbook"].map((t) => `articles/type/${t}/`),
   ...articles.map((a) => `articles/${a.slug}/`),
   "tags/",
   ...tags.map((t) => `tags/${t.slug}/`),

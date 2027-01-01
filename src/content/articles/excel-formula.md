@@ -1,6 +1,6 @@
 ---
 title: Excel 公式不会写？把表结构和需求说清楚就行
-description: 与其背函数，不如学会怎么描述需求。附一份能直接套用的提问模板。
+description: 与其背函数，不如学会怎么描述需求。附一份能直接套用的提问模板，求和、查找、多条件统计都能一次问对。
 date: 2026-12-19
 category: Excel
 type: playbook

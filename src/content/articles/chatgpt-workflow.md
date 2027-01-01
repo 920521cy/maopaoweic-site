@@ -1,6 +1,6 @@
 ---
 title: 把 ChatGPT 变成工作流，而不是搜索框
-description: 三步把零散对话整理成可复用的工作流：固定指令、固定模板、固定验收标准。
+description: 三步把零散对话整理成可复用的工作流：固定指令、固定模板、固定验收标准，换个人来跑也能得到同样结果。
 date: 2026-12-20
 category: ChatGPT
 type: guide

@@ -796,12 +796,12 @@
 - [Adobe Podcast怎么用：手机录音先过这一道](https://maopaoweic.top/articles/tool-adobe-podcast/)：Adobe Podcast 上手指南：人声增强到底改了什么、为什么要先听处理前的一小段、齿音变尖怎么判断、播客与课程三种实战用法、免费时长限制、常见坑，以及和 Descript 的对比。
 - [Activepieces怎么用：可自部署的开源自动化平台](https://maopaoweic.top/articles/tool-activepieces/)：Activepieces 上手指南：为什么私有部署是它的核心卖点、两条流程跑通再扩、失败重试与通知怎么配、数据同步三种实战用法、开源免费、常见坑，以及和 Zapier 的对比。
 - [ACE Studio怎么用：像调歌手一样调AI人声](https://maopaoweic.top/articles/tool-acestudio/)：ACE Studio 上手指南：MIDI 与歌词怎么导、气声颤音怎么调才不像机器、干声导出后怎么混音、原创小样与虚拟歌手三种实战用法、免费导出限制、常见坑，以及和 Mureka 的对比。
-- [免费额度怎么用才不浪费：一份使用顺序](https://maopaoweic.top/articles/free-ai-tools/)：先弄清各家的免费口径，再按"高频用免费的、低频用付费的"排顺序，不花冤枉钱。
-- [怎么选 AI 工具：一张决策清单](https://maopaoweic.top/articles/ai-tool-choose/)：别看榜单看需求。五个问题帮你排除 90% 的工具，剩下的再比价格。
+- [免费额度怎么用才不浪费：一份使用顺序](https://maopaoweic.top/articles/free-ai-tools/)：先弄清各家的免费口径——免费额度、限速、商用限制分别是什么，再按高频用免费的、低频用付费的排顺序，不花冤枉钱。
+- [怎么选 AI 工具：一张决策清单](https://maopaoweic.top/articles/ai-tool-choose/)：别看榜单看需求。五个问题帮你排除 90% 的工具：先判产出能不能验证，再算使用频率，最后才比价格与免费额度。
 - [2026 年值得用的 6 个对话与写作工具](https://maopaoweic.top/articles/roundup-chat/)：按统一评分口径挑出的 6 个对话与写作工具，每个写清解决什么问题、适合谁、免费额度，以及什么情况下别选它。
-- [会议纪要自动化：录音到待办的四步](https://maopaoweic.top/articles/meeting-to-notes/)：转写、区分发言人、提炼结论、生成待办，每一步都有坑，这篇说清楚。
-- [即梦提示词：中文也能出好图的写法](https://maopaoweic.top/articles/jimeng-prompt/)：主体、场景、风格、光线、构图五段式，中文直接写，附三个常见翻车原因。
-- [图生视频：让一张静图动起来的最小步骤](https://maopaoweic.top/articles/image-to-video/)：首帧选图、单一运动、时长控制、失败重试——四步做出不崩的短视频素材。
+- [会议纪要自动化：录音到待办的四步](https://maopaoweic.top/articles/meeting-to-notes/)：转写、区分发言人、提炼结论、生成待办，每一步都有坑。这篇把一场两小时会议怎么整理成能直接发出去的纪要讲清楚。
+- [即梦提示词：中文也能出好图的写法](https://maopaoweic.top/articles/jimeng-prompt/)：主体、场景、风格、光线、构图五段式，中文直接写。附三个常见翻车原因和对应改法，照着填就能出能用的图。
+- [图生视频：让一张静图动起来的最小步骤](https://maopaoweic.top/articles/image-to-video/)：首帧选图、单一运动、时长控制、失败重试——四步做出不崩的短视频素材，并说明哪类题材该配哪种运镜。
 - [文心一言还是通义千问？按场景给结论](https://maopaoweic.top/articles/vs-wenxin-qwen/)：文心一言 与 通义千问 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [豆包还是文心一言？按场景给结论](https://maopaoweic.top/articles/vs-doubao-wenxin/)：豆包 与 文心一言 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [豆包还是通义千问？按场景给结论](https://maopaoweic.top/articles/vs-doubao-qwen/)：豆包 与 通义千问 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
@@ -811,8 +811,8 @@
 - [DeepSeek 还是通义千问？按场景给结论](https://maopaoweic.top/articles/vs-deepseek-qwen/)：DeepSeek 与 通义千问 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [DeepSeek 还是 Kimi？按场景给结论](https://maopaoweic.top/articles/vs-deepseek-kimi/)：DeepSeek 与 Kimi 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [2026 年值得用的 6 个AI 搜索工具](https://maopaoweic.top/articles/roundup-search/)：按统一评分口径挑出的 6 个AI 搜索工具，每个写清解决什么问题、适合谁、免费额度，以及什么情况下别选它。
-- [DeepSeek 深度思考：什么时候开，什么时候关](https://maopaoweic.top/articles/deepseek-thinking/)：深度思考不是越开越好。这篇给一份判断清单，并说明它为什么不适合写文案。
-- [把 ChatGPT 变成工作流，而不是搜索框](https://maopaoweic.top/articles/chatgpt-workflow/)：三步把零散对话整理成可复用的工作流：固定指令、固定模板、固定验收标准。
+- [DeepSeek 深度思考：什么时候开，什么时候关](https://maopaoweic.top/articles/deepseek-thinking/)：深度思考不是越开越好。这篇给一份判断清单：哪类任务该开、哪类开了反而更差，并说明它为什么不适合写文案。
+- [把 ChatGPT 变成工作流，而不是搜索框](https://maopaoweic.top/articles/chatgpt-workflow/)：三步把零散对话整理成可复用的工作流：固定指令、固定模板、固定验收标准，换个人来跑也能得到同样结果。
 - [腾讯元宝还是天工 AI？按场景给结论](https://maopaoweic.top/articles/vs-yuanbao-tiangong/)：腾讯元宝 与 天工 AI 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [腾讯元宝还是夸克？按场景给结论](https://maopaoweic.top/articles/vs-yuanbao-quark-ai/)：腾讯元宝 与 夸克 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [腾讯元宝还是秘塔 AI 搜索？按场景给结论](https://maopaoweic.top/articles/vs-yuanbao-metaso/)：腾讯元宝 与 秘塔 AI 搜索 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
@@ -822,8 +822,8 @@
 - [秘塔 AI 搜索还是天工 AI？按场景给结论](https://maopaoweic.top/articles/vs-metaso-tiangong/)：秘塔 AI 搜索 与 天工 AI 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [秘塔 AI 搜索还是夸克？按场景给结论](https://maopaoweic.top/articles/vs-metaso-quark-ai/)：秘塔 AI 搜索 与 夸克 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [2026 年值得用的 6 个图像生成工具](https://maopaoweic.top/articles/roundup-image/)：按统一评分口径挑出的 6 个图像生成工具，每个写清解决什么问题、适合谁、免费额度，以及什么情况下别选它。
-- [Excel 公式不会写？把表结构和需求说清楚就行](https://maopaoweic.top/articles/excel-formula/)：与其背函数，不如学会怎么描述需求。附一份能直接套用的提问模板。
-- [豆包第一周：从会问到一个能干活的助手](https://maopaoweic.top/articles/doubao-first-week/)：七天计划，把豆包从"聊天玩具"变成写作、读文件、做计划的日常工具。
+- [Excel 公式不会写？把表结构和需求说清楚就行](https://maopaoweic.top/articles/excel-formula/)：与其背函数，不如学会怎么描述需求。附一份能直接套用的提问模板，求和、查找、多条件统计都能一次问对。
+- [豆包第一周：从会问到一个能干活的助手](https://maopaoweic.top/articles/doubao-first-week/)：七天计划，把豆包从聊天玩具变成写作、读文件、做计划的日常工具。每天 20 分钟，附当天任务与怎么判断做对了。
 - [天工 AI 还是 Copilot 网页版？按场景给结论](https://maopaoweic.top/articles/vs-tiangong-bing-copilot/)：天工 AI 与 Copilot 网页版 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [夸克还是天工 AI？按场景给结论](https://maopaoweic.top/articles/vs-quark-ai-tiangong/)：夸克 与 天工 AI 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [夸克还是 Copilot 网页版？按场景给结论](https://maopaoweic.top/articles/vs-quark-ai-bing-copilot/)：夸克 与 Copilot 网页版 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
@@ -833,7 +833,7 @@
 - [即梦 AI 还是稿定设计？按场景给结论](https://maopaoweic.top/articles/vs-jimeng-gaoding/)：即梦 AI 与 稿定设计 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [即梦 AI 还是 Canva？按场景给结论](https://maopaoweic.top/articles/vs-jimeng-canva/)：即梦 AI 与 Canva 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [2026 年值得用的 6 个视频生成工具](https://maopaoweic.top/articles/roundup-video/)：按统一评分口径挑出的 6 个视频生成工具，每个写清解决什么问题、适合谁、免费额度，以及什么情况下别选它。
-- [提示词怎么写才有用：四段式模板](https://maopaoweic.top/articles/prompt-basics/)：不用背提示词技巧，记住「角色+任务+约束+格式」四段式，80% 的日常需求都能一次说清。
+- [提示词怎么写才有用：四段式模板](https://maopaoweic.top/articles/prompt-basics/)：不用背提示词技巧，记住「角色+任务+约束+格式」四段式，80% 的日常需求都能一次说清，附可套用的模板。
 - [腾讯智影还是快影？按场景给结论](https://maopaoweic.top/articles/vs-zhiying-kuaiclip/)：腾讯智影 与 快影 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [腾讯智影还是可灵 AI？按场景给结论](https://maopaoweic.top/articles/vs-zhiying-kling/)：腾讯智影 与 可灵 AI 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。
 - [美图设计室还是 LiblibAI？按场景给结论](https://maopaoweic.top/articles/vs-meitu-design-liblibai/)：美图设计室 与 LiblibAI 的五项分数对照、三个最实际的差异，以及什么情况选哪个、两个一起怎么分工。

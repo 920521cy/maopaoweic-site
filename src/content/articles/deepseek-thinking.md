@@ -1,6 +1,6 @@
 ---
 title: DeepSeek 深度思考：什么时候开，什么时候关
-description: 深度思考不是越开越好。这篇给一份判断清单，并说明它为什么不适合写文案。
+description: 深度思考不是越开越好。这篇给一份判断清单：哪类任务该开、哪类开了反而更差，并说明它为什么不适合写文案。
 date: 2026-12-20
 category: DeepSeek
 type: basics

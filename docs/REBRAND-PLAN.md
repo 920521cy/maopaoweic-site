@@ -166,3 +166,15 @@
 - 首条强调卡在窄屏塌陷（文字被挤成竖排单字）：`.hcard--lead` 的三列规则写在媒体查询之后，覆盖了 900px 断点；补一条末尾媒体查询改为上下堆叠
 - 移动端顶栏溢出（「教程」竖排、主按钮压字）：720px 以下隐藏次要胶囊、主按钮 `nowrap`
 - 首页「发现」条旧文案「本周更新 222 个」与实际含义不符，改为「往下还有 222 个」
+
+## 第 10 批 · 上线后整站巡检与修复 ✅（2027-01-02）
+
+新增三个巡检脚本，之后每次改版都能复跑：`node scripts/check-live.mjs 14`（按 sitemap 全量取状态码与耗时）、`node scripts/check-links.mjs`（扫描全部 HTML 的本地 href/src 是否真实存在）、`node scripts/check-seo.mjs`（标题与描述长度、canonical 对齐、h1 数量、重复标题、noindex 与 sitemap 矛盾）。
+
+巡检结果与修复：
+- 线上 939 条 sitemap URL 全量 200，无死链；首页压缩后 9.2KB、工具库 27KB、`shell.css` 7.4KB，TTFB 约 1s
+- 站内链接：95,572 条本地引用里 2 条指向不存在的 `/privacy`（`service/index.html`、旧 `terms.html`），改指 `/terms/#privacy`，并在 `_redirects` 补 `/privacy /terms/ 301`、`/privacy.html /terms/ 301`、`/terms.html /terms/ 301`
+- **首页缺 h1**（首屏品牌名原本是 span）：改为 `<h1 class="hero-logo__name">`，视觉零变化
+- 教程类型落地页 `articles/type/{basics,guide,playbook}/` 可索引却不在 sitemap：补进 sitemap（深分页保持 noindex,follow）
+- 10 篇早期教程描述只有 31–44 字，重写为 55–75 字，不改事实、不加承诺
+- 旧根页 `privacy.html` / `terms.html` 与 `/terms/` 重复：加 `noindex,follow`，配合上面的 301
