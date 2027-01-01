@@ -5,7 +5,11 @@ import { mkdtempSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
-const EDGE = "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe";
+const EDGE =
+  process.env.CHROME_PATH ||
+  (process.platform === "win32"
+    ? "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"
+    : "/usr/local/bin/chromium");
 const PORT = 9344;
 const jobs = JSON.parse(readFileSync(process.argv[2], "utf8"));
 const profile = mkdtempSync(join(tmpdir(), "cap-"));

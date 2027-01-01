@@ -1007,8 +1007,8 @@
 
   .hero-wall__veil {
     background:
-      linear-gradient(180deg, rgba(245, 246, 248, 0.04) 0%, rgba(245, 246, 248, 0.34) 42%, var(--bg) 80%),
-      radial-gradient(78% 40% at 50% 30%, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0) 70%);
+      linear-gradient(180deg, rgba(245, 246, 248, 0.30) 0%, rgba(245, 246, 248, 0.62) 38%, var(--bg) 78%),
+      radial-gradient(80% 44% at 50% 34%, rgba(255, 255, 255, 0.66), rgba(255, 255, 255, 0) 72%);
   }
 
   .topbar__act {
@@ -1729,5 +1729,30 @@
 
   .hcard--lead .hcard__glyph {
     font-size: 30px;
+  }
+}
+/* 首屏底部实心渐隐：保证胶囊行背后彻底落到页面底色，不再透出图墙色块 */
+.hero-wall::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 190px;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(245, 246, 248, 0) 0%, rgba(245, 246, 248, 0.9) 40%, var(--bg) 72%);
+}
+/* 移动端首屏图墙收成固定高度的顶部横带，其余部分交给页面底色，避免图中透出杂色块 */
+@media (max-width: 720px) {
+  .hero-wall__bg {
+    inset: 0 0 auto;
+    height: 300px;
+    -webkit-mask-image: linear-gradient(180deg, #000 38%, rgba(0, 0, 0, 0) 94%);
+    mask-image: linear-gradient(180deg, #000 38%, rgba(0, 0, 0, 0) 94%);
+  }
+
+  .hero-wall::after {
+    height: 120px;
   }
 }
