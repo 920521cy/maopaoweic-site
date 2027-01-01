@@ -1,3 +1,9 @@
 [
-  {"name":"home-h1","url":"file:///home/user/Doubao/chats/38461509737997826/maopaoweic-site/index.html","width":1440,"height":620,"mobile":false,"out":"/home/user/Doubao/chats/38461509737997826/shots/m3"}
+  {"name":"cats","url":"file:///home/user/Doubao/chats/38461509737997826/maopaoweic-site/categories/index.html","width":390,"height":1000,"mobile":true,"out":"/home/user/Doubao/chats/38461509737997826/shots/m4"},
+  {"name":"detail","url":"file:///home/user/Doubao/chats/38461509737997826/maopaoweic-site/tools/doubao/index.html","width":390,"height":1000,"mobile":true,"out":"/home/user/Doubao/chats/38461509737997826/shots/m4"},
+  {"name":"article","url":"file:///home/user/Doubao/chats/38461509737997826/maopaoweic-site/articles/doubao-how-to/index.html","width":390,"height":1000,"mobile":true,"out":"/home/user/Doubao/chats/38461509737997826/shots/m4"},
+  {"name":"online","url":"file:///home/user/Doubao/chats/38461509737997826/maopaoweic-site/online/video-prompt/index.html","width":390,"height":1000,"mobile":true,"out":"/home/user/Doubao/chats/38461509737997826/shots/m4"},
+  {"name":"rank","url":"file:///home/user/Doubao/chats/38461509737997826/maopaoweic-site/rankings/index.html","width":390,"height":1000,"mobile":true,"out":"/home/user/Doubao/chats/38461509737997826/shots/m4"},
+  {"name":"workspace","url":"file:///home/user/Doubao/chats/38461509737997826/maopaoweic-site/workspace/index.html","width":390,"height":1000,"mobile":true,"out":"/home/user/Doubao/chats/38461509737997826/shots/m4"},
+  {"name":"account","url":"file:///home/user/Doubao/chats/38461509737997826/maopaoweic-site/account/index.html","width":390,"height":1000,"mobile":true,"out":"/home/user/Doubao/chats/38461509737997826/shots/m4"}
 ]

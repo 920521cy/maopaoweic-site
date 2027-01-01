@@ -178,3 +178,5 @@
 - 教程类型落地页 `articles/type/{basics,guide,playbook}/` 可索引却不在 sitemap：补进 sitemap（深分页保持 noindex,follow）
 - 10 篇早期教程描述只有 31–44 字，重写为 55–75 字，不改事实、不加承诺
 - 旧根页 `privacy.html` / `terms.html` 与 `/terms/` 重复：加 `noindex,follow`，配合上面的 301
+
+补充工具（同日）：`node scripts/check-console.mjs scripts/console-jobs.json` 收集控制台报错与请求失败（线上 8 个关键页 0 报错）、`node scripts/check-a11y.mjs` 查图片 alt / 控件名称 / 空链接 / 重复 id（1057 页 0 问题）、`node scripts/check-functional.mjs` 跑搜索、在线工具、工作台三条主链路（3 项全 PASS）。线上响应头核对：HSTS、CSP、COOP、Permissions-Policy、nosniff、X-Frame-Options 均已到位；`/tools` 走 308 补斜杠，未知路径 404。
