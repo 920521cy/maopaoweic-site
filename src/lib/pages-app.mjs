@@ -1,6 +1,6 @@
 // 创作工作台（对标 koko.quantv.com 的工作台外壳）
 // 只做界面与提示词整理：不调用任何模型，不承诺生成能力。
-import { renderPage } from "./layout.mjs";
+import { renderPage, pageJsonLd } from "./layout.mjs";
 import { esc, cut } from "./config.mjs";
 import { coverSrc } from "./covers.mjs";
 
@@ -196,6 +196,12 @@ export function workspace(ctx) {
     shell: "app",
     body,
     script: "assets/v2/js/app-shell.js",
-    scripts: ["assets/v2/js/app-account.js"]
+    scripts: ["assets/v2/js/app-account.js"],
+    jsonLd: pageJsonLd({
+      path: "workspace/index.html",
+      name: "创作工作台",
+      description: "把想法整理成可直接粘贴的提示词，列出参考素材清单，再挑一个合适的 AI 工具去生成。不代跑模型，不收取费用。",
+      crumbs: [["首页", "/"], ["创作工作台", "/workspace/"]]
+    })
   });
 }

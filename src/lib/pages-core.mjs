@@ -1,5 +1,5 @@
 // 核心页面：首页 / 工具库 / 工具详情 / 分类 / 搜索 / 关于 / 404 / 服务
-import { renderPage } from "./layout.mjs";
+import { renderPage, pageJsonLd } from "./layout.mjs";
 import { homeHero, homeWall } from "./home-hero.mjs";
 import { coverSrc } from "./covers.mjs";
 import { mascotSvg, mascotSmall } from "./mascot.mjs";
@@ -231,7 +231,8 @@ ${homeWall(ctx)}
     description: SITE.desc,
     active: "home",
     body,
-    jsonLd
+    jsonLd,
+    preload: ["assets/v2/img/hero-wall.webp"]
   });
 };
 
@@ -536,6 +537,8 @@ export const toolDetail = (ctx, tool) => {
           operatingSystem: "Web",
           url: tool.url,
           description: tool.tagline,
+          // 是否可免费使用：悬空布尔值，出处是 tools.json 的 pricing 字段，不编造价格。
+          isAccessibleForFree: tool.pricing !== "paid",
           // 只有确实存在免费入口时才声明 0 元 Offer；付费工具不写虚假价格。
           ...(tool.pricing === "paid"
             ? {}
@@ -798,11 +801,18 @@ ${phero({
   </div>
 </section>`;
 
+  const aboutDesc = "冒泡维C 是个人整理的 AI 工具导航与实践平台。这里说明内容来源、信息核验与更新规则、榜单评分方法、联系方式、免责声明与隐私说明。";
   return page(ctx, "about/index.html", {
     title: "关于本站：内容来源、更新规则与免责声明",
-    description: "冒泡维C 是个人整理的 AI 工具导航与实践平台。这里说明内容来源、信息核验与更新规则、榜单评分方法、联系方式、免责声明与隐私说明。",
+    description: aboutDesc,
     active: "about",
-    body
+    body,
+    jsonLd: pageJsonLd({
+      path: "about/index.html",
+      name: "关于本站",
+      description: aboutDesc,
+      crumbs: [["首页", "/"], ["关于本站", "/about/"]]
+    })
   });
 };
 

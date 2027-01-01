@@ -168,6 +168,39 @@ const footer = (base, cats) => `<footer class="site-footer">
 /**
  * 生成整页 HTML
  */
+/**
+ * 二级页通用结构化数据：WebPage + 面包屑。
+ * 只输出页面上真实存在的信息（标题、描述、层级），不编造评分与价格。
+ * @param {{path: string, name: string, description: string, crumbs?: Array<[string, string]>}} o
+ */
+export function pageJsonLd({ path, name, description, crumbs = [] }) {
+  const rel = path === "index.html" ? "" : path.replace(/index\.html$/, "");
+  const url = `${SITE.domain}/${rel}`;
+  const graph = [
+    {
+      "@type": "WebPage",
+      "@id": `${url}#webpage`,
+      url,
+      name,
+      description,
+      inLanguage: "zh-CN",
+      isPartOf: { "@id": `${SITE.domain}/#website` }
+    }
+  ];
+  if (crumbs.length) {
+    graph.push({
+      "@type": "BreadcrumbList",
+      itemListElement: crumbs.map(([label, href], i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: label,
+        item: `${SITE.domain}${href}`
+      }))
+    });
+  }
+  return { "@context": "https://schema.org", "@graph": graph };
+}
+
 export function renderPage({
   base = "",
   path = "index.html",
@@ -183,6 +216,7 @@ export function renderPage({
   script = "",
   scripts = [],
   extraCss = [],
+  preload = [],
   shell = "site"
 }) {
   // 工作台外壳：独立侧栏，不套站点导航与页脚
@@ -236,7 +270,7 @@ ${path === "index.html" ? '<meta name="baidu-site-verification" content="codeva-
 <link rel="alternate" type="application/rss+xml" title="冒泡维C · 最新教程" href="${SITE.domain}/feed.xml">
 <link rel="icon" href="${base}favicon-32x32.png" type="image/png">
 <link rel="apple-touch-icon" href="${base}apple-touch-icon.png">
-<link rel="stylesheet" href="${base}assets/v2/css/tokens.css">
+${preload.map((u) => `<link rel="preload" as="image" href="${base}${u}" fetchpriority="high">`).join("\n")}${preload.length ? "\n" : ""}<link rel="stylesheet" href="${base}assets/v2/css/tokens.css">
 <link rel="stylesheet" href="${base}assets/v2/css/base.css">
 <link rel="stylesheet" href="${base}assets/v2/css/components.css">
 <link rel="stylesheet" href="${base}assets/v2/css/pages.css">

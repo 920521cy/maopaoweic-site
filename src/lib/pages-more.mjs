@@ -1,5 +1,5 @@
 // 内容页：教程 / 排行榜 / 专题 / 案例 / 在线工具
-import { renderPage } from "./layout.mjs";
+import { renderPage, pageJsonLd } from "./layout.mjs";
 import { coverSrc } from "./covers.mjs";
 import { SITE, esc, cnDate, totalScore, compareTools, scoreBar, WEIGHTS, WEIGHT_LABEL, PRICING_LABEL, baseOf, TYPE_LABEL } from "./config.mjs";
 import {
@@ -130,7 +130,18 @@ ${phero({
           description: p === 1 ? listDescription : `${listDescription} 当前为第 ${p} 页。`,
           active: "articles",
           body,
-          noindex: p > 1
+          noindex: p > 1,
+          jsonLd:
+            p > 1
+              ? null
+              : pageJsonLd({
+                  path: rel,
+                  name: meta ? meta.title : "AI 上手教程：从提示词到具体工具",
+                  description: listDescription,
+                  crumbs: meta
+                    ? [["首页", "/"], ["教程", "/articles/"], [meta.name, `/articles/type/${typeKey}/`]]
+                    : [["首页", "/"], ["教程", "/articles/"]]
+                })
         })
       });
     }
@@ -267,11 +278,18 @@ ${groups
   )
   .join("\n")}`;
 
+  const desc = "冒泡维C 的标签索引：中文优先、免费可用、开源、可本地部署、带引用搜索、多模态、Agent 等，按条件筛出适合你的 AI 工具。";
   return page(ctx, "tags/index.html", {
     title: "标签：按使用条件与能力找 AI 工具",
-    description: "冒泡维C 的标签索引：中文优先、免费可用、开源、可本地部署、带引用搜索、多模态、Agent 等，按条件筛出适合你的 AI 工具。",
+    description: desc,
     active: "tools",
-    body
+    body,
+    jsonLd: pageJsonLd({
+      path: "tags/index.html",
+      name: "AI 工具标签索引",
+      description: desc,
+      crumbs: [["首页", "/"], ["AI 工具库", "/tools/"], ["标签", "/tags/"]]
+    })
   });
 };
 
@@ -322,11 +340,18 @@ ${
     : ""
 }`;
 
+  const tagDesc = `${tag.intro} 收录 ${list.length} 个符合「${tag.name}」的 AI 工具，含定位、免费额度与上手步骤。`;
   return page(ctx, `tags/${tag.slug}/index.html`, {
     title: `${tag.name}的 AI 工具（${list.length} 个）`,
-    description: `${tag.intro} 收录 ${list.length} 个符合「${tag.name}」的 AI 工具，含定位、免费额度与上手步骤。`,
+    description: tagDesc,
     active: "tools",
-    body
+    body,
+    jsonLd: pageJsonLd({
+      path: `tags/${tag.slug}/index.html`,
+      name: `${tag.name}的 AI 工具`,
+      description: tagDesc,
+      crumbs: [["首页", "/"], ["AI 工具库", "/tools/"], ["标签", "/tags/"], [tag.name, `/tags/${tag.slug}/`]]
+    })
   });
 };
 
@@ -405,6 +430,12 @@ ${phero({
 </section>`;
 
   return page(ctx, "rankings/index.html", {
+    jsonLd: pageJsonLd({
+      path: "rankings/index.html",
+      name: "AI 工具排行榜",
+      description: `按能力、中文可用性、免费额度、上手难度、生态五项加权计算的 AI 工具排行榜，含 ${catRanks.length} 类分类榜与 ${sceneRanks.length} 个细分场景榜。`,
+      crumbs: [["首页", "/"], ["排行榜", "/rankings/"]]
+    }),
     title: `AI 工具排行榜：${catRanks.length} 类分类榜 + ${sceneRanks.length} 个细分场景榜`,
     description: `按能力、中文可用性、免费额度、上手难度、生态五项加权计算的 AI 工具排行榜，含对话、搜索、绘图、视频、音频、办公、编程、自动化 ${catRanks.length} 类分类榜，以及简历、论文、PPT、配音、剪辑、小说等 ${sceneRanks.length} 个细分场景榜，评分口径与核验日期全部公开。`,
     active: "rankings",
@@ -465,6 +496,12 @@ ${phero({
 </section>`;
 
   return page(ctx, "rankings/method/index.html", {
+    jsonLd: pageJsonLd({
+      path: "rankings/method/index.html",
+      name: "榜单评分方法",
+      description: "冒泡维C 榜单的完整评分方法：能力 30%、中文 25%、免费额度 20%、上手 15%、生态 10%，含打分口径、核验更新规则与复算示例。",
+      crumbs: [["首页", "/"], ["排行榜", "/rankings/"], ["评分方法", "/rankings/method/"]]
+    }),
     title: "榜单评分方法：权重、打分口径与核验规则",
     description: "冒泡维C 榜单的完整评分方法：能力 30%、中文 25%、免费额度 20%、上手 15%、生态 10%，含打分口径、核验更新规则与复算示例。",
     active: "rankings",
@@ -606,6 +643,12 @@ ${phero({
 </section>`;
 
   return page(ctx, "topics/index.html", {
+    jsonLd: pageJsonLd({
+      path: "topics/index.html",
+      name: "AI 专题",
+      description: "按产品做专题：豆包、DeepSeek、ChatGPT、即梦 AI。每个专题聚合工具介绍、上手教程、可直接照做的玩法、同类对比与常见问题。",
+      crumbs: [["首页", "/"], ["专题", "/topics/"]]
+    }),
     title: "AI 专题：豆包、DeepSeek、ChatGPT、即梦逐个讲透",
     description: "按产品做专题：豆包、DeepSeek、ChatGPT、即梦 AI。每个专题聚合工具介绍、上手教程、可直接照做的玩法、同类对比与常见问题。",
     active: "topics",
@@ -709,6 +752,12 @@ ${phero({
 </section>`;
 
   return page(ctx, `topics/${topic.slug}/index.html`, {
+    jsonLd: pageJsonLd({
+      path: `topics/${topic.slug}/index.html`,
+      name: `${topic.name}：${topic.kicker}`,
+      description: `${topic.intro.slice(0, 90)}。含相关工具、上手教程、${topic.playbook.length} 个可直接照做的玩法与同类对比。`,
+      crumbs: [["首页", "/"], ["专题", "/topics/"], [topic.name, `/topics/${topic.slug}/`]]
+    }),
     title: `${topic.name}：${topic.kicker}`,
     description: `${topic.intro.slice(0, 90)}。含相关工具、上手教程、${topic.playbook.length} 个可直接照做的玩法与同类对比。`,
     active: "topics",
@@ -756,6 +805,12 @@ ${phero({
 </section>`;
 
   return page(ctx, "cases/index.html", {
+    jsonLd: pageJsonLd({
+      path: "cases/index.html",
+      name: "AI 工作流案例",
+      description: "六类典型任务的 AI 工作流示例：朋友圈文案、文章封面、30 秒短片、周报汇总、客服问答库、访谈资料整理。写清传统流程、接入步骤、预期产出与避坑提示。",
+      crumbs: [["首页", "/"], ["案例", "/cases/"]]
+    }),
     title: "AI 工作流案例：文案、封面、短片、报表、客服与资料整理",
     description: "六类典型任务的 AI 工作流示例：朋友圈文案、文章封面、30 秒短片、周报汇总、客服问答库、访谈资料整理。写清传统流程、接入步骤、预期产出与避坑提示。",
     active: "cases",
@@ -844,7 +899,13 @@ ${phero({
     description: item.summary,
     active: "cases",
     ogType: "article",
-    body
+    body,
+    jsonLd: pageJsonLd({
+      path: `cases/${item.slug}/index.html`,
+      name: item.title,
+      description: item.summary,
+      crumbs: [["首页", "/"], ["案例", "/cases/"], [item.title, `/cases/${item.slug}/`]]
+    })
   });
 };
 
@@ -880,6 +941,12 @@ ${phero({
 </section>`;
 
   return page(ctx, "online/index.html", {
+    jsonLd: pageJsonLd({
+      path: "online/index.html",
+      name: "在线 AI 小工具",
+      description: "5 个可直接用的在线 AI 小工具：AI 工具选择器、绘画提示词生成器、视频提示词生成器、短剧分镜生成器、Excel 公式提示词生成器。纯前端本地运行，无需登录。",
+      crumbs: [["首页", "/"], ["在线工具", "/online/"]]
+    }),
     title: "在线 AI 小工具：选择器、提示词生成器、分镜与公式",
     description: "5 个可直接用的在线 AI 小工具：AI 工具选择器、绘画提示词生成器、视频提示词生成器、短剧分镜生成器、Excel 公式提示词生成器。纯前端本地运行，无需登录。",
     active: "online",
@@ -912,6 +979,12 @@ ${phero({
     description: `${tool.tagline} 纯前端本地运行，无需登录，输入内容不上传。`,
     active: "online",
     body,
-    script: `assets/v2/js/online/${tool.slug}.js`
+    script: `assets/v2/js/online/${tool.slug}.js`,
+    jsonLd: pageJsonLd({
+      path: `online/${tool.slug}/index.html`,
+      name: `${tool.name}：${tool.kind}`,
+      description: `${tool.tagline} 纯前端本地运行，无需登录，输入内容不上传。`,
+      crumbs: [["首页", "/"], ["在线工具", "/online/"], [tool.name, `/online/${tool.slug}/`]]
+    })
   });
 };

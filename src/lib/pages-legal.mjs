@@ -1,6 +1,6 @@
 // 使用条款与隐私政策：/terms/（可索引，页脚与关于页都指向这里）
 import { SITE, esc } from "./config.mjs";
-import { renderPage } from "./layout.mjs";
+import { renderPage, pageJsonLd } from "./layout.mjs";
 import { crumbs } from "./ui.mjs";
 
 export function termsPage(ctx) {
@@ -117,6 +117,12 @@ export function termsPage(ctx) {
     description: "冒泡维C 的账号、积分与卡密规则，以及本站收集哪些数据、如何删除账号。浏览本站无需注册。",
     active: "about",
     body,
-    cats: ctx.cats
+    cats: ctx.cats,
+    jsonLd: pageJsonLd({
+      path: "terms/index.html",
+      name: "使用条款与隐私政策",
+      description: "冒泡维C 的账号、积分与卡密规则，以及本站收集哪些数据、如何删除账号。浏览本站无需注册。",
+      crumbs: [["首页", "/"], ["使用条款与隐私政策", "/terms/"]]
+    })
   });
 }
