@@ -2,6 +2,7 @@
 // 只做界面与提示词整理：不调用任何模型，不承诺生成能力。
 import { renderPage } from "./layout.mjs";
 import { esc, cut } from "./config.mjs";
+import { coverSrc } from "./covers.mjs";
 
 // 侧栏：真实可去的入口才给链接，未开放的用 span 标注「第二批」
 const SIDE_ITEMS = [
@@ -122,8 +123,13 @@ const appGrid = (toolMap) => `<div class="app-sec">
 ${APP_CARDS.filter((card) => toolMap[card.slug])
   .map((card) => {
     const tool = toolMap[card.slug];
+    const src = coverSrc(tool.slug, "../");
     return `        <a class="app-card" href="../tools/${tool.slug}/">
-          <span class="app-card__cover" aria-hidden="true"><span class="app-card__glyph">${esc(tool.name.slice(0, 1))}</span></span>
+          <span class="app-card__cover cov--${tool.category}" aria-hidden="true">${
+      src
+        ? `<img class="app-card__img" src="${src}" alt="" width="768" height="1024" loading="lazy" decoding="async">`
+        : `<span class="app-card__glyph">${esc(tool.name.slice(0, 1))}</span>`
+    }</span>
           <span class="app-card__body">
             <span class="app-card__title">${esc(card.scene)}</span>
             <span class="app-card__desc">${esc(tool.name)} · ${esc(cut(tool.tagline, 38))}</span>

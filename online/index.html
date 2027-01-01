@@ -98,13 +98,14 @@
 
 <main id="main">
 
-<div class="page-head">
-  <div class="wrap-wide">
+<div class="phero">
+  <div class="phero__in">
     <nav class="crumbs" aria-label="面包屑"><a href="../">首页</a><span class="sep">/</span><span>在线工具</span></nav>
     <h1>在线工具</h1>
-    <p class="page-head__sub">
-      不用登录、不用安装，打开就能用。所有计算都在你的浏览器里完成，输入内容不上传服务器。
-    </p>
+    <p class="phero__sub">不用登录、不用安装，打开就能用。所有计算都在你的浏览器里完成，输入内容不上传服务器。</p>
+
+
+    <div class="phero__foot"><span class="phero__stat"><b>5</b>个工具</span><span class="phero__stat"><b>0</b>次上传请求</span></div>
   </div>
 </div>
 
@@ -113,80 +114,51 @@
     <div class="sec-head">
   <div>
     <h2>全部工具</h2>
-    <p class="sec-sub">5 个工具，全部在浏览器里跑，断网也能用。</p>
+    <p class="sec-sub">全部在浏览器里跑，断网也能用。</p>
   </div>
 
-</div>    <div class="card-grid">
-      <a class="card-tool" href="../online/tool-finder/">
-        <span class="card-tool__top">
-          <span class="tile tile--1" aria-hidden="true">选</span>
-          <span>
-            <span class="card-tool__name">AI 工具选择器</span>
-            <span class="card-tool__en">AI Tool Finder</span>
-          </span>
-        </span>
-        <span class="card-tool__desc">回答四个问题，从全库工具里挑出最适合你的三个。</span>
-        <span class="card-tool__foot">
-          <span class="badge badge--free">本地运行</span>
-          <span class="card-tool__cat">选型工具</span>
-        </span>
-      </a>
-      <a class="card-tool" href="../online/image-prompt/">
-        <span class="card-tool__top">
-          <span class="tile tile--1" aria-hidden="true">绘</span>
-          <span>
-            <span class="card-tool__name">AI 绘画提示词生成器</span>
-            <span class="card-tool__en">Image Prompt Builder</span>
-          </span>
-        </span>
-        <span class="card-tool__desc">把「我想要一张好看的图」拆成模型能听懂的分段提示词。</span>
-        <span class="card-tool__foot">
-          <span class="badge badge--free">本地运行</span>
-          <span class="card-tool__cat">提示词工具</span>
-        </span>
-      </a>
-      <a class="card-tool" href="../online/video-prompt/">
-        <span class="card-tool__top">
-          <span class="tile tile--1" aria-hidden="true">影</span>
-          <span>
-            <span class="card-tool__name">AI 视频提示词生成器</span>
-            <span class="card-tool__en">Video Prompt Builder</span>
-          </span>
-        </span>
-        <span class="card-tool__desc">把镜头语言写进提示词，避免生成结果乱晃、主体乱变。</span>
-        <span class="card-tool__foot">
-          <span class="badge badge--free">本地运行</span>
-          <span class="card-tool__cat">提示词工具</span>
-        </span>
-      </a>
-      <a class="card-tool" href="../online/storyboard/">
-        <span class="card-tool__top">
-          <span class="tile tile--1" aria-hidden="true">镜</span>
-          <span>
-            <span class="card-tool__name">短剧分镜生成器</span>
-            <span class="card-tool__en">Storyboard Builder</span>
-          </span>
-        </span>
-        <span class="card-tool__desc">一句话剧情，拆成带景别、时长和台词的镜头表。</span>
-        <span class="card-tool__foot">
-          <span class="badge badge--free">本地运行</span>
-          <span class="card-tool__cat">分镜工具</span>
-        </span>
-      </a>
-      <a class="card-tool" href="../online/excel-formula/">
-        <span class="card-tool__top">
-          <span class="tile tile--1" aria-hidden="true">表</span>
-          <span>
-            <span class="card-tool__name">Excel 公式提示词生成器</span>
-            <span class="card-tool__en">Excel Prompt Builder</span>
-          </span>
-        </span>
-        <span class="card-tool__desc">把「我要算什么」翻译成 AI 能一次写对的公式请求。</span>
-        <span class="card-tool__foot">
-          <span class="badge badge--free">本地运行</span>
-          <span class="card-tool__cat">办公工具</span>
-        </span>
-      </a>
+</div>
+    <div class="ogrid">
+      <a class="ocard" href="../online/tool-finder/">
+  <span class="ocard__top">
+    <span class="ocard__badge cov--office" aria-hidden="true">选</span>
+    <span class="ocard__t">AI 工具选择器</span>
+  </span>
+  <span class="ocard__d">回答四个问题，从全库工具里挑出最适合你的三个。</span>
+  <span class="ocard__cta">直接打开 →</span>
+</a>
+      <a class="ocard" href="../online/image-prompt/">
+  <span class="ocard__top">
+    <span class="ocard__badge cov--office" aria-hidden="true">绘</span>
+    <span class="ocard__t">AI 绘画提示词生成器</span>
+  </span>
+  <span class="ocard__d">把「我想要一张好看的图」拆成模型能听懂的分段提示词。</span>
+  <span class="ocard__cta">直接打开 →</span>
+</a>
+      <a class="ocard" href="../online/video-prompt/">
+  <span class="ocard__top">
+    <span class="ocard__badge cov--office" aria-hidden="true">影</span>
+    <span class="ocard__t">AI 视频提示词生成器</span>
+  </span>
+  <span class="ocard__d">把镜头语言写进提示词，避免生成结果乱晃、主体乱变。</span>
+  <span class="ocard__cta">直接打开 →</span>
+</a>
+      <a class="ocard" href="../online/storyboard/">
+  <span class="ocard__top">
+    <span class="ocard__badge cov--office" aria-hidden="true">镜</span>
+    <span class="ocard__t">短剧分镜生成器</span>
+  </span>
+  <span class="ocard__d">一句话剧情，拆成带景别、时长和台词的镜头表。</span>
+  <span class="ocard__cta">直接打开 →</span>
+</a>
+      <a class="ocard" href="../online/excel-formula/">
+  <span class="ocard__top">
+    <span class="ocard__badge cov--office" aria-hidden="true">表</span>
+    <span class="ocard__t">Excel 公式提示词生成器</span>
+  </span>
+  <span class="ocard__d">把「我要算什么」翻译成 AI 能一次写对的公式请求。</span>
+  <span class="ocard__cta">直接打开 →</span>
+</a>
     </div>
 
     <div class="tool-howto">

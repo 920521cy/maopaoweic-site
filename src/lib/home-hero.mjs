@@ -7,7 +7,7 @@ const CAT_ORDER = ["chat", "search", "image", "video", "audio", "office", "code"
 /** 背景图墙：分类色块拼贴，比铺真实封面更干净，也不会抢首屏文字 */
 const tiles = (cats) => {
   const list = [];
-  for (let i = 0; i < 45; i += 1) {
+  for (let i = 0; i < 84; i += 1) {
     const cat = cats[i % cats.length];
     list.push(`<span class="${coverClass(cat.slug, `${cat.slug}-${i}`)}" aria-hidden="true"></span>`);
   }
@@ -17,9 +17,7 @@ const tiles = (cats) => {
 const TAG_OF = { 0: "推荐", 3: "热门", 6: "上新" };
 
 export const homeHero = (ctx) => `<section class="hero-wall" id="home">
-  <div class="hero-wall__bg" aria-hidden="true">
-      ${tiles(ctx.cats)}
-  </div>
+  <div class="hero-wall__bg" aria-hidden="true"></div>
   <div class="hero-wall__veil" aria-hidden="true"></div>
 
   <div class="hero-inner">
@@ -83,7 +81,7 @@ const wallPick = (ctx, count) => {
 export const homeWall = (ctx) => `<section class="band band--flush" id="discover">
   <div class="band__head">
     <h2 class="band__title">发现</h2>
-    <span class="band__flag">本周更新 ${ctx.freshCount} 个</span>
+    <span class="band__flag">往下还有 ${ctx.freshCount} 个</span>
     <a class="band__more" href="tools/">全部 ${ctx.tools.length} 个 →</a>
   </div>
 

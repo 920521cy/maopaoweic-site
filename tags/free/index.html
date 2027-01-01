@@ -98,22 +98,20 @@
 
 <main id="main">
 
-<div class="page-head">
-  <div class="wrap-wide">
+<div class="phero">
+  <div class="phero__in">
     <nav class="crumbs" aria-label="面包屑"><a href="../../">首页</a><span class="sep">/</span><a href="../../tags/">标签</a><span class="sep">/</span><span>免费可用</span></nav>
-    <h1>免费可用<span class="page-head__count">71 个工具</span></h1>
-    <p class="page-head__sub">有明确可长期使用的免费档，日常小批量任务不用先付费。</p>
-    <div class="chips">
-      <a class="chip" href="../../tags/cn-first/">中文优先</a>
-      <a class="chip" href="../../tags/paid/">需要订阅</a>
-      <a class="chip" href="../../tags/network/">需要海外网络</a>
-    </div>
+    <h1>免费可用</h1>
+    <p class="phero__sub">有明确可长期使用的免费档，日常小批量任务不用先付费。</p>
+    <div class="chips phero__chips"><a class="chip" href="../../tags/cn-first/">中文优先</a><a class="chip" href="../../tags/paid/">需要订阅</a><a class="chip" href="../../tags/network/">需要海外网络</a></div>
+
+    <div class="phero__foot"><span class="phero__stat"><b>71</b>个工具符合</span></div>
   </div>
 </div>
 
 <section class="section section--tight">
   <div class="wrap-wide">
-    <div class="card-grid card-grid--tools">
+    <div class="wall">
       <a class="cover-card cov--chat cov--v3" href="../../tools/doubao/" data-tool data-cat="chat" data-region="cn" data-price="freemium" data-name="豆包 Doubao 中文日常问答与写作的默认入口" data-cat-name="对话与写作">
   <span class="cover-card__art">
     <img class="cover-card__img" src="../../assets/v2/img/covers/doubao.webp" alt="豆包 封面插画" width="768" height="1024" loading="lazy" decoding="async">
@@ -188,7 +186,7 @@
 </a>
       <a class="cover-card cov--video" href="../../tools/kling/" data-tool data-cat="video" data-region="cn" data-price="freemium" data-name="可灵 AI Kling 国产视频生成的第一梯队" data-cat-name="视频生成">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">可</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/kling.webp" alt="可灵 AI 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">视频生成</span>
     <span class="cover-card__score">4.3</span>
     <span class="cover-card__name">可灵 AI</span>
@@ -200,7 +198,7 @@
 </a>
       <a class="cover-card cov--audio cov--v4" href="../../tools/jianying/" data-tool data-cat="audio" data-region="cn" data-price="freemium" data-name="剪映 CapCut 配音、字幕、剪辑一站解决" data-cat-name="音频与配音">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">剪</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/jianying.webp" alt="剪映 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">音频与配音</span>
     <span class="cover-card__score">4.6</span>
     <span class="cover-card__name">剪映</span>
@@ -212,7 +210,7 @@
 </a>
       <a class="cover-card cov--office cov--v2" href="../../tools/tingwu/" data-tool data-cat="office" data-region="cn" data-price="freemium" data-name="通义听悟 Tingwu 录音转文字与会议纪要专用" data-cat-name="办公效率">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">通</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/tingwu.webp" alt="通义听悟 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">办公效率</span>
     <span class="cover-card__score">4.2</span>
     <span class="cover-card__name">通义听悟</span>
@@ -224,7 +222,7 @@
 </a>
       <a class="cover-card cov--code" href="../../tools/lingma/" data-tool data-cat="code" data-region="cn" data-price="freemium" data-name="通义灵码 Lingma 国内网络下最省心的代码助手" data-cat-name="编程开发">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">通</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/lingma.webp" alt="通义灵码 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">编程开发</span>
     <span class="cover-card__score">4.5</span>
     <span class="cover-card__name">通义灵码</span>
@@ -236,7 +234,7 @@
 </a>
       <a class="cover-card cov--code cov--v2" href="../../tools/trae/" data-tool data-cat="code" data-region="cn" data-price="freemium" data-name="Trae Trae 中文友好的 AI IDE，上手快" data-cat-name="编程开发">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">T</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/trae.webp" alt="Trae 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">编程开发</span>
     <span class="cover-card__score">4.3</span>
     <span class="cover-card__name">Trae</span>
@@ -248,7 +246,7 @@
 </a>
       <a class="cover-card cov--chat cov--v3" href="../../tools/gemini/" data-tool data-cat="chat" data-region="global" data-price="freemium" data-name="Gemini Google Gemini 谷歌全家桶里的多模态助手" data-cat-name="对话与写作">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">G</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/gemini.webp" alt="Gemini 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">对话与写作</span>
     <span class="cover-card__score">4.2</span>
     <span class="cover-card__name">Gemini</span>
@@ -272,7 +270,7 @@
 </a>
       <a class="cover-card cov--chat cov--v3" href="../../tools/glm/" data-tool data-cat="chat" data-region="cn" data-price="freemium" data-name="智谱清言 ChatGLM 能自己部署的中文模型助手" data-cat-name="对话与写作">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">智</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/glm.webp" alt="智谱清言 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">对话与写作</span>
     <span class="cover-card__score">4.3</span>
     <span class="cover-card__name">智谱清言</span>
@@ -284,7 +282,7 @@
 </a>
       <a class="cover-card cov--search cov--v2" href="../../tools/quark-ai/" data-tool data-cat="search" data-region="cn" data-price="freemium" data-name="夸克 Quark 手机上的 AI 搜索入口" data-cat-name="AI 搜索">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">夸</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/quark-ai.webp" alt="夸克 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">AI 搜索</span>
     <span class="cover-card__score">4.4</span>
     <span class="cover-card__name">夸克</span>
@@ -308,7 +306,7 @@
 </a>
       <a class="cover-card cov--video cov--v2" href="../../tools/pixverse/" data-tool data-cat="video" data-region="cn" data-price="freemium" data-name="PixVerse PixVerse 模板化的短视频特效机" data-cat-name="视频生成">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">P</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/pixverse.webp" alt="PixVerse 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">视频生成</span>
     <span class="cover-card__score">4.0</span>
     <span class="cover-card__name">PixVerse</span>
@@ -320,7 +318,7 @@
 </a>
       <a class="cover-card cov--audio cov--v3" href="../../tools/udio/" data-tool data-cat="audio" data-region="global" data-price="freemium" data-name="Udio Udio 能续写和重混的作曲工具" data-cat-name="音频与配音">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">U</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/udio.webp" alt="Udio 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">音频与配音</span>
     <span class="cover-card__score">3.7</span>
     <span class="cover-card__name">Udio</span>
@@ -332,7 +330,7 @@
 </a>
       <a class="cover-card cov--office cov--v4" href="../../tools/napkin/" data-tool data-cat="office" data-region="global" data-price="freemium" data-name="Napkin Napkin AI 把文字变成示意图" data-cat-name="办公效率">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">N</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/napkin.webp" alt="Napkin 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">办公效率</span>
     <span class="cover-card__score">4.1</span>
     <span class="cover-card__name">Napkin</span>
@@ -344,7 +342,7 @@
 </a>
       <a class="cover-card cov--office cov--v4" href="../../tools/tencent-docs/" data-tool data-cat="office" data-region="cn" data-price="freemium" data-name="腾讯文档 AI Tencent Docs AI 在协作文档里直接写" data-cat-name="办公效率">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">腾</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/tencent-docs.webp" alt="腾讯文档 AI 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">办公效率</span>
     <span class="cover-card__score">4.1</span>
     <span class="cover-card__name">腾讯文档 AI</span>
@@ -356,7 +354,7 @@
 </a>
       <a class="cover-card cov--code cov--v3" href="../../tools/v0/" data-tool data-cat="code" data-region="global" data-price="freemium" data-name="v0 v0 by Vercel 说话就能出前端页面" data-cat-name="编程开发">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">v</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/v0.webp" alt="v0 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">编程开发</span>
     <span class="cover-card__score">3.9</span>
     <span class="cover-card__name">v0</span>
@@ -368,7 +366,7 @@
 </a>
       <a class="cover-card cov--agent cov--v4" href="../../tools/make/" data-tool data-cat="agent" data-region="global" data-price="freemium" data-name="Make Make 可视化串联几百个应用" data-cat-name="Agent 与自动化">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">M</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/make.webp" alt="Make 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">Agent 与自动化</span>
     <span class="cover-card__score">3.7</span>
     <span class="cover-card__name">Make</span>
@@ -404,7 +402,7 @@
 </a>
       <a class="cover-card cov--office cov--v2" href="../../tools/wondercv/" data-tool data-cat="office" data-region="cn" data-price="freemium" data-name="超级简历 WonderCV 把简历改成 HR 看得懂的样子" data-cat-name="办公效率">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">超</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/wondercv.webp" alt="超级简历 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">办公效率</span>
     <span class="cover-card__score">4.3</span>
     <span class="cover-card__name">超级简历</span>
@@ -416,7 +414,7 @@
 </a>
       <a class="cover-card cov--office cov--v4" href="../../tools/grammarly/" data-tool data-cat="office" data-region="global" data-price="freemium" data-name="Grammarly Grammarly 英文写作的语法与语气检查" data-cat-name="办公效率">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">G</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/grammarly.webp" alt="Grammarly 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">办公效率</span>
     <span class="cover-card__score">3.5</span>
     <span class="cover-card__name">Grammarly</span>
@@ -428,7 +426,7 @@
 </a>
       <a class="cover-card cov--video cov--v3" href="../../tools/zhiying/" data-tool data-cat="video" data-region="cn" data-price="freemium" data-name="腾讯智影 Tencent Zhiying 国内可直接用的数字人与剪辑" data-cat-name="视频生成">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">腾</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/zhiying.webp" alt="腾讯智影 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">视频生成</span>
     <span class="cover-card__score">4.4</span>
     <span class="cover-card__name">腾讯智影</span>
@@ -440,7 +438,7 @@
 </a>
       <a class="cover-card cov--image cov--v3" href="../../tools/meitu-design/" data-tool data-cat="image" data-region="cn" data-price="freemium" data-name="美图设计室 Meitu Design 国内电商图与抠图的日常工具" data-cat-name="图像生成">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">美</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/meitu-design.webp" alt="美图设计室 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">图像生成</span>
     <span class="cover-card__score">4.4</span>
     <span class="cover-card__name">美图设计室</span>
@@ -464,7 +462,7 @@
 </a>
       <a class="cover-card cov--office" href="../../tools/deepl/" data-tool data-cat="office" data-region="global" data-price="freemium" data-name="DeepL DeepL 长文档翻译最顺的一档" data-cat-name="办公效率">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">D</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/deepl.webp" alt="DeepL 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">办公效率</span>
     <span class="cover-card__score">4.5</span>
     <span class="cover-card__name">DeepL</span>
@@ -476,7 +474,7 @@
 </a>
       <a class="cover-card cov--office cov--v3" href="../../tools/immersive-translate/" data-tool data-cat="office" data-region="cn" data-price="freemium" data-name="沉浸式翻译 Immersive Translate 双语对照读外文网页" data-cat-name="办公效率">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">沉</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/immersive-translate.webp" alt="沉浸式翻译 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">办公效率</span>
     <span class="cover-card__score">4.4</span>
     <span class="cover-card__name">沉浸式翻译</span>
@@ -488,7 +486,7 @@
 </a>
       <a class="cover-card cov--office cov--v4" href="../../tools/caiyun/" data-tool data-cat="office" data-region="cn" data-price="freemium" data-name="彩云小译 Caiyun Translate 中文语感顺的国产翻译" data-cat-name="办公效率">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">彩</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/caiyun.webp" alt="彩云小译 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">办公效率</span>
     <span class="cover-card__score">4.2</span>
     <span class="cover-card__name">彩云小译</span>
@@ -500,7 +498,7 @@
 </a>
       <a class="cover-card cov--office" href="../../tools/xiezuocat/" data-tool data-cat="office" data-region="cn" data-price="freemium" data-name="秘塔写作猫 Xiezuocat 中文写作的校对与改写" data-cat-name="办公效率">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">秘</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/xiezuocat.webp" alt="秘塔写作猫 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">办公效率</span>
     <span class="cover-card__score">4.1</span>
     <span class="cover-card__name">秘塔写作猫</span>
@@ -512,7 +510,7 @@
 </a>
       <a class="cover-card cov--office cov--v4" href="../../tools/iflywrite/" data-tool data-cat="office" data-region="cn" data-price="freemium" data-name="讯飞写作 iFlytek Writing 公文与新媒体的一键起草" data-cat-name="办公效率">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">讯</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/iflywrite.webp" alt="讯飞写作 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">办公效率</span>
     <span class="cover-card__score">4.1</span>
     <span class="cover-card__name">讯飞写作</span>
@@ -524,7 +522,7 @@
 </a>
       <a class="cover-card cov--audio cov--v3" href="../../tools/mureka/" data-tool data-cat="audio" data-region="cn" data-price="freemium" data-name="Mureka Mureka 中文歌也能唱清楚的作曲工具" data-cat-name="音频与配音">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">M</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/mureka.webp" alt="Mureka 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">音频与配音</span>
     <span class="cover-card__score">4.2</span>
     <span class="cover-card__name">Mureka</span>
@@ -536,7 +534,7 @@
 </a>
       <a class="cover-card cov--audio cov--v2" href="../../tools/haimian/" data-tool data-cat="audio" data-region="cn" data-price="free" data-name="海绵音乐 Haimian Music 免费出中文歌" data-cat-name="音频与配音">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">海</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/haimian.webp" alt="海绵音乐 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">音频与配音</span>
     <span class="cover-card__score">4.1</span>
     <span class="cover-card__name">海绵音乐</span>
@@ -548,7 +546,7 @@
 </a>
       <a class="cover-card cov--audio cov--v4" href="../../tools/ttsmaker/" data-tool data-cat="audio" data-region="global" data-price="free" data-name="TTSMaker TTSMaker 免费的文字转语音" data-cat-name="音频与配音">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">T</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/ttsmaker.webp" alt="TTSMaker 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">音频与配音</span>
     <span class="cover-card__score">3.9</span>
     <span class="cover-card__name">TTSMaker</span>
@@ -560,7 +558,7 @@
 </a>
       <a class="cover-card cov--video cov--v4" href="../../tools/kuaiclip/" data-tool data-cat="video" data-region="cn" data-price="freemium" data-name="快影 KuaiClip 手机上做短视频的主力工具" data-cat-name="视频生成">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">快</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/kuaiclip.webp" alt="快影 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">视频生成</span>
     <span class="cover-card__score">4.4</span>
     <span class="cover-card__name">快影</span>
@@ -572,7 +570,7 @@
 </a>
       <a class="cover-card cov--video" href="../../tools/bijian/" data-tool data-cat="video" data-region="cn" data-price="free" data-name="必剪 BiJian B 站投稿的免费剪辑工具" data-cat-name="视频生成">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">必</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/bijian.webp" alt="必剪 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">视频生成</span>
     <span class="cover-card__score">4.1</span>
     <span class="cover-card__name">必剪</span>
@@ -584,7 +582,7 @@
 </a>
       <a class="cover-card cov--image cov--v2" href="../../tools/tusiart/" data-tool data-cat="image" data-region="cn" data-price="freemium" data-name="吐司 TusiArt TusiArt 国内直接跑模型与工作流" data-cat-name="图像生成">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">吐</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/tusiart.webp" alt="吐司 TusiArt 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">图像生成</span>
     <span class="cover-card__score">4.3</span>
     <span class="cover-card__name">吐司 TusiArt</span>
@@ -596,7 +594,7 @@
 </a>
       <a class="cover-card cov--image cov--v2" href="../../tools/liblibai/" data-tool data-cat="image" data-region="cn" data-price="freemium" data-name="LiblibAI LiblibAI 国内最大的模型社区" data-cat-name="图像生成">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">L</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/liblibai.webp" alt="LiblibAI 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">图像生成</span>
     <span class="cover-card__score">4.5</span>
     <span class="cover-card__name">LiblibAI</span>
@@ -608,7 +606,7 @@
 </a>
       <a class="cover-card cov--image cov--v4" href="../../tools/upscayl/" data-tool data-cat="image" data-region="global" data-price="free" data-name="Upscayl Upscayl 本地放大图片不糊" data-cat-name="图像生成">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">U</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/upscayl.webp" alt="Upscayl 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">图像生成</span>
     <span class="cover-card__score">3.6</span>
     <span class="cover-card__name">Upscayl</span>
@@ -632,7 +630,7 @@
 </a>
       <a class="cover-card cov--chat cov--v2" href="../../tools/huggingchat/" data-tool data-cat="chat" data-region="global" data-price="free" data-name="HuggingChat HuggingChat 开源模型的公共试衣间" data-cat-name="对话与写作">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">H</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/huggingchat.webp" alt="HuggingChat 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">对话与写作</span>
     <span class="cover-card__score">3.8</span>
     <span class="cover-card__name">HuggingChat</span>
@@ -668,7 +666,7 @@
 </a>
       <a class="cover-card cov--video" href="../../tools/hunyuan-video/" data-tool data-cat="video" data-region="cn" data-price="free" data-name="腾讯混元视频 Hunyuan Video 开源可自部署的国产视频模型" data-cat-name="视频生成">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">腾</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/hunyuan-video.webp" alt="腾讯混元视频 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">视频生成</span>
     <span class="cover-card__score">4.2</span>
     <span class="cover-card__name">腾讯混元视频</span>
@@ -680,7 +678,7 @@
 </a>
       <a class="cover-card cov--audio cov--v4" href="../../tools/tianyin/" data-tool data-cat="audio" data-region="cn" data-price="free" data-name="网易天音 NetEase Tianyin 国内可直接用的 AI 编曲" data-cat-name="音频与配音">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">网</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/tianyin.webp" alt="网易天音 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">音频与配音</span>
     <span class="cover-card__score">4.0</span>
     <span class="cover-card__name">网易天音</span>
@@ -692,7 +690,7 @@
 </a>
       <a class="cover-card cov--audio" href="../../tools/tme-studio/" data-tool data-cat="audio" data-region="cn" data-price="free" data-name="TME Studio TME Studio 腾讯音乐的分轨与哼唱识别" data-cat-name="音频与配音">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">T</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/tme-studio.webp" alt="TME Studio 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">音频与配音</span>
     <span class="cover-card__score">4.1</span>
     <span class="cover-card__name">TME Studio</span>
@@ -704,7 +702,7 @@
 </a>
       <a class="cover-card cov--code cov--v4" href="../../tools/aider/" data-tool data-cat="code" data-region="global" data-price="free" data-name="Aider Aider 命令行里改代码的老手工具" data-cat-name="编程开发">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">A</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/aider.webp" alt="Aider 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">编程开发</span>
     <span class="cover-card__score">3.7</span>
     <span class="cover-card__name">Aider</span>
@@ -716,7 +714,7 @@
 </a>
       <a class="cover-card cov--code" href="../../tools/continue/" data-tool data-cat="code" data-region="global" data-price="free" data-name="Continue Continue 自己搭一套 IDE 里的 AI" data-cat-name="编程开发">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">C</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/continue.webp" alt="Continue 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">编程开发</span>
     <span class="cover-card__score">3.4</span>
     <span class="cover-card__name">Continue</span>
@@ -728,7 +726,7 @@
 </a>
       <a class="cover-card cov--agent cov--v2" href="../../tools/ragflow/" data-tool data-cat="agent" data-region="cn" data-price="free" data-name="RAGFlow RAGFlow 把复杂 PDF 啃干净的检索底座" data-cat-name="Agent 与自动化">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">R</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/ragflow.webp" alt="RAGFlow 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">Agent 与自动化</span>
     <span class="cover-card__score">3.9</span>
     <span class="cover-card__name">RAGFlow</span>
@@ -740,7 +738,7 @@
 </a>
       <a class="cover-card cov--agent cov--v4" href="../../tools/flowise/" data-tool data-cat="agent" data-region="global" data-price="free" data-name="Flowise Flowise 拖拽搭一个 AI 流程" data-cat-name="Agent 与自动化">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">F</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/flowise.webp" alt="Flowise 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">Agent 与自动化</span>
     <span class="cover-card__score">3.5</span>
     <span class="cover-card__name">Flowise</span>
@@ -752,7 +750,7 @@
 </a>
       <a class="cover-card cov--agent cov--v3" href="../../tools/autogen/" data-tool data-cat="agent" data-region="global" data-price="free" data-name="AutoGen AutoGen 用代码定义多个 AI 协作" data-cat-name="Agent 与自动化">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">A</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/autogen.webp" alt="AutoGen 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">Agent 与自动化</span>
     <span class="cover-card__score">3.8</span>
     <span class="cover-card__name">AutoGen</span>
@@ -800,7 +798,7 @@
 </a>
       <a class="cover-card cov--video" href="../../tools/ezgif/" data-tool data-cat="video" data-region="global" data-price="free" data-name="ezgif ezgif 视频转GIF的老牌免费站" data-cat-name="视频生成">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">e</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/ezgif.webp" alt="ezgif 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">视频生成</span>
     <span class="cover-card__score">3.8</span>
     <span class="cover-card__name">ezgif</span>
@@ -824,7 +822,7 @@
 </a>
       <a class="cover-card cov--image cov--v2" href="../../tools/jpghd/" data-tool data-cat="image" data-region="cn" data-price="freemium" data-name="jpgHD jpgHD 老照片修复与上色" data-cat-name="图像生成">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">j</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/jpghd.webp" alt="jpgHD 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">图像生成</span>
     <span class="cover-card__score">3.8</span>
     <span class="cover-card__name">jpgHD</span>
@@ -836,7 +834,7 @@
 </a>
       <a class="cover-card cov--video cov--v4" href="../../tools/jurilu/" data-tool data-cat="video" data-region="cn" data-price="freemium" data-name="巨日禄 Jurilu 小说推文一键出漫剪" data-cat-name="视频生成">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">巨</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/jurilu.webp" alt="巨日禄 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">视频生成</span>
     <span class="cover-card__score">3.6</span>
     <span class="cover-card__name">巨日禄</span>
@@ -860,7 +858,7 @@
 </a>
       <a class="cover-card cov--image cov--v3" href="../../tools/magiceraser/" data-tool data-cat="image" data-region="global" data-price="freemium" data-name="Magic Eraser Magic Eraser 免登录擦除水印路人" data-cat-name="图像生成">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">M</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/magiceraser.webp" alt="Magic Eraser 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">图像生成</span>
     <span class="cover-card__score">3.2</span>
     <span class="cover-card__name">Magic Eraser</span>
@@ -872,7 +870,7 @@
 </a>
       <a class="cover-card cov--image cov--v3" href="../../tools/miaohua/" data-tool data-cat="image" data-region="cn" data-price="freemium" data-name="秒画 Miaohua 商汤的国风生图模型" data-cat-name="图像生成">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">秒</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/miaohua.webp" alt="秒画 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">图像生成</span>
     <span class="cover-card__score">4.0</span>
     <span class="cover-card__name">秒画</span>
@@ -884,7 +882,7 @@
 </a>
       <a class="cover-card cov--code cov--v2" href="../../tools/openrouter/" data-tool data-cat="code" data-region="global" data-price="freemium" data-name="OpenRouter OpenRouter 一个Key调七百个模型" data-cat-name="编程开发">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">O</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/openrouter.webp" alt="OpenRouter 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">编程开发</span>
     <span class="cover-card__score">3.9</span>
     <span class="cover-card__name">OpenRouter</span>
@@ -896,7 +894,7 @@
 </a>
       <a class="cover-card cov--office cov--v2" href="../../tools/paperyy/" data-tool data-cat="office" data-region="cn" data-price="freemium" data-name="PaperYY PaperYY 查重和AIGC检测都免费" data-cat-name="办公效率">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">P</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/paperyy.webp" alt="PaperYY 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">办公效率</span>
     <span class="cover-card__score">3.9</span>
     <span class="cover-card__name">PaperYY</span>
@@ -908,7 +906,7 @@
 </a>
       <a class="cover-card cov--image" href="../../tools/picwish/" data-tool data-cat="image" data-region="cn" data-price="freemium" data-name="佐糖 PicWish 抠图去水印证件照一站" data-cat-name="图像生成">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">佐</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/picwish.webp" alt="佐糖 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">图像生成</span>
     <span class="cover-card__score">4.1</span>
     <span class="cover-card__name">佐糖</span>
@@ -920,7 +918,7 @@
 </a>
       <a class="cover-card cov--image cov--v3" href="../../tools/raphael/" data-tool data-cat="image" data-region="global" data-price="freemium" data-name="Raphael AI Raphael AI 不花钱不限量的生图站" data-cat-name="图像生成">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">R</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/raphael.webp" alt="Raphael AI 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">图像生成</span>
     <span class="cover-card__score">3.4</span>
     <span class="cover-card__name">Raphael AI</span>
@@ -932,7 +930,7 @@
 </a>
       <a class="cover-card cov--audio cov--v2" href="../../tools/turboscribe/" data-tool data-cat="audio" data-region="global" data-price="freemium" data-name="TurboScribe TurboScribe 批量转写并导出字幕" data-cat-name="音频与配音">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">T</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/turboscribe.webp" alt="TurboScribe 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">音频与配音</span>
     <span class="cover-card__score">3.8</span>
     <span class="cover-card__name">TurboScribe</span>
@@ -944,7 +942,7 @@
 </a>
       <a class="cover-card cov--image cov--v4" href="../../tools/yige/" data-tool data-cat="image" data-region="cn" data-price="freemium" data-name="文心一格 Wenxin Yige 中文提示词画国风" data-cat-name="图像生成">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">文</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/yige.webp" alt="文心一格 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">图像生成</span>
     <span class="cover-card__score">3.7</span>
     <span class="cover-card__name">文心一格</span>
@@ -956,7 +954,7 @@
 </a>
       <a class="cover-card cov--office cov--v3" href="../../tools/zhuque/" data-tool data-cat="office" data-region="cn" data-price="free" data-name="朱雀AI检测 Zhuque AI Detect 查内容是不是AI写的" data-cat-name="办公效率">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">朱</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/zhuque.webp" alt="朱雀AI检测 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">办公效率</span>
     <span class="cover-card__score">4.1</span>
     <span class="cover-card__name">朱雀AI检测</span>
@@ -979,38 +977,58 @@
   </div>
   <a class="more" href="../../articles/">全部教程 →</a>
 </div>
-    <div class="article-list">
-      <a class="row-article" href="../../articles/use-zhuque/">
-  <div class="row-article__t">普通人用朱雀AI检测能做什么？5 个可以直接照做的玩法</div>
-  <div class="row-article__d">朱雀AI检测的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</div>
-  <div class="row-article__meta">
-    <span class="tag-type">玩法清单</span>
-    <span>2026 年 12 月 26 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
-  </div>
+    <div class="hlist">
+      <a class="hcard" href="../../articles/use-zhuque/">
+  <span class="hcard__thumb cov--video">
+
+    <span class="hcard__tag">玩法清单</span>
+    <span class="hcard__glyph" aria-hidden="true">普</span>
+  </span>
+  <span class="hcard__body">
+    <span class="hcard__t">普通人用朱雀AI检测能做什么？5 个可以直接照做的玩法</span>
+    <span class="hcard__d">朱雀AI检测的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</span>
+    <span class="hcard__meta"><span>2026 年 12 月 26 日</span><span class="sep">·</span><span>6 分钟读完</span></span>
+  </span>
+  <span class="hcard__arrow" aria-hidden="true">→</span>
 </a>
-      <a class="row-article" href="../../articles/use-zhiying/">
-  <div class="row-article__t">普通人用腾讯智影能做什么？5 个可以直接照做的玩法</div>
-  <div class="row-article__d">腾讯智影的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</div>
-  <div class="row-article__meta">
-    <span class="tag-type">玩法清单</span>
-    <span>2026 年 12 月 26 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
-  </div>
+      <a class="hcard" href="../../articles/use-zhiying/">
+  <span class="hcard__thumb cov--video">
+
+    <span class="hcard__tag">玩法清单</span>
+    <span class="hcard__glyph" aria-hidden="true">普</span>
+  </span>
+  <span class="hcard__body">
+    <span class="hcard__t">普通人用腾讯智影能做什么？5 个可以直接照做的玩法</span>
+    <span class="hcard__d">腾讯智影的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</span>
+    <span class="hcard__meta"><span>2026 年 12 月 26 日</span><span class="sep">·</span><span>6 分钟读完</span></span>
+  </span>
+  <span class="hcard__arrow" aria-hidden="true">→</span>
 </a>
-      <a class="row-article" href="../../articles/use-yige/">
-  <div class="row-article__t">普通人用文心一格能做什么？5 个可以直接照做的玩法</div>
-  <div class="row-article__d">文心一格的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</div>
-  <div class="row-article__meta">
-    <span class="tag-type">玩法清单</span>
-    <span>2026 年 12 月 26 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
-  </div>
+      <a class="hcard" href="../../articles/use-yige/">
+  <span class="hcard__thumb cov--video">
+
+    <span class="hcard__tag">玩法清单</span>
+    <span class="hcard__glyph" aria-hidden="true">普</span>
+  </span>
+  <span class="hcard__body">
+    <span class="hcard__t">普通人用文心一格能做什么？5 个可以直接照做的玩法</span>
+    <span class="hcard__d">文心一格的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</span>
+    <span class="hcard__meta"><span>2026 年 12 月 26 日</span><span class="sep">·</span><span>6 分钟读完</span></span>
+  </span>
+  <span class="hcard__arrow" aria-hidden="true">→</span>
 </a>
-      <a class="row-article" href="../../articles/use-xiezuocat/">
-  <div class="row-article__t">普通人用秘塔写作猫能做什么？5 个可以直接照做的玩法</div>
-  <div class="row-article__d">秘塔写作猫的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</div>
-  <div class="row-article__meta">
-    <span class="tag-type">玩法清单</span>
-    <span>2026 年 12 月 26 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
-  </div>
+      <a class="hcard" href="../../articles/use-xiezuocat/">
+  <span class="hcard__thumb cov--video">
+
+    <span class="hcard__tag">玩法清单</span>
+    <span class="hcard__glyph" aria-hidden="true">普</span>
+  </span>
+  <span class="hcard__body">
+    <span class="hcard__t">普通人用秘塔写作猫能做什么？5 个可以直接照做的玩法</span>
+    <span class="hcard__d">秘塔写作猫的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</span>
+    <span class="hcard__meta"><span>2026 年 12 月 26 日</span><span class="sep">·</span><span>6 分钟读完</span></span>
+  </span>
+  <span class="hcard__arrow" aria-hidden="true">→</span>
 </a>
     </div>
   </div>

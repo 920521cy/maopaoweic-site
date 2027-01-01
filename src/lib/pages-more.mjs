@@ -1,9 +1,16 @@
 // 内容页：教程 / 排行榜 / 专题 / 案例 / 在线工具
 import { renderPage } from "./layout.mjs";
+import { coverSrc } from "./covers.mjs";
 import { SITE, esc, cnDate, totalScore, compareTools, scoreBar, WEIGHTS, WEIGHT_LABEL, PRICING_LABEL, baseOf, TYPE_LABEL } from "./config.mjs";
 import {
   toolCard,
   articleRow,
+  hcard,
+  phero,
+  ocard,
+  covByText,
+  bigCatCard,
+  typeLabel,
   rankRow,
   rankBoard,
   sectionHead,
@@ -69,20 +76,43 @@ export const articlesIndex = (ctx) => {
         : `冒泡维C 的 AI 上手教程共 ${list.length} 篇：提示词写法、工具选择、豆包与 DeepSeek 实操、绘图与视频、Excel 与会议纪要，每篇都给出可直接照做的步骤。`;
       const dirHref = typeKey ? `${b}articles/type/${typeKey}/` : `${b}articles/`;
       const body = `
-<div class="page-head">
-  <div class="wrap-wide">
-    ${crumbs([{ label: "首页", href: b }, { label: "上手教程", href: `${b}articles/` }, ...(meta ? [{ label: meta.name }] : [])])}
-    <h1>${meta ? meta.name : "上手教程"}</h1>
-    <p class="page-head__sub">${meta ? meta.sub : "一篇讲透一件事：怎么提问、怎么选工具、每个工具的第一步怎么走。围绕可复核的操作路径整理，不写空话。"}</p>
-    ${p > 1 ? `<p class="page-head__pageno">第 ${p} 页 / 共 ${pages} 页</p>` : ""}
-    ${chips(b, typeKey || "")}
-  </div>
-</div>
+${phero({
+  crumbItems: [
+    { label: "首页", href: b },
+    { label: "上手教程", href: `${b}articles/` },
+    ...(meta ? [{ label: meta.name }] : [])
+  ],
+  title: meta ? meta.name : "上手教程",
+  sub: meta
+    ? meta.sub
+    : "一篇讲透一件事：怎么提问、怎么选工具、每个工具的第一步怎么走。围绕可复核的操作路径整理，不写空话。",
+  chips: [chips(b, typeKey || "")],
+  stats: [
+    { value: list.length, label: "篇教程" },
+    { value: "8", label: "类用途全覆盖" }
+  ],
+  pageno: p > 1 ? `第 ${p} 页 / 共 ${pages} 页` : ""
+})}
 
 <section class="section section--tight">
   <div class="wrap-wide">
-    <div class="article-list">
-      ${items.map((a) => articleRow(a, b)).join("\n      ")}
+    <div class="hlist">
+      ${items
+        .map((a, idx) => {
+          const first = (a.relatedTools || []).map((s) => ctx.toolMap[s]).filter(Boolean)[0];
+          return hcard({
+            href: `${b}articles/${a.slug}/`,
+            coverClass: covByText(a.slug),
+            glyph: first ? first.name.slice(0, 1) : a.title.replace(/^普通人用/, "").slice(0, 1),
+            tag: typeLabel(a.type),
+            title: a.title,
+            desc: a.description,
+            meta: [cnDate(a.date), a.category, `${a.minutes} 分钟读完`],
+            thumb: first ? coverSrc(first.slug, b) : "",
+            lead: p === 1 && idx === 0
+          });
+        })
+        .join("\n      ")}
     </div>
     ${pager(p, pages, (n) => (n === 1 ? dirHref : `${dirHref}page/${n}/`))}
   </div>
@@ -135,11 +165,11 @@ export const articleDetail = (ctx, article) => {
   const next = ordered[idx + 1];
 
   const body = `
-<div class="page-head">
-  <div class="wrap-wide wrap-read">
+<div class="phero">
+  <div class="phero__in">
     ${crumbs([{ label: "首页", href: "../../" }, { label: "上手教程", href: "../../articles/" }, { label: article.category }])}
     <h1>${esc(article.title)}</h1>
-    <p class="page-head__sub">${esc(article.description)}</p>
+    <p class="phero__sub">${esc(article.description)}</p>
     <div class="row-article__meta article-meta">
       <a class="tag-type" href="../../articles/type/${esc(article.type)}/">${esc(TYPE_LABEL[article.type] || "教程")}</a>
       <span>${cnDate(article.date)}</span><span class="sep">·</span><span>${esc(article.category)}</span><span class="sep">·</span><span>${article.minutes} 分钟读完</span>
@@ -157,7 +187,7 @@ export const articleDetail = (ctx, article) => {
       tools.length
         ? `<div class="article-tools">
       <p class="article-tools__t">这篇提到的工具</p>
-      <div class="card-grid card-grid--tight">
+      <div class="wall">
         ${tools.map((t, i) => toolCard(t, "../../", ctx.catMap[t.category].name, i)).join("\n        ")}
       </div>
     </div>`
@@ -209,15 +239,12 @@ const tagCount = (ctx, slug) => ctx.tools.filter((t) => (t.tags || []).includes(
 export const tagsIndex = (ctx) => {
   const groups = [...new Set(ctx.tags.map((t) => t.group))];
   const body = `
-<div class="page-head">
-  <div class="wrap-wide">
-    ${crumbs([{ label: "首页", href: "../" }, { label: "标签" }])}
-    <h1>按标签找工具</h1>
-    <p class="page-head__sub">
-      分类回答「做什么」，标签回答「什么条件、什么形态」。想找国内直连的、能本地部署的、带引用搜索的，从这里进。
-    </p>
-  </div>
-</div>
+${phero({
+  crumbItems: [{ label: "首页", href: "../" }, { label: "标签" }],
+  title: "按标签找工具",
+  sub: "分类回答「做什么」，标签回答「什么条件、什么形态」。想找国内直连的、能本地部署的、带引用搜索的，从这里进。",
+  stats: [{ value: ctx.tags.length, label: "个标签" }, { value: groups.length, label: "组条件" }]
+})}
 
 ${groups
   .map(
@@ -254,20 +281,17 @@ export const tagDetail = (ctx, tag) => {
   const siblings = ctx.tags.filter((t) => t.group === tag.group && t.slug !== tag.slug);
 
   const body = `
-<div class="page-head">
-  <div class="wrap-wide">
-    ${crumbs([{ label: "首页", href: "../../" }, { label: "标签", href: "../../tags/" }, { label: tag.name }])}
-    <h1>${esc(tag.name)}<span class="page-head__count">${list.length} 个工具</span></h1>
-    <p class="page-head__sub">${esc(tag.intro)}</p>
-    <div class="chips">
-      ${siblings.map((t) => `<a class="chip" href="../../tags/${t.slug}/">${esc(t.name)}</a>`).join("\n      ")}
-    </div>
-  </div>
-</div>
+${phero({
+  crumbItems: [{ label: "首页", href: "../../" }, { label: "标签", href: "../../tags/" }, { label: tag.name }],
+  title: tag.name,
+  sub: tag.intro,
+  chips: siblings.map((t) => `<a class="chip" href="../../tags/${t.slug}/">${esc(t.name)}</a>`),
+  stats: [{ value: list.length, label: "个工具符合" }]
+})}
 
 <section class="section section--tight">
   <div class="wrap-wide">
-    <div class="card-grid card-grid--tools">
+    <div class="wall">
       ${list.map((t, i) => toolCard(t, "../../", ctx.catMap[t.category].name, i)).join("\n      ")}
     </div>
   </div>
@@ -278,8 +302,20 @@ ${
     ? `<section class="section section--soft">
   <div class="wrap-wide">
     ${sectionHead("相关教程", "这些工具在教程里出现过，跟着做一遍比看介绍快。", "../../articles/", "全部教程")}
-    <div class="article-list">
-      ${related.map((a) => articleRow(a, "../../")).join("\n      ")}
+    <div class="hlist">
+      ${related
+        .map((a) =>
+          hcard({
+            href: `../../articles/${a.slug}/`,
+            coverClass: covByText(a.category),
+            glyph: a.title.slice(0, 1),
+            tag: typeLabel(a.type),
+            title: a.title,
+            desc: a.description,
+            meta: [cnDate(a.date), `${a.minutes} 分钟读完`]
+          })
+        )
+        .join("\n      ")}
     </div>
   </div>
 </section>`
@@ -322,20 +358,19 @@ export const rankingsIndex = (ctx) => {
       </a>`;
   };
   const body = `
-<div class="page-head">
-  <div class="wrap-wide">
-    ${crumbs([{ label: "首页", href: "../" }, { label: "排行榜" }])}
-    <h1>AI 工具排行榜</h1>
-    <p class="page-head__sub">
-      榜单不是投票，是按固定权重加权算出来的：能力 30% · 中文可用性 25% · 免费额度 20% · 上手难度 15% · 生态与稳定 10%。
-      每个榜单都标明核验日期，打分理由逐条写出，可自行复算。
-    </p>
-    <div class="chips">
-      <a class="chip is-active" href="../rankings/">全部榜单</a>
-      <a class="chip" href="../rankings/method/">评分方法</a>
-    </div>
-  </div>
-</div>
+${phero({
+  crumbItems: [{ label: "首页", href: "../" }, { label: "排行榜" }],
+  title: "AI 工具排行榜",
+  sub: "榜单不是投票，是按固定权重加权算出来的：能力 30% · 中文可用性 25% · 免费额度 20% · 上手难度 15% · 生态与稳定 10%。每个榜单都标明核验日期，打分理由逐条写出，可自行复算。",
+  chips: [
+    `<a class="chip is-active" href="../rankings/">全部榜单</a>`,
+    `<a class="chip" href="../rankings/method/">评分方法</a>`
+  ],
+  stats: [
+    { value: catRanks.length, label: "个分类榜" },
+    { value: sceneRanks.length, label: "个细分场景榜" }
+  ]
+})}
 
 <section class="section section--tight">
   <div class="wrap-wide">
@@ -379,13 +414,11 @@ export const rankingsIndex = (ctx) => {
 
 export const rankingMethod = (ctx) => {
   const body = `
-<div class="page-head">
-  <div class="wrap-wide">
-    ${crumbs([{ label: "首页", href: "../../" }, { label: "排行榜", href: "../../rankings/" }, { label: "评分方法" }])}
-    <h1>榜单评分方法</h1>
-    <p class="page-head__sub">这一页解释分数是怎么来的、谁能复算、以及为什么有的工具明明很火却排在后面。</p>
-  </div>
-</div>
+${phero({
+  crumbItems: [{ label: "首页", href: "../../" }, { label: "排行榜", href: "../../rankings/" }, { label: "评分方法" }],
+  title: "榜单评分方法",
+  sub: "这一页解释分数是怎么来的、谁能复算、以及为什么有的工具明明很火却排在后面。"
+})}
 
 <section class="section section--tight">
   <div class="wrap-wide wrap-read">
@@ -460,13 +493,16 @@ export const rankingDetail = (ctx, ranking) => {
     }
   ];
   const body = `
-<div class="page-head">
-  <div class="wrap-wide">
-    ${crumbs([{ label: "首页", href: "../../" }, { label: "排行榜", href: "../../rankings/" }, { label: ranking.name }])}
-    <h1>${esc(ranking.name)}</h1>
-    <p class="page-head__sub">${esc(ranking.intro)}</p>
-  </div>
-</div>
+${phero({
+  crumbItems: [{ label: "首页", href: "../../" }, { label: "排行榜", href: "../../rankings/" }, { label: ranking.name }],
+  title: ranking.name,
+  sub: ranking.intro,
+  stats: [
+    { value: list.length, label: "款工具" },
+    { value: freeCount, label: "款有免费额度" },
+    { value: ranking.verifiedAt, label: "复核日期" }
+  ]
+})}
 
 <section class="section section--tight">
   <div class="wrap-wide">
@@ -490,7 +526,7 @@ export const rankingDetail = (ctx, ranking) => {
       cat ? `../../categories/${cat.slug}/` : "../../tools/",
       cat ? "进入分类页" : "进入工具库"
     )}
-    <div class="card-grid">
+    <div class="wall">
       ${list.map((t, i) => toolCard(t, "../../", label, i)).join("\n      ")}
     </div>
   </div>
@@ -543,13 +579,12 @@ export const rankingDetail = (ctx, ranking) => {
 /* --------------------------------------------------------------- 专题 */
 export const topicsIndex = (ctx) => {
   const body = `
-<div class="page-head">
-  <div class="wrap-wide">
-    ${crumbs([{ label: "首页", href: "../" }, { label: "AI 专题" }])}
-    <h1>AI 专题</h1>
-    <p class="page-head__sub">把一个产品讲透：它到底强在哪、适合谁、和同类怎么选、有哪些可以直接照做的玩法。</p>
-  </div>
-</div>
+${phero({
+  crumbItems: [{ label: "首页", href: "../" }, { label: "AI 专题" }],
+  title: "AI 专题：把一个产品讲透",
+  sub: "把一个产品讲透：它到底强在哪、适合谁、和同类怎么选、有哪些可以直接照做的玩法。",
+  stats: [{ value: ctx.topics.length, label: "个专题" }]
+})}
 
 <section class="section section--tight">
   <div class="wrap-wide">
@@ -583,19 +618,17 @@ export const topicDetail = (ctx, topic) => {
   const guides = topic.guideSlugs.map((s) => ctx.articles.find((a) => a.slug === s)).filter(Boolean);
 
   const body = `
-<div class="page-head">
-  <div class="wrap-wide">
-    ${crumbs([{ label: "首页", href: "../../" }, { label: "AI 专题", href: "../../topics/" }, { label: topic.product }])}
-    <p class="eyebrow">${esc(topic.kicker)}</p>
-    <h1>${esc(topic.name)}</h1>
-    <p class="page-head__sub">${esc(topic.intro)}</p>
-    <div class="chips">
-      <span class="chip">${esc(topic.vendor)}</span>
-      <span class="chip">相关工具 ${tools.length}</span>
-      <span class="chip">教程 ${guides.length} 篇</span>
-    </div>
-  </div>
-</div>
+${phero({
+  crumbItems: [{ label: "首页", href: "../../" }, { label: "AI 专题", href: "../../topics/" }, { label: topic.product }],
+  title: topic.name,
+  sub: topic.intro,
+  chips: [
+    `<span class="chip">${esc(topic.vendor)}</span>`,
+    `<span class="chip">相关工具 ${tools.length}</span>`,
+    `<span class="chip">教程 ${guides.length} 篇</span>`
+  ],
+  stats: [{ value: topic.playbook.length, label: "个可直接照做的玩法" }]
+})}
 
 <section class="section section--tight">
   <div class="wrap-wide topic-grid">
@@ -669,7 +702,7 @@ export const topicDetail = (ctx, topic) => {
 <section class="section section--soft">
   <div class="wrap-wide">
     ${sectionHead("相关工具卡片", "把专题里提到的工具直接看一遍。", "../../tools/", "全部工具")}
-    <div class="card-grid">
+    <div class="wall">
       ${tools.map((t, i) => toolCard(t, "../../", ctx.catMap[t.category].name, i)).join("\n      ")}
     </div>
   </div>
@@ -687,23 +720,36 @@ export const topicDetail = (ctx, topic) => {
 export const casesIndex = (ctx) => {
   const scenes = [...new Set(ctx.cases.map((c) => c.scene))];
   const body = `
-<div class="page-head">
-  <div class="wrap-wide">
-    ${crumbs([{ label: "首页", href: "../" }, { label: "实操案例" }])}
-    <h1>AI 工作流案例</h1>
-    <p class="page-head__sub">每个案例都写四件事：传统流程、AI 怎么接进来、具体几步、预期产出。以下均为流程示例，耗时与效果需用你的真实任务验证。</p>
-    <div class="chips">
-      <span class="chip is-active">全部 ${ctx.cases.length}</span>
-      ${scenes.map((s) => `<span class="chip">${esc(s)}</span>`).join("\n      ")}
-    </div>
-  </div>
-</div>
+${phero({
+  crumbItems: [{ label: "首页", href: "../" }, { label: "实操案例" }],
+  title: "AI 工作流案例",
+  sub: "每个案例都写四件事：传统流程、AI 怎么接进来、具体几步、预期产出。以下均为流程示例，耗时与效果需用你的真实任务验证。",
+  chips: [
+    `<span class="chip is-active">全部 ${ctx.cases.length}</span>`,
+    ...scenes.map((s) => `<span class="chip">${esc(s)}</span>`)
+  ],
+  stats: [{ value: ctx.cases.length, label: "个可迁移的工作流" }, { value: scenes.length, label: "类任务场景" }]
+})}
 
 <section class="section section--tight">
   <div class="wrap-wide">
-    <div class="card-grid">
+    <div class="hlist">
       ${ctx.cases
-        .map((c) => summaryCard(`../cases/${c.slug}/`, c.scene, c.title, c.summary, c.timeSaved, "看完整流程 →"))
+        .map((c, idx) => {
+          const pool = (c.tools || []).map((s) => ctx.toolMap[s]).filter(Boolean);
+          const pick = pool.length ? pool[idx % pool.length] : null;
+          return hcard({
+            href: `../cases/${c.slug}/`,
+            coverClass: covByText(c.slug),
+            glyph: c.scene.slice(0, 1),
+            tag: c.scene,
+            title: c.title,
+            desc: c.summary,
+            meta: [c.timeSaved],
+            thumb: pick ? coverSrc(pick.slug, "../") : "",
+            lead: idx === 0
+          });
+        })
         .join("\n      ")}
     </div>
   </div>
@@ -722,22 +768,20 @@ export const caseDetail = (ctx, item) => {
   const others = ctx.cases.filter((c) => c.slug !== item.slug).slice(0, 3);
 
   const body = `
-<div class="page-head">
-  <div class="wrap-wide wrap-read">
-    ${crumbs([{ label: "首页", href: "../../" }, { label: "实操案例", href: "../../cases/" }, { label: item.scene }])}
-    <p class="eyebrow">${esc(item.scene)}</p>
-    <h1>${esc(item.title)}</h1>
-    <p class="page-head__sub">${esc(item.summary)}</p>
-    <div class="chips">
-      <span class="chip">${esc(item.timeSaved)}</span>
-      ${tools.map((t) => `<a class="chip" href="../../tools/${t.slug}/">${esc(t.name)}</a>`).join("")}
-    </div>
-    <p class="page-note">本页为流程示例，不是实测报告；预期产出与效率目标不构成效果承诺。</p>
-  </div>
-</div>
+${phero({
+  crumbItems: [{ label: "首页", href: "../../" }, { label: "实操案例", href: "../../cases/" }, { label: item.scene }],
+  title: item.title,
+  sub: item.summary,
+  chips: [
+    `<span class="chip">${esc(item.timeSaved)}</span>`,
+    ...tools.map((t) => `<a class="chip" href="../../tools/${t.slug}/">${esc(t.name)}</a>`)
+  ],
+  stats: [{ value: item.workflow.length, label: "步工作流" }]
+})}
 
 <section class="section section--tight">
   <div class="wrap-wide wrap-read">
+    <p class="page-note">本页为流程示例，不是实测报告；预期产出与效率目标不构成效果承诺。</p>
     <div class="case-block">
       <p class="case-block__k">目标</p>
       <p class="case-block__v">${esc(item.goal)}</p>
@@ -766,7 +810,7 @@ export const caseDetail = (ctx, item) => {
     </ul>
 
     <h2>用到的工具</h2>
-    <div class="card-grid card-grid--tight">
+    <div class="wall">
       ${tools.map((t, i) => toolCard(t, "../../", ctx.catMap[t.category].name, i)).join("\n      ")}
     </div>
   </div>
@@ -775,8 +819,22 @@ export const caseDetail = (ctx, item) => {
 <section class="section section--soft">
   <div class="wrap-wide">
     ${sectionHead("其他案例", "同一个思路可以迁移到别的任务上。", "../../cases/", "全部案例")}
-    <div class="card-grid">
-      ${others.map((c) => summaryCard(`../../cases/${c.slug}/`, c.scene, c.title, c.summary, c.timeSaved, "看完整流程 →")).join("\n      ")}
+    <div class="hlist">
+      ${others
+        .map((c) => {
+          const first = (c.tools || []).map((s) => ctx.toolMap[s]).filter(Boolean)[0];
+          return hcard({
+            href: `../../cases/${c.slug}/`,
+            coverClass: covByText(c.slug),
+            glyph: c.scene.slice(0, 1),
+            tag: c.scene,
+            title: c.title,
+            desc: c.summary,
+            meta: [c.timeSaved],
+            thumb: first ? coverSrc(first.slug, "../../") : ""
+          });
+        })
+        .join("\n      ")}
     </div>
   </div>
 </section>`;
@@ -793,36 +851,19 @@ export const caseDetail = (ctx, item) => {
 /* ----------------------------------------------------------- 在线工具 */
 export const onlineIndex = (ctx) => {
   const body = `
-<div class="page-head">
-  <div class="wrap-wide">
-    ${crumbs([{ label: "首页", href: "../" }, { label: "在线工具" }])}
-    <h1>在线工具</h1>
-    <p class="page-head__sub">
-      不用登录、不用安装，打开就能用。所有计算都在你的浏览器里完成，输入内容不上传服务器。
-    </p>
-  </div>
-</div>
+${phero({
+  crumbItems: [{ label: "首页", href: "../" }, { label: "在线工具" }],
+  title: "在线工具",
+  sub: "不用登录、不用安装，打开就能用。所有计算都在你的浏览器里完成，输入内容不上传服务器。",
+  stats: [{ value: ctx.onlineTools.length, label: "个工具" }, { value: "0", label: "次上传请求" }]
+})}
 
 <section class="section section--tight">
   <div class="wrap-wide">
-    ${sectionHead("全部工具", "5 个工具，全部在浏览器里跑，断网也能用。", "", "")}    <div class="card-grid">
+    ${sectionHead("全部工具", "全部在浏览器里跑，断网也能用。", "", "")}
+    <div class="ogrid">
       ${ctx.onlineTools
-        .map(
-          (t) => `<a class="card-tool" href="../online/${t.slug}/">
-        <span class="card-tool__top">
-          <span class="tile tile--1" aria-hidden="true">${t.icon}</span>
-          <span>
-            <span class="card-tool__name">${esc(t.name)}</span>
-            <span class="card-tool__en">${esc(t.en)}</span>
-          </span>
-        </span>
-        <span class="card-tool__desc">${esc(t.tagline)}</span>
-        <span class="card-tool__foot">
-          <span class="badge badge--free">本地运行</span>
-          <span class="card-tool__cat">${esc(t.kind)}</span>
-        </span>
-      </a>`
-        )
+        .map((t) => ocard(t, "../", "office"))
         .join("\n      ")}
     </div>
 
@@ -848,18 +889,16 @@ export const onlineIndex = (ctx) => {
 
 export const onlineDetail = (ctx, tool) => {
   const body = `
-<div class="page-head">
-  <div class="wrap-wide">
-    ${crumbs([{ label: "首页", href: "../../" }, { label: "在线工具", href: "../../online/" }, { label: tool.name }])}
-    <h1>${esc(tool.name)}</h1>
-    <p class="page-head__sub">${esc(tool.tagline)}</p>
-    <div class="chips">
-      <span class="chip">纯前端 · 本地计算</span>
-      <span class="chip">无需登录</span>
-      <span class="chip">${esc(tool.kind)}</span>
-    </div>
-  </div>
-</div>
+${phero({
+  crumbItems: [{ label: "首页", href: "../../" }, { label: "在线工具", href: "../../online/" }, { label: tool.name }],
+  title: tool.name,
+  sub: tool.tagline,
+  chips: [
+    `<span class="chip">纯前端 · 本地计算</span>`,
+    `<span class="chip">无需登录</span>`,
+    `<span class="chip">${esc(tool.kind)}</span>`
+  ]
+})}
 
 <section class="section section--tight">
   <div class="wrap-wide">

@@ -819,9 +819,10 @@
    11. Footer
    ========================================================================== */
 .site-footer {
-  background: var(--ink-solid);
-  color: rgba(255, 255, 255, 0.66);
-  padding: var(--s-14) 0 var(--s-6);
+  background: var(--surface);
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  padding: 46px 0 22px;
   font-size: var(--fs-meta);
 }
 .footer-grid {
@@ -829,13 +830,13 @@
   grid-template-columns: 1.6fr 1fr 1fr 1fr;
   gap: var(--s-8);
   padding-bottom: var(--s-8);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid var(--line);
 }
-.footer-brand .brand { color: #fff; font-size: 17px; }
+.footer-brand .brand { color: var(--ink); font-size: 17px; }
 .footer-brand .brand__mark { box-shadow: none; }
 .footer-desc { margin: var(--s-3) 0 var(--s-4); line-height: 1.8; max-width: 30em; }
 .footer-col h4 {
-  color: #fff;
+  color: var(--ink);
   font-size: 13px;
   font-weight: 650;
   margin: 0 0 var(--s-3);
@@ -844,20 +845,20 @@
 .footer-col a {
   display: block;
   padding: 4px 0;
-  color: rgba(255, 255, 255, 0.66);
+  color: var(--muted);
 }
-.footer-col a:hover { color: #fff; text-decoration: none; }
+.footer-col a:hover { color: var(--brand-600); text-decoration: none; }
 .footer-bottom {
   display: flex;
   flex-wrap: wrap;
   gap: var(--s-3);
   justify-content: space-between;
   padding-top: var(--s-5);
-  color: rgba(255, 255, 255, 0.46);
+  color: var(--muted-2);
   font-size: 12.5px;
 }
-.footer-bottom a { color: rgba(255, 255, 255, 0.58); }
-.footer-bottom a:hover { color: #fff; }
+.footer-bottom a { color: var(--muted-2); }
+.footer-bottom a:hover { color: var(--brand-600); }
 
 /* ==========================================================================
    12. 基础杂项：面包屑 / 页头 / 分页 / 空态 / 事实表 / 步骤 / 引言块

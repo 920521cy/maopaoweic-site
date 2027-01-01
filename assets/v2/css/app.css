@@ -5,20 +5,20 @@
    ========================================================================== */
 
 body.app-body {
-  --app-bg: #15171d;
-  --app-bg-2: #1c1c1c;
-  --app-bg-3: #121212;
-  --app-surface: #1a1a1a;
-  --app-surface-2: #27272a;
-  --app-line: #2a2f38;
-  --app-line-soft: #23262d;
-  --app-text: #e5e7eb;
-  --app-text-2: #a1a1aa;
-  --app-ink: #111111;
-  --app-gold: #f5af38;
-  --app-gold-2: #f59e0b;
-  --app-gold-soft: rgba(245, 175, 56, 0.12);
-  --app-gold-line: rgba(245, 175, 56, 0.28);
+  --app-bg: #F5F6F8;
+  --app-bg-2: #FFFFFF;
+  --app-bg-3: #EEF1F6;
+  --app-surface: #FFFFFF;
+  --app-surface-2: #F3F5F9;
+  --app-line: #E6E9EF;
+  --app-line-soft: #EEF1F6;
+  --app-text: #0B0F19;
+  --app-text-2: #5A6478;
+  --app-ink: #0B0F19;
+  --app-gold: #4C5BF2;
+  --app-gold-2: #3A47D8;
+  --app-gold-soft: rgba(76, 91, 242, 0.10);
+  --app-gold-line: rgba(76, 91, 242, 0.24);
   --app-side-w: 252px;
   --app-side-w-collapsed: 76px;
   --app-top-h: 64px;
@@ -137,7 +137,7 @@ body.app-body :focus-visible {
 .app-side__toggle:hover,
 .app-top__menu:hover {
   color: var(--app-text);
-  border-color: #3a4049;
+  border-color: #DCE1EA;
   background: var(--app-surface);
 }
 
@@ -190,7 +190,7 @@ body.app-body :focus-visible {
 
 .app-nav__item.is-locked {
   cursor: not-allowed;
-  color: #6b7280;
+  color: #7C8798;
 }
 
 .app-nav__tag {
@@ -207,7 +207,7 @@ body.app-body :focus-visible {
 
 .app-nav__arrow {
   margin-left: auto;
-  color: #4b5563;
+  color: #8A93A6;
   font-size: 12px;
 }
 
@@ -227,7 +227,7 @@ body.app-body :focus-visible {
 }
 
 .app-side__foot .is-locked {
-  color: #6b7280;
+  color: #7C8798;
   cursor: not-allowed;
 }
 
@@ -266,7 +266,7 @@ body.app-body :focus-visible {
   gap: 12px;
   min-height: var(--app-top-h);
   padding: 0 22px;
-  background: rgba(23, 26, 33, 0.98);
+  background: rgba(255, 255, 255, 0.92);
   border-bottom: 1px solid var(--app-line-soft);
   backdrop-filter: blur(8px);
 }
@@ -321,7 +321,7 @@ body.app-body :focus-visible {
 
 .app-top__btn:hover {
   color: var(--app-text);
-  border-color: #3a4049;
+  border-color: #DCE1EA;
   background: var(--app-surface);
 }
 
@@ -348,7 +348,7 @@ body.app-body :focus-visible {
 
 .app-h1 em {
   font-style: normal;
-  background: linear-gradient(90deg, var(--app-gold), #ffd58a);
+  background: linear-gradient(90deg, var(--app-gold), #8E97FF);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -371,7 +371,7 @@ body.app-body :focus-visible {
 .app-prompt {
   border: 1px solid var(--app-line);
   border-radius: var(--app-r-card);
-  background: linear-gradient(180deg, #1b1d23 0%, #171a20 100%);
+  background: linear-gradient(180deg, #FFFFFF 0%, #F7F9FC 100%);
   padding: 18px;
 }
 
@@ -453,9 +453,9 @@ body.app-body :focus-visible {
   gap: 6px;
   min-height: 92px;
   padding: 10px;
-  border: 1px dashed #3a4049;
+  border: 1px dashed #DCE1EA;
   border-radius: 14px;
-  background: rgba(255, 255, 255, 0.012);
+  background: rgba(11, 15, 25, 0.02);
   color: var(--app-text-2);
   font-size: 12px;
   font-family: inherit;
@@ -487,7 +487,7 @@ body.app-body :focus-visible {
 
 .app-slot__hint {
   font-size: 10.5px;
-  color: #6b7280;
+  color: #7C8798;
 }
 
 .app-textarea-wrap {
@@ -513,7 +513,7 @@ body.app-body :focus-visible {
 }
 
 .app-textarea::placeholder {
-  color: #6b7280;
+  color: #7C8798;
 }
 
 .app-textarea:focus {
@@ -529,7 +529,7 @@ body.app-body :focus-visible {
   right: 12px;
   bottom: 8px;
   font-size: 11px;
-  color: #6b7280;
+  color: #7C8798;
   font-variant-numeric: tabular-nums;
 }
 
@@ -557,7 +557,7 @@ body.app-body :focus-visible {
 }
 
 .app-chip:hover {
-  border-color: #3a4049;
+  border-color: #DCE1EA;
 }
 
 .app-chip--ghost {
@@ -572,7 +572,7 @@ body.app-body :focus-visible {
 
 .app-note {
   font-size: 11.5px;
-  color: #6b7280;
+  color: #7C8798;
 }
 
 .app-send {
@@ -652,7 +652,7 @@ body.app-body :focus-visible {
   align-items: flex-end;
   min-height: 118px;
   padding: 12px;
-  background: linear-gradient(135deg, #23262e 0%, #191b21 100%);
+  background-image: linear-gradient(150deg, var(--cov-a, #E9ECFF), var(--cov-b, #C9CFFF));
 }
 
 .app-card__cover::after {
@@ -670,7 +670,7 @@ body.app-body :focus-visible {
   width: 34px;
   height: 34px;
   border-radius: 10px;
-  background: rgba(255, 255, 255, 0.08);
+  background: rgba(11, 15, 25, 0.06);
   color: var(--app-gold);
   font-size: 14px;
   font-weight: 700;
@@ -767,7 +767,7 @@ body.app-body :focus-visible {
   padding: 14px 16px;
   border: 1px solid var(--app-line-soft);
   border-radius: 14px;
-  background: rgba(255, 255, 255, 0.02);
+  background: rgba(11, 15, 25, 0.02);
   font-size: 12.5px;
   line-height: 1.65;
   color: var(--app-text-2);
@@ -793,7 +793,7 @@ body.app-body :focus-visible {
   padding: 11px 18px;
   border: 1px solid var(--app-gold-line);
   border-radius: var(--app-r-pill);
-  background: rgba(24, 27, 34, 0.96);
+  background: rgba(255, 255, 255, 0.96);
   color: var(--app-text);
   font-size: 13px;
   text-align: center;
@@ -830,7 +830,7 @@ body.app-body :focus-visible {
     height: 100vh;
     transform: translateX(-100%);
     transition: transform 0.22s ease;
-    box-shadow: 0 20px 48px rgba(0, 0, 0, 0.45);
+    box-shadow: 0 20px 48px rgba(11, 15, 25, 0.16);
   }
 
   .app-shell.is-drawer-open .app-side {
@@ -880,7 +880,7 @@ body.app-body :focus-visible {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
     padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
-    background: rgba(18, 20, 25, 0.98);
+    background: rgba(255, 255, 255, 0.96);
     border-top: 1px solid var(--app-line-soft);
     backdrop-filter: blur(8px);
   }
@@ -908,7 +908,7 @@ body.app-body :focus-visible {
   }
 
   .app-tabbar .is-locked {
-    color: #5b6270;
+    color: #8A93A6;
     cursor: not-allowed;
   }
 
@@ -978,4 +978,24 @@ body.app-body :focus-visible {
   .app-send:hover {
     transform: none;
   }
+}
+
+/* 工作台创作应用卡：用真实工具封面铺满，无图回落分类色板 */
+.app-card__cover {
+  position: relative;
+  overflow: hidden;
+}
+
+.app-card__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.app-card__glyph {
+  position: relative;
+  z-index: 1;
 }

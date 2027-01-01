@@ -98,22 +98,20 @@
 
 <main id="main">
 
-<div class="page-head">
-  <div class="wrap-wide wrap-read">
+<div class="phero">
+  <div class="phero__in">
     <nav class="crumbs" aria-label="面包屑"><a href="../../">首页</a><span class="sep">/</span><a href="../../cases/">实操案例</a><span class="sep">/</span><span>视频制作</span></nav>
-    <p class="eyebrow">视频制作</p>
     <h1>30 秒产品短片：从分镜到成片</h1>
-    <p class="page-head__sub">先用分镜把节奏定死，再逐镜生成素材，最后统一配音与字幕。顺序错了会反复返工。</p>
-    <div class="chips">
-      <span class="chip">流程目标：减少无效生成</span>
-      <a class="chip" href="../../tools/jimeng/">即梦 AI</a><a class="chip" href="../../tools/kling/">可灵 AI</a><a class="chip" href="../../tools/jianying/">剪映</a>
-    </div>
-    <p class="page-note">本页为流程示例，不是实测报告；预期产出与效率目标不构成效果承诺。</p>
+    <p class="phero__sub">先用分镜把节奏定死，再逐镜生成素材，最后统一配音与字幕。顺序错了会反复返工。</p>
+    <div class="chips phero__chips"><span class="chip">流程目标：减少无效生成</span><a class="chip" href="../../tools/jimeng/">即梦 AI</a><a class="chip" href="../../tools/kling/">可灵 AI</a><a class="chip" href="../../tools/jianying/">剪映</a></div>
+
+    <div class="phero__foot"><span class="phero__stat"><b>4</b>步工作流</span></div>
   </div>
 </div>
 
 <section class="section section--tight">
   <div class="wrap-wide wrap-read">
+    <p class="page-note">本页为流程示例，不是实测报告；预期产出与效率目标不构成效果承诺。</p>
     <div class="case-block">
       <p class="case-block__k">目标</p>
       <p class="case-block__v">给一款保温杯做 30 秒竖屏短片，5 个镜头，突出保温与质感。</p>
@@ -145,10 +143,10 @@
     </ul>
 
     <h2>用到的工具</h2>
-    <div class="card-grid card-grid--tight">
+    <div class="wall">
       <a class="cover-card cov--image cov--v4" href="../../tools/jimeng/" data-tool data-cat="image" data-region="cn" data-price="freemium" data-name="即梦 AI Jimeng 中文提示词直接可用的出图工具" data-cat-name="图像生成">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">即</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/jimeng.webp" alt="即梦 AI 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">图像生成</span>
     <span class="cover-card__score">4.4</span>
     <span class="cover-card__name">即梦 AI</span>
@@ -160,7 +158,7 @@
 </a>
       <a class="cover-card cov--video" href="../../tools/kling/" data-tool data-cat="video" data-region="cn" data-price="freemium" data-name="可灵 AI Kling 国产视频生成的第一梯队" data-cat-name="视频生成">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">可</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/kling.webp" alt="可灵 AI 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">视频生成</span>
     <span class="cover-card__score">4.3</span>
     <span class="cover-card__name">可灵 AI</span>
@@ -172,7 +170,7 @@
 </a>
       <a class="cover-card cov--audio cov--v4" href="../../tools/jianying/" data-tool data-cat="audio" data-region="cn" data-price="freemium" data-name="剪映 CapCut 配音、字幕、剪辑一站解决" data-cat-name="音频与配音">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">剪</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/jianying.webp" alt="剪映 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">音频与配音</span>
     <span class="cover-card__score">4.6</span>
     <span class="cover-card__name">剪映</span>
@@ -195,27 +193,45 @@
   </div>
   <a class="more" href="../../cases/">全部案例 →</a>
 </div>
-    <div class="card-grid">
-      <a class="card-sum" href="../../cases/copywriting/">
-  <span class="badge badge--brand">文案写作</span>
-  <span class="card-sum__t">把一份产品卖点，写成 5 条能发的朋友圈文案</span>
-  <span class="card-sum__d">不用等灵感：先让 AI 出 10 条，再自己挑 5 条改。关键是给它素材和禁忌，而不是只给一句「写个文案」。</span>
-  <span class="card-sum__m">流程目标：减少重复构思</span>
-  <span class="card-sum__cta">看完整流程 →</span>
+    <div class="hlist">
+      <a class="hcard" href="../../cases/copywriting/">
+  <span class="hcard__thumb cov--image">
+    <img class="hcard__img" src="../../assets/v2/img/covers/doubao.webp" alt="" width="768" height="1024" loading="lazy" decoding="async">
+    <span class="hcard__tag">文案写作</span>
+
+  </span>
+  <span class="hcard__body">
+    <span class="hcard__t">把一份产品卖点，写成 5 条能发的朋友圈文案</span>
+    <span class="hcard__d">不用等灵感：先让 AI 出 10 条，再自己挑 5 条改。关键是给它素材和禁忌，而不是只给一句「写个文案」。</span>
+    <span class="hcard__meta"><span>流程目标：减少重复构思</span></span>
+  </span>
+  <span class="hcard__arrow" aria-hidden="true">→</span>
 </a>
-      <a class="card-sum" href="../../cases/cover-image/">
-  <span class="badge badge--brand">图片制作</span>
-  <span class="card-sum__t">给一篇文章配一张能用的封面图</span>
-  <span class="card-sum__d">封面图的难点不是画得好，是留出标题位置、比例适配、风格统一。思路是先用一句话定构图，再迭代细节。</span>
-  <span class="card-sum__m">流程目标：减少反复找图</span>
-  <span class="card-sum__cta">看完整流程 →</span>
+      <a class="hcard" href="../../cases/cover-image/">
+  <span class="hcard__thumb cov--agent">
+    <img class="hcard__img" src="../../assets/v2/img/covers/jimeng.webp" alt="" width="768" height="1024" loading="lazy" decoding="async">
+    <span class="hcard__tag">图片制作</span>
+
+  </span>
+  <span class="hcard__body">
+    <span class="hcard__t">给一篇文章配一张能用的封面图</span>
+    <span class="hcard__d">封面图的难点不是画得好，是留出标题位置、比例适配、风格统一。思路是先用一句话定构图，再迭代细节。</span>
+    <span class="hcard__meta"><span>流程目标：减少反复找图</span></span>
+  </span>
+  <span class="hcard__arrow" aria-hidden="true">→</span>
 </a>
-      <a class="card-sum" href="../../cases/weekly-report/">
-  <span class="badge badge--brand">办公自动化</span>
-  <span class="card-sum__t">每周报表：从手工汇总到自动跑</span>
-  <span class="card-sum__d">把「收集 → 汇总 → 出图 → 发群」这条链路拆开，能用工具的就别用人。一次搭好，之后每周只做核对。</span>
-  <span class="card-sum__m">流程目标：减少手工汇总</span>
-  <span class="card-sum__cta">看完整流程 →</span>
+      <a class="hcard" href="../../cases/weekly-report/">
+  <span class="hcard__thumb cov--chat">
+    <img class="hcard__img" src="../../assets/v2/img/covers/n8n.webp" alt="" width="768" height="1024" loading="lazy" decoding="async">
+    <span class="hcard__tag">办公自动化</span>
+
+  </span>
+  <span class="hcard__body">
+    <span class="hcard__t">每周报表：从手工汇总到自动跑</span>
+    <span class="hcard__d">把「收集 → 汇总 → 出图 → 发群」这条链路拆开，能用工具的就别用人。一次搭好，之后每周只做核对。</span>
+    <span class="hcard__meta"><span>流程目标：减少手工汇总</span></span>
+  </span>
+  <span class="hcard__arrow" aria-hidden="true">→</span>
 </a>
     </div>
   </div>

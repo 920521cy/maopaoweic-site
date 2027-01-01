@@ -40,6 +40,10 @@ export const coverClass = (category, slug) => {
   return `cov--${category}${variant}`;
 };
 
+/** 按任意文本稳定映射到 8 套分类色板之一（教程 / 案例 / 专题的封面块用） */
+const COV_KEYS = ["chat", "search", "image", "video", "audio", "office", "code", "agent"];
+export const covByText = (text = "") => `cov--${COV_KEYS[hashOf(String(text)) % COV_KEYS.length]}`;
+
 /** 工具卡片：封面 + 名称 + 定位，站内所有工具列表共用这一种形态 */
 export const toolCard = (tool, base, catName, index = 0) => {
   const img = coverSrc(tool.slug, base);
@@ -67,6 +71,85 @@ export const catCard = (cat, base, count) => `<a class="cat-card" href="${base}c
     <span class="cat-card__name">${esc(cat.name)}</span>
     <span class="cat-card__count">${count} 个工具</span>
   </span>
+</a>`;
+
+/** 二级页首屏横带：面包屑 + 大标题 + 一句话 + 标签 + 统计 */
+export const phero = ({ crumbItems, title, sub, chips = [], stats = [], pageno = "" }) => `<div class="phero">
+  <div class="phero__in">
+    ${crumbItems ? crumbs(crumbItems) : ""}
+    <h1>${esc(title)}</h1>
+    ${sub ? `<p class="phero__sub">${esc(sub)}</p>` : ""}
+    ${chips.length ? `<div class="chips phero__chips">${chips.join("")}</div>` : ""}
+    ${pageno ? `<p class="phero__pageno">${esc(pageno)}</p>` : ""}
+    ${
+      stats.length
+        ? `<div class="phero__foot">${stats
+            .map((s) => `<span class="phero__stat"><b>${esc(String(s.value))}</b>${esc(s.label)}</span>`)
+            .join("")}</div>`
+        : ""
+    }
+  </div>
+</div>`;
+
+/** 大分类卡：左侧渐变色块 + 名称 + 简介 + 关键词 */
+export const bigCatCard = (cat, base, count, keywords = []) => `<a class="bigcat" href="${base}categories/${cat.slug}/">
+  <span class="bigcat__cover cov--${cat.slug}">
+    <span class="bigcat__glyph" aria-hidden="true">${cat.icon}</span>
+    <span class="bigcat__count">${count} 个工具</span>
+  </span>
+  <span class="bigcat__body">
+    <span class="bigcat__name">${esc(cat.name)}</span>
+    <span class="bigcat__desc">${esc(cat.intro)}</span>
+    ${
+      keywords.length
+        ? `<span class="bigcat__tags">${keywords
+            .slice(0, 3)
+            .map((k) => `<span>${esc(k)}</span>`)
+            .join("")}</span>`
+        : ""
+    }
+  </span>
+</a>`;
+
+/** 横排卡：封面块（分类色 + 可选工具封面图）+ 标题 + 摘要 + 元信息，教程 / 案例 / 专题共用 */
+export const hcard = ({
+  href,
+  coverClass: cc = "cov--chat",
+  glyph,
+  tag,
+  title,
+  desc,
+  meta = [],
+  lead = false,
+  thumb = ""
+}) => `<a class="hcard${lead ? " hcard--lead" : ""}" href="${href}">
+  <span class="hcard__thumb ${cc}">
+    ${thumb ? `<img class="hcard__img" src="${thumb}" alt="" width="768" height="1024" loading="lazy" decoding="async">` : ""}
+    ${tag ? `<span class="hcard__tag">${esc(tag)}</span>` : ""}
+    ${thumb ? "" : `<span class="hcard__glyph" aria-hidden="true">${esc(glyph)}</span>`}
+  </span>
+  <span class="hcard__body">
+    <span class="hcard__t">${esc(title)}</span>
+    ${desc ? `<span class="hcard__d">${esc(desc)}</span>` : ""}
+    ${
+      meta.length
+        ? `<span class="hcard__meta">${meta
+            .map((m, i) => (i ? '<span class="sep">·</span>' : "") + `<span>${esc(m)}</span>`)
+            .join("")}</span>`
+        : ""
+    }
+  </span>
+  <span class="hcard__arrow" aria-hidden="true">→</span>
+</a>`;
+
+/** 在线工具卡 */
+export const ocard = (tool, base, catSlug = "office") => `<a class="ocard" href="${base}online/${tool.slug}/">
+  <span class="ocard__top">
+    <span class="ocard__badge cov--${catSlug}" aria-hidden="true">${esc(tool.icon || tool.name.slice(0, 1))}</span>
+    <span class="ocard__t">${esc(tool.name)}</span>
+  </span>
+  <span class="ocard__d">${esc(tool.tagline || tool.intro || "")}</span>
+  <span class="ocard__cta">直接打开 →</span>
 </a>`;
 
 /** 教程行 */

@@ -7,6 +7,9 @@ import { SITE, esc, cnDate, totalScore, compareTools, scoreBar, WEIGHTS, WEIGHT_
 import {
   toolCard,
   catCard,
+  bigCatCard,
+  phero,
+  ocard,
   articleRow,
   rankRow,
   rankBoard,
@@ -55,12 +58,16 @@ const page = (ctx, relPath, opts) =>
 
 /* ------------------------------------------------------------------ 首页 */
 export const home = (ctx) => {
-  const pick = ["doubao", "deepseek", "kimi", "metaso", "jimeng", "kling", "coze", "feishu-ai"]
-    .map((s) => ctx.toolMap[s])
-    .filter(Boolean);
   const chatRank = ctx.tools
     .filter((t) => t.category === "chat")
     .sort(compareTools);
+  const pick = ["doubao", "deepseek", "kimi", "metaso", "jimeng", "kling", "coze", "feishu-ai"]
+    .map((s) => ctx.toolMap[s])
+    .filter(Boolean);
+  for (const t of chatRank) {
+    if (pick.length >= 10) break;
+    if (!pick.some((p) => p.slug === t.slug)) pick.push(t);
+  }
   const latest = [...ctx.articles].sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 5);
   const online = ctx.onlineTools.slice(0, 3);
 
@@ -79,19 +86,8 @@ ${homeHero(ctx)}
 <section class="section section--soft">
   <div class="wrap-wide">
     ${sectionHead("在线小工具", "不用登录、不用安装，打开就能用，全部在本地计算。", "online/", "全部在线工具")}
-    <div class="card-grid card-grid--tight">
-      ${online
-        .map(
-          (t) => `<a class="card-line" href="online/${t.slug}/">
-        <span class="card-line__icon" aria-hidden="true">${t.icon}</span>
-        <span class="card-line__body">
-          <span class="card-line__t">${esc(t.name)}</span>
-          <span class="card-line__d">${esc(t.tagline)}</span>
-        </span>
-        <span class="card-line__arrow" aria-hidden="true">→</span>
-      </a>`
-        )
-        .join("\n      ")}
+    <div class="ogrid">
+      ${online.map((t) => ocard(t, "", "office")).join("\n      ")}
     </div>
   </div>
 </section>
@@ -278,17 +274,18 @@ const filterBar = (ctx, current = {}) => {
 };
 
 export const toolsIndex = (ctx) => {
+  const freeCount = ctx.tools.filter((t) => t.pricing !== "paid").length;
   const body = `
-<div class="page-head">
-  <div class="wrap-wide">
-    ${crumbs([{ label: "首页", href: "../" }, { label: "AI 工具库" }])}
-    <h1>AI 工具库</h1>
-    <p class="page-head__sub">
-      ${ctx.tools.length} 个工具，按用途分成 8 类。每个工具都写清定位、适合人群、免费额度、上手步骤和替代方案。
-      价格与额度以官网为准，核验日期标在详情页。
-    </p>
-  </div>
-</div>
+${phero({
+  crumbItems: [{ label: "首页", href: "../" }, { label: "AI 工具库" }],
+  title: "AI 工具库",
+  sub: `${ctx.tools.length} 个工具，按用途分成 8 类。每个工具都写清定位、适合人群、免费额度、上手步骤和替代方案。价格与额度以官网为准，核验日期标在详情页。`,
+  stats: [
+    { value: ctx.tools.length, label: "个工具" },
+    { value: freeCount, label: "个有免费额度" },
+    { value: ctx.cats.length, label: "类用途" }
+  ]
+})}
 
 <section class="section section--tight">
   <div class="wrap-wide">
@@ -343,8 +340,8 @@ export const toolDetail = (ctx, tool) => {
   const cover = coverSrc(tool.slug, "../../");
 
   const body = `
-<div class="page-head">
-  <div class="wrap-wide">
+<div class="phero">
+  <div class="phero__in">
     ${crumbs([
       { label: "首页", href: "../../" },
       { label: "AI 工具库", href: "../../tools/" },
@@ -571,22 +568,28 @@ export const toolDetail = (ctx, tool) => {
 /* --------------------------------------------------------------- 分类页 */
 export const categoryPage = (ctx, cat) => {
   const list = ctx.byCat[cat.slug];
+  const freeCount = list.filter((t) => t.pricing !== "paid").length;
+  const cnCount = list.filter((t) => t.region === "cn").length;
   const body = `
-<div class="page-head">
-  <div class="wrap-wide">
-    ${crumbs([{ label: "首页", href: "../../" }, { label: "AI 工具库", href: "../../tools/" }, { label: cat.name }])}
-    <h1>${esc(cat.name)}</h1>
-    <p class="page-head__sub">${esc(cat.intro)}</p>
-    <div class="chips">
-      ${cat.keywords.map((k) => `<span class="chip">${esc(k)}</span>`).join("")}
-    </div>
-  </div>
-</div>
+${phero({
+  crumbItems: [{ label: "首页", href: "../../" }, { label: "AI 工具库", href: "../../tools/" }, { label: cat.name }],
+  title: cat.name,
+  sub: cat.intro,
+  chips: [
+    ...cat.keywords.map((k) => `<span class="chip">${esc(k)}</span>`),
+    `<a class="chip" href="../../tools/">回到全部 252 个</a>`
+  ],
+  stats: [
+    { value: list.length, label: "个工具" },
+    { value: freeCount, label: "个有免费额度的" },
+    { value: cnCount, label: "个国内可直接用" }
+  ]
+})}
 
 <section class="section section--tight">
   <div class="wrap-wide">
     ${sectionHead(`本类 ${list.length} 个工具`, "按综合评分排序，评分口径与权重公开。", "../../rankings/" + cat.slug + "/", "看本类排行榜")}
-    <div class="card-grid">
+    <div class="wall">
       ${list.map((t, i) => toolCard(t, "../../", cat.name, i)).join("\n      ")}
     </div>
   </div>
@@ -595,10 +598,10 @@ export const categoryPage = (ctx, cat) => {
 <section class="section section--soft">
   <div class="wrap-wide">
     ${sectionHead("相关分类", "换个场景看看，或者直接回到工具库筛选。", "../../tools/", "全部工具")}
-    <div class="cat-grid">
+    <div class="catwall">
       ${ctx.cats
         .filter((c) => c.slug !== cat.slug)
-        .map((c) => catCard(c, "../../", ctx.byCat[c.slug].length))
+        .map((c) => bigCatCard(c, "../../", ctx.byCat[c.slug].length, c.keywords))
         .join("\n      ")}
     </div>
   </div>
@@ -649,22 +652,18 @@ export const categoriesIndex = (ctx) => {
     .join("\n");
 
   const body = `
-<div class="page-head">
-  <div class="wrap-wide">
-    ${crumbs([{ label: "首页", href: "../" }, { label: "AI 工具库", href: "../tools/" }, { label: "分类总览" }])}
-    <h1>AI 工具分类总览</h1>
-    <p class="page-head__sub">
-      ${total} 个工具按 8 类用途归好：对话写作、AI 搜索、图像、视频、音频、办公、编程、Agent 自动化。
-      先确定你要解决的是哪件事，再进对应的分类，比在几百个工具里翻链接快得多。
-    </p>
-  </div>
-</div>
+${phero({
+  crumbItems: [{ label: "首页", href: "../" }, { label: "AI 工具库", href: "../tools/" }, { label: "分类总览" }],
+  title: "AI 工具分类总览",
+  sub: `${total} 个工具按 8 类用途归好：对话写作、AI 搜索、图像、视频、音频、办公、编程、Agent 自动化。先确定你要解决的是哪件事，再进对应的分类，比在几百个工具里翻链接快得多。`,
+  stats: [{ value: total, label: "个工具" }, { value: ctx.cats.length, label: "类用途" }]
+})}
 
 <section class="section section--tight">
   <div class="wrap-wide">
     ${sectionHead("先看哪一类", "每类都写了这类工具解决什么问题、普通人用得上哪几个。", "../tools/", "打开完整工具库")}
-    <div class="cat-grid">
-      ${ctx.cats.map((c) => catCard(c, "../", ctx.byCat[c.slug].length)).join("\n      ")}
+    <div class="catwall">
+      ${ctx.cats.map((c) => bigCatCard(c, "../", ctx.byCat[c.slug].length, c.keywords)).join("\n      ")}
     </div>
   </div>
 </section>
@@ -697,13 +696,12 @@ ${blocks}`;
 /* --------------------------------------------------------------- 关于 */
 export const aboutPage = (ctx) => {
   const body = `
-<div class="page-head">
-  <div class="wrap-wide">
-    ${crumbs([{ label: "首页", href: "../" }, { label: "关于本站" }])}
-    <h1>关于冒泡维C</h1>
-    <p class="page-head__sub">一个普通人整理的 AI 工具说明书：能用的留下，不能用的写清为什么。</p>
-  </div>
-</div>
+${phero({
+  crumbItems: [{ label: "首页", href: "../" }, { label: "关于本站" }],
+  title: "关于冒泡维C",
+  sub: "一个普通人整理的 AI 工具说明书：能用的留下，不能用的写清为什么。",
+  stats: [{ value: ctx.tools.length, label: "个工具" }, { value: ctx.articles.length, label: "篇教程" }]
+})}
 
 <section class="section section--tight">
   <div class="wrap-wide about-grid">
@@ -825,13 +823,16 @@ export const submitPage = (ctx) => {
     }
   ];
   const body = `
-<div class="page-head">
-  <div class="wrap-wide">
-    ${crumbs([{ label: "首页", href: "../" }, { label: "提交收录" }])}
-    <h1>提交收录</h1>
-    <p class="page-head__sub">本站收录面向普通人的 AI 工具。符合下面标准的产品欢迎提交，审核免费，不收取任何费用。</p>
-  </div>
-</div>
+${phero({
+  crumbItems: [{ label: "首页", href: "../" }, { label: "提交收录" }],
+  title: "提交收录",
+  sub: "本站收录面向普通人的 AI 工具。符合下面标准的产品欢迎提交，审核免费，不收取任何费用。",
+  chips: [
+    `<a class="chip" href="#standard">收录标准</a>`,
+    `<a class="chip" href="#how">怎么提交</a>`,
+    `<a class="chip" href="#faq">常见问题</a>`
+  ]
+})}
 
 <section class="section section--tight">
   <div class="wrap-wide about-grid">
@@ -915,11 +916,11 @@ export const submitPage = (ctx) => {
 /* --------------------------------------------------------------- 搜索页 */
 export const searchPage = (ctx) => {
   const body = `
-<div class="page-head">
-  <div class="wrap-wide">
+<div class="phero">
+  <div class="phero__in">
     ${crumbs([{ label: "首页", href: "../" }, { label: "搜索" }])}
     <h1>全站搜索</h1>
-    <p class="page-head__sub">搜工具、教程、专题、案例。输入关键词即时匹配，不需要回车。</p>
+    <p class="phero__sub">搜工具、教程、专题、案例。输入关键词即时匹配，不需要回车。</p>
     <form class="searchbox" action="./" method="get" role="search">
       <div class="searchbox__field">
         <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
@@ -974,7 +975,7 @@ export const notFound = (ctx) => {
     ${crumbs([{ label: "首页", href: "/" }, { label: "页面不存在" }])}
     <div class="mascot--empty">${mascotSmall()}</div>
     <h1>页面不存在</h1>
-    <p class="page-head__sub">链接可能已经调整。可以回到首页，或者直接用搜索找你要的工具和教程。</p>
+    <p class="phero__sub">链接可能已经调整。可以回到首页，或者直接用搜索找你要的工具和教程。</p>
     <form class="searchbox searchbox--narrow" action="/search/" method="get" role="search">
       <div class="searchbox__field">
         <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">

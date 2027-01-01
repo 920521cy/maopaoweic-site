@@ -98,23 +98,23 @@
 
 <main id="main">
 
-<div class="page-head">
-  <div class="wrap-wide">
+<div class="phero">
+  <div class="phero__in">
     <nav class="crumbs" aria-label="面包屑"><a href="../../">首页</a><span class="sep">/</span><a href="../../tags/">标签</a><span class="sep">/</span><span>开源</span></nav>
-    <h1>开源<span class="page-head__count">23 个工具</span></h1>
-    <p class="page-head__sub">代码公开，可自行审查、修改，也可基于它做二次开发。</p>
-    <div class="chips">
-      <a class="chip" href="../../tags/self-host/">可本地部署</a>
-    </div>
+    <h1>开源</h1>
+    <p class="phero__sub">代码公开，可自行审查、修改，也可基于它做二次开发。</p>
+    <div class="chips phero__chips"><a class="chip" href="../../tags/self-host/">可本地部署</a></div>
+
+    <div class="phero__foot"><span class="phero__stat"><b>23</b>个工具符合</span></div>
   </div>
 </div>
 
 <section class="section section--tight">
   <div class="wrap-wide">
-    <div class="card-grid card-grid--tools">
+    <div class="wall">
       <a class="cover-card cov--image cov--v4" href="../../tools/stable-diffusion/" data-tool data-cat="image" data-region="global" data-price="free" data-name="Stable Diffusion Stable Diffusion 可控性最强，但要自己折腾" data-cat-name="图像生成">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">S</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/stable-diffusion.webp" alt="Stable Diffusion 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">图像生成</span>
     <span class="cover-card__score">4.1</span>
     <span class="cover-card__name">Stable Diffusion</span>
@@ -126,7 +126,7 @@
 </a>
       <a class="cover-card cov--audio cov--v4" href="../../tools/fish-audio/" data-tool data-cat="audio" data-region="global" data-price="freemium" data-name="Fish Audio Fish Audio 开源系 TTS，中文表现不错" data-cat-name="音频与配音">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">F</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/fish-audio.webp" alt="Fish Audio 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">音频与配音</span>
     <span class="cover-card__score">3.5</span>
     <span class="cover-card__name">Fish Audio</span>
@@ -138,7 +138,7 @@
 </a>
       <a class="cover-card cov--agent cov--v4" href="../../tools/dify/" data-tool data-cat="agent" data-region="cn" data-price="freemium" data-name="Dify Dify 能私有化的 LLM 应用平台" data-cat-name="Agent 与自动化">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">D</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/dify.webp" alt="Dify 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">Agent 与自动化</span>
     <span class="cover-card__score">4.6</span>
     <span class="cover-card__name">Dify</span>
@@ -150,7 +150,7 @@
 </a>
       <a class="cover-card cov--agent cov--v3" href="../../tools/n8n/" data-tool data-cat="agent" data-region="global" data-price="freemium" data-name="n8n n8n 把 API 和服务串成自动流水线" data-cat-name="Agent 与自动化">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">n</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/n8n.webp" alt="n8n 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">Agent 与自动化</span>
     <span class="cover-card__score">4.2</span>
     <span class="cover-card__name">n8n</span>
@@ -162,7 +162,7 @@
 </a>
       <a class="cover-card cov--chat cov--v3" href="../../tools/glm/" data-tool data-cat="chat" data-region="cn" data-price="freemium" data-name="智谱清言 ChatGLM 能自己部署的中文模型助手" data-cat-name="对话与写作">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">智</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/glm.webp" alt="智谱清言 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">对话与写作</span>
     <span class="cover-card__score">4.3</span>
     <span class="cover-card__name">智谱清言</span>
@@ -186,7 +186,7 @@
 </a>
       <a class="cover-card cov--agent cov--v2" href="../../tools/langflow/" data-tool data-cat="agent" data-region="global" data-price="free" data-name="Langflow Langflow 开源的可视化 Agent 搭建器" data-cat-name="Agent 与自动化">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">L</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/langflow.webp" alt="Langflow 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">Agent 与自动化</span>
     <span class="cover-card__score">3.7</span>
     <span class="cover-card__name">Langflow</span>
@@ -210,7 +210,7 @@
 </a>
       <a class="cover-card cov--image cov--v2" href="../../tools/liblibai/" data-tool data-cat="image" data-region="cn" data-price="freemium" data-name="LiblibAI LiblibAI 国内最大的模型社区" data-cat-name="图像生成">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">L</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/liblibai.webp" alt="LiblibAI 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">图像生成</span>
     <span class="cover-card__score">4.5</span>
     <span class="cover-card__name">LiblibAI</span>
@@ -222,7 +222,7 @@
 </a>
       <a class="cover-card cov--image cov--v4" href="../../tools/upscayl/" data-tool data-cat="image" data-region="global" data-price="free" data-name="Upscayl Upscayl 本地放大图片不糊" data-cat-name="图像生成">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">U</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/upscayl.webp" alt="Upscayl 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">图像生成</span>
     <span class="cover-card__score">3.6</span>
     <span class="cover-card__name">Upscayl</span>
@@ -246,7 +246,7 @@
 </a>
       <a class="cover-card cov--chat cov--v2" href="../../tools/huggingchat/" data-tool data-cat="chat" data-region="global" data-price="free" data-name="HuggingChat HuggingChat 开源模型的公共试衣间" data-cat-name="对话与写作">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">H</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/huggingchat.webp" alt="HuggingChat 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">对话与写作</span>
     <span class="cover-card__score">3.8</span>
     <span class="cover-card__name">HuggingChat</span>
@@ -270,7 +270,7 @@
 </a>
       <a class="cover-card cov--video" href="../../tools/hunyuan-video/" data-tool data-cat="video" data-region="cn" data-price="free" data-name="腾讯混元视频 Hunyuan Video 开源可自部署的国产视频模型" data-cat-name="视频生成">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">腾</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/hunyuan-video.webp" alt="腾讯混元视频 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">视频生成</span>
     <span class="cover-card__score">4.2</span>
     <span class="cover-card__name">腾讯混元视频</span>
@@ -282,7 +282,7 @@
 </a>
       <a class="cover-card cov--code cov--v4" href="../../tools/aider/" data-tool data-cat="code" data-region="global" data-price="free" data-name="Aider Aider 命令行里改代码的老手工具" data-cat-name="编程开发">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">A</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/aider.webp" alt="Aider 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">编程开发</span>
     <span class="cover-card__score">3.7</span>
     <span class="cover-card__name">Aider</span>
@@ -294,7 +294,7 @@
 </a>
       <a class="cover-card cov--code" href="../../tools/continue/" data-tool data-cat="code" data-region="global" data-price="free" data-name="Continue Continue 自己搭一套 IDE 里的 AI" data-cat-name="编程开发">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">C</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/continue.webp" alt="Continue 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">编程开发</span>
     <span class="cover-card__score">3.4</span>
     <span class="cover-card__name">Continue</span>
@@ -306,7 +306,7 @@
 </a>
       <a class="cover-card cov--agent cov--v2" href="../../tools/fastgpt/" data-tool data-cat="agent" data-region="cn" data-price="freemium" data-name="FastGPT FastGPT 中文知识库问答的开源方案" data-cat-name="Agent 与自动化">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">F</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/fastgpt.webp" alt="FastGPT 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">Agent 与自动化</span>
     <span class="cover-card__score">4.1</span>
     <span class="cover-card__name">FastGPT</span>
@@ -318,7 +318,7 @@
 </a>
       <a class="cover-card cov--agent cov--v2" href="../../tools/ragflow/" data-tool data-cat="agent" data-region="cn" data-price="free" data-name="RAGFlow RAGFlow 把复杂 PDF 啃干净的检索底座" data-cat-name="Agent 与自动化">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">R</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/ragflow.webp" alt="RAGFlow 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">Agent 与自动化</span>
     <span class="cover-card__score">3.9</span>
     <span class="cover-card__name">RAGFlow</span>
@@ -330,7 +330,7 @@
 </a>
       <a class="cover-card cov--agent cov--v4" href="../../tools/flowise/" data-tool data-cat="agent" data-region="global" data-price="free" data-name="Flowise Flowise 拖拽搭一个 AI 流程" data-cat-name="Agent 与自动化">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">F</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/flowise.webp" alt="Flowise 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">Agent 与自动化</span>
     <span class="cover-card__score">3.5</span>
     <span class="cover-card__name">Flowise</span>
@@ -342,7 +342,7 @@
 </a>
       <a class="cover-card cov--agent cov--v2" href="../../tools/activepieces/" data-tool data-cat="agent" data-region="global" data-price="freemium" data-name="Activepieces Activepieces 开源版 Zapier，可自己部署" data-cat-name="Agent 与自动化">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">A</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/activepieces.webp" alt="Activepieces 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">Agent 与自动化</span>
     <span class="cover-card__score">3.0</span>
     <span class="cover-card__name">Activepieces</span>
@@ -354,7 +354,7 @@
 </a>
       <a class="cover-card cov--agent cov--v3" href="../../tools/autogen/" data-tool data-cat="agent" data-region="global" data-price="free" data-name="AutoGen AutoGen 用代码定义多个 AI 协作" data-cat-name="Agent 与自动化">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">A</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/autogen.webp" alt="AutoGen 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">Agent 与自动化</span>
     <span class="cover-card__score">3.8</span>
     <span class="cover-card__name">AutoGen</span>
@@ -366,7 +366,7 @@
 </a>
       <a class="cover-card cov--audio" href="../../tools/chattts/" data-tool data-cat="audio" data-region="cn" data-price="free" data-name="ChatTTS ChatTTS 会说会笑的对话TTS" data-cat-name="音频与配音">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">C</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/chattts.webp" alt="ChatTTS 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">音频与配音</span>
     <span class="cover-card__score">3.8</span>
     <span class="cover-card__name">ChatTTS</span>
@@ -378,7 +378,7 @@
 </a>
       <a class="cover-card cov--code cov--v2" href="../../tools/ollama/" data-tool data-cat="code" data-region="global" data-price="freemium" data-name="Ollama Ollama 一条命令跑本地大模型" data-cat-name="编程开发">
   <span class="cover-card__art">
-    <span class="cover-card__glyph" aria-hidden="true">O</span>
+    <img class="cover-card__img" src="../../assets/v2/img/covers/ollama.webp" alt="Ollama 封面插画" width="768" height="1024" loading="lazy" decoding="async">
     <span class="cover-card__cat">编程开发</span>
     <span class="cover-card__score">3.8</span>
     <span class="cover-card__name">Ollama</span>
@@ -401,38 +401,58 @@
   </div>
   <a class="more" href="../../articles/">全部教程 →</a>
 </div>
-    <div class="article-list">
-      <a class="row-article" href="../../articles/use-upscayl/">
-  <div class="row-article__t">普通人用 Upscayl 能做什么？5 个可以直接照做的玩法</div>
-  <div class="row-article__d">Upscayl 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</div>
-  <div class="row-article__meta">
-    <span class="tag-type">玩法清单</span>
-    <span>2026 年 12 月 26 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
-  </div>
+    <div class="hlist">
+      <a class="hcard" href="../../articles/use-upscayl/">
+  <span class="hcard__thumb cov--video">
+
+    <span class="hcard__tag">玩法清单</span>
+    <span class="hcard__glyph" aria-hidden="true">普</span>
+  </span>
+  <span class="hcard__body">
+    <span class="hcard__t">普通人用 Upscayl 能做什么？5 个可以直接照做的玩法</span>
+    <span class="hcard__d">Upscayl 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</span>
+    <span class="hcard__meta"><span>2026 年 12 月 26 日</span><span class="sep">·</span><span>6 分钟读完</span></span>
+  </span>
+  <span class="hcard__arrow" aria-hidden="true">→</span>
 </a>
-      <a class="row-article" href="../../articles/use-ragflow/">
-  <div class="row-article__t">普通人用 RAGFlow 能做什么？5 个可以直接照做的玩法</div>
-  <div class="row-article__d">RAGFlow 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</div>
-  <div class="row-article__meta">
-    <span class="tag-type">玩法清单</span>
-    <span>2026 年 12 月 26 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
-  </div>
+      <a class="hcard" href="../../articles/use-ragflow/">
+  <span class="hcard__thumb cov--video">
+
+    <span class="hcard__tag">玩法清单</span>
+    <span class="hcard__glyph" aria-hidden="true">普</span>
+  </span>
+  <span class="hcard__body">
+    <span class="hcard__t">普通人用 RAGFlow 能做什么？5 个可以直接照做的玩法</span>
+    <span class="hcard__d">RAGFlow 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</span>
+    <span class="hcard__meta"><span>2026 年 12 月 26 日</span><span class="sep">·</span><span>6 分钟读完</span></span>
+  </span>
+  <span class="hcard__arrow" aria-hidden="true">→</span>
 </a>
-      <a class="row-article" href="../../articles/use-qwen/">
-  <div class="row-article__t">普通人用通义千问能做什么？5 个可以直接照做的玩法</div>
-  <div class="row-article__d">通义千问的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</div>
-  <div class="row-article__meta">
-    <span class="tag-type">玩法清单</span>
-    <span>2026 年 12 月 26 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
-  </div>
+      <a class="hcard" href="../../articles/use-qwen/">
+  <span class="hcard__thumb cov--video">
+
+    <span class="hcard__tag">玩法清单</span>
+    <span class="hcard__glyph" aria-hidden="true">普</span>
+  </span>
+  <span class="hcard__body">
+    <span class="hcard__t">普通人用通义千问能做什么？5 个可以直接照做的玩法</span>
+    <span class="hcard__d">通义千问的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</span>
+    <span class="hcard__meta"><span>2026 年 12 月 26 日</span><span class="sep">·</span><span>6 分钟读完</span></span>
+  </span>
+  <span class="hcard__arrow" aria-hidden="true">→</span>
 </a>
-      <a class="row-article" href="../../articles/use-ollama/">
-  <div class="row-article__t">普通人用 Ollama 能做什么？5 个可以直接照做的玩法</div>
-  <div class="row-article__d">Ollama 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</div>
-  <div class="row-article__meta">
-    <span class="tag-type">玩法清单</span>
-    <span>2026 年 12 月 26 日</span><span class="sep">·</span><span>玩法清单</span><span class="sep">·</span><span>6 分钟读完</span>
-  </div>
+      <a class="hcard" href="../../articles/use-ollama/">
+  <span class="hcard__thumb cov--video">
+
+    <span class="hcard__tag">玩法清单</span>
+    <span class="hcard__glyph" aria-hidden="true">普</span>
+  </span>
+  <span class="hcard__body">
+    <span class="hcard__t">普通人用 Ollama 能做什么？5 个可以直接照做的玩法</span>
+    <span class="hcard__d">Ollama 的 5 个实用玩法，每个都写清怎么做、产出什么、大概多久。附上手顺序建议和不该交给它的任务。</span>
+    <span class="hcard__meta"><span>2026 年 12 月 26 日</span><span class="sep">·</span><span>6 分钟读完</span></span>
+  </span>
+  <span class="hcard__arrow" aria-hidden="true">→</span>
 </a>
     </div>
   </div>

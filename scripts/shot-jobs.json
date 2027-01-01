@@ -1,0 +1,26 @@
+[
+  {
+    "name": "articles-m2",
+    "mobile": true,
+    "width": 390,
+    "height": 1200,
+    "url": "file:///D:/projects/maopaoweic-site/articles/index.html",
+    "out": "C:/Users/Administrator/Doubao/chats/2026-12-22/new-chat/shots/n11"
+  },
+  {
+    "name": "cases-m",
+    "mobile": true,
+    "width": 390,
+    "height": 1100,
+    "url": "file:///D:/projects/maopaoweic-site/cases/index.html",
+    "out": "C:/Users/Administrator/Doubao/chats/2026-12-22/new-chat/shots/n11"
+  },
+  {
+    "name": "articles-1440",
+    "mobile": false,
+    "width": 1440,
+    "height": 1200,
+    "url": "file:///D:/projects/maopaoweic-site/articles/index.html",
+    "out": "C:/Users/Administrator/Doubao/chats/2026-12-22/new-chat/shots/n11"
+  }
+]
