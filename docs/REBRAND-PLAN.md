@@ -180,3 +180,12 @@
 - 旧根页 `privacy.html` / `terms.html` 与 `/terms/` 重复：加 `noindex,follow`，配合上面的 301
 
 补充工具（同日）：`node scripts/check-console.mjs scripts/console-jobs.json` 收集控制台报错与请求失败（线上 8 个关键页 0 报错）、`node scripts/check-a11y.mjs` 查图片 alt / 控件名称 / 空链接 / 重复 id（1057 页 0 问题）、`node scripts/check-functional.mjs` 跑搜索、在线工具、工作台三条主链路（3 项全 PASS）。线上响应头核对：HSTS、CSP、COOP、Permissions-Policy、nosniff、X-Frame-Options 均已到位；`/tools` 走 308 补斜杠，未知路径 404。
+
+## 第 11 批 · 结构化数据与首屏资源 ✅（2027-01-02，云端完成未推送）
+
+- 新增 `node scripts/check-jsonld.mjs`：全站扫 1057 个 HTML，校验 JSON 是否合法、顶层 `@context`、`@type`（允许放在 `@graph` 内）、常见类型的必填字段、`BreadcrumbList`/`ItemList` 序号连续、`FAQPage` 问答成对。结果：890 个 ld+json 块 0 解析失败，问题清零
+- 新增 `pageJsonLd()` 助手（`src/lib/layout.mjs`），为原先**没有任何结构化数据**的 52 个页面补 `WebPage` + `BreadcrumbList`：关于、教程列表与三类落地页、标签索引与 25 个标签页、榜单索引与评分方法页、专题索引与 4 个专题、案例索引与 6 个案例、在线工具索引与 5 个工具、条款、工作台
+- 工具详情补 `isAccessibleForFree`（按 `tools.json` 的 `pricing` 判定）；付费工具仍**不伪造 0 元价格**，只在确实有免费入口时输出 `offers`
+- 首页加 `<link rel="preload" as="image" href="assets/v2/img/hero-wall.webp" fetchpriority="high">`，`renderPage` 支持 `preload` 参数
+- 修校验自身两处误判：`@graph` 内节点被当成缺 `@type`、`query-input` 被当成缺 `query`
+- 回归：`build` 1043 页通过，`audit-site` 9 项全 PASS，`check-jsonld` PASS
