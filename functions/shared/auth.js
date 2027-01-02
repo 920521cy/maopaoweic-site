@@ -248,7 +248,8 @@ const SCHEMA = [
   "CREATE TABLE IF NOT EXISTS points_codes (id TEXT PRIMARY KEY, code_hash TEXT NOT NULL UNIQUE, code_mask TEXT NOT NULL, points INTEGER NOT NULL, status TEXT NOT NULL DEFAULT 'available', batch TEXT, created_at TEXT NOT NULL, used_by TEXT, used_at TEXT)",
   "CREATE INDEX IF NOT EXISTS idx_sessions_user ON sessions(user_id)",
   "CREATE INDEX IF NOT EXISTS idx_points_ledger_user ON points_ledger(user_id, created_at)",
-  "CREATE INDEX IF NOT EXISTS idx_points_codes_status ON points_codes(status)"
+  "CREATE INDEX IF NOT EXISTS idx_points_codes_status ON points_codes(status)",
+  "CREATE TABLE IF NOT EXISTS rate_limits (bucket TEXT PRIMARY KEY, window_start INTEGER NOT NULL, count INTEGER NOT NULL DEFAULT 0)"
 ];
 
 export const ensureSchema = async (env) => {

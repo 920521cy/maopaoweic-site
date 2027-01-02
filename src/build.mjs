@@ -12,6 +12,7 @@ import * as more from "./lib/pages-more.mjs";
 import * as app from "./lib/pages-app.mjs";
 import * as account from "./lib/pages-account.mjs";
 import * as legal from "./lib/pages-legal.mjs";
+import * as service from "./lib/pages-service.mjs";
 import { ONLINE, finderJs, TOOL_JS } from "./lib/online.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -105,17 +106,6 @@ const ctx = {
   baseOf
 };
 
-/* ---------------------------------------------- 旧首页快照（必须在写页面之前） */
-const legacyCopy = join(root, "src/legacy-home.snapshot");
-if (!existsSync(legacyCopy)) {
-  const current = readFileSync(join(root, "index.html"), "utf8");
-  if (!/冒泡维C AI Lab/.test(current)) {
-    console.error("未找到旧首页快照，且当前 index.html 已不是旧版，无法生成 /service/。");
-    process.exit(1);
-  }
-  write("src/legacy-home.html", current);
-}
-
 /* ---------------------------------------------------------------- 页面 */
 const outputs = [];
 const add = (path, html) => outputs.push({ path, html });
@@ -149,6 +139,7 @@ add("about/index.html", core.aboutPage(ctx));
 add("workspace/index.html", app.workspace(ctx));
 add("account/index.html", account.account(ctx));
 add("terms/index.html", legal.termsPage(ctx));
+add("service/index.html", service.servicePage(ctx));
 add("submit/index.html", core.submitPage(ctx));
 add("search/index.html", core.searchPage(ctx));
 add("404.html", core.notFound(ctx));
@@ -379,12 +370,6 @@ ${cases.map((c) => `- [${c.title}](${SITE.domain}/cases/${c.slug}/)：${c.intro}
 - 榜单只依据公开信息排序，不接收付费排名，复核日期写在每个榜单页。
 `
 );
-
-/* ------------------------------------------------- 服务页（旧单页迁入） */
-let legacy = readFileSync(legacyCopy, "utf8");
-legacy = legacy.replace(/\b(href|src)="(?![a-z]+:|\/|#|mailto:|tel:|data:)([^"]+)"/gi, '$1="../$2"');
-legacy = legacy.replaceAll('https://maopaoweic.top/"', 'https://maopaoweic.top/service/"');
-write("service/index.html", legacy);
 
 /* --------------------------------------------- 首页 JSON-LD 与 CSP 同步 */
 const homeHtml = readFileSync(join(root, "index.html"), "utf8");

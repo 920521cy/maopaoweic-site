@@ -74,6 +74,11 @@ export async function onRequest(context) {
     "UPDATE users SET failed_count = 0, locked_until = NULL, last_login_at = ? WHERE id = ?"
   ).bind(nowIso, row.id).run();
 
+  // 过期会话不会自己消失，每次登录顺手清掉这个账号的旧会话，避免表无限增长
+  await env.DB.prepare(
+    "DELETE FROM sessions WHERE user_id = ? AND expires_at < ?"
+  ).bind(row.id, nowIso).run();
+
   const { token, expiresAt } = await createSession(env, context.request, row.id);
 
   return json({

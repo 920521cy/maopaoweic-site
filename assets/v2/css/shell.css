@@ -1756,3 +1756,109 @@
     height: 120px;
   }
 }
+
+/* ---------------------------------------------------------- 服务说明页 */
+/* 服务方向卡：左标签右内容的两列表格，桌面两列卡、窄屏单列，避免长中文被挤成竖排 */
+.svc-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-4);
+}
+
+.svc-card {
+  display: flex;
+  flex-direction: column;
+  padding: var(--s-5) var(--s-5) var(--s-4);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-panel);
+  box-shadow: var(--shadow-card);
+}
+
+.svc-card > h3 {
+  margin: 0;
+  font-size: var(--fs-h3);
+  line-height: var(--lh-title);
+  letter-spacing: var(--ls-title);
+}
+
+.svc-card__kicker {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: var(--fs-meta);
+}
+
+.svc-kv {
+  display: grid;
+  gap: 10px;
+  margin: var(--s-4) 0 var(--s-4);
+}
+
+.svc-kv__row {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  gap: var(--s-2);
+  align-items: start;
+}
+
+.svc-kv dt {
+  color: var(--muted);
+  font-size: var(--fs-meta);
+  line-height: var(--lh-body);
+}
+
+.svc-kv dd {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: var(--fs-sm);
+  line-height: var(--lh-body);
+}
+
+.svc-card .btn-row {
+  margin-top: auto;
+  padding-top: var(--s-2);
+}
+
+.svc-project {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: var(--s-5);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-panel);
+}
+
+.svc-project__tag {
+  color: var(--brand);
+  font-size: var(--fs-micro);
+  letter-spacing: var(--ls-title);
+}
+
+.svc-project h3 {
+  margin: 0;
+  font-size: var(--fs-h3);
+}
+
+.svc-project p {
+  margin: 0;
+  color: var(--ink-3);
+  font-size: var(--fs-sm);
+  line-height: var(--lh-body);
+}
+
+@media (max-width: 900px) {
+  .svc-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* 窄屏改标签在上、内容在下：四个字的中文标签放不进 48px 的列，会折成两行 */
+  .svc-kv__row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+
+  .svc-kv dt {
+    color: var(--ink-3);
+  }
+}

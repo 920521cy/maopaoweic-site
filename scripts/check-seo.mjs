@@ -76,4 +76,6 @@ console.log(`pages=${stats.pages} noindex=${stats.noindex} issues=${issues.lengt
 const groups = new Map();
 for (const [k, page] of issues) groups.set(k, (groups.get(k) || 0) + 1);
 [...groups.entries()].sort((a, b) => b[1] - a[1]).slice(0, 12).forEach(([k, n]) => console.log(`${n}\t${k}`));
+// 直接列出问题页，避免只看到聚合数字还得再翻一遍
+for (const [k, page] of issues.slice(0, 30)) console.log(`  - ${k}: ${page}`);
 if (dupT.length) console.log("重复标题示例:", dupT.slice(0, 5).map(([t, n]) => `${n}× ${t}`).join(" | "));

@@ -48,6 +48,65 @@ const notFound = () =>
     }
   });
 
+/**
+ * 认证类接口的按 IP 固定窗口限流。
+ *
+ * 只在 Cloudflare 前面（有 cf-connecting-ip）且 D1 可用时生效；
+ * 表不存在或数据库异常一律放行（fail-open），不能因为限流把登录挡死。
+ */
+const RATE_RULES = [
+  ["/api/auth/login", 30, 10 * 60 * 1000],
+  ["/api/auth/register", 5, 10 * 60 * 1000],
+  ["/api/redeem", 20, 10 * 60 * 1000]
+];
+
+const tooMany = (retryAfter) =>
+  new Response(JSON.stringify({ ok: false, message: "请求过于频繁，请稍后再试" }), {
+    status: 429,
+    headers: {
+      "Content-Type": "application/json; charset=utf-8",
+      "Cache-Control": "no-store",
+      "Retry-After": String(retryAfter),
+      "X-Content-Type-Options": "nosniff"
+    }
+  });
+
+const checkRateLimit = async (context, pathname) => {
+  const rule = RATE_RULES.find(([path]) => path === pathname);
+
+  if (!rule || context.request.method !== "POST") return null;
+
+  const [, limit, windowMs] = rule;
+  const ip = context.request.headers.get("cf-connecting-ip") || "";
+
+  if (!ip || !context.env?.DB) return null;
+
+  const windowStart = Math.floor(Date.now() / windowMs) * windowMs;
+  const bucket = `${ip}|${pathname}`;
+
+  try {
+    // 同一 bucket 只留一行：窗口换了就把计数重置为 1
+    await context.env.DB.prepare(
+      "INSERT INTO rate_limits (bucket, window_start, count) VALUES (?, ?, 1) " +
+      "ON CONFLICT(bucket) DO UPDATE SET " +
+      "count = CASE WHEN rate_limits.window_start = ? THEN rate_limits.count + 1 ELSE 1 END, " +
+      "window_start = CASE WHEN rate_limits.window_start = ? THEN rate_limits.window_start ELSE ? END"
+    ).bind(bucket, windowStart, windowStart, windowStart, windowStart).run();
+
+    const row = await context.env.DB.prepare(
+      "SELECT count FROM rate_limits WHERE bucket = ?"
+    ).bind(bucket).first();
+
+    if (row && Number(row.count) > limit) {
+      return tooMany(Math.max(1, Math.ceil((windowStart + windowMs - Date.now()) / 1000)));
+    }
+  } catch {
+    // 表还没建（首次请求）或 D1 异常：放行
+  }
+
+  return null;
+};
+
 export async function onRequest(context) {
   const url = new URL(context.request.url);
 
@@ -79,6 +138,9 @@ export async function onRequest(context) {
   if (isBlockedDir || isBlockedFile) {
     return notFound();
   }
+
+  const limited = await checkRateLimit(context, normalized.toLowerCase());
+  if (limited) return limited;
 
   return context.next();
 }

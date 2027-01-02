@@ -189,3 +189,24 @@
 - 首页加 `<link rel="preload" as="image" href="assets/v2/img/hero-wall.webp" fetchpriority="high">`，`renderPage` 支持 `preload` 参数
 - 修校验自身两处误判：`@graph` 内节点被当成缺 `@type`、`query-input` 被当成缺 `query`
 - 回归：`build` 1043 页通过，`audit-site` 9 项全 PASS，`check-jsonld` PASS
+
+## 第 12 批 · 一致性与安全复查 ✅（2027-01-02，云端完成未推送）
+
+### 找到并修掉的不一致
+- **`/service/` 其实是旧深色首页的快照**：`src/build.mjs` 一直在把 `src/legacy-home.snapshot`（老「冒泡维C AI Lab」暗色首页）路径改写后写到 `/service/`，而这一页被 606 篇文章、关于页、404 页、账号页链接。现在改成真正的模板页 `src/lib/pages-service.mjs`：六类服务方向、五个在做方向、四步下单流程、四条边界说明、七条 FAQ 全部保留原事实，外壳换成浅色设计系统，品牌统一为「冒泡维C」，顺手补 `WebPage + BreadcrumbList + FAQPage` 结构化数据
+- 服务卡第一版用 `.facts` 两列键值组件，桌面四列时中文被挤成竖排、窄屏标签折成两行；新增 `.svc-grid / .svc-card / .svc-kv` 一套样式（桌面两列、900px 以下单列且标签在上），两张实测截图复核
+- 旧账号与商品占位页（`login/register/dashboard/order/payment/product/products.html`）仍写着「本站不提供用户登录」，与已经上线的 `/account/` 账号系统**直接矛盾**：全部删除并 301 到 `/account/` 或 `/service/`；`privacy.html`、`terms.html` 删掉（早已 301 到 `/terms/`）
+- 实验残留页 `random-canvas.html`、`playground/cloth-test/` 删除并在 `_redirects` 补 301
+- `admin.html` 是唯一保留的旧壳页面（内部只读后台，noindex + robots 禁止），把品牌名从「冒泡维C AI Lab」改回「冒泡维C」
+- 短描述：404、账号页、案例 `short-video` 三处补到 40 字以上；`check-seo.mjs` 现在会直接列出问题页路径，不再只给聚合数字
+
+### 安全复查（先审代码再改）
+- 已确认做对的：PBKDF2 100000 轮 + 每次随机盐；会话表只存 token 的 SHA-256；Cookie `HttpOnly; Secure; SameSite=Lax`；`guardWrite` 要求 POST + `application/json` + 同源 Origin/Sec-Fetch-Site；管理员口令常量时间比较；兑换码先 `UPDATE ... WHERE status='available'` 抢占再批量加积分，失败回滚卡密；`_middleware` 对内部目录做解码 + 折叠 `..` 后 404
+- 补上的缺口：
+  - **认证接口没有按 IP 限流**（注册可被批量刷、登录可被撞库、兑换码可被高频尝试）：`_middleware` 新增固定窗口限流，登录 30 次/10 分钟、注册 5 次/10 分钟、兑换 20 次/10 分钟，超限 429 带 `Retry-After`；拿不到 `cf-connecting-ip` 或 D1 异常时 fail-open，不会把正常登录挡死
+  - 过期会话从不清理，表会无限增长：登录成功时顺手 `DELETE FROM sessions WHERE user_id = ? AND expires_at < ?`
+  - 新增 `migrations/0005_rate_limits.sql`，并把这 4 类限流行为写进 `scripts/test-functions.mjs`（内部路径 404、编码绕过、未超限放行、超限 429、无 IP 放行、D1 故障 fail-open）
+- 保留的判断：注册接口对已存在邮箱返回 409（存在邮箱枚举），这是为了可用性做的取舍，已确认登录侧不泄露邮箱是否存在；管理员口令仍无独立限流，依赖口令长度与环境变量保管
+
+### 回归
+`build` 1044 页 · `audit-site` 9 项全 PASS · `check-jsonld` PASS · `check-seo` 0 问题（1045 页，103 个 noindex）· `check-links` 95,530 条本地引用 0 死链 · `check-a11y` 0 问题 · `test-functions` PASS

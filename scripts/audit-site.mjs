@@ -178,24 +178,29 @@ if (!homepage.includes('rel="canonical"')) fail("index.html: 缺少 canonical");
 if (!homepage.includes('property="og:image"')) fail("index.html: 缺少 Open Graph 图片");
 if (!existsSync(join(root, "sitemap.xml"))) fail("缺少 sitemap.xml");
 
-const termsPage = readFileSync(join(root, "terms.html"), "utf8");
-const privacyPage = readFileSync(join(root, "privacy.html"), "utf8");
+// 条款与隐私已合并到生成的 /terms/ 页，旧的 .html 历史页由 _redirects 301 兜底
+const termsPage = readFileSync(join(root, "terms", "index.html"), "utf8");
+const redirects = readFileSync(join(root, "_redirects"), "utf8");
 const sitemap = readFileSync(join(root, "sitemap.xml"), "utf8");
 const robots = readFileSync(join(root, "robots.txt"), "utf8");
 const headersConfig = readFileSync(join(root, "_headers"), "utf8");
 const jsonLd = homepage.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1] || "";
 const jsonLdHash = createHash("sha256").update(jsonLd).digest("base64");
 
-if (!termsPage.includes('href="https://maopaoweic.top/terms"')) fail("terms.html: canonical 应使用无扩展名 URL");
-if (!privacyPage.includes('href="https://maopaoweic.top/privacy"')) fail("privacy.html: canonical 应使用无扩展名 URL");
-if (/maopaoweic\.top\/(?:terms|privacy)\.html/.test(sitemap)) fail("sitemap.xml: 不应收录会 308 的 .html URL");
-for (const path of ["admin", "login", "register", "dashboard", "payment", "order"]) {
-  const extensionlessRule = new RegExp(`^/${path}\\r?$`, "m");
-  const htmlRule = new RegExp(`^/${path}\\.html\\r?$`, "m");
-  if (!extensionlessRule.test(headersConfig) || !htmlRule.test(headersConfig)) {
-    fail(`_headers: 缺少 ${path} 的无扩展名或 .html 兼容规则`);
+if (!termsPage.includes('href="https://maopaoweic.top/terms/"')) fail("terms/: canonical 应指向 https://maopaoweic.top/terms/");
+if (!/\/privacy \.?\.?\/?\s*\S*\s*301|\/privacy \/terms\/ 301/.test(redirects)) fail("_redirects: 缺少 /privacy → /terms/ 的 301");
+for (const legacy of ["/privacy", "/privacy.html", "/terms.html"]) {
+  const rule = new RegExp(`^${legacy.replace(/\./g, "\\.")} \\S+ 301$`, "m");
+  if (!rule.test(redirects)) fail(`_redirects: 缺少历史地址 ${legacy} 的 301 规则`);
+}
+// 旧账号 / 下单 / 商品页已并入 /account/ 与 /service/，禁止再出现旧深色占位页
+for (const [from, to] of [["/login", "/account/"], ["/register", "/account/"], ["/dashboard", "/account/"], ["/order", "/service/"], ["/payment", "/service/"], ["/product", "/service/"], ["/products", "/service/"]]) {
+  for (const suffix of ["", ".html"]) {
+    if (!redirects.includes(`${from}${suffix} ${to} 301`)) fail(`_redirects: 缺少 ${from}${suffix} → ${to} 的 301`);
+    if (existsSync(join(root, `${from.slice(1)}${suffix}.html`))) fail(`${from}${suffix}.html: 旧占位页应已删除，只保留 301`);
   }
 }
+if (/maopaoweic\.top\/(?:terms|privacy)\.html/.test(sitemap)) fail("sitemap.xml: 不应收录会跳转的 .html URL");
 for (const path of ["/admin", "/login", "/register", "/dashboard", "/payment", "/order"]) {
   if (!robots.includes(`Disallow: ${path}`)) fail(`robots.txt: 缺少 ${path} 禁止收录规则`);
 }

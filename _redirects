@@ -12,3 +12,25 @@
 /privacy /terms/ 301
 /privacy.html /terms/ 301
 /terms.html /terms/ 301
+
+# 历史入口统一：旧账号/下单/商品页已并入 /account/ 与 /service/，杜绝旧深色页与现行功能互相矛盾
+/login /account/ 301
+/login.html /account/ 301
+/register /account/ 301
+/register.html /account/ 301
+/dashboard /account/ 301
+/dashboard.html /account/ 301
+/order /service/ 301
+/order.html /service/ 301
+/payment /service/ 301
+/payment.html /service/ 301
+/product /service/ 301
+/product.html /service/ 301
+/products /service/ 301
+/products.html /service/ 301
+
+# 实验页下架
+/random-canvas / 301
+/random-canvas.html / 301
+/playground/cloth-test / 301
+/playground/cloth-test/ / 301

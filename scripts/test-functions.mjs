@@ -755,4 +755,49 @@ const JSON_HEADERS = { "Content-Type": "application/json" };
   assert.equal(batchCall.size, 2);
 }
 
+
+{
+  // 敏感路径守卫与认证接口限流（中间件层）
+  const { onRequest: middleware } = await importNamespace("../functions/_middleware.js");
+  const next = async () => new Response("next", { status: 200 });
+  const run = (path, { method = "POST", ip = "203.0.113.9", db } = {}) =>
+    middleware({
+      request: request(path, {
+        method,
+        headers: ip ? { "cf-connecting-ip": ip, "content-type": "application/json" } : { "content-type": "application/json" },
+        body: method === "POST" ? "{}" : undefined
+      }),
+      env: { DB: db || createDb({ firstResult: { count: 1 } }) },
+      next
+    });
+
+  const blocked = await middleware({
+    request: request("/docs/REBRAND-PLAN.md"),
+    env: { DB: createDb() },
+    next
+  });
+  assert.equal(blocked.status, 404, "内部目录必须 404");
+
+  const bypass = await middleware({
+    request: request("//%2e%2e//docs//x.md"),
+    env: { DB: createDb() },
+    next
+  });
+  assert.equal(bypass.status, 404, "编码与重复斜杠不能绕过内部目录 404");
+
+  const belowLimit = await run("/api/auth/register", { db: createDb({ firstResult: { count: 3 } }) });
+  assert.equal(belowLimit.status, 200, "未超限应放行到业务处理");
+
+  const overLimit = await run("/api/auth/register", { db: createDb({ firstResult: { count: 6 } }) });
+  assert.equal(overLimit.status, 429, "超过注册限流应返回 429");
+  assert.ok(Number(overLimit.headers.get("Retry-After")) >= 1, "429 应带 Retry-After");
+  assert.match(await overLimit.text(), /请求过于频繁/);
+
+  const noIp = await run("/api/auth/login", { ip: "", db: createDb({ firstResult: { count: 999 } }) });
+  assert.equal(noIp.status, 200, "拿不到客户端 IP 时不做限流，避免误伤");
+
+  const dbDown = await run("/api/auth/login", { db: createDb({ error: new Error("D1 down") }) });
+  assert.equal(dbDown.status, 200, "数据库异常时限流必须 fail-open");
+}
+
 console.log("Functions runtime tests passed.");

@@ -1032,7 +1032,7 @@ export const notFound = (ctx) => {
 </section>`;
   return page(ctx, "404.html", {
     title: "页面不存在",
-    description: "该页面不存在，可从首页或工具库继续浏览。",
+    description: "该页面不存在，也可能地址拼写有误。可从首页、工具库、教程或站内搜索继续浏览；若你是从旧链接进来，直接在搜索框里输入工具名即可。",
     active: "",
     body,
     base: "/",

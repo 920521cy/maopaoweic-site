@@ -90,7 +90,7 @@ export function account(ctx) {
     base: "../",
     path: "account/index.html",
     title: "账号与积分",
-    description: "注册账号、用卡密兑换积分并查看积分流水。本站不代跑模型，积分暂无消耗入口。",
+    description: "注册账号、用卡密兑换积分并查看积分流水。本站不代跑模型，积分暂无消耗入口，账号可随时退出。",
     noindex: true,
     active: "",
     body,
