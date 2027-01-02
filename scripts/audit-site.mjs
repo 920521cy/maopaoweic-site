@@ -211,6 +211,26 @@ if (!/\/assets\/\*[\s\S]*?Cache-Control: public, max-age=3600, must-revalidate/.
 if (!/\/assets\/v2\/data\/\*[\s\S]*?Cache-Control: public, max-age=300, must-revalidate/.test(headersConfig)) {
   fail("_headers: 搜索与日期数据短缓存规则缺失");
 }
+// _routes.json 里只要还把已下架的目录列进 include，那批 URL 就会被 Functions 抢走，
+// _redirects 的 301 永远不会生效（历史 bug：/playground/cloth-test 一直返回 404）。
+// 防御性条目（防未来误提交的构建清单/示例）本来就不在仓库里，单独放行。
+const DEFENSIVE_ROUTES = new Set([
+  "/api/*",
+  "/tests/*",
+  "/.github/*",
+  "/package.json",
+  "/package-lock.json",
+  "/wrangler.toml",
+  "/.baidu-push-state.json"
+]);
+const routesConfig = JSON.parse(readFileSync(join(root, "_routes.json"), "utf8"));
+for (const entry of routesConfig.include || []) {
+  if (DEFENSIVE_ROUTES.has(entry)) continue;
+  const base = entry.replace(/^\//, "").replace(/\/?\*$/, "");
+  if (!existsSync(join(root, base))) {
+    fail(`_routes.json: include 里的 ${entry} 在仓库中已不存在，会让静态 301 失效`);
+  }
+}
 pass("首页定位、联系方式与 SEO 基线已检查");
 
 for (const ranking of rankings) {

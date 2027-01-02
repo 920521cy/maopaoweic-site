@@ -210,3 +210,13 @@
 
 ### 回归
 `build` 1044 页 · `audit-site` 9 项全 PASS · `check-jsonld` PASS · `check-seo` 0 问题（1045 页，103 个 noindex）· `check-links` 95,530 条本地引用 0 死链 · `check-a11y` 0 问题 · `test-functions` PASS
+
+## 第 13 批：上线后实测发现 `/playground/*` 的 301 根本没生效
+
+线上逐条取状态码时发现：`/login`、`/register`、`/dashboard`、`/order`、`/payment`、`/product(s)`、`/privacy`、`/privacy.html`、`/terms.html`、`/random-canvas` 全部 301 正确，唯独 `/playground/cloth-test` 和 `/playground/cloth-test/` 返回 404。
+
+- 原因不是 `_redirects` 写错，而是 `_routes.json` 的 `include` 里还留着 `/playground/*`：这批 URL 被 Pages Functions 接管，`_middleware` 把它当内部路径直接 404，静态 301 规则永远轮不到执行
+- 修法：从 `_routes.json` 删掉 `/playground/*`（该目录已在第 12 批删除，没有任何东西需要保护），请求重新走静态资源层，`_redirects` 的两条 301 生效
+- 顺手补审计：`audit-site.mjs` 新增「`_routes.json` 的 `include` 里不允许出现仓库中已不存在的目录」检查，防止同类问题再犯；防御性条目（`/api/*`、`/tests/*`、`/.github/*`、`package.json`、`package-lock.json`、`wrangler.toml`、`.baidu-push-state.json`）本来就查不到，单独放行
+- 其余线上核验结论：`/service/` 已是新模板页（22KB、无旧暗色标记）· `/terms/`、`/account/`、`/tools/` 200 · 首页 h1=`冒泡维C`、`hero-wall.webp` 带 `preload` + `fetchpriority=high` · sitemap 163KB，含 `articles/type/*` 3 条、`/service/`、`/terms/`
+- 已知小差异（不修）：`/login/`、`/privacy/` 这类**带尾斜杠**的旧地址返回 404，因为 `_redirects` 静态规则的源路径必须精确匹配；历史链接里不存在这些写法，404 对 SEO 也无害
